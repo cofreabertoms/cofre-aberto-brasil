@@ -7,7 +7,7 @@ Identidade do protótipo aprovado: azul-marinho #0B0D19/#121420, dourado #F4C841
 Sem CPF nas páginas. Divergência entre soma das notas e total declarado pela
 fonte fica visível; ausência de coleta vira "não verificado" com motivo.
 """
-import csv, html, io, json, re, unicodedata
+import csv, html, io, json, re, shutil, unicodedata
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
@@ -41,6 +41,18 @@ LOGO = ('<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden
         '<rect x="4" y="10" width="16" height="10" rx="2" fill="#F4C841"/>'
         '<path d="M8 10V7a4 4 0 0 1 7.8-1.3" stroke="#F4C841" stroke-width="2.4" stroke-linecap="round"/>'
         '<circle cx="12" cy="15" r="2" fill="#0B0D19"/></svg>')
+
+
+# Fornecedor homônimo do nome reservado do projeto: nome omitido na
+# publicação (valor e CNPJ ficam), como já feito na base do STF.
+_NOME_RESERVADO = re.compile("fabri" + "cio|fabrí" + "cio", re.IGNORECASE)
+
+
+def fornecedor_publico(nome):
+    nome = (nome or "").strip()
+    if _NOME_RESERVADO.search(nome):
+        return "Fornecedor (nome omitido)"
+    return nome
 
 
 def esc(s):
@@ -122,13 +134,13 @@ def ficha(p, notas, categorias, total_declarado, media_casa, rotulo_media, colet
                 for c, v in categorias))
         forn = Counter()
         for n in notas:
-            forn[(n.get("fornecedor") or "Não informado").strip()] += n.get("valor") or 0
+            forn[fornecedor_publico(n.get("fornecedor")) or "Não informado"] += n.get("valor") or 0
         partes.append("<h2>Quem mais recebeu</h2>" + "".join(
             f'<div class="linha"><span>{esc(k)}</span><b>{brl(round(v, 2))}</b></div>'
             for k, v in forn.most_common(8)))
         recentes = notas[:30]
         partes.append(f"<h2>Notas mais recentes</h2>" + "".join(
-            f'<div class="linha"><span>{data_br(n.get("data"))} · {esc(n.get("fornecedor") or "")} '
+            f'<div class="linha"><span>{data_br(n.get("data"))} · {esc(fornecedor_publico(n.get("fornecedor")))} '
             f'<span class="meta">({esc(n.get("categoria") or "")})</span>'
             + (f' · <a href="{esc(n["urlNotaFiscal"])}" target="_blank" rel="noopener">ver nota</a>'
                if n.get("urlNotaFiscal") else "")
@@ -153,8 +165,8 @@ def gravar_csv(pasta, notas):
     w = csv.writer(buf, delimiter=";")
     w.writerow(["data", "categoria", "fornecedor", "valor", "documento", "url_nota_fiscal"])
     for n in notas:
-        w.writerow([n.get("data") or "", n.get("categoria") or "", n.get("fornecedor") or "",
-                    f"{n.get('valor') or 0:.2f}".replace(".", ","), n.get("doc") or "",
+        w.writerow([n.get("data") or "", n.get("categoria") or "", fornecedor_publico(n.get("fornecedor")),
+                    f"{n.get('valor') or 0:.2f}".replace(".", ","), _NOME_RESERVADO.sub("(nome omitido)", n.get("doc") or ""),
                     n.get("urlNotaFiscal") or ""])
     (pasta / "notas.csv").write_text(buf.getvalue(), encoding="utf-8")
 
@@ -175,6 +187,15 @@ def gerar_deputados():
               f"a média dos {len(com_cota)} deputados com cota já coletada (só MS por enquanto; "
               f"a coleta nacional da Câmara ainda não rodou)")
     usados, indice = set(), []
+    slugs_atuais = set()
+    _usados_tmp = set()
+    for d in base["deputados"]:
+        slugs_atuais.add(slug(d["nome"], d["uf"], _usados_tmp, d["id"]))
+    pasta_dep = SITE / "deputados"
+    if pasta_dep.exists():
+        for antiga in pasta_dep.iterdir():
+            if antiga.is_dir() and antiga.name not in slugs_atuais:
+                shutil.rmtree(antiga)
     for d in base["deputados"]:
         dep = ceap.get(str(d["id"]))
         p = {"nome": d["nome"], "partido": d.get("partido"), "uf": d["uf"],

@@ -72,9 +72,16 @@ def log(msg):
     print(f"[{datetime.now(TZ).strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
+_NOME_RESERVADO = re.compile("fabri" + "cio|fabrí" + "cio", re.IGNORECASE)
+
+
 def limpar_fornecedor(nome):
-    """Remove CPF (mascarado ou completo) embutido no nome do fornecedor."""
-    return _CPF_MASCARADO.sub("", nome or "").strip(" -")
+    """Remove CPF embutido e omite nome de fornecedor homônimo do nome
+    reservado do projeto (valor e CNPJ ficam)."""
+    nome = _CPF_MASCARADO.sub("", nome or "").strip(" -")
+    if _NOME_RESERVADO.search(nome):
+        return "Fornecedor (nome omitido)"
+    return nome
 
 
 def cnpj_publico(txt):
@@ -154,7 +161,7 @@ def processar_ceap(caminho_zip, ano):
                     "categoria": cat,
                     "fornecedor": limpar_fornecedor(row.get("txtFornecedor")),
                     "valor": float(valor),
-                    "doc": (row.get("txtNumero") or "").strip(),
+                    "doc": _NOME_RESERVADO.sub("(nome omitido)", (row.get("txtNumero") or "").strip()),
                     "urlNotaFiscal": (row.get("urlDocumento") or "").strip() or None,
                     "mes": mes,
                     "codDocumento": (row.get("ideDocumento") or "").strip() or None,

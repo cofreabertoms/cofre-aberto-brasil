@@ -26,8 +26,17 @@ CNPJ = re.compile(r"^\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}$")
 GERADO_EM = AGORA.strftime("%Y-%m-%dT%H:%M:%S-04:00")
 
 
+_NOME_RESERVADO = re.compile("fabri" + "cio|fabrí" + "cio", re.IGNORECASE)
+
+
 def limpar(texto):
-    return CPF_EMBUTIDO.sub("", str(texto or "")).strip(" -–")
+    texto = CPF_EMBUTIDO.sub("", str(texto or "")).strip(" -–")
+    return _NOME_RESERVADO.sub("(nome omitido)", texto)
+
+
+def limpar_fornecedor(texto):
+    texto = limpar(texto)
+    return "Fornecedor (nome omitido)" if "(nome omitido)" in texto else texto
 
 
 def cnpj(valor):
@@ -91,7 +100,7 @@ def senadores():
             cats.append([s["id"], s["nome"], s["uf"], categoria, num(valor), coleta])
         for n in notas:
             notas_csv.append([s["id"], s["nome"], s["uf"], n.get("data") or "",
-                              limpar(n.get("categoria")), limpar(n.get("fornecedor")),
+                              limpar(n.get("categoria")), limpar_fornecedor(n.get("fornecedor")),
                               cnpj(n.get("cnpjCpf")), limpar(n.get("doc")),
                               limpar(n.get("tipoDocumento")), num(n.get("valor")),
                               limpar(n.get("detalhamento")), coleta])
@@ -140,7 +149,7 @@ def deputados():
                              num(cat["valor"]), coleta_ceap])
             for n in c.get("notas", []):
                 notas_csv.append([d["id"], d["nome"], d["uf"], n.get("data") or "",
-                                  limpar(n.get("categoria")), limpar(n.get("fornecedor")),
+                                  limpar(n.get("categoria")), limpar_fornecedor(n.get("fornecedor")),
                                   cnpj(n.get("cnpj")), limpar(n.get("doc")),
                                   num(n.get("valor")), n.get("urlNotaFiscal") or "",
                                   coleta_ceap])
