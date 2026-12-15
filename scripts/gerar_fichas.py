@@ -180,7 +180,10 @@ def gerar_deputados():
         coleta_ceap = d.get("ultimaAtualizacao") or coleta_ceap
         for pid, dep in d["deputados"].items():
             ceap[str(pid)] = dep
-    com_cota = [d["total"] for d in ceap.values()]
+    # Régua da ficha: média dos deputados em exercício com nota (a mesma do
+    # ranking); suplentes fora de exercício com nota ficam fora da média.
+    ids_exercicio = {str(d["id"]) for d in base["deputados"]}
+    com_cota = [d["total"] for pid, d in ceap.items() if pid in ids_exercicio]
     media = round(sum(com_cota) / len(com_cota), 2) if com_cota else None
     nacional = len(com_cota) > 100
     rotulo = ("a média por deputado federal com cota coletada em 2026" if nacional else
@@ -200,10 +203,14 @@ def gerar_deputados():
         dep = ceap.get(str(d["id"]))
         p = {"nome": d["nome"], "partido": d.get("partido"), "uf": d["uf"],
              "casa": "Câmara dos Deputados", "foto": d.get("foto"),
-             "motivo": "a coleta nacional da CEAP da Câmara ainda não rodou nesta base "
-                       "(o coletor está pronto; a máquina de desenvolvimento não alcançou "
-                       "camara.leg.br em 15/12/2026). A ficha entra completa, com as notas "
-                       "uma a uma, assim que a coleta nacional rodar."}
+             "motivo": ("nenhuma nota deste deputado consta no arquivo anual oficial "
+                        "da CEAP na coleta mais recente; a fonte não informa se é "
+                        "cota não usada, posse recente ou defasagem de apresentação. "
+                        "Entra completa assim que houver nota na fonte."
+                        if nacional else
+                        "a coleta nacional da CEAP da Câmara ainda não rodou nesta base. "
+                        "A ficha entra completa, com as notas uma a uma, assim que a "
+                        "coleta nacional rodar.")}
         notas = dep["notas"] if dep else []
         cats = [(c["categoria"], c["valor"]) for c in dep["categorias"]] if dep else []
         # total declarado: na base semeada de MS ele veio da fonte; no formato do
@@ -228,8 +235,8 @@ def gerar_deputados():
     (SITE / "deputados/index.html").write_text(pagina(
         "Deputados federais",
         f"<h1>Deputados federais</h1><p class='meta'>{len(indice)} deputados. "
-        f"Cota detalhada coletada para {len(com_cota)}; os demais estão como "
-        f"\"não verificado\" com o motivo, até a coleta nacional rodar.</p>"
+        f"Cota detalhada coletada para {len(com_cota)} dos {len(indice)} em exercício; os demais estão como "
+        f"\"não verificado\", com o motivo na ficha.</p>"
         f"<ul class='lista'>{itens}</ul>",
         "Fonte: Câmara dos Deputados.", prefixo="../"), encoding="utf-8")
     return len(indice), len(com_cota), media

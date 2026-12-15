@@ -59,10 +59,12 @@ td.valor,th.valor{text-align:right;white-space:nowrap}
 .destaque{border-color:var(--gold)}
 """
 
-MOTIVO_CEAP = ("a coleta nacional da CEAP da Câmara ainda não rodou nesta base "
-               "(o coletor está pronto; a máquina de desenvolvimento não alcançou "
-               "camara.leg.br em 15/12/2026). Entra completa, com as notas uma a uma, "
-               "assim que a coleta nacional rodar.")
+MOTIVO_CEAP = ("a coleta nacional da CEAP da Câmara ainda não rodou nesta base. "
+               "Entra completa, com as notas uma a uma, assim que a coleta "
+               "nacional rodar.")
+MOTIVO_CEAP_NACIONAL = ("nenhuma nota consta no arquivo anual oficial da CEAP na "
+                        "coleta mais recente; a fonte não informa se é cota não "
+                        "usada, posse recente ou defasagem de apresentação.")
 
 
 def carregar():
@@ -254,7 +256,7 @@ própria e nenhum CPF.</div></a>
 <b>O que já está coletado e conferido:</b> Senado nacional ({len(senadores)} senadores,
 {f"{notas_senado:,}".replace(",", ".")} notas de 2026) e a CEAP dos {len(dep_com)} deputados de
 {", ".join(sorted(ceap_ufs))} ({f"{notas_ceap:,}".replace(",", ".")} notas).<br>
-<b>Não verificado por enquanto:</b> a cota dos demais deputados federais — {MOTIVO_CEAP}<br>
+<b>Não verificado por enquanto:</b> a cota dos demais deputados federais — {MOTIVO_CEAP_NACIONAL if len(ceap_ufs) >= 27 else MOTIVO_CEAP}<br>
 <b>Também já entrou:</b> <a href="emendas/">emendas parlamentares nacionais</a> (etapas
 separadas; indicado é "não verificado" porque o arquivo em massa da CGU não publica a
 dotação por emenda), <a href="presidencia/">Presidência</a> e <a href="stf/">STF</a>
@@ -273,7 +275,7 @@ e a data da coleta na página quando entrar.
         "Busca nacional",
         "<h1>Busca nacional</h1><p class='nota'>Deputados federais e senadores por nome, "
         "partido ou estado. Cota \"não verificado\" significa que a coleta daquela Casa/estado "
-        "ainda não rodou nesta base — o motivo está na ficha.</p>" + busca_html("../"),
+        "não consta na coleta mais recente da fonte — o motivo está na ficha.</p>" + busca_html("../"),
         rod, prefixo="../").replace("</style>", CSS_EXTRA + "</style>"), encoding="utf-8")
 
     # ---------- painéis por UF ----------

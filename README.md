@@ -10,20 +10,37 @@ cobertura de cada recorte sempre declarada.
 
 ## Estado atual
 
-**V1 publicada neste repositório em 15/12/2026.** O site é gerado pelo
-workflow `publicar.yml` (GitHub Pages) a partir de `dados/` + `scripts/`;
-a pasta `site/` não é versionada. O domínio planejado,
-`cofreabertobrasil.com.br`, ainda não foi registrado — até lá, sem CNAME,
-o endereço é o do GitHub Pages.
+**V1 no ar desde 15/12/2026 em
+https://cofreabertoms.github.io/cofre-aberto-brasil/** (GitHub Pages,
+Source: GitHub Actions, sem domínio personalizado). O site é gerado pelo
+workflow `publicar.yml` a partir de `dados/` + `scripts/`; a pasta `site/`
+não é versionada. O domínio planejado, `cofreabertobrasil.com.br`, ainda
+não foi registrado pelo responsável pelo projeto — quando registrar e
+apontar o DNS, entra o arquivo CNAME e o endereço próprio assume.
+
+Coleta diária ativa (`coleta.yml`, horários America/Campo_Grande): Senado
+00:37, Presidência 01:47, STF 02:17, Emendas 03:07 e CEAP/Câmara 13:07.
+Cada coleta commita só a sua base e dispara a republicação do site; se a
+verificação (contagens, CPF = 0, nome proibido = 0, HTML, links) falhar,
+nada é publicado.
+
+Coleta nacional da CEAP (15/12/2026, primeira rodada no GitHub Actions):
+136.025 notas de 2026 no arquivo anual oficial da Câmara, R$ 175.846.035,17,
+565 deputados com nota (511 dos 513 em exercício; 54 suplentes/fora da
+lista em exercício também com nota, registrados na conferência) e 2 em
+exercício sem nota na fonte (Amom Mandel/AM e Moaceny Félix/CE), como
+"não verificado" com motivo. Conferência interna soma das notas × soma das
+categorias × total gravado sem divergência; o CSV anual não traz total
+declarado por deputado, e isso está declarado em
+`dados/ceap/2026/conferencia.json`. Ranking da Câmara liberado com a média
+dos 511 (R$ 331.830,26) ao lado. Fornecedor homônimo do nome reservado do
+projeto tem o nome omitido na publicação e nos dados (valor e CNPJ ficam).
 
 Bloco 1+2 (15/12/2026): estrutura do repositório, base nacional do Senado
 migrada e conferida (80 senadores, 17.473 notas de 2026) e fichas geradas
 para 513 deputados federais e 80 senadores. A coleta nacional da CEAP da
-Câmara (`scripts/coletar_ceap.py`) está pronta, mas ainda não rodou: a máquina
-de desenvolvimento não alcançou `camara.leg.br` em 15/12/2026. Por enquanto,
-a cota detalhada de deputado está coletada só para os 8 de MS (2.846 notas,
-semeadas da base do Cofre Aberto MS); os demais aparecem como "não
-verificado", com o motivo, até a coleta nacional rodar.
+Câmara (`scripts/coletar_ceap.py`) foi semeada com os 8 de MS e rodou
+nacional no GitHub Actions em 15/12/2026 (números no estado atual, acima).
 
 Bloco 3 (15/12/2026): capa com números reais coletados, mapa em blocos dos 27
 estados colorido pela cota média dos senadores da UF, grade das UFs com MS em
@@ -45,7 +62,7 @@ pela API, 11/11 sem divergência), Presidência e STF migrados da base já
 coletada do Cofre Aberto MS com origem e data da coleta original declaradas
 (nome de viajante servidor não é publicado; ministros são nomeados), ICP por
 base em `site/icp/` (sem nota geral ainda; Senado 40 com a divergência aberta
-de R$ 153.110,90 visível, Câmara/CEAP 70 com teto de cobertura, emendas 47,
+de R$ 153.110,90 visível, Câmara/CEAP 70 com teto de cobertura à época (68 após a coleta nacional), emendas 47,
 Presidência 50, STF 50 — fórmula do ICP do MS sem afrouxar) e workflows do
 GitHub Actions prontos em `.github/workflows/` (coleta diária por base e
 publicação no GitHub Pages), rodando a partir deste repositório.

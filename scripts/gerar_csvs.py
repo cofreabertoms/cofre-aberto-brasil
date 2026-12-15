@@ -131,7 +131,10 @@ def deputados():
         ufs.add(d["uf"]); coleta_ceap = d.get("ultimaAtualizacao") or coleta_ceap
         for pid, dep in d["deputados"].items():
             ceap[str(pid)] = dep
-    motivo = ("coleta nacional da CEAP ainda não rodou nesta base; cota detalhada "
+    motivo = ("nenhuma nota no arquivo anual oficial da CEAP na coleta mais "
+              "recente; a fonte não informa o motivo"
+              if len(ufs) >= 27 else
+              "coleta nacional da CEAP ainda não rodou nesta base; cota detalhada "
               f"coletada só de {', '.join(sorted(ufs)) or 'nenhuma UF'}")
     linhas, cats, notas_csv = [], [], []
     for d in sorted(base["deputados"], key=lambda x: (x["uf"], x["nome"])):
