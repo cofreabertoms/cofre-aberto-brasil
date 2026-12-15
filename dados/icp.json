@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T16:06:18-04:00",
+  "geradoEm": "2026-12-15T16:12:57-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -197,20 +197,21 @@
       "nivelRotulo": "Integridade interna",
       "ano": 2026,
       "dataColeta": "2026-12-15T16:02:25-04:00",
-      "dataConferencia": null,
+      "dataConferencia": "2026-12-15T16:02:25-04:00",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados?ordem=ASC&ordenarPor=nome&itens=100",
       "origem": null,
-      "metodoConferencia": "por unidade (deputado): soma das notas da CEAP lidas uma a uma × total declarado pela fonte oficial, conforme dados/ceap/2026/conferencia.json; divergência sem tolerância",
+      "metodoConferencia": "por unidade (deputado): soma das notas da CEAP lidas uma a uma × soma das categorias × total gravado, conforme dados/ceap/2026/conferencia.json; o CSV anual não traz total declarado por deputado (declarado na conferência); divergência sem tolerância",
       "cobertura": {
         "unidadesBase": 513,
-        "unidadesConferidas": 0,
+        "unidadesConferidas": 511,
+        "unidadesColetadas": 511,
         "unidade": "deputado federal",
-        "unidadesSemColeta": 513,
+        "unidadesSemColeta": 2,
         "registrosBase": null,
         "registrosColetados": 136025,
         "registrosPorTotais": 136025,
         "registrosUmAUm": 0,
-        "percentualUnidades": 0.0,
+        "percentualUnidades": 99.61,
         "percentualRegistros": null,
         "divergentes": 0,
         "ls95": null
@@ -268,8 +269,8 @@
         "totais"
       ],
       "limitacoes": [
-        "Conferência parcial: só os deputados com CEAP coletada entram; o restante é \"não verificado\", nunca zero.",
-        "O total nacional de notas da CEAP ainda não é conhecido nesta base, então a cobertura de registros fica \"não calculada\"; a fração do teto de cobertura usa as unidades (deputados) conferidas.",
+        "Coleta nacional do arquivo anual oficial da CEAP: deputados em exercício sem nota na fonte ficam \"não verificado\" com motivo, nunca zero; suplentes com nota constam da conferência, fora das fichas.",
+        "O CSV anual da Câmara não traz total declarado por deputado: a conferência é interna (soma das notas × soma das categorias × total gravado, sem divergência) e a Precisão (P) fica não medida — a nota não sobe por recomputação interna. Cobertura de registros não calculada sem total da base na fonte.",
         "Integrações (F) não medida: ainda não há histórico de execuções da coleta registrado neste repositório."
       ],
       "arquivos": [

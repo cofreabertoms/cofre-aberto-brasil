@@ -382,11 +382,19 @@ def base_camara(meta):
     deputados = dep_base.get("deputados") or []
     por_dep_conf = conf.get("conferenciaPorDeputado") or []
     divergencias = conf.get("divergencias") or []
+    # Formato do coletor nacional: conferencia.json traz "deputados" (todos
+    # com nota, incl. suplentes) e os em exercício sem nota na fonte.
+    ids_exercicio = {str(d["id"]) for d in deputados}
+    coletados = len(ids_exercicio & set((conf.get("deputados") or {}).keys())) \
+        or len(por_dep_conf)
     sem_coleta = conf.get("deputadosSemCeapColetada")
     if sem_coleta is None:
-        sem_coleta = len(deputados) - len(por_dep_conf)
+        sem_nota = conf.get("emExercicioSemNotaNaCeap")
+        sem_coleta = len(sem_nota) if isinstance(sem_nota, list) \
+            else len(deputados) - coletados
     resultado = "diverge" if divergencias else "confere"
-    coleta = (conf.get("semeado") or {}).get("coletaOriginal") \
+    coleta = conf.get("ultimaAtualizacao") \
+        or (conf.get("semeado") or {}).get("coletaOriginal") \
         or dep_base.get("ultimaAtualizacao")
     idade_conf = idade_dias(conf.get("geradoEm") or coleta)
 
@@ -448,7 +456,7 @@ def base_camara(meta):
          "nivel": "ok" if faixa_erro == 0 else "aviso"},
     ]
     p, ls95 = dim_p(len(deputados), len(por_dep_conf), len(divergencias),
-                    resultado, idade_conf)
+                    resultado, idade_conf)  # sem total declarado: P não medida
     i_valor, i_cats = dim_i(testes)
     dims = {"P": p, "A": dim_a(idade_dias(coleta)), "I": i_valor,
             "T": dim_t({"fonte": bool(dep_base.get("fonte")),
@@ -458,17 +466,20 @@ def base_camara(meta):
                         "arquivo": True}),
             "R": round(100 * com_doc / notas_total, 1) if notas_total else None,
             "F": None}
-    fracao = len(por_dep_conf) / len(deputados) if deputados else 0.0
+    fracao = coletados / len(deputados) if deputados else 0.0
     nivel = nivel_evidencia(len(deputados), len(por_dep_conf), resultado,
                             i_valor is not None)
     nota, tetos = calcular_nota(dims, "divergencia" if divergencias else None,
                                 nivel, fracao)
     limitacoes = [
-        "Conferência parcial: só os deputados com CEAP coletada entram; o "
-        "restante é \"não verificado\", nunca zero.",
-        "O total nacional de notas da CEAP ainda não é conhecido nesta base, "
-        "então a cobertura de registros fica \"não calculada\"; a fração do "
-        "teto de cobertura usa as unidades (deputados) conferidas.",
+        "Coleta nacional do arquivo anual oficial da CEAP: deputados em "
+        "exercício sem nota na fonte ficam \"não verificado\" com motivo, "
+        "nunca zero; suplentes com nota constam da conferência, fora das fichas.",
+        "O CSV anual da Câmara não traz total declarado por deputado: a "
+        "conferência é interna (soma das notas × soma das categorias × total "
+        "gravado, sem divergência) e a Precisão (P) fica não medida — a nota "
+        "não sobe por recomputação interna. Cobertura de registros não "
+        "calculada sem total da base na fonte.",
         "Integrações (F) não medida: ainda não há histórico de execuções da "
         "coleta registrado neste repositório."]
     if conf.get("coletaNacional"):
@@ -479,14 +490,17 @@ def base_camara(meta):
                             else "Conferido em parte na fonte",
             "nota": nota, "nivel": nivel, "nivelRotulo": NOME_NIVEL[nivel],
             "ano": conf.get("ano"), "dataColeta": coleta,
-            "dataConferencia": conf.get("geradoEm"),
+            "dataConferencia": conf.get("geradoEm") or coleta,
             "fonte": dep_base.get("fonte"), "origem": dep_base.get("origem"),
             "metodoConferencia": "por unidade (deputado): soma das notas da CEAP "
-                                 "lidas uma a uma × total declarado pela fonte "
-                                 "oficial, conforme dados/ceap/%s/conferencia.json; "
-                                 "divergência sem tolerância" % ano,
+                                 "lidas uma a uma × soma das categorias × total "
+                                 "gravado, conforme dados/ceap/%s/conferencia.json; "
+                                 "o CSV anual não traz total declarado por deputado "
+                                 "(declarado na conferência); divergência sem "
+                                 "tolerância" % ano,
             "cobertura": {"unidadesBase": len(deputados),
-                          "unidadesConferidas": len(por_dep_conf),
+                          "unidadesConferidas": coletados,
+                          "unidadesColetadas": coletados,
                           "unidade": "deputado federal",
                           "unidadesSemColeta": sem_coleta,
                           "registrosBase": None, "registrosColetados": notas_total,
