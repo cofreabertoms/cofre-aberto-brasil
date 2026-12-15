@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T15:32:40-04:00",
+  "geradoEm": "2026-12-15T16:02:34-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -192,115 +192,44 @@
       "peso": 3,
       "status": "conferido_em_parte",
       "statusRotulo": "Conferido em parte na fonte",
-      "nota": 70,
-      "nivel": 2,
-      "nivelRotulo": "Conferência parcial",
+      "nota": 68,
+      "nivel": 1,
+      "nivelRotulo": "Integridade interna",
       "ano": 2026,
-      "dataColeta": "2026-12-15T13:52:38",
-      "dataConferencia": "2026-12-15T15:23:08-04:00",
-      "fonte": "API de dados abertos da Câmara dos Deputados, via base do Cofre Aberto MS",
-      "origem": "semeado da base do Cofre Aberto MS em 2026-12-15T15:23:08-04:00; coleta nacional direta pendente (proxy da máquina recusou camara.leg.br em 15/12/2026)",
+      "dataColeta": "2026-12-15T16:02:25-04:00",
+      "dataConferencia": null,
+      "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados?ordem=ASC&ordenarPor=nome&itens=100",
+      "origem": null,
       "metodoConferencia": "por unidade (deputado): soma das notas da CEAP lidas uma a uma × total declarado pela fonte oficial, conforme dados/ceap/2026/conferencia.json; divergência sem tolerância",
       "cobertura": {
         "unidadesBase": 513,
-        "unidadesConferidas": 8,
+        "unidadesConferidas": 0,
         "unidade": "deputado federal",
-        "unidadesSemColeta": 505,
+        "unidadesSemColeta": 513,
         "registrosBase": null,
-        "registrosColetados": 2846,
-        "registrosPorTotais": 2846,
+        "registrosColetados": 136025,
+        "registrosPorTotais": 136025,
         "registrosUmAUm": 0,
-        "percentualUnidades": 1.56,
+        "percentualUnidades": 0.0,
         "percentualRegistros": null,
         "divergentes": 0,
-        "ls95": 30.99
+        "ls95": null
       },
       "totais": {
-        "somaNotasColetadas": 3895787.78,
-        "totalDeclaradoArquivos": 3895787.78
+        "somaNotasColetadas": 175846035.17,
+        "totalDeclaradoArquivos": 175846035.17
       },
       "dimensoes": {
-        "P": 69.0,
+        "P": null,
         "A": 100,
-        "I": 98.0,
-        "T": 100,
+        "I": 100.0,
+        "T": 80,
         "R": 100.0,
         "F": null
       },
-      "tetos": [
-        {
-          "tipo": "cobertura",
-          "valor": 70.47,
-          "limitou": true
-        }
-      ],
+      "tetos": [],
       "divergencias": [],
-      "conferenciaPorDeputado": [
-        {
-          "id": 204358,
-          "nome": "Beto Pereira",
-          "uf": "MS",
-          "somaNotas": 449526.64,
-          "totalDeclaradoFonte": 449526.64,
-          "diferenca": 0.0
-        },
-        {
-          "id": 220548,
-          "nome": "Camila Jara",
-          "uf": "MS",
-          "somaNotas": 614974.6,
-          "totalDeclaradoFonte": 614974.6,
-          "diferenca": 0.0
-        },
-        {
-          "id": 141411,
-          "nome": "Dagoberto Nogueira",
-          "uf": "MS",
-          "somaNotas": 527909.87,
-          "totalDeclaradoFonte": 527909.87,
-          "diferenca": 0.0
-        },
-        {
-          "id": 204351,
-          "nome": "Dr. Luiz Ovando",
-          "uf": "MS",
-          "somaNotas": 309177.69,
-          "totalDeclaradoFonte": 309177.69,
-          "diferenca": 0.0
-        },
-        {
-          "id": 74374,
-          "nome": "Geraldo Resende",
-          "uf": "MS",
-          "somaNotas": 613693.72,
-          "totalDeclaradoFonte": 613693.72,
-          "diferenca": 0.0
-        },
-        {
-          "id": 220547,
-          "nome": "Marcos Pollon",
-          "uf": "MS",
-          "somaNotas": 348466.13,
-          "totalDeclaradoFonte": 348466.13,
-          "diferenca": 0.0
-        },
-        {
-          "id": 220546,
-          "nome": "Rodolfo Nogueira",
-          "uf": "MS",
-          "somaNotas": 603548.26,
-          "totalDeclaradoFonte": 603548.26,
-          "diferenca": 0.0
-        },
-        {
-          "id": 74376,
-          "nome": "Vander Loubet",
-          "uf": "MS",
-          "somaNotas": 428490.87,
-          "totalDeclaradoFonte": 428490.87,
-          "diferenca": 0.0
-        }
-      ],
+      "conferenciaPorDeputado": [],
       "testesIntegridade": [
         {
           "texto": "arquivo da lista de deputados com campos obrigatórios (id, nome, uf)",
@@ -323,11 +252,11 @@
           "nivel": "ok"
         },
         {
-          "texto": "arquivos de CEAP por UF presentes: 1 de 27 (coleta nacional parcial declarada)",
-          "nivel": "aviso"
+          "texto": "arquivos de CEAP por UF presentes: 27 de 27 (coleta nacional parcial declarada)",
+          "nivel": "ok"
         },
         {
-          "texto": "data futura nas notas: 0 (valor negativo é estorno publicado pela fonte e entra na soma: 230 nota(s))",
+          "texto": "data futura nas notas: 0 (valor negativo é estorno publicado pela fonte e entra na soma: 624 nota(s))",
           "nivel": "ok"
         }
       ],
@@ -339,7 +268,6 @@
         "totais"
       ],
       "limitacoes": [
-        "Coleta nacional: não verificado — em 15/12/2026 o proxy de saída da máquina de desenvolvimento recusou *.camara.leg.br (403 Forbidden); o coletor scripts/coletar_ceap.py está pronto para rodar no GitHub Actions",
         "Conferência parcial: só os deputados com CEAP coletada entram; o restante é \"não verificado\", nunca zero.",
         "O total nacional de notas da CEAP ainda não é conhecido nesta base, então a cobertura de registros fica \"não calculada\"; a fração do teto de cobertura usa as unidades (deputados) conferidas.",
         "Integrações (F) não medida: ainda não há histórico de execuções da coleta registrado neste repositório."
@@ -347,7 +275,33 @@
       "arquivos": [
         "dados/deputados.json",
         "dados/ceap/2026/conferencia.json",
-        "dados/ceap/2026/MS.json"
+        "dados/ceap/2026/AC.json",
+        "dados/ceap/2026/AL.json",
+        "dados/ceap/2026/AM.json",
+        "dados/ceap/2026/AP.json",
+        "dados/ceap/2026/BA.json",
+        "dados/ceap/2026/CE.json",
+        "dados/ceap/2026/DF.json",
+        "dados/ceap/2026/ES.json",
+        "dados/ceap/2026/GO.json",
+        "dados/ceap/2026/MA.json",
+        "dados/ceap/2026/MG.json",
+        "dados/ceap/2026/MS.json",
+        "dados/ceap/2026/MT.json",
+        "dados/ceap/2026/PA.json",
+        "dados/ceap/2026/PB.json",
+        "dados/ceap/2026/PE.json",
+        "dados/ceap/2026/PI.json",
+        "dados/ceap/2026/PR.json",
+        "dados/ceap/2026/RJ.json",
+        "dados/ceap/2026/RN.json",
+        "dados/ceap/2026/RO.json",
+        "dados/ceap/2026/RR.json",
+        "dados/ceap/2026/RS.json",
+        "dados/ceap/2026/SC.json",
+        "dados/ceap/2026/SE.json",
+        "dados/ceap/2026/SP.json",
+        "dados/ceap/2026/TO.json"
       ]
     },
     {

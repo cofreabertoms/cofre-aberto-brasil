@@ -1,80 +1,5550 @@
 {
-  "geradoEm": "2026-12-15T15:23:08-04:00",
-  "ano": 2026,
-  "coletaNacional": "não verificado — em 15/12/2026 o proxy de saída da máquina de desenvolvimento recusou *.camara.leg.br (403 Forbidden); o coletor scripts/coletar_ceap.py está pronto para rodar no GitHub Actions",
-  "semeado": {
-    "uf": "MS",
-    "deputados": 8,
-    "notas": 2846,
-    "totalValor": 3895787.78,
-    "coletaOriginal": "2026-12-15T13:52:38"
+ "ultimaAtualizacao": "2026-12-15T16:02:25-04:00",
+ "ano": 2026,
+ "fonte": "https://www.camara.leg.br/cotas/Ano-2026.csv.zip",
+ "campoTotalDeclaradoNoCsv": null,
+ "observacaoTotalDeclarado": "o CSV anual não traz total declarado por deputado; conferência é soma das notas x soma das categorias x total gravado",
+ "totaisNacionais": {
+  "notas": 136025,
+  "valor": 175846035.17,
+  "deputadosComNota": 565,
+  "deputadosEmExercicio": 513,
+  "ufs": 27
+ },
+ "divergencias": [],
+ "ceapForaDaListaEmExercicio": [
+  {
+   "id": 73531,
+   "nome": "Ivan Valente",
+   "uf": "SP",
+   "partido": "PSOL",
+   "total": 117308.43,
+   "totalNotas": 85
   },
-  "divergencias": [],
-  "conferenciaPorDeputado": [
-    {
-      "id": 204358,
-      "nome": "Beto Pereira",
-      "uf": "MS",
-      "somaNotas": 449526.64,
-      "totalDeclaradoFonte": 449526.64,
-      "diferenca": 0.0
-    },
-    {
-      "id": 220548,
-      "nome": "Camila Jara",
-      "uf": "MS",
-      "somaNotas": 614974.6,
-      "totalDeclaradoFonte": 614974.6,
-      "diferenca": 0.0
-    },
-    {
-      "id": 141411,
-      "nome": "Dagoberto Nogueira",
-      "uf": "MS",
-      "somaNotas": 527909.87,
-      "totalDeclaradoFonte": 527909.87,
-      "diferenca": 0.0
-    },
-    {
-      "id": 204351,
-      "nome": "Dr. Luiz Ovando",
-      "uf": "MS",
-      "somaNotas": 309177.69,
-      "totalDeclaradoFonte": 309177.69,
-      "diferenca": 0.0
-    },
-    {
-      "id": 74374,
-      "nome": "Geraldo Resende",
-      "uf": "MS",
-      "somaNotas": 613693.72,
-      "totalDeclaradoFonte": 613693.72,
-      "diferenca": 0.0
-    },
-    {
-      "id": 220547,
-      "nome": "Marcos Pollon",
-      "uf": "MS",
-      "somaNotas": 348466.13,
-      "totalDeclaradoFonte": 348466.13,
-      "diferenca": 0.0
-    },
-    {
-      "id": 220546,
-      "nome": "Rodolfo Nogueira",
-      "uf": "MS",
-      "somaNotas": 603548.26,
-      "totalDeclaradoFonte": 603548.26,
-      "diferenca": 0.0
-    },
-    {
-      "id": 74376,
-      "nome": "Vander Loubet",
-      "uf": "MS",
-      "somaNotas": 428490.87,
-      "totalDeclaradoFonte": 428490.87,
-      "diferenca": 0.0
-    }
-  ],
-  "deputadosSemCeapColetada": 505
+  {
+   "id": 73806,
+   "nome": "Roseana Sarney",
+   "uf": "MA",
+   "partido": "MDB",
+   "total": 10500.0,
+   "totalNotas": 2
+  },
+  {
+   "id": 74065,
+   "nome": "Fatima Pelaes",
+   "uf": "AP",
+   "partido": "REPUBLICANOS",
+   "total": 130502.68,
+   "totalNotas": 33
+  },
+  {
+   "id": 74095,
+   "nome": "Pauderney Avelino",
+   "uf": "AM",
+   "partido": "UNIÃO",
+   "total": 75552.49,
+   "totalNotas": 21
+  },
+  {
+   "id": 74140,
+   "nome": "José Carlos Araujo",
+   "uf": "BA",
+   "partido": "PDT",
+   "total": 186780.9,
+   "totalNotas": 74
+  },
+  {
+   "id": 74159,
+   "nome": "Odair Cunha",
+   "uf": "MG",
+   "partido": "PT",
+   "total": 207273.82,
+   "totalNotas": 312
+  },
+  {
+   "id": 74283,
+   "nome": "Vicentinho",
+   "uf": "SP",
+   "partido": "PT",
+   "total": 128505.65,
+   "totalNotas": 82
+  },
+  {
+   "id": 74299,
+   "nome": "Leônidas Cristino",
+   "uf": "CE",
+   "partido": "PDT",
+   "total": 100096.25,
+   "totalNotas": 127
+  },
+  {
+   "id": 74383,
+   "nome": "Giacobo",
+   "uf": "PR",
+   "partido": "PSD",
+   "total": 188727.58,
+   "totalNotas": 12
+  },
+  {
+   "id": 74454,
+   "nome": "Eunício Oliveira",
+   "uf": "CE",
+   "partido": "MDB",
+   "total": 586911.88,
+   "totalNotas": 32
+  },
+  {
+   "id": 77003,
+   "nome": "Sergio Santos Rodrigues",
+   "uf": "MG",
+   "partido": "PODE",
+   "total": 104843.96,
+   "totalNotas": 52
+  },
+  {
+   "id": 115200,
+   "nome": "Raniery Paulino",
+   "uf": "PB",
+   "partido": "REPUBLICANOS",
+   "total": 87995.8,
+   "totalNotas": 70
+  },
+  {
+   "id": 122195,
+   "nome": "Leonardo Gadelha",
+   "uf": "PB",
+   "partido": "PODE",
+   "total": 172833.1,
+   "totalNotas": 94
+  },
+  {
+   "id": 128760,
+   "nome": "Paulo Marinho Jr",
+   "uf": "MA",
+   "partido": "PL",
+   "total": 125627.5,
+   "totalNotas": 14
+  },
+  {
+   "id": 129618,
+   "nome": "Gorete Pereira",
+   "uf": "CE",
+   "partido": "MDB",
+   "total": 162340.68,
+   "totalNotas": 38
+  },
+  {
+   "id": 138286,
+   "nome": "Luciano Alves",
+   "uf": "PR",
+   "partido": "PSD",
+   "total": 113027.55,
+   "totalNotas": 25
+  },
+  {
+   "id": 141470,
+   "nome": "José Guimarães",
+   "uf": "CE",
+   "partido": "PT",
+   "total": 132753.58,
+   "totalNotas": 123
+  },
+  {
+   "id": 143942,
+   "nome": "Caio Vianna",
+   "uf": "RJ",
+   "partido": "PSD",
+   "total": 41841.56,
+   "totalNotas": 83
+  },
+  {
+   "id": 154700,
+   "nome": "Paulo Soares",
+   "uf": "SP",
+   "partido": "PODE",
+   "total": 152808.44,
+   "totalNotas": 66
+  },
+  {
+   "id": 163321,
+   "nome": "Ronaldo Nogueira",
+   "uf": "RS",
+   "partido": "REPUBLICANOS",
+   "total": 51596.7,
+   "totalNotas": 77
+  },
+  {
+   "id": 204422,
+   "nome": "Ossesio Silva",
+   "uf": "PE",
+   "partido": "REPUBLICANOS",
+   "total": 102127.18,
+   "totalNotas": 60
+  },
+  {
+   "id": 204448,
+   "nome": "Luiz Antonio Corrêa",
+   "uf": "RJ",
+   "partido": "PP",
+   "total": 42494.67,
+   "totalNotas": 27
+  },
+  {
+   "id": 204571,
+   "nome": "Alex Santana",
+   "uf": "BA",
+   "partido": "REPUBLICANOS",
+   "total": 80361.91,
+   "totalNotas": 45
+  },
+  {
+   "id": 205865,
+   "nome": "Reinhold Stephanes",
+   "uf": "PR",
+   "partido": "PL",
+   "total": 136192.84,
+   "totalNotas": 59
+  },
+  {
+   "id": 218086,
+   "nome": "Ely Santos",
+   "uf": "SP",
+   "partido": "REPUBLICANOS",
+   "total": 119143.4,
+   "totalNotas": 35
+  },
+  {
+   "id": 220659,
+   "nome": "Dayany Bittencourt",
+   "uf": "CE",
+   "partido": "UNIÃO",
+   "total": 59575.22,
+   "totalNotas": 89
+  },
+  {
+   "id": 222429,
+   "nome": "Luis Carlos Gomes",
+   "uf": "RJ",
+   "partido": "REPUBLICANOS",
+   "total": 102661.3,
+   "totalNotas": 41
+  },
+  {
+   "id": 222565,
+   "nome": "Soldado Noelio",
+   "uf": "CE",
+   "partido": "UNIÃO",
+   "total": 70924.34,
+   "totalNotas": 53
+  },
+  {
+   "id": 223128,
+   "nome": "Rodrigo Estacho",
+   "uf": "PR",
+   "partido": "PSD",
+   "total": 120615.02,
+   "totalNotas": 181
+  },
+  {
+   "id": 225386,
+   "nome": "Renan Ferreirinha",
+   "uf": "RJ",
+   "partido": "PSD",
+   "total": 3437.77,
+   "totalNotas": 1
+  },
+  {
+   "id": 225730,
+   "nome": "Enfermeira Ana Paula",
+   "uf": "CE",
+   "partido": "PODE",
+   "total": 135938.58,
+   "totalNotas": 46
+  },
+  {
+   "id": 226179,
+   "nome": "Gisela Simona",
+   "uf": "MT",
+   "partido": "UNIÃO",
+   "total": 151502.11,
+   "totalNotas": 111
+  },
+  {
+   "id": 226708,
+   "nome": "Allan Garcês",
+   "uf": "MA",
+   "partido": "PP",
+   "total": 100032.4,
+   "totalNotas": 56
+  },
+  {
+   "id": 227310,
+   "nome": "Silvio Antonio",
+   "uf": "MA",
+   "partido": "PL",
+   "total": 206626.21,
+   "totalNotas": 98
+  },
+  {
+   "id": 227433,
+   "nome": "Douglas Viegas",
+   "uf": "SP",
+   "partido": "UNIÃO",
+   "total": 53477.08,
+   "totalNotas": 29
+  },
+  {
+   "id": 229432,
+   "nome": "Luiz Fernando Vampiro",
+   "uf": "SC",
+   "partido": "MDB",
+   "total": 28771.4,
+   "totalNotas": 43
+  },
+  {
+   "id": 229585,
+   "nome": "Elisangela Araujo",
+   "uf": "BA",
+   "partido": "PT",
+   "total": 98536.12,
+   "totalNotas": 110
+  },
+  {
+   "id": 231911,
+   "nome": "Lenir de Assis",
+   "uf": "PR",
+   "partido": "PT",
+   "total": 135565.71,
+   "totalNotas": 171
+  },
+  {
+   "id": 234253,
+   "nome": "Lucas Abrahao",
+   "uf": "AP",
+   "partido": "REDE",
+   "total": 31000.0,
+   "totalNotas": 2
+  },
+  {
+   "id": 234310,
+   "nome": "Ricardo Galvão",
+   "uf": "SP",
+   "partido": "REDE",
+   "total": 107011.84,
+   "totalNotas": 50
+  },
+  {
+   "id": 234388,
+   "nome": "Fabiano Cazeca",
+   "uf": "MG",
+   "partido": "PRD",
+   "total": 53104.09,
+   "totalNotas": 60
+  },
+  {
+   "id": 234406,
+   "nome": "Elmano Férrer",
+   "uf": "PI",
+   "partido": "PP",
+   "total": 42262.45,
+   "totalNotas": 8
+  },
+  {
+   "id": 234673,
+   "nome": "Vanderlan Alves",
+   "uf": "CE",
+   "partido": "SOLIDARIEDADE",
+   "total": 178978.3,
+   "totalNotas": 145
+  },
+  {
+   "id": 234788,
+   "nome": "Heloísa Helena",
+   "uf": "RJ",
+   "partido": "REDE",
+   "total": 223643.46,
+   "totalNotas": 21
+  },
+  {
+   "id": 234840,
+   "nome": "Cristiano Furlan",
+   "uf": "AP",
+   "partido": "REDE",
+   "total": 80000.0,
+   "totalNotas": 2
+  },
+  {
+   "id": 235088,
+   "nome": "Ribeiro Neto",
+   "uf": "MA",
+   "partido": "SOLIDARIEDADE",
+   "total": 146443.54,
+   "totalNotas": 67
+  },
+  {
+   "id": 235620,
+   "nome": "Ilacir Bicalho",
+   "uf": "MG",
+   "partido": "REPUBLICANOS",
+   "total": 55189.48,
+   "totalNotas": 21
+  },
+  {
+   "id": 235712,
+   "nome": "Vavá",
+   "uf": "MG",
+   "partido": "AVANTE",
+   "total": 95198.57,
+   "totalNotas": 89
+  },
+  {
+   "id": 235776,
+   "nome": "Sérgio Turra",
+   "uf": "RS",
+   "partido": "PP",
+   "total": 142098.58,
+   "totalNotas": 74
+  },
+  {
+   "id": 235800,
+   "nome": "Jorge Araújo",
+   "uf": "BA",
+   "partido": "PP",
+   "total": 155630.06,
+   "totalNotas": 108
+  },
+  {
+   "id": 236284,
+   "nome": "Glaycon Franco",
+   "uf": "MG",
+   "partido": "PSDB",
+   "total": 67403.31,
+   "totalNotas": 92
+  },
+  {
+   "id": 236375,
+   "nome": "Marcos Braz",
+   "uf": "RJ",
+   "partido": "PSDB",
+   "total": 140660.48,
+   "totalNotas": 147
+  },
+  {
+   "id": 236423,
+   "nome": "Valdir Trindade",
+   "uf": "PB",
+   "partido": "REPUBLICANOS",
+   "total": 71103.96,
+   "totalNotas": 107
+  },
+  {
+   "id": 236518,
+   "nome": "Santin Roveda",
+   "uf": "PR",
+   "partido": "UNIÃO",
+   "total": 65229.9,
+   "totalNotas": 129
+  }
+ ],
+ "emExercicioSemNotaNaCeap": [
+  {
+   "id": 220715,
+   "nome": "Amom Mandel",
+   "uf": "AM",
+   "partido": "REPUBLICANOS"
+  },
+  {
+   "id": 238160,
+   "nome": "Moaceny Félix",
+   "uf": "CE",
+   "partido": "MDB"
+  }
+ ],
+ "deputados": {
+  "62881": {
+   "nome": "Danilo Forte",
+   "uf": "CE",
+   "somaNotas": 410815.69,
+   "somaCategorias": 410815.69,
+   "totalGravado": 410815.69,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "66385": {
+   "nome": "Julio Arcoverde",
+   "uf": "PI",
+   "somaNotas": 352167.98,
+   "somaCategorias": 352167.98,
+   "totalGravado": 352167.98,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "66828": {
+   "nome": "Fausto Pinato",
+   "uf": "SP",
+   "somaNotas": 511562.62,
+   "somaCategorias": 511562.62,
+   "totalGravado": 511562.62,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "69871": {
+   "nome": "Bacelar",
+   "uf": "BA",
+   "somaNotas": 508783.26,
+   "somaCategorias": 508783.26,
+   "totalGravado": 508783.26,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "72442": {
+   "nome": "Felipe Carreras",
+   "uf": "PE",
+   "somaNotas": 343146.31,
+   "somaCategorias": 343146.31,
+   "totalGravado": 343146.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73433": {
+   "nome": "Arlindo Chinaglia",
+   "uf": "SP",
+   "somaNotas": 324874.58,
+   "somaCategorias": 324874.58,
+   "totalGravado": 324874.58,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73441": {
+   "nome": "Celso Russomanno",
+   "uf": "SP",
+   "somaNotas": 88286.89,
+   "somaCategorias": 88286.89,
+   "totalGravado": 88286.89,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73486": {
+   "nome": "Pompeo de Mattos",
+   "uf": "RS",
+   "somaNotas": 403490.59,
+   "somaCategorias": 403490.59,
+   "totalGravado": 403490.59,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73531": {
+   "nome": "Ivan Valente",
+   "uf": "SP",
+   "somaNotas": 117308.43,
+   "somaCategorias": 117308.43,
+   "totalGravado": 117308.43,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73579": {
+   "nome": "Alberto Fraga",
+   "uf": "DF",
+   "somaNotas": 173873.5,
+   "somaCategorias": 173873.5,
+   "totalGravado": 173873.5,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73604": {
+   "nome": "Rui Falcão",
+   "uf": "SP",
+   "somaNotas": 289327.02,
+   "somaCategorias": 289327.02,
+   "totalGravado": 289327.02,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73692": {
+   "nome": "Osmar Terra",
+   "uf": "RS",
+   "somaNotas": 366703.24,
+   "somaCategorias": 366703.24,
+   "totalGravado": 366703.24,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73701": {
+   "nome": "Benedita da Silva",
+   "uf": "RJ",
+   "somaNotas": 278452.6,
+   "somaCategorias": 278452.6,
+   "totalGravado": 278452.6,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73768": {
+   "nome": "Dilceu Sperafico",
+   "uf": "PR",
+   "somaNotas": 554823.25,
+   "somaCategorias": 554823.25,
+   "totalGravado": 554823.25,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73778": {
+   "nome": "Luiz Carlos Hauly",
+   "uf": "PR",
+   "somaNotas": 365878.04,
+   "somaCategorias": 365878.04,
+   "totalGravado": 365878.04,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73788": {
+   "nome": "Ricardo Barros",
+   "uf": "PR",
+   "somaNotas": 203633.32,
+   "somaCategorias": 203633.32,
+   "totalGravado": 203633.32,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73801": {
+   "nome": "Renildo Calheiros",
+   "uf": "PE",
+   "somaNotas": 362296.33,
+   "somaCategorias": 362296.33,
+   "totalGravado": 362296.33,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73806": {
+   "nome": "Roseana Sarney",
+   "uf": "MA",
+   "somaNotas": 10500.0,
+   "somaCategorias": 10500.0,
+   "totalGravado": 10500.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "73808": {
+   "nome": "Sérgio Brito",
+   "uf": "BA",
+   "somaNotas": 273016.11,
+   "somaCategorias": 273016.11,
+   "totalGravado": 273016.11,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74041": {
+   "nome": "Luiz Couto",
+   "uf": "PB",
+   "somaNotas": 437755.66,
+   "somaCategorias": 437755.66,
+   "totalGravado": 437755.66,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74043": {
+   "nome": "Wellington Roberto",
+   "uf": "PB",
+   "somaNotas": 471470.24,
+   "somaCategorias": 471470.24,
+   "totalGravado": 471470.24,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74044": {
+   "nome": "Wilson Santiago",
+   "uf": "PB",
+   "somaNotas": 417667.55,
+   "somaCategorias": 417667.55,
+   "totalGravado": 417667.55,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74057": {
+   "nome": "Alice Portugal",
+   "uf": "BA",
+   "somaNotas": 453966.08,
+   "somaCategorias": 453966.08,
+   "totalGravado": 453966.08,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74060": {
+   "nome": "Daniel Almeida",
+   "uf": "BA",
+   "somaNotas": 518935.22,
+   "somaCategorias": 518935.22,
+   "totalGravado": 518935.22,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74065": {
+   "nome": "Fatima Pelaes",
+   "uf": "AP",
+   "somaNotas": 130502.68,
+   "somaCategorias": 130502.68,
+   "totalGravado": 130502.68,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74075": {
+   "nome": "Elcione Barbalho",
+   "uf": "PA",
+   "somaNotas": 123974.36,
+   "somaCategorias": 123974.36,
+   "totalGravado": 123974.36,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74079": {
+   "nome": "José Priante",
+   "uf": "PA",
+   "somaNotas": 79578.95,
+   "somaCategorias": 79578.95,
+   "totalGravado": 79578.95,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74084": {
+   "nome": "Raimundo Santos",
+   "uf": "PA",
+   "somaNotas": 279279.65,
+   "somaCategorias": 279279.65,
+   "totalGravado": 279279.65,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74090": {
+   "nome": "Átila Lins",
+   "uf": "AM",
+   "somaNotas": 567769.32,
+   "somaCategorias": 567769.32,
+   "totalGravado": 567769.32,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74095": {
+   "nome": "Pauderney Avelino",
+   "uf": "AM",
+   "somaNotas": 75552.49,
+   "somaCategorias": 75552.49,
+   "totalGravado": 75552.49,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74140": {
+   "nome": "José Carlos Araujo",
+   "uf": "BA",
+   "somaNotas": 186780.9,
+   "somaCategorias": 186780.9,
+   "totalGravado": 186780.9,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74156": {
+   "nome": "Leonardo Monteiro",
+   "uf": "MG",
+   "somaNotas": 405084.69,
+   "somaCategorias": 405084.69,
+   "totalGravado": 405084.69,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74158": {
+   "nome": "Mário Heringer",
+   "uf": "MG",
+   "somaNotas": 274420.75,
+   "somaCategorias": 274420.75,
+   "totalGravado": 274420.75,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74159": {
+   "nome": "Odair Cunha",
+   "uf": "MG",
+   "somaNotas": 207273.82,
+   "somaCategorias": 207273.82,
+   "totalGravado": 207273.82,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74160": {
+   "nome": "Patrus Ananias",
+   "uf": "MG",
+   "somaNotas": 328722.88,
+   "somaCategorias": 328722.88,
+   "totalGravado": 328722.88,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74161": {
+   "nome": "Reginaldo Lopes",
+   "uf": "MG",
+   "somaNotas": 161851.03,
+   "somaCategorias": 161851.03,
+   "totalGravado": 161851.03,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74171": {
+   "nome": "Chico Alencar",
+   "uf": "RJ",
+   "somaNotas": 306176.72,
+   "somaCategorias": 306176.72,
+   "totalGravado": 306176.72,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74253": {
+   "nome": "Julio Lopes",
+   "uf": "RJ",
+   "somaNotas": 366689.1,
+   "somaCategorias": 366689.1,
+   "totalGravado": 366689.1,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74262": {
+   "nome": "Carlos Sampaio",
+   "uf": "SP",
+   "somaNotas": 230767.67,
+   "somaCategorias": 230767.67,
+   "totalGravado": 230767.67,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74270": {
+   "nome": "Gilberto Nascimento",
+   "uf": "SP",
+   "somaNotas": 347142.33,
+   "somaCategorias": 347142.33,
+   "totalGravado": 347142.33,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74273": {
+   "nome": "Jefferson Campos",
+   "uf": "SP",
+   "somaNotas": 328923.95,
+   "somaCategorias": 328923.95,
+   "totalGravado": 328923.95,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74283": {
+   "nome": "Vicentinho",
+   "uf": "SP",
+   "somaNotas": 128505.65,
+   "somaCategorias": 128505.65,
+   "totalGravado": 128505.65,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74295": {
+   "nome": "Inácio Arruda",
+   "uf": "CE",
+   "somaNotas": 26812.68,
+   "somaCategorias": 26812.68,
+   "totalGravado": 26812.68,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74299": {
+   "nome": "Leônidas Cristino",
+   "uf": "CE",
+   "somaNotas": 100096.25,
+   "somaCategorias": 100096.25,
+   "totalGravado": 100096.25,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74317": {
+   "nome": "Júlio Cesar",
+   "uf": "PI",
+   "somaNotas": 198975.12,
+   "somaCategorias": 198975.12,
+   "totalGravado": 198975.12,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74356": {
+   "nome": "Silas Câmara",
+   "uf": "AM",
+   "somaNotas": 331693.0,
+   "somaCategorias": 331693.0,
+   "totalGravado": 331693.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74371": {
+   "nome": "Rubens Otoni",
+   "uf": "GO",
+   "somaNotas": 393449.53,
+   "somaCategorias": 393449.53,
+   "totalGravado": 393449.53,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74374": {
+   "nome": "Geraldo Resende",
+   "uf": "MS",
+   "somaNotas": 588164.18,
+   "somaCategorias": 588164.18,
+   "totalGravado": 588164.18,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74376": {
+   "nome": "Vander Loubet",
+   "uf": "MS",
+   "somaNotas": 342327.01,
+   "somaCategorias": 342327.01,
+   "totalGravado": 342327.01,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74383": {
+   "nome": "Giacobo",
+   "uf": "PR",
+   "somaNotas": 188727.58,
+   "somaCategorias": 188727.58,
+   "totalGravado": 188727.58,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74398": {
+   "nome": "Maria do Rosário",
+   "uf": "RS",
+   "somaNotas": 439123.48,
+   "somaCategorias": 439123.48,
+   "totalGravado": 439123.48,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74400": {
+   "nome": "Paulo Pimenta",
+   "uf": "RS",
+   "somaNotas": 303380.98,
+   "somaCategorias": 303380.98,
+   "totalGravado": 303380.98,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74428": {
+   "nome": "Mendonça Filho",
+   "uf": "PE",
+   "somaNotas": 335620.21,
+   "somaCategorias": 335620.21,
+   "totalGravado": 335620.21,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74454": {
+   "nome": "Eunício Oliveira",
+   "uf": "CE",
+   "somaNotas": 586911.88,
+   "somaCategorias": 586911.88,
+   "totalGravado": 586911.88,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74467": {
+   "nome": "Damião Feliciano",
+   "uf": "PB",
+   "somaNotas": 212756.77,
+   "somaCategorias": 212756.77,
+   "totalGravado": 212756.77,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74478": {
+   "nome": "Luciano Bivar",
+   "uf": "PE",
+   "somaNotas": 319058.53,
+   "somaCategorias": 319058.53,
+   "totalGravado": 319058.53,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74537": {
+   "nome": "Claudio Cajado",
+   "uf": "BA",
+   "somaNotas": 337471.31,
+   "somaCategorias": 337471.31,
+   "totalGravado": 337471.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74550": {
+   "nome": "João Leão",
+   "uf": "BA",
+   "somaNotas": 172376.95,
+   "somaCategorias": 172376.95,
+   "totalGravado": 172376.95,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74554": {
+   "nome": "José Rocha",
+   "uf": "BA",
+   "somaNotas": 283237.36,
+   "somaCategorias": 283237.36,
+   "totalGravado": 283237.36,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74574": {
+   "nome": "Paulo Magalhães",
+   "uf": "BA",
+   "somaNotas": 360164.39,
+   "somaCategorias": 360164.39,
+   "totalGravado": 360164.39,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74581": {
+   "nome": "Gilmar Machado",
+   "uf": "MG",
+   "somaNotas": 63715.79,
+   "somaCategorias": 63715.79,
+   "totalGravado": 63715.79,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74585": {
+   "nome": "Lincoln Portela",
+   "uf": "MG",
+   "somaNotas": 383089.61,
+   "somaCategorias": 383089.61,
+   "totalGravado": 383089.61,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74646": {
+   "nome": "Aécio Neves",
+   "uf": "MG",
+   "somaNotas": 191756.4,
+   "somaCategorias": 191756.4,
+   "totalGravado": 191756.4,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74784": {
+   "nome": "Luiza Erundina",
+   "uf": "SP",
+   "somaNotas": 444724.23,
+   "somaCategorias": 444724.23,
+   "totalGravado": 444724.23,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74848": {
+   "nome": "Jandira Feghali",
+   "uf": "RJ",
+   "somaNotas": 393676.93,
+   "somaCategorias": 393676.93,
+   "totalGravado": 393676.93,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74856": {
+   "nome": "Laura Carneiro",
+   "uf": "RJ",
+   "somaNotas": 371894.74,
+   "somaCategorias": 371894.74,
+   "totalGravado": 371894.74,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "74858": {
+   "nome": "Lindbergh Farias",
+   "uf": "RJ",
+   "somaNotas": 104851.21,
+   "somaCategorias": 104851.21,
+   "totalGravado": 104851.21,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "77003": {
+   "nome": "Sergio Santos Rodrigues",
+   "uf": "MG",
+   "somaNotas": 104843.96,
+   "somaCategorias": 104843.96,
+   "totalGravado": 104843.96,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "80815": {
+   "nome": "Leo Prates",
+   "uf": "BA",
+   "somaNotas": 279773.33,
+   "somaCategorias": 279773.33,
+   "totalGravado": 279773.33,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "81055": {
+   "nome": "Márcio Jerry",
+   "uf": "MA",
+   "somaNotas": 451578.25,
+   "somaCategorias": 451578.25,
+   "totalGravado": 451578.25,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "88256": {
+   "nome": "Clodoaldo Magalhães",
+   "uf": "PE",
+   "somaNotas": 434398.52,
+   "somaCategorias": 434398.52,
+   "totalGravado": 434398.52,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "91228": {
+   "nome": "Waldemar Oliveira",
+   "uf": "PE",
+   "somaNotas": 433132.62,
+   "somaCategorias": 433132.62,
+   "totalGravado": 433132.62,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "92102": {
+   "nome": "Leur Lomanto Júnior",
+   "uf": "BA",
+   "somaNotas": 350523.27,
+   "somaCategorias": 350523.27,
+   "totalGravado": 350523.27,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "92699": {
+   "nome": "Fernando Monteiro",
+   "uf": "PE",
+   "somaNotas": 352337.38,
+   "somaCategorias": 352337.38,
+   "totalGravado": 352337.38,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "92776": {
+   "nome": "Stefano Aguiar",
+   "uf": "MG",
+   "somaNotas": 425835.45,
+   "somaCategorias": 425835.45,
+   "totalGravado": 425835.45,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "98057": {
+   "nome": "Lafayette de Andrada",
+   "uf": "MG",
+   "somaNotas": 437209.4,
+   "somaCategorias": 437209.4,
+   "totalGravado": 437209.4,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "98148": {
+   "nome": "Cobalchini",
+   "uf": "SC",
+   "somaNotas": 375763.21,
+   "somaCategorias": 375763.21,
+   "totalGravado": 375763.21,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "98615": {
+   "nome": "Ismael",
+   "uf": "SC",
+   "somaNotas": 290960.28,
+   "somaCategorias": 290960.28,
+   "totalGravado": 290960.28,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "104552": {
+   "nome": "Socorro Neri",
+   "uf": "AC",
+   "somaNotas": 429567.9,
+   "somaCategorias": 429567.9,
+   "totalGravado": 429567.9,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "107283": {
+   "nome": "Gleisi Hoffmann",
+   "uf": "PR",
+   "somaNotas": 206825.38,
+   "somaCategorias": 206825.38,
+   "totalGravado": 206825.38,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "107970": {
+   "nome": "Ana Paula Leão",
+   "uf": "MG",
+   "somaNotas": 415436.81,
+   "somaCategorias": 415436.81,
+   "totalGravado": 415436.81,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "109429": {
+   "nome": "Benes Leocádio",
+   "uf": "RN",
+   "somaNotas": 421571.13,
+   "somaCategorias": 421571.13,
+   "totalGravado": 421571.13,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "115200": {
+   "nome": "Raniery Paulino",
+   "uf": "PB",
+   "somaNotas": 87995.8,
+   "somaCategorias": 87995.8,
+   "totalGravado": 87995.8,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "121948": {
+   "nome": "Adriano do Baldy",
+   "uf": "GO",
+   "somaNotas": 383522.36,
+   "somaCategorias": 383522.36,
+   "totalGravado": 383522.36,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "122158": {
+   "nome": "Pedro Paulo",
+   "uf": "RJ",
+   "somaNotas": 424872.85,
+   "somaCategorias": 424872.85,
+   "totalGravado": 424872.85,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "122195": {
+   "nome": "Leonardo Gadelha",
+   "uf": "PB",
+   "somaNotas": 172833.1,
+   "somaCategorias": 172833.1,
+   "totalGravado": 172833.1,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "122974": {
+   "nome": "Pedro Lucas Fernandes",
+   "uf": "MA",
+   "somaNotas": 428163.97,
+   "somaCategorias": 428163.97,
+   "totalGravado": 428163.97,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "123086": {
+   "nome": "Átila Lira",
+   "uf": "PI",
+   "somaNotas": 374380.96,
+   "somaCategorias": 374380.96,
+   "totalGravado": 374380.96,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "123756": {
+   "nome": "Antônia Lúcia",
+   "uf": "AC",
+   "somaNotas": 338061.75,
+   "somaCategorias": 338061.75,
+   "totalGravado": 338061.75,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "128760": {
+   "nome": "Paulo Marinho Jr",
+   "uf": "MA",
+   "somaNotas": 125627.5,
+   "somaCategorias": 125627.5,
+   "totalGravado": 125627.5,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "129618": {
+   "nome": "Gorete Pereira",
+   "uf": "CE",
+   "somaNotas": 162340.68,
+   "somaCategorias": 162340.68,
+   "totalGravado": 162340.68,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "133439": {
+   "nome": "André Figueiredo",
+   "uf": "CE",
+   "somaNotas": 286240.23,
+   "somaCategorias": 286240.23,
+   "totalGravado": 286240.23,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "133810": {
+   "nome": "Marcelo Moraes",
+   "uf": "RS",
+   "somaNotas": 226393.76,
+   "somaCategorias": 226393.76,
+   "totalGravado": 226393.76,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "136811": {
+   "nome": "Afonso Hamm",
+   "uf": "RS",
+   "somaNotas": 364797.97,
+   "somaCategorias": 364797.97,
+   "totalGravado": 364797.97,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "137070": {
+   "nome": "Vicentinho Júnior",
+   "uf": "TO",
+   "somaNotas": 119320.0,
+   "somaCategorias": 119320.0,
+   "totalGravado": 119320.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "138286": {
+   "nome": "Luciano Alves",
+   "uf": "PR",
+   "somaNotas": 113027.55,
+   "somaCategorias": 113027.55,
+   "totalGravado": 113027.55,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "139285": {
+   "nome": "Lídice da Mata",
+   "uf": "BA",
+   "somaNotas": 423029.61,
+   "somaCategorias": 423029.61,
+   "totalGravado": 423029.61,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141391": {
+   "nome": "Arnaldo Jardim",
+   "uf": "SP",
+   "somaNotas": 345800.07,
+   "somaCategorias": 345800.07,
+   "totalGravado": 345800.07,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141398": {
+   "nome": "Carlos Zarattini",
+   "uf": "SP",
+   "somaNotas": 359034.14,
+   "somaCategorias": 359034.14,
+   "totalGravado": 359034.14,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141408": {
+   "nome": "Cleber Verde",
+   "uf": "MA",
+   "somaNotas": 347127.25,
+   "somaCategorias": 347127.25,
+   "totalGravado": 347127.25,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141411": {
+   "nome": "Dagoberto Nogueira",
+   "uf": "MS",
+   "somaNotas": 491596.28,
+   "somaCategorias": 491596.28,
+   "totalGravado": 491596.28,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141421": {
+   "nome": "Eduardo da Fonte",
+   "uf": "PE",
+   "somaNotas": 341814.79,
+   "somaCategorias": 341814.79,
+   "totalGravado": 341814.79,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141431": {
+   "nome": "Fernando Coelho Filho",
+   "uf": "PE",
+   "somaNotas": 298788.07,
+   "somaCategorias": 298788.07,
+   "totalGravado": 298788.07,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141450": {
+   "nome": "Hugo Leal",
+   "uf": "RJ",
+   "somaNotas": 335232.03,
+   "somaCategorias": 335232.03,
+   "totalGravado": 335232.03,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141456": {
+   "nome": "Jilmar Tatto",
+   "uf": "SP",
+   "somaNotas": 457305.0,
+   "somaCategorias": 457305.0,
+   "totalGravado": 457305.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141458": {
+   "nome": "João Carlos Bacelar",
+   "uf": "BA",
+   "somaNotas": 276199.25,
+   "somaCategorias": 276199.25,
+   "totalGravado": 276199.25,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141459": {
+   "nome": "João Maia",
+   "uf": "RN",
+   "somaNotas": 506614.73,
+   "somaCategorias": 506614.73,
+   "totalGravado": 506614.73,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141464": {
+   "nome": "José Airton Félix Cirilo",
+   "uf": "CE",
+   "somaNotas": 359237.58,
+   "somaCategorias": 359237.58,
+   "totalGravado": 359237.58,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141470": {
+   "nome": "José Guimarães",
+   "uf": "CE",
+   "somaNotas": 132753.58,
+   "somaCategorias": 132753.58,
+   "totalGravado": 132753.58,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141485": {
+   "nome": "Luiz Carlos Busato",
+   "uf": "RS",
+   "somaNotas": 476124.94,
+   "somaCategorias": 476124.94,
+   "totalGravado": 476124.94,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141487": {
+   "nome": "Luiz Fernando Faria",
+   "uf": "MG",
+   "somaNotas": 294413.36,
+   "somaCategorias": 294413.36,
+   "totalGravado": 294413.36,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141488": {
+   "nome": "Paulo Teixeira",
+   "uf": "SP",
+   "somaNotas": 134119.55,
+   "somaCategorias": 134119.55,
+   "totalGravado": 134119.55,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141516": {
+   "nome": "Paulo Abi-Ackel",
+   "uf": "MG",
+   "somaNotas": 442630.71,
+   "somaCategorias": 442630.71,
+   "totalGravado": 442630.71,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141518": {
+   "nome": "Paulinho da Força",
+   "uf": "SP",
+   "somaNotas": 186773.68,
+   "somaCategorias": 186773.68,
+   "totalGravado": 186773.68,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141531": {
+   "nome": "Rodrigo de Castro",
+   "uf": "MG",
+   "somaNotas": 289665.76,
+   "somaCategorias": 289665.76,
+   "totalGravado": 289665.76,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141533": {
+   "nome": "Rodrigo Rollemberg",
+   "uf": "DF",
+   "somaNotas": 205264.89,
+   "somaCategorias": 205264.89,
+   "totalGravado": 205264.89,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "141555": {
+   "nome": "Vinicius Carvalho",
+   "uf": "SP",
+   "somaNotas": 330566.71,
+   "somaCategorias": 330566.71,
+   "totalGravado": 330566.71,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "143084": {
+   "nome": "Tiago Dimas",
+   "uf": "TO",
+   "somaNotas": 324492.17,
+   "somaCategorias": 324492.17,
+   "totalGravado": 324492.17,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "143632": {
+   "nome": "Domingos Neto",
+   "uf": "CE",
+   "somaNotas": 440089.31,
+   "somaCategorias": 440089.31,
+   "totalGravado": 440089.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "143942": {
+   "nome": "Caio Vianna",
+   "uf": "RJ",
+   "somaNotas": 41841.56,
+   "somaCategorias": 41841.56,
+   "totalGravado": 41841.56,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "150418": {
+   "nome": "Márcio Marinho",
+   "uf": "BA",
+   "somaNotas": 489175.84,
+   "somaCategorias": 489175.84,
+   "totalGravado": 489175.84,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "152605": {
+   "nome": "Glauber Braga",
+   "uf": "RJ",
+   "somaNotas": 45784.97,
+   "somaCategorias": 45784.97,
+   "totalGravado": 45784.97,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "153423": {
+   "nome": "Renilce Nicodemos",
+   "uf": "PA",
+   "somaNotas": 332345.0,
+   "somaCategorias": 332345.0,
+   "totalGravado": 332345.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "154178": {
+   "nome": "Milton Vieira",
+   "uf": "SP",
+   "somaNotas": 165102.37,
+   "somaCategorias": 165102.37,
+   "totalGravado": 165102.37,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "154700": {
+   "nome": "Paulo Soares",
+   "uf": "SP",
+   "somaNotas": 152808.44,
+   "somaCategorias": 152808.44,
+   "totalGravado": 152808.44,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "156190": {
+   "nome": "Marcel van Hattem",
+   "uf": "RS",
+   "somaNotas": 171583.58,
+   "somaCategorias": 171583.58,
+   "totalGravado": 171583.58,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "157130": {
+   "nome": "Túlio Gadêlha",
+   "uf": "PE",
+   "somaNotas": 463636.98,
+   "somaCategorias": 463636.98,
+   "totalGravado": 463636.98,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160161": {
+   "nome": "Marcelo Queiroz",
+   "uf": "RJ",
+   "somaNotas": 308347.82,
+   "somaCategorias": 308347.82,
+   "totalGravado": 308347.82,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160508": {
+   "nome": "Afonso Florence",
+   "uf": "BA",
+   "somaNotas": 306120.39,
+   "somaCategorias": 306120.39,
+   "totalGravado": 306120.39,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160510": {
+   "nome": "Luis Tibé",
+   "uf": "MG",
+   "somaNotas": 148149.45,
+   "somaCategorias": 148149.45,
+   "totalGravado": 148149.45,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160512": {
+   "nome": "Aureo Ribeiro",
+   "uf": "RJ",
+   "somaNotas": 230269.44,
+   "somaCategorias": 230269.44,
+   "totalGravado": 230269.44,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160517": {
+   "nome": "Paulo Folletto",
+   "uf": "ES",
+   "somaNotas": 322179.78,
+   "somaCategorias": 322179.78,
+   "totalGravado": 322179.78,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160518": {
+   "nome": "Weliton Prado",
+   "uf": "MG",
+   "somaNotas": 316401.85,
+   "somaCategorias": 316401.85,
+   "totalGravado": 316401.85,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160527": {
+   "nome": "Aguinaldo Ribeiro",
+   "uf": "PB",
+   "somaNotas": 216851.13,
+   "somaCategorias": 216851.13,
+   "totalGravado": 216851.13,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160535": {
+   "nome": "Marcon",
+   "uf": "RS",
+   "somaNotas": 365903.91,
+   "somaCategorias": 365903.91,
+   "totalGravado": 365903.91,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160538": {
+   "nome": "Bohn Gass",
+   "uf": "RS",
+   "somaNotas": 398935.24,
+   "somaCategorias": 398935.24,
+   "totalGravado": 398935.24,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160541": {
+   "nome": "Arthur Lira",
+   "uf": "AL",
+   "somaNotas": 87793.54,
+   "somaCategorias": 87793.54,
+   "totalGravado": 87793.54,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160545": {
+   "nome": "Alexandre Leite",
+   "uf": "SP",
+   "somaNotas": 92792.71,
+   "somaCategorias": 92792.71,
+   "totalGravado": 92792.71,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160548": {
+   "nome": "Jonas Donizette",
+   "uf": "SP",
+   "somaNotas": 229227.15,
+   "somaCategorias": 229227.15,
+   "totalGravado": 229227.15,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160552": {
+   "nome": "Danrlei de Deus Hinterholz",
+   "uf": "RS",
+   "somaNotas": 307422.48,
+   "somaCategorias": 307422.48,
+   "totalGravado": 307422.48,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160553": {
+   "nome": "Antonio Brito",
+   "uf": "BA",
+   "somaNotas": 330395.18,
+   "somaCategorias": 330395.18,
+   "totalGravado": 330395.18,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160556": {
+   "nome": "Padre João",
+   "uf": "MG",
+   "somaNotas": 545340.12,
+   "somaCategorias": 545340.12,
+   "totalGravado": 545340.12,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160558": {
+   "nome": "Paulo Freire Costa",
+   "uf": "SP",
+   "somaNotas": 207799.53,
+   "somaCategorias": 207799.53,
+   "totalGravado": 207799.53,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160559": {
+   "nome": "Alceu Moreira",
+   "uf": "RS",
+   "somaNotas": 487564.34,
+   "somaCategorias": 487564.34,
+   "totalGravado": 487564.34,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160561": {
+   "nome": "Missionário José Olimpio",
+   "uf": "SP",
+   "somaNotas": 406434.93,
+   "somaCategorias": 406434.93,
+   "totalGravado": 406434.93,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160569": {
+   "nome": "Waldenor Pereira",
+   "uf": "BA",
+   "somaNotas": 427476.62,
+   "somaCategorias": 427476.62,
+   "totalGravado": 427476.62,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160575": {
+   "nome": "Erika Kokay",
+   "uf": "DF",
+   "somaNotas": 259453.04,
+   "somaCategorias": 259453.04,
+   "totalGravado": 259453.04,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160588": {
+   "nome": "Diego Andrade",
+   "uf": "MG",
+   "somaNotas": 229066.84,
+   "somaCategorias": 229066.84,
+   "totalGravado": 229066.84,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160591": {
+   "nome": "Vinicius Gurgel",
+   "uf": "AP",
+   "somaNotas": 438863.65,
+   "somaCategorias": 438863.65,
+   "totalGravado": 438863.65,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160592": {
+   "nome": "Zeca Dirceu",
+   "uf": "PR",
+   "somaNotas": 291351.24,
+   "somaCategorias": 291351.24,
+   "totalGravado": 291351.24,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160598": {
+   "nome": "Flávia Morais",
+   "uf": "GO",
+   "somaNotas": 294543.66,
+   "somaCategorias": 294543.66,
+   "totalGravado": 294543.66,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160599": {
+   "nome": "Dimas Fabiano",
+   "uf": "MG",
+   "somaNotas": 323499.88,
+   "somaCategorias": 323499.88,
+   "totalGravado": 323499.88,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160600": {
+   "nome": "Arthur Oliveira Maia",
+   "uf": "BA",
+   "somaNotas": 417996.59,
+   "somaCategorias": 417996.59,
+   "totalGravado": 417996.59,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160601": {
+   "nome": "Pr. Marco Feliciano",
+   "uf": "SP",
+   "somaNotas": 384554.79,
+   "somaCategorias": 384554.79,
+   "totalGravado": 384554.79,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160604": {
+   "nome": "Pedro Uczai",
+   "uf": "SC",
+   "somaNotas": 289880.39,
+   "somaCategorias": 289880.39,
+   "totalGravado": 289880.39,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160610": {
+   "nome": "Valmir Assunção",
+   "uf": "BA",
+   "somaNotas": 354911.08,
+   "somaCategorias": 354911.08,
+   "totalGravado": 354911.08,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160621": {
+   "nome": "Sandro Alex",
+   "uf": "PR",
+   "somaNotas": 114636.98,
+   "somaCategorias": 114636.98,
+   "totalGravado": 114636.98,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160629": {
+   "nome": "Romero Rodrigues",
+   "uf": "PB",
+   "somaNotas": 273121.46,
+   "somaCategorias": 273121.46,
+   "totalGravado": 273121.46,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160632": {
+   "nome": "Zé Silva",
+   "uf": "MG",
+   "somaNotas": 383783.54,
+   "somaCategorias": 383783.54,
+   "totalGravado": 383783.54,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160635": {
+   "nome": "Ruy Carneiro",
+   "uf": "PB",
+   "somaNotas": 558259.23,
+   "somaCategorias": 558259.23,
+   "totalGravado": 558259.23,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160640": {
+   "nome": "Eros Biondini",
+   "uf": "MG",
+   "somaNotas": 276342.79,
+   "somaCategorias": 276342.79,
+   "totalGravado": 276342.79,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160641": {
+   "nome": "Professora Marcivania",
+   "uf": "AP",
+   "somaNotas": 204238.91,
+   "somaCategorias": 204238.91,
+   "totalGravado": 204238.91,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160642": {
+   "nome": "Pastor Eurico",
+   "uf": "PE",
+   "somaNotas": 225570.91,
+   "somaCategorias": 225570.91,
+   "totalGravado": 225570.91,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160665": {
+   "nome": "Augusto Coutinho",
+   "uf": "PE",
+   "somaNotas": 440514.08,
+   "somaCategorias": 440514.08,
+   "totalGravado": 440514.08,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160666": {
+   "nome": "Félix Mendonça Júnior",
+   "uf": "BA",
+   "somaNotas": 404586.99,
+   "somaCategorias": 404586.99,
+   "totalGravado": 404586.99,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160673": {
+   "nome": "Giovani Cherini",
+   "uf": "RS",
+   "somaNotas": 418521.93,
+   "somaCategorias": 418521.93,
+   "totalGravado": 418521.93,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160674": {
+   "nome": "Hugo Motta",
+   "uf": "PB",
+   "somaNotas": 370475.61,
+   "somaCategorias": 370475.61,
+   "totalGravado": 370475.61,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160758": {
+   "nome": "Domingos Sávio",
+   "uf": "MG",
+   "somaNotas": 346704.5,
+   "somaCategorias": 346704.5,
+   "totalGravado": 346704.5,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "160976": {
+   "nome": "Tiririca",
+   "uf": "SP",
+   "somaNotas": 188494.97,
+   "somaCategorias": 188494.97,
+   "totalGravado": 188494.97,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "161440": {
+   "nome": "Pezenti",
+   "uf": "SC",
+   "somaNotas": 279207.28,
+   "somaCategorias": 279207.28,
+   "totalGravado": 279207.28,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "161550": {
+   "nome": "Emidinho Madeira",
+   "uf": "MG",
+   "somaNotas": 432960.54,
+   "somaCategorias": 432960.54,
+   "totalGravado": 432960.54,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "162067": {
+   "nome": "Kiko Celeguim",
+   "uf": "SP",
+   "somaNotas": 449072.07,
+   "somaCategorias": 449072.07,
+   "totalGravado": 449072.07,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "162332": {
+   "nome": "Luiz Nishimori",
+   "uf": "PR",
+   "somaNotas": 358603.11,
+   "somaCategorias": 358603.11,
+   "totalGravado": 358603.11,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "163321": {
+   "nome": "Ronaldo Nogueira",
+   "uf": "RS",
+   "somaNotas": 51596.7,
+   "somaCategorias": 51596.7,
+   "totalGravado": 51596.7,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "165470": {
+   "nome": "Rodrigo Valadares",
+   "uf": "SE",
+   "somaNotas": 193106.04,
+   "somaCategorias": 193106.04,
+   "totalGravado": 193106.04,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "166402": {
+   "nome": "Magda Mofatto",
+   "uf": "GO",
+   "somaNotas": 414172.51,
+   "somaCategorias": 414172.51,
+   "totalGravado": 414172.51,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "171617": {
+   "nome": "Paulão",
+   "uf": "AL",
+   "somaNotas": 218618.95,
+   "somaCategorias": 218618.95,
+   "totalGravado": 218618.95,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "171623": {
+   "nome": "Fabio Reis",
+   "uf": "SE",
+   "somaNotas": 183125.94,
+   "somaCategorias": 183125.94,
+   "totalGravado": 183125.94,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "171786": {
+   "nome": "Miguel Ângelo",
+   "uf": "MG",
+   "somaNotas": 297756.49,
+   "somaCategorias": 297756.49,
+   "totalGravado": 297756.49,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "175765": {
+   "nome": "Ribamar Silva",
+   "uf": "SP",
+   "somaNotas": 361427.31,
+   "somaCategorias": 361427.31,
+   "totalGravado": 361427.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178829": {
+   "nome": "Capitão Augusto",
+   "uf": "SP",
+   "somaNotas": 456163.63,
+   "somaCategorias": 456163.63,
+   "totalGravado": 456163.63,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178831": {
+   "nome": "André Abdon",
+   "uf": "AP",
+   "somaNotas": 422830.66,
+   "somaCategorias": 422830.66,
+   "totalGravado": 422830.66,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178832": {
+   "nome": "Leandre",
+   "uf": "PR",
+   "somaNotas": 230778.62,
+   "somaCategorias": 230778.62,
+   "totalGravado": 230778.62,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178835": {
+   "nome": "Afonso Motta",
+   "uf": "RS",
+   "somaNotas": 415028.41,
+   "somaCategorias": 415028.41,
+   "totalGravado": 415028.41,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178843": {
+   "nome": "Marx Beltrão",
+   "uf": "AL",
+   "somaNotas": 325006.81,
+   "somaCategorias": 325006.81,
+   "totalGravado": 325006.81,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178854": {
+   "nome": "Elmar Nascimento",
+   "uf": "BA",
+   "somaNotas": 190925.22,
+   "somaCategorias": 190925.22,
+   "totalGravado": 190925.22,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178857": {
+   "nome": "Jorge Solla",
+   "uf": "BA",
+   "somaNotas": 345912.96,
+   "somaCategorias": 345912.96,
+   "totalGravado": 345912.96,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178858": {
+   "nome": "Mário Negromonte Jr.",
+   "uf": "BA",
+   "somaNotas": 334428.69,
+   "somaCategorias": 334428.69,
+   "totalGravado": 334428.69,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178860": {
+   "nome": "Paulo Azi",
+   "uf": "BA",
+   "somaNotas": 367544.19,
+   "somaCategorias": 367544.19,
+   "totalGravado": 367544.19,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178866": {
+   "nome": "Luizianne Lins",
+   "uf": "CE",
+   "somaNotas": 473157.23,
+   "somaCategorias": 473157.23,
+   "totalGravado": 473157.23,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178871": {
+   "nome": "Evair Vieira de Melo",
+   "uf": "ES",
+   "somaNotas": 387571.4,
+   "somaCategorias": 387571.4,
+   "totalGravado": 387571.4,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178873": {
+   "nome": "Helder Salomão",
+   "uf": "ES",
+   "somaNotas": 295664.88,
+   "somaCategorias": 295664.88,
+   "totalGravado": 295664.88,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178876": {
+   "nome": "Célio Silveira",
+   "uf": "GO",
+   "somaNotas": 277067.73,
+   "somaCategorias": 277067.73,
+   "totalGravado": 277067.73,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178881": {
+   "nome": "Aluisio Mendes",
+   "uf": "MA",
+   "somaNotas": 286215.31,
+   "somaCategorias": 286215.31,
+   "totalGravado": 286215.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178882": {
+   "nome": "André Fufuca",
+   "uf": "MA",
+   "somaNotas": 44367.11,
+   "somaCategorias": 44367.11,
+   "totalGravado": 44367.11,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178884": {
+   "nome": "Hildo Rocha",
+   "uf": "MA",
+   "somaNotas": 269933.69,
+   "somaCategorias": 269933.69,
+   "totalGravado": 269933.69,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178886": {
+   "nome": "Juscelino Filho",
+   "uf": "MA",
+   "somaNotas": 273299.32,
+   "somaCategorias": 273299.32,
+   "totalGravado": 273299.32,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178887": {
+   "nome": "Rubens Pereira Júnior",
+   "uf": "MA",
+   "somaNotas": 546112.56,
+   "somaCategorias": 546112.56,
+   "totalGravado": 546112.56,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178895": {
+   "nome": "Misael Varella",
+   "uf": "MG",
+   "somaNotas": 489387.07,
+   "somaCategorias": 489387.07,
+   "totalGravado": 489387.07,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178896": {
+   "nome": "Newton Cardoso Jr",
+   "uf": "MG",
+   "somaNotas": 369628.0,
+   "somaCategorias": 369628.0,
+   "totalGravado": 369628.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178905": {
+   "nome": "Fabio Garcia",
+   "uf": "MT",
+   "somaNotas": 193240.26,
+   "somaCategorias": 193240.26,
+   "totalGravado": 193240.26,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178908": {
+   "nome": "Delegado Éder Mauro",
+   "uf": "PA",
+   "somaNotas": 389013.0,
+   "somaCategorias": 389013.0,
+   "totalGravado": 389013.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178910": {
+   "nome": "Joaquim Passarinho",
+   "uf": "PA",
+   "somaNotas": 204075.14,
+   "somaCategorias": 204075.14,
+   "totalGravado": 204075.14,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178927": {
+   "nome": "Aliel Machado",
+   "uf": "PR",
+   "somaNotas": 393819.31,
+   "somaCategorias": 393819.31,
+   "totalGravado": 393819.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178929": {
+   "nome": "Diego Garcia",
+   "uf": "PR",
+   "somaNotas": 567340.24,
+   "somaCategorias": 567340.24,
+   "totalGravado": 567340.24,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178931": {
+   "nome": "Luciano Ducci",
+   "uf": "PR",
+   "somaNotas": 350801.46,
+   "somaCategorias": 350801.46,
+   "totalGravado": 350801.46,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178933": {
+   "nome": "Sergio Souza",
+   "uf": "PR",
+   "somaNotas": 365731.36,
+   "somaCategorias": 365731.36,
+   "totalGravado": 365731.36,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178934": {
+   "nome": "Toninho Wandscheer",
+   "uf": "PR",
+   "somaNotas": 443723.79,
+   "somaCategorias": 443723.79,
+   "totalGravado": 443723.79,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178937": {
+   "nome": "Altineu Côrtes",
+   "uf": "RJ",
+   "somaNotas": 135800.0,
+   "somaCategorias": 135800.0,
+   "totalGravado": 135800.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178943": {
+   "nome": "Marcos Soares",
+   "uf": "RJ",
+   "somaNotas": 227593.94,
+   "somaCategorias": 227593.94,
+   "totalGravado": 227593.94,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178945": {
+   "nome": "Rosangela Gomes",
+   "uf": "RJ",
+   "somaNotas": 203957.28,
+   "somaCategorias": 203957.28,
+   "totalGravado": 203957.28,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178946": {
+   "nome": "Soraya Santos",
+   "uf": "RJ",
+   "somaNotas": 112088.73,
+   "somaCategorias": 112088.73,
+   "totalGravado": 112088.73,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178947": {
+   "nome": "Sóstenes Cavalcante",
+   "uf": "RJ",
+   "somaNotas": 234588.6,
+   "somaCategorias": 234588.6,
+   "totalGravado": 234588.6,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178954": {
+   "nome": "Lucio Mosquini",
+   "uf": "RO",
+   "somaNotas": 372440.59,
+   "somaCategorias": 372440.59,
+   "totalGravado": 372440.59,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178962": {
+   "nome": "Carlos Gomes",
+   "uf": "RS",
+   "somaNotas": 226662.12,
+   "somaCategorias": 226662.12,
+   "totalGravado": 226662.12,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178963": {
+   "nome": "Covatti Filho",
+   "uf": "RS",
+   "somaNotas": 201860.86,
+   "somaCategorias": 201860.86,
+   "totalGravado": 201860.86,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178964": {
+   "nome": "Heitor Schuch",
+   "uf": "RS",
+   "somaNotas": 364047.76,
+   "somaCategorias": 364047.76,
+   "totalGravado": 364047.76,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178966": {
+   "nome": "Geovania de Sá",
+   "uf": "SC",
+   "somaNotas": 379389.5,
+   "somaCategorias": 379389.5,
+   "totalGravado": 379389.5,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178970": {
+   "nome": "João Daniel",
+   "uf": "SE",
+   "somaNotas": 362252.79,
+   "somaCategorias": 362252.79,
+   "totalGravado": 362252.79,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178972": {
+   "nome": "Alex Manente",
+   "uf": "SP",
+   "somaNotas": 392352.7,
+   "somaCategorias": 392352.7,
+   "totalGravado": 392352.7,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178975": {
+   "nome": "Baleia Rossi",
+   "uf": "SP",
+   "somaNotas": 299851.78,
+   "somaCategorias": 299851.78,
+   "totalGravado": 299851.78,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178983": {
+   "nome": "Marcio Alvino",
+   "uf": "SP",
+   "somaNotas": 20697.3,
+   "somaCategorias": 20697.3,
+   "totalGravado": 20697.3,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178985": {
+   "nome": "Miguel Lombardi",
+   "uf": "SP",
+   "somaNotas": 268275.31,
+   "somaCategorias": 268275.31,
+   "totalGravado": 268275.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178986": {
+   "nome": "Nilto Tatto",
+   "uf": "SP",
+   "somaNotas": 422112.39,
+   "somaCategorias": 422112.39,
+   "totalGravado": 422112.39,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178987": {
+   "nome": "Orlando Silva",
+   "uf": "SP",
+   "somaNotas": 365275.66,
+   "somaCategorias": 365275.66,
+   "totalGravado": 365275.66,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178989": {
+   "nome": "Renata Abreu",
+   "uf": "SP",
+   "somaNotas": 232204.17,
+   "somaCategorias": 232204.17,
+   "totalGravado": 232204.17,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178992": {
+   "nome": "Vitor Lippi",
+   "uf": "SP",
+   "somaNotas": 416394.89,
+   "somaCategorias": 416394.89,
+   "totalGravado": 416394.89,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178993": {
+   "nome": "Carlos Henrique Gaguim",
+   "uf": "TO",
+   "somaNotas": 552990.52,
+   "somaCategorias": 552990.52,
+   "totalGravado": 552990.52,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "178997": {
+   "nome": "Moses Rodrigues",
+   "uf": "CE",
+   "somaNotas": 481439.92,
+   "somaCategorias": 481439.92,
+   "totalGravado": 481439.92,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "179000": {
+   "nome": "Marcelo Álvaro Antônio",
+   "uf": "MG",
+   "somaNotas": 381514.54,
+   "somaCategorias": 381514.54,
+   "totalGravado": 381514.54,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "179001": {
+   "nome": "Márcio Biolchi",
+   "uf": "RS",
+   "somaNotas": 394729.43,
+   "somaCategorias": 394729.43,
+   "totalGravado": 394729.43,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "180214": {
+   "nome": "Pastor Diniz",
+   "uf": "RR",
+   "somaNotas": 346063.51,
+   "somaCategorias": 346063.51,
+   "totalGravado": 346063.51,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "188097": {
+   "nome": "Merlong Solano",
+   "uf": "PI",
+   "somaNotas": 461159.12,
+   "somaCategorias": 461159.12,
+   "totalGravado": 461159.12,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "191923": {
+   "nome": "Flávio Nogueira",
+   "uf": "PI",
+   "somaNotas": 582624.36,
+   "somaCategorias": 582624.36,
+   "totalGravado": 582624.36,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "198197": {
+   "nome": "Greyce Elias",
+   "uf": "MG",
+   "somaNotas": 311615.12,
+   "somaCategorias": 311615.12,
+   "totalGravado": 311615.12,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "198783": {
+   "nome": "Emanuel Pinheiro Neto",
+   "uf": "MT",
+   "somaNotas": 315977.01,
+   "somaCategorias": 315977.01,
+   "totalGravado": 315977.01,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204351": {
+   "nome": "Dr. Luiz Ovando",
+   "uf": "MS",
+   "somaNotas": 280623.74,
+   "somaCategorias": 280623.74,
+   "totalGravado": 280623.74,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204353": {
+   "nome": "Aline Gurgel",
+   "uf": "AP",
+   "somaNotas": 169945.0,
+   "somaCategorias": 169945.0,
+   "totalGravado": 169945.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204355": {
+   "nome": "Da Vitoria",
+   "uf": "ES",
+   "somaNotas": 376465.98,
+   "somaCategorias": 376465.98,
+   "totalGravado": 376465.98,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204356": {
+   "nome": "Amaro Neto",
+   "uf": "ES",
+   "somaNotas": 298964.95,
+   "somaCategorias": 298964.95,
+   "totalGravado": 298964.95,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204358": {
+   "nome": "Beto Pereira",
+   "uf": "MS",
+   "somaNotas": 395425.82,
+   "somaCategorias": 395425.82,
+   "totalGravado": 395425.82,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204360": {
+   "nome": "Silvia Cristina",
+   "uf": "RO",
+   "somaNotas": 486530.97,
+   "somaCategorias": 486530.97,
+   "totalGravado": 486530.97,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204361": {
+   "nome": "Carlos Chiodini",
+   "uf": "SC",
+   "somaNotas": 156666.13,
+   "somaCategorias": 156666.13,
+   "totalGravado": 156666.13,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204362": {
+   "nome": "Ricardo Guidi",
+   "uf": "SC",
+   "somaNotas": 338991.9,
+   "somaCategorias": 338991.9,
+   "totalGravado": 338991.9,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204364": {
+   "nome": "Eli Borges",
+   "uf": "TO",
+   "somaNotas": 473030.4,
+   "somaCategorias": 473030.4,
+   "totalGravado": 473030.4,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204365": {
+   "nome": "Gilson Marques",
+   "uf": "SC",
+   "somaNotas": 90630.77,
+   "somaCategorias": 90630.77,
+   "totalGravado": 90630.77,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204367": {
+   "nome": "Daniel Freitas",
+   "uf": "SC",
+   "somaNotas": 360871.69,
+   "somaCategorias": 360871.69,
+   "totalGravado": 360871.69,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204368": {
+   "nome": "Fabio Schiochet",
+   "uf": "SC",
+   "somaNotas": 323477.43,
+   "somaCategorias": 323477.43,
+   "totalGravado": 323477.43,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204369": {
+   "nome": "Caroline de Toni",
+   "uf": "SC",
+   "somaNotas": 165384.03,
+   "somaCategorias": 165384.03,
+   "totalGravado": 165384.03,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204372": {
+   "nome": "Julio Cesar Ribeiro",
+   "uf": "DF",
+   "somaNotas": 220910.34,
+   "somaCategorias": 220910.34,
+   "totalGravado": 220910.34,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204374": {
+   "nome": "Bia Kicis",
+   "uf": "DF",
+   "somaNotas": 368581.11,
+   "somaCategorias": 368581.11,
+   "totalGravado": 368581.11,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204378": {
+   "nome": "Coronel Chrisóstomo",
+   "uf": "RO",
+   "somaNotas": 251605.63,
+   "somaCategorias": 251605.63,
+   "totalGravado": 251605.63,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204379": {
+   "nome": "Acácio Favacho",
+   "uf": "AP",
+   "somaNotas": 328910.38,
+   "somaCategorias": 328910.38,
+   "totalGravado": 328910.38,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204387": {
+   "nome": "Sargento Fahur",
+   "uf": "PR",
+   "somaNotas": 185132.02,
+   "somaCategorias": 185132.02,
+   "totalGravado": 185132.02,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204388": {
+   "nome": "Bibo Nunes",
+   "uf": "RS",
+   "somaNotas": 464263.86,
+   "somaCategorias": 464263.86,
+   "totalGravado": 464263.86,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204390": {
+   "nome": "Professor Alcides",
+   "uf": "GO",
+   "somaNotas": 339404.59,
+   "somaCategorias": 339404.59,
+   "totalGravado": 339404.59,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204391": {
+   "nome": "José Nelto",
+   "uf": "GO",
+   "somaNotas": 350636.26,
+   "somaCategorias": 350636.26,
+   "totalGravado": 350636.26,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204394": {
+   "nome": "Gervásio Maia",
+   "uf": "PB",
+   "somaNotas": 338412.18,
+   "somaCategorias": 338412.18,
+   "totalGravado": 338412.18,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204395": {
+   "nome": "Pedro Lupion",
+   "uf": "PR",
+   "somaNotas": 138389.9,
+   "somaCategorias": 138389.9,
+   "totalGravado": 138389.9,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204396": {
+   "nome": "Vermelho",
+   "uf": "PR",
+   "somaNotas": 441315.27,
+   "somaCategorias": 441315.27,
+   "totalGravado": 441315.27,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204398": {
+   "nome": "Felipe Francischini",
+   "uf": "PR",
+   "somaNotas": 445418.15,
+   "somaCategorias": 445418.15,
+   "totalGravado": 445418.15,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204404": {
+   "nome": "Lucas Redecker",
+   "uf": "RS",
+   "somaNotas": 297252.3,
+   "somaCategorias": 297252.3,
+   "totalGravado": 297252.3,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204406": {
+   "nome": "Pedro Westphalen",
+   "uf": "RS",
+   "somaNotas": 446806.24,
+   "somaCategorias": 446806.24,
+   "totalGravado": 446806.24,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204407": {
+   "nome": "Fernanda Melchionna",
+   "uf": "RS",
+   "somaNotas": 313789.93,
+   "somaCategorias": 313789.93,
+   "totalGravado": 313789.93,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204408": {
+   "nome": "Gustinho Ribeiro",
+   "uf": "SE",
+   "somaNotas": 370300.0,
+   "somaCategorias": 370300.0,
+   "totalGravado": 370300.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204409": {
+   "nome": "Daniel Trzeciak",
+   "uf": "RS",
+   "somaNotas": 434356.97,
+   "somaCategorias": 434356.97,
+   "totalGravado": 434356.97,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204410": {
+   "nome": "Luisa Canziani",
+   "uf": "PR",
+   "somaNotas": 491308.84,
+   "somaCategorias": 491308.84,
+   "totalGravado": 491308.84,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204411": {
+   "nome": "Filipe Barros",
+   "uf": "PR",
+   "somaNotas": 230623.32,
+   "somaCategorias": 230623.32,
+   "totalGravado": 230623.32,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204412": {
+   "nome": "Dr. Zacharias Calil",
+   "uf": "GO",
+   "somaNotas": 324327.55,
+   "somaCategorias": 324327.55,
+   "totalGravado": 324327.55,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204416": {
+   "nome": "Sanderson",
+   "uf": "RS",
+   "somaNotas": 314039.51,
+   "somaCategorias": 314039.51,
+   "totalGravado": 314039.51,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204419": {
+   "nome": "Glaustin da Fokus",
+   "uf": "GO",
+   "somaNotas": 389223.5,
+   "somaCategorias": 389223.5,
+   "totalGravado": 389223.5,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204422": {
+   "nome": "Ossesio Silva",
+   "uf": "PE",
+   "somaNotas": 102127.18,
+   "somaCategorias": 102127.18,
+   "totalGravado": 102127.18,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204423": {
+   "nome": "André Ferreira",
+   "uf": "PE",
+   "somaNotas": 316120.76,
+   "somaCategorias": 316120.76,
+   "totalGravado": 316120.76,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204425": {
+   "nome": "Silvio Costa Filho",
+   "uf": "PE",
+   "somaNotas": 88135.01,
+   "somaCategorias": 88135.01,
+   "totalGravado": 88135.01,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204426": {
+   "nome": "Carlos Veras",
+   "uf": "PE",
+   "somaNotas": 528659.96,
+   "somaCategorias": 528659.96,
+   "totalGravado": 528659.96,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204427": {
+   "nome": "Fernando Rodolfo",
+   "uf": "PE",
+   "somaNotas": 153654.52,
+   "somaCategorias": 153654.52,
+   "totalGravado": 153654.52,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204431": {
+   "nome": "Marcos Aurélio Sampaio",
+   "uf": "PI",
+   "somaNotas": 302630.0,
+   "somaCategorias": 302630.0,
+   "totalGravado": 302630.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204436": {
+   "nome": "Isnaldo Bulhões Jr.",
+   "uf": "AL",
+   "somaNotas": 145026.52,
+   "somaCategorias": 145026.52,
+   "totalGravado": 145026.52,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204441": {
+   "nome": "Otoni de Paula",
+   "uf": "RJ",
+   "somaNotas": 235630.99,
+   "somaCategorias": 235630.99,
+   "totalGravado": 235630.99,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204444": {
+   "nome": "Helio Lopes",
+   "uf": "RJ",
+   "somaNotas": 183509.73,
+   "somaCategorias": 183509.73,
+   "totalGravado": 183509.73,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204445": {
+   "nome": "Fernando Mineiro",
+   "uf": "RN",
+   "somaNotas": 370866.7,
+   "somaCategorias": 370866.7,
+   "totalGravado": 370866.7,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204448": {
+   "nome": "Luiz Antonio Corrêa",
+   "uf": "RJ",
+   "somaNotas": 42494.67,
+   "somaCategorias": 42494.67,
+   "totalGravado": 42494.67,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204449": {
+   "nome": "Nelson Barbudo",
+   "uf": "MT",
+   "somaNotas": 539876.39,
+   "somaCategorias": 539876.39,
+   "totalGravado": 539876.39,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204450": {
+   "nome": "Doutor Luizinho",
+   "uf": "RJ",
+   "somaNotas": 185704.79,
+   "somaCategorias": 185704.79,
+   "totalGravado": 185704.79,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204453": {
+   "nome": "Natália Bonavides",
+   "uf": "RN",
+   "somaNotas": 357285.65,
+   "somaCategorias": 357285.65,
+   "totalGravado": 357285.65,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204455": {
+   "nome": "Luiz Lima",
+   "uf": "RJ",
+   "somaNotas": 316367.34,
+   "somaCategorias": 316367.34,
+   "totalGravado": 316367.34,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204456": {
+   "nome": "Gutemberg Reis",
+   "uf": "RJ",
+   "somaNotas": 260784.13,
+   "somaCategorias": 260784.13,
+   "totalGravado": 260784.13,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204457": {
+   "nome": "Juninho do Pneu",
+   "uf": "RJ",
+   "somaNotas": 555928.59,
+   "somaCategorias": 555928.59,
+   "totalGravado": 555928.59,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204459": {
+   "nome": "Daniela do Waguinho",
+   "uf": "RJ",
+   "somaNotas": 115626.49,
+   "somaCategorias": 115626.49,
+   "totalGravado": 115626.49,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204460": {
+   "nome": "Carlos Jordy",
+   "uf": "RJ",
+   "somaNotas": 372668.25,
+   "somaCategorias": 372668.25,
+   "totalGravado": 372668.25,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204462": {
+   "nome": "Chris Tonietto",
+   "uf": "RJ",
+   "somaNotas": 170096.33,
+   "somaCategorias": 170096.33,
+   "totalGravado": 170096.33,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204464": {
+   "nome": "Talíria Petrone",
+   "uf": "RJ",
+   "somaNotas": 204073.53,
+   "somaCategorias": 204073.53,
+   "totalGravado": 204073.53,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204472": {
+   "nome": "José Medeiros",
+   "uf": "MT",
+   "somaNotas": 338367.63,
+   "somaCategorias": 338367.63,
+   "totalGravado": 338367.63,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204473": {
+   "nome": "General Girão",
+   "uf": "RN",
+   "somaNotas": 430623.63,
+   "somaCategorias": 430623.63,
+   "totalGravado": 430623.63,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204474": {
+   "nome": "Juarez Costa",
+   "uf": "MT",
+   "somaNotas": 353500.47,
+   "somaCategorias": 353500.47,
+   "totalGravado": 353500.47,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204479": {
+   "nome": "Nicoletti",
+   "uf": "RR",
+   "somaNotas": 393564.21,
+   "somaCategorias": 393564.21,
+   "totalGravado": 393564.21,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204480": {
+   "nome": "Rogério Correia",
+   "uf": "MG",
+   "somaNotas": 402270.86,
+   "somaCategorias": 402270.86,
+   "totalGravado": 402270.86,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204481": {
+   "nome": "Dr. Jaziel",
+   "uf": "CE",
+   "somaNotas": 209655.0,
+   "somaCategorias": 209655.0,
+   "totalGravado": 209655.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204482": {
+   "nome": "Euclydes Pettersen",
+   "uf": "MG",
+   "somaNotas": 123408.1,
+   "somaCategorias": 123408.1,
+   "totalGravado": 123408.1,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204485": {
+   "nome": "Luiz Carlos Motta",
+   "uf": "SP",
+   "somaNotas": 231448.79,
+   "somaCategorias": 231448.79,
+   "totalGravado": 231448.79,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204486": {
+   "nome": "Mauro Benevides Filho",
+   "uf": "CE",
+   "somaNotas": 325057.69,
+   "somaCategorias": 325057.69,
+   "totalGravado": 325057.69,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204488": {
+   "nome": "Célio Studart",
+   "uf": "CE",
+   "somaNotas": 374490.2,
+   "somaCategorias": 374490.2,
+   "totalGravado": 374490.2,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204489": {
+   "nome": "Robério Monteiro",
+   "uf": "CE",
+   "somaNotas": 294173.81,
+   "somaCategorias": 294173.81,
+   "totalGravado": 294173.81,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204491": {
+   "nome": "Gilberto Abramo",
+   "uf": "MG",
+   "somaNotas": 273863.17,
+   "somaCategorias": 273863.17,
+   "totalGravado": 273863.17,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204492": {
+   "nome": "Paulo Guedes",
+   "uf": "MG",
+   "somaNotas": 303571.21,
+   "somaCategorias": 303571.21,
+   "totalGravado": 303571.21,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204494": {
+   "nome": "Fred Costa",
+   "uf": "MG",
+   "somaNotas": 354341.06,
+   "somaCategorias": 354341.06,
+   "totalGravado": 354341.06,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204495": {
+   "nome": "Airton Faleiro",
+   "uf": "PA",
+   "somaNotas": 134069.36,
+   "somaCategorias": 134069.36,
+   "totalGravado": 134069.36,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204496": {
+   "nome": "Celso Sabino",
+   "uf": "PA",
+   "somaNotas": 371731.7,
+   "somaCategorias": 371731.7,
+   "totalGravado": 371731.7,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204497": {
+   "nome": "Júnior Ferrari",
+   "uf": "PA",
+   "somaNotas": 150863.93,
+   "somaCategorias": 150863.93,
+   "totalGravado": 150863.93,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204498": {
+   "nome": "Olival Marques",
+   "uf": "PA",
+   "somaNotas": 302350.0,
+   "somaCategorias": 302350.0,
+   "totalGravado": 302350.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204501": {
+   "nome": "Alencar Santana",
+   "uf": "SP",
+   "somaNotas": 310967.6,
+   "somaCategorias": 310967.6,
+   "totalGravado": 310967.6,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204504": {
+   "nome": "Cezinha de Madureira",
+   "uf": "SP",
+   "somaNotas": 437608.01,
+   "somaCategorias": 437608.01,
+   "totalGravado": 437608.01,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204506": {
+   "nome": "Marcos Pereira",
+   "uf": "SP",
+   "somaNotas": 329928.92,
+   "somaCategorias": 329928.92,
+   "totalGravado": 329928.92,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204508": {
+   "nome": "Igor Timo",
+   "uf": "MG",
+   "somaNotas": 452274.67,
+   "somaCategorias": 452274.67,
+   "totalGravado": 452274.67,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204511": {
+   "nome": "David Soares",
+   "uf": "SP",
+   "somaNotas": 308498.71,
+   "somaCategorias": 308498.71,
+   "totalGravado": 308498.71,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204512": {
+   "nome": "Delegado Marcelo Freitas",
+   "uf": "MG",
+   "somaNotas": 522609.23,
+   "somaCategorias": 522609.23,
+   "totalGravado": 522609.23,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204515": {
+   "nome": "André Janones",
+   "uf": "MG",
+   "somaNotas": 292151.57,
+   "somaCategorias": 292151.57,
+   "totalGravado": 292151.57,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204517": {
+   "nome": "Zé Vitor",
+   "uf": "MG",
+   "somaNotas": 315154.87,
+   "somaCategorias": 315154.87,
+   "totalGravado": 315154.87,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204518": {
+   "nome": "Dr. Frederico",
+   "uf": "MG",
+   "somaNotas": 344259.78,
+   "somaCategorias": 344259.78,
+   "totalGravado": 344259.78,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204520": {
+   "nome": "Junio Amaral",
+   "uf": "MG",
+   "somaNotas": 297059.54,
+   "somaCategorias": 297059.54,
+   "totalGravado": 297059.54,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204524": {
+   "nome": "Pinheirinho",
+   "uf": "MG",
+   "somaNotas": 281856.33,
+   "somaCategorias": 281856.33,
+   "totalGravado": 281856.33,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204525": {
+   "nome": "Rosana Valle",
+   "uf": "SP",
+   "somaNotas": 382646.21,
+   "somaCategorias": 382646.21,
+   "totalGravado": 382646.21,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204526": {
+   "nome": "Luiz Philippe de Orleans e Bragança",
+   "uf": "SP",
+   "somaNotas": 365653.72,
+   "somaCategorias": 365653.72,
+   "totalGravado": 365653.72,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204528": {
+   "nome": "Adriana Ventura",
+   "uf": "SP",
+   "somaNotas": 71183.16,
+   "somaCategorias": 71183.16,
+   "totalGravado": 71183.16,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204531": {
+   "nome": "Guilherme Derrite",
+   "uf": "SP",
+   "somaNotas": 246474.42,
+   "somaCategorias": 246474.42,
+   "totalGravado": 246474.42,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204533": {
+   "nome": "Idilvan Alencar",
+   "uf": "CE",
+   "somaNotas": 66480.48,
+   "somaCategorias": 66480.48,
+   "totalGravado": 66480.48,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204534": {
+   "nome": "Tabata Amaral",
+   "uf": "SP",
+   "somaNotas": 450591.23,
+   "somaCategorias": 450591.23,
+   "totalGravado": 450591.23,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204535": {
+   "nome": "Sâmia Bomfim",
+   "uf": "SP",
+   "somaNotas": 239525.21,
+   "somaCategorias": 239525.21,
+   "totalGravado": 239525.21,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204536": {
+   "nome": "Kim Kataguiri",
+   "uf": "SP",
+   "somaNotas": 107872.36,
+   "somaCategorias": 107872.36,
+   "totalGravado": 107872.36,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204539": {
+   "nome": "Hercílio Coelho Diniz",
+   "uf": "MG",
+   "somaNotas": 227225.19,
+   "somaCategorias": 227225.19,
+   "totalGravado": 227225.19,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204540": {
+   "nome": "Maria Rosas",
+   "uf": "SP",
+   "somaNotas": 442399.43,
+   "somaCategorias": 442399.43,
+   "totalGravado": 442399.43,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204541": {
+   "nome": "Eduardo Bismarck",
+   "uf": "CE",
+   "somaNotas": 276868.13,
+   "somaCategorias": 276868.13,
+   "totalGravado": 276868.13,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204549": {
+   "nome": "AJ Albuquerque",
+   "uf": "CE",
+   "somaNotas": 228867.38,
+   "somaCategorias": 228867.38,
+   "totalGravado": 228867.38,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204550": {
+   "nome": "Júnior Mano",
+   "uf": "CE",
+   "somaNotas": 184656.39,
+   "somaCategorias": 184656.39,
+   "totalGravado": 184656.39,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204553": {
+   "nome": "Pastor Sargento Isidório",
+   "uf": "BA",
+   "somaNotas": 5899.96,
+   "somaCategorias": 5899.96,
+   "totalGravado": 5899.96,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204557": {
+   "nome": "Sidney Leite",
+   "uf": "AM",
+   "somaNotas": 388802.79,
+   "somaCategorias": 388802.79,
+   "totalGravado": 388802.79,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204558": {
+   "nome": "Marcelo Nilo",
+   "uf": "BA",
+   "somaNotas": 398723.53,
+   "somaCategorias": 398723.53,
+   "totalGravado": 398723.53,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204559": {
+   "nome": "Zé Neto",
+   "uf": "BA",
+   "somaNotas": 303843.56,
+   "somaCategorias": 303843.56,
+   "totalGravado": 303843.56,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204560": {
+   "nome": "Adolfo Viana",
+   "uf": "BA",
+   "somaNotas": 321354.65,
+   "somaCategorias": 321354.65,
+   "totalGravado": 321354.65,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204563": {
+   "nome": "Josimar Maranhãozinho",
+   "uf": "MA",
+   "somaNotas": 157854.94,
+   "somaCategorias": 157854.94,
+   "totalGravado": 157854.94,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204566": {
+   "nome": "Marreca Filho",
+   "uf": "MA",
+   "somaNotas": 188189.16,
+   "somaCategorias": 188189.16,
+   "totalGravado": 188189.16,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204567": {
+   "nome": "Raimundo Costa",
+   "uf": "BA",
+   "somaNotas": 545852.63,
+   "somaCategorias": 545852.63,
+   "totalGravado": 545852.63,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204570": {
+   "nome": "Pastor Gil",
+   "uf": "MA",
+   "somaNotas": 446519.89,
+   "somaCategorias": 446519.89,
+   "totalGravado": 446519.89,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204571": {
+   "nome": "Alex Santana",
+   "uf": "BA",
+   "somaNotas": 80361.91,
+   "somaCategorias": 80361.91,
+   "totalGravado": 80361.91,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204572": {
+   "nome": "Capitão Alberto Neto",
+   "uf": "AM",
+   "somaNotas": 172469.7,
+   "somaCategorias": 172469.7,
+   "totalGravado": 172469.7,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "204574": {
+   "nome": "Junior Lourenço",
+   "uf": "MA",
+   "somaNotas": 405668.89,
+   "somaCategorias": 405668.89,
+   "totalGravado": 405668.89,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "205476": {
+   "nome": "Charles Fernandes",
+   "uf": "BA",
+   "somaNotas": 321054.46,
+   "somaCategorias": 321054.46,
+   "totalGravado": 321054.46,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "205550": {
+   "nome": "Jorge Braz",
+   "uf": "RJ",
+   "somaNotas": 367782.73,
+   "somaCategorias": 367782.73,
+   "totalGravado": 367782.73,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "205865": {
+   "nome": "Reinhold Stephanes",
+   "uf": "PR",
+   "somaNotas": 136192.84,
+   "somaCategorias": 136192.84,
+   "totalGravado": 136192.84,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "206018": {
+   "nome": "Célia Xakriabá",
+   "uf": "MG",
+   "somaNotas": 385484.94,
+   "somaCategorias": 385484.94,
+   "totalGravado": 385484.94,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "209189": {
+   "nome": "Joseildo Ramos",
+   "uf": "BA",
+   "somaNotas": 522982.25,
+   "somaCategorias": 522982.25,
+   "totalGravado": 522982.25,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "209787": {
+   "nome": "Nikolas Ferreira",
+   "uf": "MG",
+   "somaNotas": 268775.84,
+   "somaCategorias": 268775.84,
+   "totalGravado": 268775.84,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "210989": {
+   "nome": "Bruno Farias",
+   "uf": "MG",
+   "somaNotas": 466769.42,
+   "somaCategorias": 466769.42,
+   "totalGravado": 466769.42,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "213762": {
+   "nome": "Carla Dickson",
+   "uf": "RN",
+   "somaNotas": 427233.92,
+   "somaCategorias": 427233.92,
+   "totalGravado": 427233.92,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "214694": {
+   "nome": "Jorge Goetten",
+   "uf": "SC",
+   "somaNotas": 354833.69,
+   "somaCategorias": 354833.69,
+   "totalGravado": 354833.69,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "215043": {
+   "nome": "Josivaldo JP",
+   "uf": "MA",
+   "somaNotas": 135735.07,
+   "somaCategorias": 135735.07,
+   "totalGravado": 135735.07,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "218086": {
+   "nome": "Ely Santos",
+   "uf": "SP",
+   "somaNotas": 119143.4,
+   "somaCategorias": 119143.4,
+   "totalGravado": 119143.4,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220526": {
+   "nome": "Gilvan da Federal",
+   "uf": "ES",
+   "somaNotas": 238238.34,
+   "somaCategorias": 238238.34,
+   "totalGravado": 238238.34,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220527": {
+   "nome": "Jack Rocha",
+   "uf": "ES",
+   "somaNotas": 320364.46,
+   "somaCategorias": 320364.46,
+   "totalGravado": 320364.46,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220528": {
+   "nome": "Dr. Victor Linhalis",
+   "uf": "ES",
+   "somaNotas": 337074.58,
+   "somaCategorias": 337074.58,
+   "totalGravado": 337074.58,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220529": {
+   "nome": "Gilson Daniel",
+   "uf": "ES",
+   "somaNotas": 302773.4,
+   "somaCategorias": 302773.4,
+   "totalGravado": 302773.4,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220530": {
+   "nome": "Messias Donato",
+   "uf": "ES",
+   "somaNotas": 474829.68,
+   "somaCategorias": 474829.68,
+   "totalGravado": 474829.68,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220532": {
+   "nome": "Rafael Prudente",
+   "uf": "DF",
+   "somaNotas": 378347.37,
+   "somaCategorias": 378347.37,
+   "totalGravado": 378347.37,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220533": {
+   "nome": "Prof. Reginaldo Veras",
+   "uf": "DF",
+   "somaNotas": 409727.45,
+   "somaCategorias": 409727.45,
+   "totalGravado": 409727.45,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220534": {
+   "nome": "Fred Linhares",
+   "uf": "DF",
+   "somaNotas": 103556.13,
+   "somaCategorias": 103556.13,
+   "totalGravado": 103556.13,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220536": {
+   "nome": "Zé Haroldo Cathedral",
+   "uf": "RR",
+   "somaNotas": 617617.36,
+   "somaCategorias": 617617.36,
+   "totalGravado": 617617.36,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220537": {
+   "nome": "Helena Lima",
+   "uf": "RR",
+   "somaNotas": 340438.86,
+   "somaCategorias": 340438.86,
+   "totalGravado": 340438.86,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220538": {
+   "nome": "Albuquerque",
+   "uf": "RR",
+   "somaNotas": 593377.71,
+   "somaCategorias": 593377.71,
+   "totalGravado": 593377.71,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220539": {
+   "nome": "Defensor Stélio Dener",
+   "uf": "RR",
+   "somaNotas": 363007.48,
+   "somaCategorias": 363007.48,
+   "totalGravado": 363007.48,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220540": {
+   "nome": "Duda Ramos",
+   "uf": "RR",
+   "somaNotas": 333971.26,
+   "somaCategorias": 333971.26,
+   "totalGravado": 333971.26,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220542": {
+   "nome": "Alexandre Guimarães",
+   "uf": "TO",
+   "somaNotas": 388847.13,
+   "somaCategorias": 388847.13,
+   "totalGravado": 388847.13,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220543": {
+   "nome": "Ricardo Ayres",
+   "uf": "TO",
+   "somaNotas": 282262.65,
+   "somaCategorias": 282262.65,
+   "totalGravado": 282262.65,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220544": {
+   "nome": "Antonio Andrade",
+   "uf": "TO",
+   "somaNotas": 643005.98,
+   "somaCategorias": 643005.98,
+   "totalGravado": 643005.98,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220545": {
+   "nome": "Filipe Martins",
+   "uf": "TO",
+   "somaNotas": 282691.96,
+   "somaCategorias": 282691.96,
+   "totalGravado": 282691.96,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220546": {
+   "nome": "Rodolfo Nogueira",
+   "uf": "MS",
+   "somaNotas": 586271.31,
+   "somaCategorias": 586271.31,
+   "totalGravado": 586271.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220547": {
+   "nome": "Marcos Pollon",
+   "uf": "MS",
+   "somaNotas": 234912.0,
+   "somaCategorias": 234912.0,
+   "totalGravado": 234912.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220548": {
+   "nome": "Camila Jara",
+   "uf": "MS",
+   "somaNotas": 497312.66,
+   "somaCategorias": 497312.66,
+   "totalGravado": 497312.66,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220549": {
+   "nome": "Any Ortiz",
+   "uf": "RS",
+   "somaNotas": 197348.44,
+   "somaCategorias": 197348.44,
+   "totalGravado": 197348.44,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220550": {
+   "nome": "Mauricio Marcon",
+   "uf": "RS",
+   "somaNotas": 270582.63,
+   "somaCategorias": 270582.63,
+   "totalGravado": 270582.63,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220551": {
+   "nome": "Franciane Bayer",
+   "uf": "RS",
+   "somaNotas": 516515.42,
+   "somaCategorias": 516515.42,
+   "totalGravado": 516515.42,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220552": {
+   "nome": "Zucco",
+   "uf": "RS",
+   "somaNotas": 190579.24,
+   "somaCategorias": 190579.24,
+   "totalGravado": 190579.24,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220553": {
+   "nome": "Denise Pessôa",
+   "uf": "RS",
+   "somaNotas": 402010.22,
+   "somaCategorias": 402010.22,
+   "totalGravado": 402010.22,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220554": {
+   "nome": "Alexandre Lindenmeyer",
+   "uf": "RS",
+   "somaNotas": 384716.11,
+   "somaCategorias": 384716.11,
+   "totalGravado": 384716.11,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220555": {
+   "nome": "Daiana Santos",
+   "uf": "RS",
+   "somaNotas": 292301.71,
+   "somaCategorias": 292301.71,
+   "totalGravado": 292301.71,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220556": {
+   "nome": "Ana Paula Lima",
+   "uf": "SC",
+   "somaNotas": 369661.12,
+   "somaCategorias": 369661.12,
+   "totalGravado": 369661.12,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220557": {
+   "nome": "Daniela Reinehr",
+   "uf": "SC",
+   "somaNotas": 432081.59,
+   "somaCategorias": 432081.59,
+   "totalGravado": 432081.59,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220558": {
+   "nome": "Zé Trovão",
+   "uf": "SC",
+   "somaNotas": 487952.07,
+   "somaCategorias": 487952.07,
+   "totalGravado": 487952.07,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220559": {
+   "nome": "Julia Zanatta",
+   "uf": "SC",
+   "somaNotas": 361823.9,
+   "somaCategorias": 361823.9,
+   "totalGravado": 361823.9,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220560": {
+   "nome": "Thiago de Joaldo",
+   "uf": "SE",
+   "somaNotas": 405877.64,
+   "somaCategorias": 405877.64,
+   "totalGravado": 405877.64,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220561": {
+   "nome": "Delegada Katarina",
+   "uf": "SE",
+   "somaNotas": 539275.23,
+   "somaCategorias": 539275.23,
+   "totalGravado": 539275.23,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220563": {
+   "nome": "Icaro de Valmir",
+   "uf": "SE",
+   "somaNotas": 233543.81,
+   "somaCategorias": 233543.81,
+   "totalGravado": 233543.81,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220564": {
+   "nome": "Yandra Moura",
+   "uf": "SE",
+   "somaNotas": 270445.74,
+   "somaCategorias": 270445.74,
+   "totalGravado": 270445.74,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220565": {
+   "nome": "Delegada Adriana Accorsi",
+   "uf": "GO",
+   "somaNotas": 321187.71,
+   "somaCategorias": 321187.71,
+   "totalGravado": 321187.71,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220566": {
+   "nome": "Lêda Borges",
+   "uf": "GO",
+   "somaNotas": 489810.59,
+   "somaCategorias": 489810.59,
+   "totalGravado": 489810.59,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220567": {
+   "nome": "Jeferson Rodrigues",
+   "uf": "GO",
+   "somaNotas": 469152.21,
+   "somaCategorias": 469152.21,
+   "totalGravado": 469152.21,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220568": {
+   "nome": "Gustavo Gayer",
+   "uf": "GO",
+   "somaNotas": 331774.01,
+   "somaCategorias": 331774.01,
+   "totalGravado": 331774.01,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220569": {
+   "nome": "Silvye Alves",
+   "uf": "GO",
+   "somaNotas": 261457.18,
+   "somaCategorias": 261457.18,
+   "totalGravado": 261457.18,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220570": {
+   "nome": "Dr. Ismael Alexandrino",
+   "uf": "GO",
+   "somaNotas": 517784.42,
+   "somaCategorias": 517784.42,
+   "totalGravado": 517784.42,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220571": {
+   "nome": "Daniel Agrobom",
+   "uf": "GO",
+   "somaNotas": 142113.26,
+   "somaCategorias": 142113.26,
+   "totalGravado": 142113.26,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220572": {
+   "nome": "Marussa Boldrin",
+   "uf": "GO",
+   "somaNotas": 443258.83,
+   "somaCategorias": 443258.83,
+   "totalGravado": 443258.83,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220573": {
+   "nome": "Dorinaldo Malafaia",
+   "uf": "AP",
+   "somaNotas": 338805.53,
+   "somaCategorias": 338805.53,
+   "totalGravado": 338805.53,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220574": {
+   "nome": "Cabo Gilberto Silva",
+   "uf": "PB",
+   "somaNotas": 356602.19,
+   "somaCategorias": 356602.19,
+   "totalGravado": 356602.19,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220576": {
+   "nome": "Alfredo Gaspar",
+   "uf": "AL",
+   "somaNotas": 169672.18,
+   "somaCategorias": 169672.18,
+   "totalGravado": 169672.18,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220578": {
+   "nome": "Josenildo",
+   "uf": "AP",
+   "somaNotas": 447569.97,
+   "somaCategorias": 447569.97,
+   "totalGravado": 447569.97,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220581": {
+   "nome": "Luciano Amaral",
+   "uf": "AL",
+   "somaNotas": 390003.88,
+   "somaCategorias": 390003.88,
+   "totalGravado": 390003.88,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220582": {
+   "nome": "Daniel Barbosa",
+   "uf": "AL",
+   "somaNotas": 257217.77,
+   "somaCategorias": 257217.77,
+   "totalGravado": 257217.77,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220583": {
+   "nome": "Delegado Fabio Costa",
+   "uf": "AL",
+   "somaNotas": 326343.74,
+   "somaCategorias": 326343.74,
+   "totalGravado": 326343.74,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220584": {
+   "nome": "Murilo Galdino",
+   "uf": "PB",
+   "somaNotas": 291896.97,
+   "somaCategorias": 291896.97,
+   "totalGravado": 291896.97,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220585": {
+   "nome": "Mersinho Lucena",
+   "uf": "PB",
+   "somaNotas": 288731.9,
+   "somaCategorias": 288731.9,
+   "totalGravado": 288731.9,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220586": {
+   "nome": "Rafael Brito",
+   "uf": "AL",
+   "somaNotas": 298253.94,
+   "somaCategorias": 298253.94,
+   "totalGravado": 298253.94,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220588": {
+   "nome": "Roberto Duarte",
+   "uf": "AC",
+   "somaNotas": 419868.26,
+   "somaCategorias": 419868.26,
+   "totalGravado": 419868.26,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220589": {
+   "nome": "Eduardo Velloso",
+   "uf": "AC",
+   "somaNotas": 418232.74,
+   "somaCategorias": 418232.74,
+   "totalGravado": 418232.74,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220590": {
+   "nome": "Coronel Ulysses",
+   "uf": "AC",
+   "somaNotas": 477862.75,
+   "somaCategorias": 477862.75,
+   "totalGravado": 477862.75,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220591": {
+   "nome": "Meire Serafim",
+   "uf": "AC",
+   "somaNotas": 368132.08,
+   "somaCategorias": 368132.08,
+   "totalGravado": 368132.08,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220592": {
+   "nome": "Zezinho Barbary",
+   "uf": "AC",
+   "somaNotas": 433386.84,
+   "somaCategorias": 433386.84,
+   "totalGravado": 433386.84,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220594": {
+   "nome": "Coronel Assis",
+   "uf": "MT",
+   "somaNotas": 207667.31,
+   "somaCategorias": 207667.31,
+   "totalGravado": 207667.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220595": {
+   "nome": "Coronel Fernanda",
+   "uf": "MT",
+   "somaNotas": 247224.01,
+   "somaCategorias": 247224.01,
+   "totalGravado": 247224.01,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220597": {
+   "nome": "Thiago Flores",
+   "uf": "RO",
+   "somaNotas": 344415.36,
+   "somaCategorias": 344415.36,
+   "totalGravado": 344415.36,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220598": {
+   "nome": "Tarcísio Motta",
+   "uf": "RJ",
+   "somaNotas": 344794.49,
+   "somaCategorias": 344794.49,
+   "totalGravado": 344794.49,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220599": {
+   "nome": "Marcelo Crivella",
+   "uf": "RJ",
+   "somaNotas": 453010.82,
+   "somaCategorias": 453010.82,
+   "totalGravado": 453010.82,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220602": {
+   "nome": "Dimas Gadelha",
+   "uf": "RJ",
+   "somaNotas": 277079.83,
+   "somaCategorias": 277079.83,
+   "totalGravado": 277079.83,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220603": {
+   "nome": "Dani Cunha",
+   "uf": "RJ",
+   "somaNotas": 403453.27,
+   "somaCategorias": 403453.27,
+   "totalGravado": 403453.27,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220604": {
+   "nome": "Marcos Tavares",
+   "uf": "RJ",
+   "somaNotas": 363893.41,
+   "somaCategorias": 363893.41,
+   "totalGravado": 363893.41,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220605": {
+   "nome": "Bandeira de Mello",
+   "uf": "RJ",
+   "somaNotas": 344037.8,
+   "somaCategorias": 344037.8,
+   "totalGravado": 344037.8,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220606": {
+   "nome": "Reimont",
+   "uf": "RJ",
+   "somaNotas": 398808.13,
+   "somaCategorias": 398808.13,
+   "totalGravado": 398808.13,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220607": {
+   "nome": "Max Lemos",
+   "uf": "RJ",
+   "somaNotas": 496745.57,
+   "somaCategorias": 496745.57,
+   "totalGravado": 496745.57,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220608": {
+   "nome": "Cristiane Lopes",
+   "uf": "RO",
+   "somaNotas": 366351.88,
+   "somaCategorias": 366351.88,
+   "totalGravado": 366351.88,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220609": {
+   "nome": "Maurício Carvalho",
+   "uf": "RO",
+   "somaNotas": 398450.56,
+   "somaCategorias": 398450.56,
+   "totalGravado": 398450.56,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220610": {
+   "nome": "Dr. Fernando Máximo",
+   "uf": "RO",
+   "somaNotas": 304251.13,
+   "somaCategorias": 304251.13,
+   "totalGravado": 304251.13,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220611": {
+   "nome": "General Pazuello",
+   "uf": "RJ",
+   "somaNotas": 304653.23,
+   "somaCategorias": 304653.23,
+   "totalGravado": 304653.23,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220612": {
+   "nome": "Bebeto",
+   "uf": "RJ",
+   "somaNotas": 443340.61,
+   "somaCategorias": 443340.61,
+   "totalGravado": 443340.61,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220613": {
+   "nome": "Roberto Monteiro Pai",
+   "uf": "RJ",
+   "somaNotas": 311473.08,
+   "somaCategorias": 311473.08,
+   "totalGravado": 311473.08,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220614": {
+   "nome": "Dr. Daniel Soranz",
+   "uf": "RJ",
+   "somaNotas": 269547.97,
+   "somaCategorias": 269547.97,
+   "totalGravado": 269547.97,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220615": {
+   "nome": "Pastor Henrique Vieira",
+   "uf": "RJ",
+   "somaNotas": 413122.91,
+   "somaCategorias": 413122.91,
+   "totalGravado": 413122.91,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220616": {
+   "nome": "Luciano Vieira",
+   "uf": "RJ",
+   "somaNotas": 97114.09,
+   "somaCategorias": 97114.09,
+   "totalGravado": 97114.09,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220617": {
+   "nome": "Murillo Gouvea",
+   "uf": "RJ",
+   "somaNotas": 515767.72,
+   "somaCategorias": 515767.72,
+   "totalGravado": 515767.72,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220618": {
+   "nome": "Sargento Portugal",
+   "uf": "RJ",
+   "somaNotas": 381988.32,
+   "somaCategorias": 381988.32,
+   "totalGravado": 381988.32,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220620": {
+   "nome": "Rosângela Reis",
+   "uf": "MG",
+   "somaNotas": 457547.64,
+   "somaCategorias": 457547.64,
+   "totalGravado": 457547.64,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220621": {
+   "nome": "Sargento Gonçalves",
+   "uf": "RN",
+   "somaNotas": 293881.39,
+   "somaCategorias": 293881.39,
+   "totalGravado": 293881.39,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220622": {
+   "nome": "Nely Aquino",
+   "uf": "MG",
+   "somaNotas": 423421.29,
+   "somaCategorias": 423421.29,
+   "totalGravado": 423421.29,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220623": {
+   "nome": "Duda Salabert",
+   "uf": "MG",
+   "somaNotas": 241579.26,
+   "somaCategorias": 241579.26,
+   "totalGravado": 241579.26,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220624": {
+   "nome": "Robinson Faria",
+   "uf": "RN",
+   "somaNotas": 538276.41,
+   "somaCategorias": 538276.41,
+   "totalGravado": 538276.41,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220625": {
+   "nome": "Delegada Ione",
+   "uf": "MG",
+   "somaNotas": 439437.5,
+   "somaCategorias": 439437.5,
+   "totalGravado": 439437.5,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220626": {
+   "nome": "Rafael Simoes",
+   "uf": "MG",
+   "somaNotas": 403616.43,
+   "somaCategorias": 403616.43,
+   "totalGravado": 403616.43,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220628": {
+   "nome": "Mauricio do Vôlei",
+   "uf": "MG",
+   "somaNotas": 406024.1,
+   "somaCategorias": 406024.1,
+   "totalGravado": 406024.1,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220629": {
+   "nome": "Dandara",
+   "uf": "MG",
+   "somaNotas": 206556.97,
+   "somaCategorias": 206556.97,
+   "totalGravado": 206556.97,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220630": {
+   "nome": "Pedro Aihara",
+   "uf": "MG",
+   "somaNotas": 302829.18,
+   "somaCategorias": 302829.18,
+   "totalGravado": 302829.18,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220631": {
+   "nome": "Samuel Viana",
+   "uf": "MG",
+   "somaNotas": 405756.84,
+   "somaCategorias": 405756.84,
+   "totalGravado": 405756.84,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220632": {
+   "nome": "Ana Pimentel",
+   "uf": "MG",
+   "somaNotas": 491703.7,
+   "somaCategorias": 491703.7,
+   "totalGravado": 491703.7,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220633": {
+   "nome": "Ricardo Salles",
+   "uf": "SP",
+   "somaNotas": 407186.33,
+   "somaCategorias": 407186.33,
+   "totalGravado": 407186.33,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220635": {
+   "nome": "Bruno Ganem",
+   "uf": "SP",
+   "somaNotas": 279320.31,
+   "somaCategorias": 279320.31,
+   "totalGravado": 279320.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220637": {
+   "nome": "Marina Silva",
+   "uf": "SP",
+   "somaNotas": 60266.52,
+   "somaCategorias": 60266.52,
+   "totalGravado": 60266.52,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220638": {
+   "nome": "Antonio Carlos Rodrigues",
+   "uf": "SP",
+   "somaNotas": 265965.98,
+   "somaCategorias": 265965.98,
+   "totalGravado": 265965.98,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220640": {
+   "nome": "Juliana Cardoso",
+   "uf": "SP",
+   "somaNotas": 393225.8,
+   "somaCategorias": 393225.8,
+   "totalGravado": 393225.8,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220641": {
+   "nome": "Rodrigo Gambale",
+   "uf": "SP",
+   "somaNotas": 391787.42,
+   "somaCategorias": 391787.42,
+   "totalGravado": 391787.42,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220642": {
+   "nome": "Delegado Bruno Lima",
+   "uf": "SP",
+   "somaNotas": 471080.08,
+   "somaCategorias": 471080.08,
+   "totalGravado": 471080.08,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220643": {
+   "nome": "Sônia Guajajara",
+   "uf": "SP",
+   "somaNotas": 157706.05,
+   "somaCategorias": 157706.05,
+   "totalGravado": 157706.05,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220644": {
+   "nome": "Rosangela Moro",
+   "uf": "SP",
+   "somaNotas": 162496.61,
+   "somaCategorias": 162496.61,
+   "totalGravado": 162496.61,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220645": {
+   "nome": "Erika Hilton",
+   "uf": "SP",
+   "somaNotas": 97800.2,
+   "somaCategorias": 97800.2,
+   "totalGravado": 97800.2,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220646": {
+   "nome": "Felipe Becari",
+   "uf": "SP",
+   "somaNotas": 374108.2,
+   "somaCategorias": 374108.2,
+   "totalGravado": 374108.2,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220647": {
+   "nome": "Mauricio Neves",
+   "uf": "SP",
+   "somaNotas": 254910.04,
+   "somaCategorias": 254910.04,
+   "totalGravado": 254910.04,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220648": {
+   "nome": "Marangoni",
+   "uf": "SP",
+   "somaNotas": 412439.35,
+   "somaCategorias": 412439.35,
+   "totalGravado": 412439.35,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220649": {
+   "nome": "Delegado da Cunha",
+   "uf": "SP",
+   "somaNotas": 470777.1,
+   "somaCategorias": 470777.1,
+   "totalGravado": 470777.1,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220650": {
+   "nome": "Paulo Alexandre Barbosa",
+   "uf": "SP",
+   "somaNotas": 58123.2,
+   "somaCategorias": 58123.2,
+   "totalGravado": 58123.2,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220651": {
+   "nome": "Simone Marquetto",
+   "uf": "SP",
+   "somaNotas": 417668.07,
+   "somaCategorias": 417668.07,
+   "totalGravado": 417668.07,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220652": {
+   "nome": "Delegado Palumbo",
+   "uf": "SP",
+   "somaNotas": 284840.57,
+   "somaCategorias": 284840.57,
+   "totalGravado": 284840.57,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220653": {
+   "nome": "Fábio Teruel",
+   "uf": "SP",
+   "somaNotas": 159500.99,
+   "somaCategorias": 159500.99,
+   "totalGravado": 159500.99,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220654": {
+   "nome": "Delegado Paulo Bilynskyj",
+   "uf": "SP",
+   "somaNotas": 369707.47,
+   "somaCategorias": 369707.47,
+   "totalGravado": 369707.47,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220655": {
+   "nome": "Mario Frias",
+   "uf": "SP",
+   "somaNotas": 157792.74,
+   "somaCategorias": 157792.74,
+   "totalGravado": 157792.74,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220656": {
+   "nome": "Fernanda Pessoa",
+   "uf": "CE",
+   "somaNotas": 236952.46,
+   "somaCategorias": 236952.46,
+   "totalGravado": 236952.46,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220657": {
+   "nome": "André Fernandes",
+   "uf": "CE",
+   "somaNotas": 376020.31,
+   "somaCategorias": 376020.31,
+   "totalGravado": 376020.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220658": {
+   "nome": "Luiz Gastão",
+   "uf": "CE",
+   "somaNotas": 350699.35,
+   "somaCategorias": 350699.35,
+   "totalGravado": 350699.35,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220659": {
+   "nome": "Dayany Bittencourt",
+   "uf": "CE",
+   "somaNotas": 59575.22,
+   "somaCategorias": 59575.22,
+   "totalGravado": 59575.22,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220660": {
+   "nome": "Yury Bruno",
+   "uf": "CE",
+   "somaNotas": 207544.87,
+   "somaCategorias": 207544.87,
+   "totalGravado": 207544.87,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220661": {
+   "nome": "Matheus Noronha",
+   "uf": "CE",
+   "somaNotas": 216333.95,
+   "somaCategorias": 216333.95,
+   "totalGravado": 216333.95,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220662": {
+   "nome": "Lucas Ramos",
+   "uf": "PE",
+   "somaNotas": 268585.09,
+   "somaCategorias": 268585.09,
+   "totalGravado": 268585.09,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220663": {
+   "nome": "Eriberto Medeiros",
+   "uf": "PE",
+   "somaNotas": 486774.9,
+   "somaCategorias": 486774.9,
+   "totalGravado": 486774.9,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220664": {
+   "nome": "Guilherme Uchoa",
+   "uf": "PE",
+   "somaNotas": 320639.59,
+   "somaCategorias": 320639.59,
+   "totalGravado": 320639.59,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220665": {
+   "nome": "Clarissa Tércio",
+   "uf": "PE",
+   "somaNotas": 417901.69,
+   "somaCategorias": 417901.69,
+   "totalGravado": 417901.69,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220666": {
+   "nome": "Coronel Meira",
+   "uf": "PE",
+   "somaNotas": 297553.99,
+   "somaCategorias": 297553.99,
+   "totalGravado": 297553.99,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220667": {
+   "nome": "Pedro Campos",
+   "uf": "PE",
+   "somaNotas": 297050.91,
+   "somaCategorias": 297050.91,
+   "totalGravado": 297050.91,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220668": {
+   "nome": "Maria Arraes",
+   "uf": "PE",
+   "somaNotas": 437518.15,
+   "somaCategorias": 437518.15,
+   "totalGravado": 437518.15,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220669": {
+   "nome": "Lula da Fonte",
+   "uf": "PE",
+   "somaNotas": 464330.28,
+   "somaCategorias": 464330.28,
+   "totalGravado": 464330.28,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220670": {
+   "nome": "Iza Arruda",
+   "uf": "PE",
+   "somaNotas": 330811.22,
+   "somaCategorias": 330811.22,
+   "totalGravado": 330811.22,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220671": {
+   "nome": "Dilvanda Faro",
+   "uf": "PA",
+   "somaNotas": 286997.1,
+   "somaCategorias": 286997.1,
+   "totalGravado": 286997.1,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220672": {
+   "nome": "Henderson Pinto",
+   "uf": "PA",
+   "somaNotas": 381341.02,
+   "somaCategorias": 381341.02,
+   "totalGravado": 381341.02,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220673": {
+   "nome": "Delegado Caveira",
+   "uf": "PA",
+   "somaNotas": 145059.63,
+   "somaCategorias": 145059.63,
+   "totalGravado": 145059.63,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220674": {
+   "nome": "Dra. Alessandra Haber",
+   "uf": "PA",
+   "somaNotas": 265730.94,
+   "somaCategorias": 265730.94,
+   "totalGravado": 265730.94,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220675": {
+   "nome": "Antônio Doido",
+   "uf": "PA",
+   "somaNotas": 471799.49,
+   "somaCategorias": 471799.49,
+   "totalGravado": 471799.49,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220676": {
+   "nome": "Andreia Siqueira",
+   "uf": "PA",
+   "somaNotas": 332497.09,
+   "somaCategorias": 332497.09,
+   "totalGravado": 332497.09,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220677": {
+   "nome": "Keniston Braga",
+   "uf": "PA",
+   "somaNotas": 519672.48,
+   "somaCategorias": 519672.48,
+   "totalGravado": 519672.48,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220681": {
+   "nome": "Fábio Macedo",
+   "uf": "MA",
+   "somaNotas": 159000.0,
+   "somaCategorias": 159000.0,
+   "totalGravado": 159000.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220682": {
+   "nome": "Tadeu Veneri",
+   "uf": "PR",
+   "somaNotas": 357661.5,
+   "somaCategorias": 357661.5,
+   "totalGravado": 357661.5,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220683": {
+   "nome": "Beto Richa",
+   "uf": "PR",
+   "somaNotas": 293238.64,
+   "somaCategorias": 293238.64,
+   "totalGravado": 293238.64,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220684": {
+   "nome": "Tião Medeiros",
+   "uf": "PR",
+   "somaNotas": 449425.83,
+   "somaCategorias": 449425.83,
+   "totalGravado": 449425.83,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220685": {
+   "nome": "Paulo Litro",
+   "uf": "PR",
+   "somaNotas": 295422.53,
+   "somaCategorias": 295422.53,
+   "totalGravado": 295422.53,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220686": {
+   "nome": "Duarte Jr.",
+   "uf": "MA",
+   "somaNotas": 223848.62,
+   "somaCategorias": 223848.62,
+   "totalGravado": 223848.62,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220687": {
+   "nome": "Márcio Honaiser",
+   "uf": "MA",
+   "somaNotas": 306339.59,
+   "somaCategorias": 306339.59,
+   "totalGravado": 306339.59,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220688": {
+   "nome": "Dr. Francisco",
+   "uf": "PI",
+   "somaNotas": 411818.72,
+   "somaCategorias": 411818.72,
+   "totalGravado": 411818.72,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220689": {
+   "nome": "Detinha",
+   "uf": "MA",
+   "somaNotas": 116000.81,
+   "somaCategorias": 116000.81,
+   "totalGravado": 116000.81,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220690": {
+   "nome": "Capitão Alden",
+   "uf": "BA",
+   "somaNotas": 379573.33,
+   "somaCategorias": 379573.33,
+   "totalGravado": 379573.33,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220691": {
+   "nome": "Diego Coronel",
+   "uf": "BA",
+   "somaNotas": 356083.98,
+   "somaCategorias": 356083.98,
+   "totalGravado": 356083.98,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220692": {
+   "nome": "Dal Barreto",
+   "uf": "BA",
+   "somaNotas": 322344.91,
+   "somaCategorias": 322344.91,
+   "totalGravado": 322344.91,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220693": {
+   "nome": "Roberta Roma",
+   "uf": "BA",
+   "somaNotas": 409234.15,
+   "somaCategorias": 409234.15,
+   "totalGravado": 409234.15,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220694": {
+   "nome": "Ricardo Maia",
+   "uf": "BA",
+   "somaNotas": 275127.92,
+   "somaCategorias": 275127.92,
+   "totalGravado": 275127.92,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220695": {
+   "nome": "Rogéria Santos",
+   "uf": "BA",
+   "somaNotas": 328845.67,
+   "somaCategorias": 328845.67,
+   "totalGravado": 328845.67,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220696": {
+   "nome": "Ivoneide Caetano",
+   "uf": "BA",
+   "somaNotas": 325423.28,
+   "somaCategorias": 325423.28,
+   "totalGravado": 325423.28,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220697": {
+   "nome": "Jadyel Alencar",
+   "uf": "PI",
+   "somaNotas": 152871.15,
+   "somaCategorias": 152871.15,
+   "totalGravado": 152871.15,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220698": {
+   "nome": "Beto Preto",
+   "uf": "PR",
+   "somaNotas": 137884.06,
+   "somaCategorias": 137884.06,
+   "totalGravado": 137884.06,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220699": {
+   "nome": "Castro Neto",
+   "uf": "PI",
+   "somaNotas": 520472.67,
+   "somaCategorias": 520472.67,
+   "totalGravado": 520472.67,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220700": {
+   "nome": "Florentino Neto",
+   "uf": "PI",
+   "somaNotas": 255994.56,
+   "somaCategorias": 255994.56,
+   "totalGravado": 255994.56,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220701": {
+   "nome": "Delegado Matheus Laiola",
+   "uf": "PR",
+   "somaNotas": 453353.25,
+   "somaCategorias": 453353.25,
+   "totalGravado": 453353.25,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220702": {
+   "nome": "Geraldo Mendes",
+   "uf": "PR",
+   "somaNotas": 479681.34,
+   "somaCategorias": 479681.34,
+   "totalGravado": 479681.34,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220703": {
+   "nome": "Neto Carletto",
+   "uf": "BA",
+   "somaNotas": 372316.14,
+   "somaCategorias": 372316.14,
+   "totalGravado": 372316.14,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220704": {
+   "nome": "Carol Dartora",
+   "uf": "PR",
+   "somaNotas": 395042.73,
+   "somaCategorias": 395042.73,
+   "totalGravado": 395042.73,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220706": {
+   "nome": "Padovani",
+   "uf": "PR",
+   "somaNotas": 120087.4,
+   "somaCategorias": 120087.4,
+   "totalGravado": 120087.4,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220707": {
+   "nome": "Amanda Gentil",
+   "uf": "MA",
+   "somaNotas": 245140.03,
+   "somaCategorias": 245140.03,
+   "totalGravado": 245140.03,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220708": {
+   "nome": "Gabriel Nunes",
+   "uf": "BA",
+   "somaNotas": 458886.78,
+   "somaCategorias": 458886.78,
+   "totalGravado": 458886.78,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220712": {
+   "nome": "Fausto Jr.",
+   "uf": "AM",
+   "somaNotas": 284122.96,
+   "somaCategorias": 284122.96,
+   "totalGravado": 284122.96,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220713": {
+   "nome": "Saullo Vianna",
+   "uf": "AM",
+   "somaNotas": 333330.48,
+   "somaCategorias": 333330.48,
+   "totalGravado": 333330.48,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "220714": {
+   "nome": "Adail Filho",
+   "uf": "AM",
+   "somaNotas": 313677.09,
+   "somaCategorias": 313677.09,
+   "totalGravado": 313677.09,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "221148": {
+   "nome": "Alfredinho",
+   "uf": "SP",
+   "somaNotas": 403215.87,
+   "somaCategorias": 403215.87,
+   "totalGravado": 403215.87,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "221328": {
+   "nome": "Adilson Barroso",
+   "uf": "SP",
+   "somaNotas": 399666.6,
+   "somaCategorias": 399666.6,
+   "totalGravado": 399666.6,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "221329": {
+   "nome": "Ricardo Abrão",
+   "uf": "RJ",
+   "somaNotas": 250004.57,
+   "somaCategorias": 250004.57,
+   "totalGravado": 250004.57,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "221338": {
+   "nome": "Professora Luciene Cavalcante",
+   "uf": "SP",
+   "somaNotas": 238429.11,
+   "somaCategorias": 238429.11,
+   "totalGravado": 238429.11,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "222429": {
+   "nome": "Luis Carlos Gomes",
+   "uf": "RJ",
+   "somaNotas": 102661.3,
+   "somaCategorias": 102661.3,
+   "totalGravado": 102661.3,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "222565": {
+   "nome": "Soldado Noelio",
+   "uf": "CE",
+   "somaNotas": 70924.34,
+   "somaCategorias": 70924.34,
+   "totalGravado": 70924.34,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "223128": {
+   "nome": "Rodrigo Estacho",
+   "uf": "PR",
+   "somaNotas": 120615.02,
+   "somaCategorias": 120615.02,
+   "totalGravado": 120615.02,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "224117": {
+   "nome": "Gabriel Mota",
+   "uf": "RR",
+   "somaNotas": 645648.58,
+   "somaCategorias": 645648.58,
+   "totalGravado": 645648.58,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "224333": {
+   "nome": "Welter",
+   "uf": "PR",
+   "somaNotas": 442636.31,
+   "somaCategorias": 442636.31,
+   "totalGravado": 442636.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "225386": {
+   "nome": "Renan Ferreirinha",
+   "uf": "RJ",
+   "somaNotas": 3437.77,
+   "somaCategorias": 3437.77,
+   "totalGravado": 3437.77,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "225730": {
+   "nome": "Enfermeira Ana Paula",
+   "uf": "CE",
+   "somaNotas": 135938.58,
+   "somaCategorias": 135938.58,
+   "totalGravado": 135938.58,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "225846": {
+   "nome": "Itamar Paim",
+   "uf": "PR",
+   "somaNotas": 361145.69,
+   "somaCategorias": 361145.69,
+   "totalGravado": 361145.69,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "226075": {
+   "nome": "Priscila Costa",
+   "uf": "CE",
+   "somaNotas": 170805.08,
+   "somaCategorias": 170805.08,
+   "totalGravado": 170805.08,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "226179": {
+   "nome": "Gisela Simona",
+   "uf": "MT",
+   "somaNotas": 151502.11,
+   "somaCategorias": 151502.11,
+   "totalGravado": 151502.11,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "226708": {
+   "nome": "Allan Garcês",
+   "uf": "MA",
+   "somaNotas": 100032.4,
+   "somaCategorias": 100032.4,
+   "totalGravado": 100032.4,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "226837": {
+   "nome": "Saulo Pedroso",
+   "uf": "SP",
+   "somaNotas": 535789.94,
+   "somaCategorias": 535789.94,
+   "totalGravado": 535789.94,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "227310": {
+   "nome": "Silvio Antonio",
+   "uf": "MA",
+   "somaNotas": 206626.21,
+   "somaCategorias": 206626.21,
+   "totalGravado": 206626.21,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "227433": {
+   "nome": "Douglas Viegas",
+   "uf": "SP",
+   "somaNotas": 53477.08,
+   "somaCategorias": 53477.08,
+   "totalGravado": 53477.08,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "227991": {
+   "nome": "Dr Flávio",
+   "uf": "RJ",
+   "somaNotas": 340314.64,
+   "somaCategorias": 340314.64,
+   "totalGravado": 340314.64,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "229432": {
+   "nome": "Luiz Fernando Vampiro",
+   "uf": "SC",
+   "somaNotas": 28771.4,
+   "somaCategorias": 28771.4,
+   "totalGravado": 28771.4,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "229585": {
+   "nome": "Elisangela Araujo",
+   "uf": "BA",
+   "somaNotas": 98536.12,
+   "somaCategorias": 98536.12,
+   "totalGravado": 98536.12,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "230765": {
+   "nome": "Enfermeira Rejane",
+   "uf": "RJ",
+   "somaNotas": 393576.39,
+   "somaCategorias": 393576.39,
+   "totalGravado": 393576.39,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "230767": {
+   "nome": "Rodrigo da Zaeli",
+   "uf": "MT",
+   "somaNotas": 438463.75,
+   "somaCategorias": 438463.75,
+   "totalGravado": 438463.75,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "230768": {
+   "nome": "Zé Adriano",
+   "uf": "AC",
+   "somaNotas": 601492.95,
+   "somaCategorias": 601492.95,
+   "totalGravado": 601492.95,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "230957": {
+   "nome": "João Cury",
+   "uf": "SP",
+   "somaNotas": 480496.26,
+   "somaCategorias": 480496.26,
+   "totalGravado": 480496.26,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "231911": {
+   "nome": "Lenir de Assis",
+   "uf": "PR",
+   "somaNotas": 135565.71,
+   "somaCategorias": 135565.71,
+   "totalGravado": 135565.71,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "233592": {
+   "nome": "Paulo Lemos",
+   "uf": "AP",
+   "somaNotas": 189365.99,
+   "somaCategorias": 189365.99,
+   "totalGravado": 189365.99,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "233594": {
+   "nome": "Rafael Fera",
+   "uf": "RO",
+   "somaNotas": 521104.28,
+   "somaCategorias": 521104.28,
+   "totalGravado": 521104.28,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "234253": {
+   "nome": "Lucas Abrahao",
+   "uf": "AP",
+   "somaNotas": 31000.0,
+   "somaCategorias": 31000.0,
+   "totalGravado": 31000.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "234310": {
+   "nome": "Ricardo Galvão",
+   "uf": "SP",
+   "somaNotas": 107011.84,
+   "somaCategorias": 107011.84,
+   "totalGravado": 107011.84,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "234388": {
+   "nome": "Fabiano Cazeca",
+   "uf": "MG",
+   "somaNotas": 53104.09,
+   "somaCategorias": 53104.09,
+   "totalGravado": 53104.09,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "234406": {
+   "nome": "Elmano Férrer",
+   "uf": "PI",
+   "somaNotas": 42262.45,
+   "somaCategorias": 42262.45,
+   "totalGravado": 42262.45,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "234673": {
+   "nome": "Vanderlan Alves",
+   "uf": "CE",
+   "somaNotas": 178978.3,
+   "somaCategorias": 178978.3,
+   "totalGravado": 178978.3,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "234788": {
+   "nome": "Heloísa Helena",
+   "uf": "RJ",
+   "somaNotas": 223643.46,
+   "somaCategorias": 223643.46,
+   "totalGravado": 223643.46,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "234840": {
+   "nome": "Cristiano Furlan",
+   "uf": "AP",
+   "somaNotas": 80000.0,
+   "somaCategorias": 80000.0,
+   "totalGravado": 80000.0,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "235088": {
+   "nome": "Ribeiro Neto",
+   "uf": "MA",
+   "somaNotas": 146443.54,
+   "somaCategorias": 146443.54,
+   "totalGravado": 146443.54,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "235620": {
+   "nome": "Ilacir Bicalho",
+   "uf": "MG",
+   "somaNotas": 55189.48,
+   "somaCategorias": 55189.48,
+   "totalGravado": 55189.48,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "235712": {
+   "nome": "Vavá",
+   "uf": "MG",
+   "somaNotas": 95198.57,
+   "somaCategorias": 95198.57,
+   "totalGravado": 95198.57,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "235776": {
+   "nome": "Sérgio Turra",
+   "uf": "RS",
+   "somaNotas": 142098.58,
+   "somaCategorias": 142098.58,
+   "totalGravado": 142098.58,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "235800": {
+   "nome": "Jorge Araújo",
+   "uf": "BA",
+   "somaNotas": 155630.06,
+   "somaCategorias": 155630.06,
+   "totalGravado": 155630.06,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "236284": {
+   "nome": "Glaycon Franco",
+   "uf": "MG",
+   "somaNotas": 67403.31,
+   "somaCategorias": 67403.31,
+   "totalGravado": 67403.31,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "236375": {
+   "nome": "Marcos Braz",
+   "uf": "RJ",
+   "somaNotas": 140660.48,
+   "somaCategorias": 140660.48,
+   "totalGravado": 140660.48,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "236423": {
+   "nome": "Valdir Trindade",
+   "uf": "PB",
+   "somaNotas": 71103.96,
+   "somaCategorias": 71103.96,
+   "totalGravado": 71103.96,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  },
+  "236518": {
+   "nome": "Santin Roveda",
+   "uf": "PR",
+   "somaNotas": 65229.9,
+   "somaCategorias": 65229.9,
+   "totalGravado": 65229.9,
+   "divergenciaNotasCategorias": 0.0,
+   "divergenciaNotasTotal": 0.0
+  }
+ }
 }
