@@ -274,7 +274,7 @@ America/Campo_Grande. Gerados em {AGORA.strftime('%d/%m/%Y às %H:%M')} por
               "arquivo e nas páginas das bases. Divergência visível sem tolerância; "
               "ausência de dado é \"não verificado\" com motivo, nunca zero.")
     (DESTINO / "index.html").write_text(
-        pagina("Dados abertos (CSV)", corpo, rodape, prefixo="../"), encoding="utf-8")
+        pagina("Dados abertos (CSV)", corpo, rodape, prefixo="../", ativo="dados"), encoding="utf-8")
 
 
 def main():

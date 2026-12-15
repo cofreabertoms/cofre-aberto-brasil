@@ -4,8 +4,8 @@
 Lê só dados/presidencia/{presidencia,resumo}.json e dados/stf/{stf,resumo}.json
 (base migrada da coleta já conferida do Cofre Aberto MS; recoleta por
 scripts/coletar_presidencia.py e scripts/coletar_stf.py). Número nenhum é
-digitado à mão: tudo sai dos dados. Identidade aprovada: azul-marinho
-#0B0D19/#121420, dourado #F4C841 (CSS de gerar_fichas.py).
+digitado à mão: tudo sai dos dados. Layout do Cofre Aberto MS, via
+scripts/layout.py (CSS/menu/pagina únicos).
 Divergência/problema na fonte fica visível sem ajuste; o que a fonte não
 publica entra como "não verificado" com motivo. Sem CPF.
 Não edita capa, sitemap nem navegação — integração é do coordenador.
@@ -18,14 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gerar_fichas import AGORA, DADOS, SITE, brl, data_br, esc, pagina
 
 CSS_EXTRA = """
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin:18px 0}
-.cartao{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
-.cartao .num{font-size:24px;font-weight:900;color:var(--gold)}
-.cartao .rot{color:var(--mut);font-size:14px;line-height:1.5;margin-top:4px}
-table{width:100%;border-collapse:collapse;margin:10px 0 18px}
-td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-td.valor,th.valor{text-align:right;white-space:nowrap}
-.rolagem{overflow-x:auto}
+.grade{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
 """
 
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun",
@@ -80,8 +73,8 @@ def rodape(resumo, fonte_txt):
             f'atenção, não irregularidade.')
 
 
-def pagina_extra(titulo, corpo, rodape_txt):
-    html = pagina(titulo, corpo, rodape_txt, prefixo="../")
+def pagina_extra(titulo, corpo, rodape_txt, ativo):
+    html = pagina(titulo, corpo, rodape_txt, prefixo="../", ativo=ativo)
     return html.replace("</style>", CSS_EXTRA + "</style>", 1)
 
 
@@ -197,7 +190,7 @@ def gerar_presidencia():
     pasta.mkdir(parents=True, exist_ok=True)
     (pasta / "index.html").write_text(
         pagina_extra("Presidência da República", "".join(partes),
-                     rodape(resumo, d["fonte"])), encoding="utf-8")
+                     rodape(resumo, d["fonte"]), ativo="presidencia"), encoding="utf-8")
     return atual, len(serie)
 
 
@@ -269,7 +262,7 @@ def gerar_stf():
     (pasta / "index.html").write_text(
         pagina_extra("Supremo Tribunal Federal", "".join(partes),
                      rodape(resumo, "DadosJusBr (contracheques publicados pelo STF) "
-                                    "e Tesouro Nacional — SICONFI")), encoding="utf-8")
+                                    "e Tesouro Nacional — SICONFI"), ativo="stf"), encoding="utf-8")
     return len(ministros), rem["ate"]
 
 

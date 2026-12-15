@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Gera site/emendas/index.html a partir de dados/emendas/resumo.json.
 
-Identidade aprovada (azul-marinho #0B0D19/#121420 + dourado #F4C841), a
-mesma da capa. Mostra o estado real da base: etapas separadas (nunca
-somadas), indicado como "não verificado" com o motivo, bancada/comissão
+Layout do Cofre Aberto MS, via scripts/layout.py (CSS/menu/pagina únicos);
+aqui fica só o CSS_EXTRA de conteúdo desta página. Mostra o estado real
+da base: etapas separadas (nunca somadas), indicado como "não verificado" com o motivo, bancada/comissão
 separadas dos autores individuais e o corte de favorecidos rotulado como
 pagamentos no ano. Não edita capa, sitemap nem README: a integração é do
 coordenador.
@@ -12,6 +12,7 @@ Uso: python3 scripts/gerar_emendas.py
 """
 import html
 import json
+import sys
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -19,24 +20,12 @@ from zoneinfo import ZoneInfo
 RAIZ = Path(__file__).resolve().parent.parent
 TZ = ZoneInfo("America/Campo_Grande")
 
-CSS = """
-:root{--bg:#0B0D19;--bg2:#121420;--card:#171a2e;--line:#262b47;--txt:#f2f3f8;--mut:#a7abc0;--gold:#F4C841}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--txt);background:linear-gradient(180deg,var(--bg),var(--bg2));min-height:100vh}
-a{color:var(--gold)}header{display:flex;align-items:center;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line)}
-.logo{font-weight:900;letter-spacing:.04em;font-size:20px}.logo b{color:var(--gold)}
-main{max-width:920px;margin:0 auto;padding:26px 18px 60px}
-.meta{color:var(--mut)}h1{font-size:clamp(28px,5vw,44px);margin:8px 0 4px}
-h2{margin:34px 0 10px;font-size:22px}
-.nota{color:var(--mut);font-size:14px;line-height:1.65}
-.aviso{border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;background:#12152a;line-height:1.65}
-footer{color:var(--mut);border-top:1px solid var(--line);padding:22px;line-height:1.7;font-size:14px}
-.nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}.nav a{text-decoration:none;font-weight:600}
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:18px 0}
-.cartao{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
-.cartao .num{font-size:24px;font-weight:900;color:var(--gold)}
-.cartao .rot{color:var(--mut);font-size:14px;line-height:1.5;margin-top:4px}
-table{width:100%;border-collapse:collapse}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
-td.valor,th.valor{text-align:right;white-space:nowrap}
+sys.path.insert(0, str(RAIZ / "scripts"))
+from layout import pagina  # noqa: E402
+
+# Só o ajuste de conteúdo desta página; grade/cartão/tabela/aviso vêm do layout.
+CSS_EXTRA = """
+.grade{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
 """
 
 
@@ -101,8 +90,7 @@ def main():
         f'<td class="valor">{brl(x["valorRecebidoNoAno"])}</td></tr>'
         for x in fav["maiores"])
 
-    pagina = f"""<!DOCTYPE html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Emendas parlamentares {ano} — Cofre Aberto Brasil</title><style>{CSS}</style></head><body><header><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2" fill="#F4C841"/><path d="M8 10V7a4 4 0 0 1 7.8-1.3" stroke="#F4C841" stroke-width="2.4" stroke-linecap="round"/><circle cx="12" cy="15" r="2" fill="#0B0D19"/></svg><div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none"><b>COFRE</b> ABERTO BRASIL</a></div><nav class="nav"><a href="../index.html">Capa</a><a href="../busca/">Busca</a><a href="../ranking/">Ranking</a><a href="../deputados/">Deputados</a><a href="../senadores/">Senadores</a><a href="./">Emendas</a></nav></header><main>
+    corpo = f"""
 <p class="meta">Dinheiro público do Brasil inteiro, conferido na fonte oficial</p>
 <h1>Emendas parlamentares em {ano}</h1>
 <p class="nota">Base nacional coletada do arquivo de download em massa do Portal da
@@ -160,15 +148,18 @@ porque o arquivo em massa não traz um total declarado para confrontar — a
 conferência é a recomputação das linhas, centavo a centavo, sem tolerância.
 Divergência, quando aparece, fica visível na conferência, nunca ajustada.
 </div>
-</main><footer>Fonte oficial: Portal da Transparência (CGU), download em massa de
-emendas parlamentares, coleta de {coletado_br}. Página gerada em {hoje}
-(America/Campo_Grande). Metodologia: conferência na fonte oficial, divergência
-visível sem tolerância, ausência de dado é "não verificado" com motivo, nunca
-zero. Gasto alto é sinal de atenção, não irregularidade.</footer></body></html>
 """
+    rodape = (f"Fonte oficial: Portal da Transparência (CGU), download em massa de "
+              f"emendas parlamentares, coleta de {coletado_br}. Página gerada em {hoje} "
+              f"(America/Campo_Grande). Metodologia: conferência na fonte oficial, "
+              f"divergência visível sem tolerância, ausência de dado é \"não verificado\" "
+              f"com motivo, nunca zero. Gasto alto é sinal de atenção, não irregularidade.")
+    html_pagina = pagina(f"Emendas parlamentares {ano}", corpo, rodape,
+                         prefixo="../", ativo="emendas").replace(
+                             "</style>", CSS_EXTRA + "</style>", 1)
     destino = RAIZ / "site/emendas/index.html"
     destino.parent.mkdir(parents=True, exist_ok=True)
-    destino.write_text(pagina, encoding="utf-8")
+    destino.write_text(html_pagina, encoding="utf-8")
     print(f"OK: {destino.relative_to(RAIZ)} ({destino.stat().st_size} bytes)")
 
 

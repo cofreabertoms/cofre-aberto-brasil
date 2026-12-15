@@ -3,11 +3,12 @@
 
 Lê dados/deputados.json + dados/ceap/2026/<UF>.json e
 dados/senado/senadores.json + dados/senado/notas/<UF>.json.
-Identidade do protótipo aprovado: azul-marinho #0B0D19/#121420, dourado #F4C841.
+Layout do Cofre Aberto MS, via scripts/layout.py (fonte única de CSS,
+menu e pagina(); re-exportados daqui para quem já importava deste módulo).
 Sem CPF nas páginas. Divergência entre soma das notas e total declarado pela
 fonte fica visível; ausência de coleta vira "não verificado" com motivo.
 """
-import csv, html, io, json, re, shutil, unicodedata
+import csv, html, io, json, re, shutil, sys, unicodedata
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
@@ -17,30 +18,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DADOS, SITE = ROOT / "dados", ROOT / "site"
 AGORA = datetime.now(ZoneInfo("America/Campo_Grande"))
 
-CSS = """
-:root{--bg:#0B0D19;--bg2:#121420;--card:#171a2e;--line:#262b47;--txt:#f2f3f8;--mut:#a7abc0;--gold:#F4C841}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--txt);background:linear-gradient(180deg,var(--bg),var(--bg2));min-height:100vh}
-a{color:var(--gold)}header{display:flex;align-items:center;gap:12px;padding:18px 22px;border-bottom:1px solid var(--line)}
-.logo{font-weight:900;letter-spacing:.04em;font-size:20px}.logo b{color:var(--gold)}
-main{max-width:920px;margin:0 auto;padding:26px 18px 60px}
-.meta{color:var(--mut)}h1{font-size:clamp(28px,5vw,44px);margin:8px 0 4px}
-.foto{width:96px;height:96px;border-radius:50%;object-fit:cover;background:#232747;float:right;margin:0 0 12px 16px}
-.cota{font-size:24px;margin:18px 0}.cota b{color:var(--gold)}
-h2{margin:34px 0 10px;font-size:22px}
-.barra{height:10px;background:#232747;border-radius:99px;overflow:hidden;margin:5px 0 12px}
-.barra i{display:block;height:100%;background:var(--gold)}
-.linha{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid var(--line)}
-.linha b{white-space:nowrap}.nota{color:var(--mut);font-size:14px;line-height:1.65}
-.aviso{border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;background:#12152a;line-height:1.65}
-footer{color:var(--mut);border-top:1px solid var(--line);padding:22px;line-height:1.7;font-size:14px}
-ul.lista{list-style:none;padding:0}ul.lista li{padding:8px 0;border-bottom:1px solid var(--line)}
-.nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}.nav a{text-decoration:none;font-weight:600}
-"""
-
-LOGO = ('<svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">'
-        '<rect x="4" y="10" width="16" height="10" rx="2" fill="#F4C841"/>'
-        '<path d="M8 10V7a4 4 0 0 1 7.8-1.3" stroke="#F4C841" stroke-width="2.4" stroke-linecap="round"/>'
-        '<circle cx="12" cy="15" r="2" fill="#0B0D19"/></svg>')
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from layout import CSS, pagina  # noqa: E402,F401  (re-exportados)
 
 
 # Fornecedor homônimo do nome reservado do projeto: nome omitido na
@@ -81,25 +60,7 @@ def slug(nome, uf, usados, pid):
     return base
 
 
-def pagina(titulo, corpo, rodape, prefixo=""):
-    nav = (f'<nav class="nav"><a href="{prefixo}index.html">Capa</a>'
-           f'<a href="{prefixo}busca/">Busca</a>'
-           f'<a href="{prefixo}ranking/">Ranking</a>'
-           f'<a href="{prefixo}deputados/">Deputados</a>'
-           f'<a href="{prefixo}senadores/">Senadores</a>'
-           f'<a href="{prefixo}emendas/">Emendas</a>'
-           f'<a href="{prefixo}presidencia/">Presidência</a>'
-           f'<a href="{prefixo}stf/">STF</a>'
-           f'<a href="{prefixo}icp/">ICP</a></nav>')
-    return (f'<!DOCTYPE html>\n<html lang="pt-BR"><head><meta charset="utf-8">'
-            f'<meta name="viewport" content="width=device-width, initial-scale=1">'
-            f'<title>{esc(titulo)} — Cofre Aberto Brasil</title><style>{CSS}</style></head><body>'
-            f'<header>{LOGO}<div class="logo"><a href="{prefixo}index.html" '
-            f'style="color:inherit;text-decoration:none"><b>COFRE</b> ABERTO BRASIL</a></div>{nav}</header>'
-            f'<main>{corpo}</main><footer>{rodape}</footer></body></html>\n')
-
-
-def ficha(p, notas, categorias, total_declarado, media_casa, rotulo_media, coleta, fonte, url_oficial):
+def ficha(p, notas, categorias, total_declarado, media_casa, rotulo_media, coleta, fonte, url_oficial, ativo=None):
     """p: {nome,partido,uf,casa,foto}; notas ordenadas desc; categorias [(nome,valor)]."""
     soma = round(sum(n.get("valor") or 0 for n in notas), 2) if notas else None
     partes = [f'<p class="meta">{esc(p["casa"])} · <a href="../../uf/{p["uf"].lower()}/">{esc(p["uf"])}</a>'
@@ -157,7 +118,7 @@ def ficha(p, notas, categorias, total_declarado, media_casa, rotulo_media, colet
     rodape = (f'Fonte: {esc(fonte)}. Coleta de {data_br(coleta)}. '
               f'Página gerada em {AGORA.strftime("%d/%m/%Y")} (America/Campo_Grande). '
               f'Divergência fica visível, sem tolerância; ausência de dado é "não verificado", nunca zero.')
-    return pagina(p["nome"], "".join(partes), rodape, prefixo="../../")
+    return pagina(p["nome"], "".join(partes), rodape, prefixo="../../", ativo=ativo)
 
 
 def gravar_csv(pasta, notas):
@@ -223,7 +184,7 @@ def gerar_deputados():
         (pasta / "index.html").write_text(ficha(
             p, notas, cats, declarado, media, rotulo, coleta_ceap or base["ultimaAtualizacao"],
             "CEAP — arquivo anual oficial da Câmara dos Deputados",
-            f"https://www.camara.leg.br/deputados/{d['id']}"), encoding="utf-8")
+            f"https://www.camara.leg.br/deputados/{d['id']}", ativo="deputados"), encoding="utf-8")
         if notas:
             gravar_csv(pasta, notas)
         indice.append((d["nome"], d["uf"], d.get("partido"), s,
@@ -238,7 +199,7 @@ def gerar_deputados():
         f"Cota detalhada coletada para {len(com_cota)} dos {len(indice)} em exercício; os demais estão como "
         f"\"não verificado\", com o motivo na ficha.</p>"
         f"<ul class='lista'>{itens}</ul>",
-        "Fonte: Câmara dos Deputados.", prefixo="../"), encoding="utf-8")
+        "Fonte: Câmara dos Deputados.", prefixo="../", ativo="deputados"), encoding="utf-8")
     return len(indice), len(com_cota), media
 
 
@@ -270,7 +231,7 @@ def gerar_senadores():
             f"a média por senador com cota coletada em 2026 ({len(cotas)} senadores)",
             base["ultimaAtualizacao"],
             "CEAPS — API de dados abertos do Senado Federal",
-            s.get("urlTransparencia") or s.get("urlPerfil")), encoding="utf-8")
+            s.get("urlTransparencia") or s.get("urlPerfil"), ativo="senadores"), encoding="utf-8")
         if notas:
             gravar_csv(pasta, notas)
         indice.append((s["nome"], s["uf"], s.get("partido"), sl, s.get("cotaGastaAno")))
@@ -282,7 +243,7 @@ def gerar_senadores():
         "Senadores",
         f"<h1>Senadores</h1><p class='meta'>{len(indice)} senadores na base coletada.</p>"
         f"<ul class='lista'>{itens}</ul>",
-        "Fonte: Senado Federal.", prefixo="../"), encoding="utf-8")
+        "Fonte: Senado Federal.", prefixo="../", ativo="senadores"), encoding="utf-8")
     return len(indice), len(cotas), media
 
 

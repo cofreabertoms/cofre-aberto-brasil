@@ -6,7 +6,7 @@ dados/ceap/2026/<UF>.json, dados/senado/). Número que a base não tem entra
 como "não verificado" com motivo — nunca zero, nunca estimativa disfarçada.
 Busca: índice JSON próprio embutido em site/busca-indice.js (sem servidor);
 a troca por Pagefind fica para o workflow de publicação, conforme o plano.
-Identidade do protótipo aprovado: azul-marinho #0B0D19/#121420, dourado #F4C841.
+Layout do Cofre Aberto MS, via scripts/layout.py (CSS/menu/pagina únicos).
 """
 import glob
 import json
@@ -40,23 +40,17 @@ BLOCOS = {
 }
 
 CSS_EXTRA = """
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:18px 0}
-.cartao{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
-.cartao .num{font-size:26px;font-weight:900;color:var(--gold)}
-.cartao .rot{color:var(--mut);font-size:14px;line-height:1.5;margin-top:4px}
+.grade{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
 .mapa{display:grid;grid-template-columns:repeat(9,1fr);gap:6px;max-width:640px;margin:18px 0}
-.bloco{aspect-ratio:1;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;
- text-decoration:none;font-weight:800;border:1px solid var(--line);min-height:44px}
-.bloco small{font-weight:600;font-size:11px;opacity:.85}
-a.uf{display:block;text-decoration:none;color:var(--txt)}
-a.uf:hover{border-color:var(--gold)}
+.bloco{aspect-ratio:1;border-radius:var(--raio-2);display:flex;flex-direction:column;align-items:center;justify-content:center;
+ text-decoration:none;font-family:Sora,Inter,sans-serif;font-weight:800;border:1px solid var(--border);min-height:44px}
+.bloco small{font-family:"JetBrains Mono",ui-monospace,monospace;font-weight:600;font-size:11px;opacity:.85}
 .busca{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
-.busca input,.busca select{padding:12px 14px;border-radius:10px;border:1px solid var(--line);
- background:#12152a;color:var(--txt);font-size:16px}
+.busca input,.busca select{padding:12px 14px;border-radius:var(--raio-1);border:1px solid var(--border);
+ background:var(--surface-2);color:var(--ink);font:inherit;font-size:16px}
+.busca input:focus,.busca select:focus{outline:2px solid var(--accent);outline-offset:1px}
 .busca input{flex:1;min-width:220px}
-table{width:100%;border-collapse:collapse}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
-td.valor,th.valor{text-align:right;white-space:nowrap}
-.destaque{border-color:var(--gold)}
+@media (max-width:640px){.mapa{gap:4px}.bloco{font-size:.72rem}.bloco small{font-size:9px}}
 """
 
 MOTIVO_CEAP = ("a coleta nacional da CEAP da Câmara ainda não rodou nesta base. "
@@ -92,7 +86,7 @@ def carregar():
 
 def rodape(coleta_senado, coleta_ceap):
     return (f'Fontes oficiais: Senado Federal (coleta de {data_br(coleta_senado)}) e '
-            f'Câmara dos Deputados (CEAP coletada de {data_br(coleta_ceap)}, só MS por enquanto). '
+            f'Câmara dos Deputados (CEAP nacional coletada de {data_br(coleta_ceap)}). '
             f'Página gerada em {AGORA.strftime("%d/%m/%Y")} (America/Campo_Grande). '
             f'Metodologia: conferência na fonte oficial, divergência visível sem tolerância, '
             f'ausência de dado é "não verificado" com motivo, nunca zero. '
@@ -102,8 +96,8 @@ def rodape(coleta_senado, coleta_ceap):
 def cor_bloco(media, minimo, maximo):
     """Dourado mais forte = cota média maior. Texto escuro nos blocos claros."""
     t = 0.15 + 0.85 * (media - minimo) / (maximo - minimo) if maximo > minimo else 0.5
-    r = int(23 + (244 - 23) * t); g = int(26 + (200 - 26) * t); b = int(46 + (65 - 46) * t)
-    texto = "#0B0D19" if t > 0.45 else "#f2f3f8"
+    r = int(22 + (245 - 22) * t); g = int(26 + (200 - 26) * t); b = int(35 + (66 - 35) * t)
+    texto = "#070910" if t > 0.45 else "#f0f3fa"
     return f"background:rgb({r},{g},{b});color:{texto}"
 
 
@@ -202,6 +196,24 @@ def gerar():
         + f'<br>{len(por_uf_dep[uf])} deputados federais · {len(por_uf_sen[uf])} senadores na base'
         f'<br>cota média dos senadores: {brl(media_uf[uf])}</div></a>'
         for uf in sorted(UFS))
+    # Correção de rótulo da capa: suplentes/fora da lista em exercício que o
+    # arquivo anual oficial traz, calculados da conferência da base (nunca
+    # digitados). Sem suplentes na conferência, o bloco não aparece.
+    suplentes_txt = ""
+    conf_path = DADOS / "ceap/2026/conferencia.json"
+    if conf_path.exists():
+        fora = json.load(open(conf_path, encoding="utf-8")).get(
+            "ceapForaDaListaEmExercicio") or []
+        if fora:
+            suplentes_txt = (
+                f"<b>Correção de rótulo:</b> além dos {len(dep_com)} em exercício "
+                f"com cota detalhada nesta página, o arquivo anual oficial traz "
+                f"notas de {len(fora)} suplentes/fora da lista em exercício "
+                f"({f'{sum(x['totalNotas'] for x in fora):,}'.replace(',', '.')} notas, "
+                f"{brl(round(sum(x['total'] for x in fora), 2))}), registrados na "
+                f"conferência da base. Eles ainda não têm ficha; entram com período "
+                f"em exercício declarado, para o ranking não punir quem assumiu "
+                f"depois.<br>")
     sem_cota_txt = (f' {len(sen_sem)} senador sem cota na base coletada '
                     f'({", ".join(s["nome"] + "/" + s["uf"] for s in sen_sem)}), '
                     f'como "não verificado" na ficha.' if sen_sem else "")
@@ -229,7 +241,7 @@ nos 27 estados.{sem_cota_txt}</div></div>
 daquele estado em 2026 (só senadores com cota coletada). Toque para abrir o painel do estado.
 O teto da cota varia por estado, então a comparação é sinal de atenção, não irregularidade.</p>
 <div class="mapa">{blocos}</div>
-<h2>Os 27 estados</h2>
+<h2 id="estados">Os 27 estados</h2>
 <div class="grade">{grade}</div>
 <div class="aviso"><b>Mato Grosso do Sul é o estado-modelo:</b> lá o Cofre já desce até
 prefeituras, câmaras e cada vereador. Veja em
@@ -251,11 +263,12 @@ visíveis. Sem nota geral ainda.</div></a>
 das bases publicadas em arquivo, CC BY 4.0 com citação da fonte, divergência em coluna
 própria e nenhum CPF.</div></a>
 </div>
-<h2>Cobertura e limites, declarados</h2>
+<h2 id="cobertura">Cobertura e limites, declarados</h2>
 <div class="aviso">
 <b>O que já está coletado e conferido:</b> Senado nacional ({len(senadores)} senadores,
 {f"{notas_senado:,}".replace(",", ".")} notas de 2026) e a CEAP dos {len(dep_com)} deputados de
 {", ".join(sorted(ceap_ufs))} ({f"{notas_ceap:,}".replace(",", ".")} notas).<br>
+{suplentes_txt}
 <b>Não verificado por enquanto:</b> a cota dos demais deputados federais — {MOTIVO_CEAP_NACIONAL if len(ceap_ufs) >= 27 else MOTIVO_CEAP}<br>
 <b>Também já entrou:</b> <a href="emendas/">emendas parlamentares nacionais</a> (etapas
 separadas; indicado é "não verificado" porque o arquivo em massa da CGU não publica a
@@ -267,7 +280,7 @@ e a data da coleta na página quando entrar.
 </div>
 """
     (SITE / "index.html").write_text(
-        pagina("Capa", capa, rod).replace("</style>", CSS_EXTRA + "</style>"), encoding="utf-8")
+        pagina("Capa", capa, rod, ativo="capa").replace("</style>", CSS_EXTRA + "</style>"), encoding="utf-8")
 
     # ---------- busca ----------
     pasta = SITE / "busca"; pasta.mkdir(exist_ok=True)
@@ -276,7 +289,7 @@ e a data da coleta na página quando entrar.
         "<h1>Busca nacional</h1><p class='nota'>Deputados federais e senadores por nome, "
         "partido ou estado. Cota \"não verificado\" significa que a coleta daquela Casa/estado "
         "não consta na coleta mais recente da fonte — o motivo está na ficha.</p>" + busca_html("../"),
-        rod, prefixo="../").replace("</style>", CSS_EXTRA + "</style>"), encoding="utf-8")
+        rod, prefixo="../", ativo="busca").replace("</style>", CSS_EXTRA + "</style>"), encoding="utf-8")
 
     # ---------- painéis por UF ----------
     for uf in sorted(UFS):
@@ -338,7 +351,7 @@ inventado até lá.</p>
 """
         pasta = SITE / "uf" / uf.lower(); pasta.mkdir(parents=True, exist_ok=True)
         (pasta / "index.html").write_text(pagina(
-            f"{UFS[uf]} ({uf})", corpo, rod, prefixo="../../").replace(
+            f"{UFS[uf]} ({uf})", corpo, rod, prefixo="../../", ativo="estados").replace(
             "</style>", CSS_EXTRA + "</style>"), encoding="utf-8")
         paginas.append(f"uf/{uf.lower()}/index.html")
 
@@ -388,7 +401,7 @@ média de {brl(media_sen)}.{sem_txt}</p>
 """
     pasta = SITE / "ranking"; pasta.mkdir(exist_ok=True)
     (pasta / "index.html").write_text(pagina(
-        "Ranking da cota 2026", corpo_rank, rod, prefixo="../").replace(
+        "Ranking da cota 2026", corpo_rank, rod, prefixo="../", ativo="ranking").replace(
         "</style>", CSS_EXTRA + "</style>"), encoding="utf-8")
 
     # ---------- sitemap ----------

@@ -684,15 +684,11 @@ def base_generica(meta):
 
 # ───────────────────────── página ─────────────────────────
 CSS_EXTRA = """
-table{width:100%;border-collapse:collapse;margin:14px 0}
-td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-td.valor,th.valor{text-align:right;white-space:nowrap}
-.nota-grande{font-size:30px;font-weight:900;color:var(--gold);white-space:nowrap}
-.selo{display:inline-block;padding:2px 10px;border-radius:99px;border:1px solid var(--line);font-size:13px;font-weight:700}
-.selo.vermelho{border-color:#e5534b;color:#ff9d97}.selo.amarelo{border-color:var(--gold);color:var(--gold)}
-.selo.cinza{color:var(--mut)}
-.cartao{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card);margin:14px 0}
-code{background:#12152a;padding:1px 6px;border-radius:6px}
+.nota-grande{font-family:Sora,Inter,sans-serif;font-size:30px;font-weight:800;color:var(--accent);white-space:nowrap}
+.selo{display:inline-block;padding:2px 10px;border-radius:99px;border:1px solid var(--border);font-size:13px;font-weight:700}
+.selo.vermelho{border-color:var(--red);color:#ff9d97}.selo.amarelo{border-color:var(--accent);color:var(--accent)}
+.selo.cinza{color:var(--ink-soft)}
+.cartao{margin:14px 0}
 """
 
 COR_SELO = {"divergencia": "vermelho", "conferido_em_parte": "amarelo",
@@ -929,7 +925,7 @@ publicadas em <a href="../dados/">dados abertos</a>.</p>
               "independente, sem certificação oficial. Divergência visível sem "
               "tolerância; ausência de dado é \"não verificado\" com motivo, "
               "nunca zero.")
-    return pagina("ICP por base", corpo, rodape, prefixo="../")
+    return pagina("ICP por base", corpo, rodape, prefixo="../", ativo="icp")
 
 
 def main():
