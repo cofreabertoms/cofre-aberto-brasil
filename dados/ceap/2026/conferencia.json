@@ -1,0 +1,80 @@
+{
+  "geradoEm": "2026-12-15T15:23:08-04:00",
+  "ano": 2026,
+  "coletaNacional": "não verificado — em 15/12/2026 o proxy de saída da máquina de desenvolvimento recusou *.camara.leg.br (403 Forbidden); o coletor scripts/coletar_ceap.py está pronto para rodar no GitHub Actions",
+  "semeado": {
+    "uf": "MS",
+    "deputados": 8,
+    "notas": 2846,
+    "totalValor": 3895787.78,
+    "coletaOriginal": "2026-12-15T13:52:38"
+  },
+  "divergencias": [],
+  "conferenciaPorDeputado": [
+    {
+      "id": 204358,
+      "nome": "Beto Pereira",
+      "uf": "MS",
+      "somaNotas": 449526.64,
+      "totalDeclaradoFonte": 449526.64,
+      "diferenca": 0.0
+    },
+    {
+      "id": 220548,
+      "nome": "Camila Jara",
+      "uf": "MS",
+      "somaNotas": 614974.6,
+      "totalDeclaradoFonte": 614974.6,
+      "diferenca": 0.0
+    },
+    {
+      "id": 141411,
+      "nome": "Dagoberto Nogueira",
+      "uf": "MS",
+      "somaNotas": 527909.87,
+      "totalDeclaradoFonte": 527909.87,
+      "diferenca": 0.0
+    },
+    {
+      "id": 204351,
+      "nome": "Dr. Luiz Ovando",
+      "uf": "MS",
+      "somaNotas": 309177.69,
+      "totalDeclaradoFonte": 309177.69,
+      "diferenca": 0.0
+    },
+    {
+      "id": 74374,
+      "nome": "Geraldo Resende",
+      "uf": "MS",
+      "somaNotas": 613693.72,
+      "totalDeclaradoFonte": 613693.72,
+      "diferenca": 0.0
+    },
+    {
+      "id": 220547,
+      "nome": "Marcos Pollon",
+      "uf": "MS",
+      "somaNotas": 348466.13,
+      "totalDeclaradoFonte": 348466.13,
+      "diferenca": 0.0
+    },
+    {
+      "id": 220546,
+      "nome": "Rodolfo Nogueira",
+      "uf": "MS",
+      "somaNotas": 603548.26,
+      "totalDeclaradoFonte": 603548.26,
+      "diferenca": 0.0
+    },
+    {
+      "id": 74376,
+      "nome": "Vander Loubet",
+      "uf": "MS",
+      "somaNotas": 428490.87,
+      "totalDeclaradoFonte": 428490.87,
+      "diferenca": 0.0
+    }
+  ],
+  "deputadosSemCeapColetada": 505
+}

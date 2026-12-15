@@ -1,0 +1,145 @@
+{
+ "base": "presidencia",
+ "titulo": "Presidência da República — cartão corporativo, viagens, orçamento e remuneração de ministros",
+ "fonte": "Portal da Transparência do Governo Federal (CGU) — dados abertos",
+ "fonteUrl": "https://portaldatransparencia.gov.br/download-de-dados",
+ "coletaOriginal": "2026-12-15T00:37:45",
+ "fuso": "America/Campo_Grande",
+ "cobertura": {
+  "cartao": {
+   "de": "2013-01",
+   "ate": "2026-11",
+   "meses": 167
+  },
+  "viagensAnos": [
+   "2023",
+   "2024",
+   "2025",
+   "2026"
+  ],
+  "orcamentoAnos": [
+   2023,
+   2024,
+   2025,
+   2026
+  ],
+  "remuneracaoMinistros": {
+   "mes": "11/2026",
+   "ministros": 36
+  }
+ },
+ "totais": {
+  "cartaoPorPresidente": [
+   {
+    "presidente": "Dilma Rousseff",
+    "de": "2013-01",
+    "ate": "2016-04",
+    "meses": 40,
+    "total": 55343406.91,
+    "sigiloso": 55072531.25,
+    "mediaMensal": 1383585.17,
+    "vice": 1758856.0
+   },
+   {
+    "presidente": "Michel Temer",
+    "de": "2016-05",
+    "ate": "2018-12",
+    "meses": 32,
+    "total": 30229747.83,
+    "sigiloso": 29957822.97,
+    "mediaMensal": 944679.62,
+    "vice": 510062.1
+   },
+   {
+    "presidente": "Jair Bolsonaro",
+    "de": "2019-01",
+    "ate": "2022-12",
+    "meses": 48,
+    "total": 78052976.88,
+    "sigiloso": 77599361.69,
+    "mediaMensal": 1626103.69,
+    "vice": 4017476.28
+   },
+   {
+    "presidente": "Luiz Inácio Lula da Silva",
+    "de": "2023-01",
+    "ate": "2026-11",
+    "meses": 47,
+    "total": 87525316.28,
+    "sigiloso": 87069550.6,
+    "mediaMensal": 1862240.77,
+    "vice": 1370810.81
+   }
+  ],
+  "orcamento": [
+   {
+    "ano": 2023,
+    "empenhado": 2688195289.43,
+    "realizado": 2068868996.3
+   },
+   {
+    "ano": 2024,
+    "empenhado": 3004474617.23,
+    "realizado": 2318744826.44
+   },
+   {
+    "ano": 2025,
+    "empenhado": 4192175025.33,
+    "realizado": 3358924467.67
+   },
+   {
+    "ano": 2026,
+    "empenhado": 3258390069.64,
+    "realizado": 2432256279.26
+   }
+  ],
+  "viagensPresidencia": {
+   "2023": {
+    "viagens": 12873,
+    "diarias": 12421353.44,
+    "passagens": 29850571.69,
+    "outros": 1232185.25
+   },
+   "2024": {
+    "viagens": 14630,
+    "diarias": 18654148.58,
+    "passagens": 29413989.19,
+    "outros": 1059552.81
+   },
+   "2025": {
+    "viagens": 9533,
+    "diarias": 13681776.82,
+    "passagens": 24589436.84,
+    "outros": -134061.69
+   },
+   "2026": {
+    "viagens": 7907,
+    "diarias": 9635628.42,
+    "passagens": 21136825.5,
+    "outros": -97899.89
+   }
+  }
+ },
+ "divergenciasConhecidas": [
+  {
+   "tipo": "problema na fonte",
+   "descricao": "cartão de 2026-11 idêntico ao mês anterior ao centavo (Presidência, Vice e parte sigilosa); mês tratado como não verificado até a CGU esclarecer — os totais por presidente incluem o mês como publicado, sem ajuste",
+   "mes": "2026-11"
+  }
+ ],
+ "naoVerificado": [
+  "detalhe das transações sigilosas do cartão: a fonte publica o valor agregado, sem favorecido — quem recebeu essa parte é não verificado",
+  "conferência independente registro a registro na fonte ainda não feita nesta base (nível de evidência 1: integridade interna); somas internas conferem, sem divergência interna",
+  "nome dos viajantes servidores da Presidência: não publicado nesta base (nome de servidor só com aprovação expressa); viagens entram em agregado, ministros nomeados por serem agentes políticos"
+ ],
+ "conferencia": {
+  "nivelEvidencia": 1,
+  "descricao": "somas internas conferidas (série mensal × total por presidente × unidades; órgãos × orçamento); sem conferência independente na fonte nos últimos 30 dias"
+ },
+ "arquivos": [
+  "dados/presidencia/presidencia.json",
+  "dados/presidencia/presidencia_cache.json",
+  "dados/presidencia/resumo.json"
+ ],
+ "origemMigracao": "migrado em 15/12/2026 da base já coletada do Cofre Aberto MS (dados/presidencia.json + cache), sem alteração de valores; coleta original declarada em coletaOriginal"
+}

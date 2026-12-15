@@ -1,0 +1,119 @@
+{
+ "base": "stf",
+ "titulo": "Supremo Tribunal Federal — contracheques dos ministros e despesa com pessoal",
+ "fonte": {
+  "remuneracao": "DadosJusBr (Transparência Brasil) — contracheques publicados pelo STF",
+  "pessoal": "Tesouro Nacional — SICONFI, Relatório de Gestão Fiscal (Anexo 1, despesa com pessoal)"
+ },
+ "fonteUrl": "https://dadosjusbr.org/",
+ "coletaOriginal": "2026-12-15T00:38:47",
+ "fuso": "America/Campo_Grande",
+ "cobertura": {
+  "remuneracao": {
+   "de": "2025-01",
+   "ate": "2026-08",
+   "ministrosNoPeriodo": 11,
+   "ministrosUltimoMes": 10
+  },
+  "pessoal": {
+   "de": "2023-Q1",
+   "ate": "2026-Q2",
+   "quadrimestres": 11
+  }
+ },
+ "totais": {
+  "subsidio": 46366.19,
+  "ministros": [
+   {
+    "nome": "Gilmar Ferreira Mendes",
+    "meses": 20,
+    "bruto": 1549564.05,
+    "liquido": 1017340.87
+   },
+   {
+    "nome": "Cármen Lúcia Antunes Rocha",
+    "meses": 20,
+    "bruto": 1376332.69,
+    "liquido": 875158.3
+   },
+   {
+    "nome": "Luiz Edson Fachin",
+    "meses": 20,
+    "bruto": 1371098.94,
+    "liquido": 825753.07
+   },
+   {
+    "nome": "Luiz Fux",
+    "meses": 20,
+    "bruto": 1357849.19,
+    "liquido": 699039.22
+   },
+   {
+    "nome": "José Antonio Dias Toffoli",
+    "meses": 20,
+    "bruto": 1321852.04,
+    "liquido": 796938.35
+   },
+   {
+    "nome": "Kassio Nunes Marques",
+    "meses": 20,
+    "bruto": 1209693.95,
+    "liquido": 729793.05
+   },
+   {
+    "nome": "Flávio Dino De Castro E Costa",
+    "meses": 20,
+    "bruto": 1207708.84,
+    "liquido": 782113.93
+   },
+   {
+    "nome": "Alexandre De Moraes",
+    "meses": 20,
+    "bruto": 1204613.62,
+    "liquido": 810307.61
+   },
+   {
+    "nome": "André Luiz De Almeida Mendonça",
+    "meses": 20,
+    "bruto": 1189329.87,
+    "liquido": 585136.02
+   },
+   {
+    "nome": "Cristiano Zanin Martins",
+    "meses": 20,
+    "bruto": 1185863.09,
+    "liquido": 707001.86
+   },
+   {
+    "nome": "Luís Roberto Barroso",
+    "meses": 10,
+    "bruto": 574320.93,
+    "liquido": 360258.44
+   }
+  ],
+  "pessoalUltimo": {
+   "tribunal": "Supremo Tribunal Federal",
+   "bruta": 624230405.09,
+   "ativos": 435134291.71,
+   "inativos": 189096113.38,
+   "dtp": 525476544.28,
+   "pctRCL": 0.032452
+  }
+ },
+ "divergenciasConhecidas": [],
+ "naoVerificado": [
+  "diárias, passagens e contratos do STF: o portal de transparência do STF recusa acessos de fora do Brasil, então esses itens são não verificado nesta base",
+  "contracheques publicados só até 2026-08: meses seguintes são não verificado até a fonte publicar (atraso da fonte, não zero)",
+  "conferência independente registro a registro na fonte ainda não feita nesta base (nível de evidência 1: integridade interna); somas internas conferem, sem divergência interna"
+ ],
+ "conferencia": {
+  "nivelEvidencia": 1,
+  "descricao": "somas internas conferidas (líquido = base + outras − descontos por ministro; pessoal bruta = ativos + inativos); sem conferência independente na fonte nos últimos 30 dias"
+ },
+ "arquivos": [
+  "dados/stf/stf.json",
+  "dados/stf/stf_cache.json",
+  "dados/stf/resumo.json"
+ ],
+ "origemMigracao": "migrado em 15/12/2026 da base já coletada do Cofre Aberto MS (dados/stf.json + cache), sem alteração de valores; coleta original declarada em coletaOriginal"
+}

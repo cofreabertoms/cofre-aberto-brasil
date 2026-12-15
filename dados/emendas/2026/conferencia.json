@@ -1,0 +1,61 @@
+{
+ "ano": 2026,
+ "coletadoEm": "2026-12-15T15:29:40-04:00",
+ "fonte": "Portal da Transparência (CGU), download em massa de emendas parlamentares",
+ "metodo": "recomputação linha a linha do arquivo oficial: soma bruta das linhas do ano confrontada com a soma do que foi gravado por autor, etapa a etapa, sem tolerância (centavo conta)",
+ "linhasEmendasDoAno": 6164,
+ "codigosDeEmendaDistintos": 6164,
+ "somaBrutaFonte": {
+  "empenhado": "43524185979.19",
+  "liquidado": "31947679012.41",
+  "pago": "30747457057.49",
+  "restosInscritos": "0.00",
+  "restosCancelados": "0.00",
+  "restosPagos": "0.00"
+ },
+ "somaGravadaPorAutor": {
+  "empenhado": "43524185979.19",
+  "liquidado": "31947679012.41",
+  "pago": "30747457057.49",
+  "restosInscritos": "0.00",
+  "restosCancelados": "0.00",
+  "restosPagos": "0.00"
+ },
+ "diferencas": {
+  "empenhado": "0.00",
+  "liquidado": "0.00",
+  "pago": "0.00",
+  "restosInscritos": "0.00",
+  "restosCancelados": "0.00",
+  "restosPagos": "0.00"
+ },
+ "totalDeclaradoPelaFonte": null,
+ "totalDeclaradoStatus": "nao_verificado",
+ "totalDeclaradoMotivo": "o arquivo de download em massa da CGU não traz total declarado para confrontar; a conferência é a recomputação linha a linha",
+ "favorecidos": {
+  "linhasPagamentosNoAno": 100062,
+  "somaBrutaFonte": "41376059573.74",
+  "somaGravada": "41376059573.74",
+  "diferenca": "0.00"
+ },
+ "observacoes": {
+  "liquidado_maior_que_empenhado": 1
+ },
+ "exemplosObservacoes": {
+  "liquidado_maior_que_empenhado": [
+   {
+    "codigoEmenda": "202641360023",
+    "autor": "Izalci Lucas",
+    "empenhado": 523270.96,
+    "liquidado": 528223.55
+   }
+  ]
+ },
+ "confrontoComColetaAnterior": {
+  "descricao": "totais por autor confrontados com coleta anterior já conferida (arquivo informado em --confronto-json)",
+  "autoresConferidos": 11,
+  "autoresAusentesNaColeta": [],
+  "divergencias": []
+ },
+ "divergencias": []
+}

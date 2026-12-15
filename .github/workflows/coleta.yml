@@ -1,0 +1,188 @@
+# Coleta diária por base — Cofre Aberto Brasil.
+#
+# Um job por base, cada um no seu horário, para uma fonte fora do ar não
+# derrubar as outras. Horários em America/Campo_Grande (UTC-4, sem horário
+# de verão); o cron do GitHub é sempre UTC, convertido ao lado de cada linha.
+# A CEAP roda no meio do dia de propósito: no Cofre Aberto MS a API/arquivo
+# da Câmara falhava de madrugada (tipo de despesa inteiro zerado) e vinha
+# completa de dia.
+#
+# Cada job: coleta a sua base, regenera o ICP por base (dados/icp.json +
+# site/icp/) e commita só os arquivos da sua base + ICP. A publicação do
+# site é o workflow publicar.yml. Nada aqui cria conta nem publica site.
+#
+# Secrets: só referenciados por nome. Hoje nenhum coletor precisa de chave
+# (fontes públicas); PORTAL_TRANSPARENCIA_API_KEY fica referenciado no job
+# de emendas para o futuro confronto pela API do Portal da Transparência —
+# se o secret não existir, a variável vem vazia e a coleta segue pelo
+# download público.
+name: Coleta diária por base
+
+on:
+  schedule:
+    - cron: "37 4 * * *"   # 00:37 America/Campo_Grande — Senado
+    - cron: "47 5 * * *"   # 01:47 America/Campo_Grande — Presidência
+    - cron: "17 6 * * *"   # 02:17 America/Campo_Grande — STF
+    - cron: "7 7 * * *"    # 03:07 America/Campo_Grande — Emendas
+    - cron: "7 17 * * *"   # 13:07 America/Campo_Grande — CEAP/Câmara (meio do dia)
+  workflow_dispatch:
+    inputs:
+      base:
+        description: "Base para coletar agora"
+        type: choice
+        default: todas
+        options: [todas, senado, presidencia, stf, emendas, ceap]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta-${{ github.event.schedule || inputs.base }}
+  cancel-in-progress: false
+
+jobs:
+  senado:
+    name: Coleta Senado (CEAPS nacional)
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      (inputs.base == 'todas' || inputs.base == 'senado') ||
+      github.event.schedule == '37 4 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Coletar Senado nacional
+        run: python3 scripts/coletar_senado.py
+      - name: Regenerar ICP por base
+        run: python3 scripts/gerar_icp.py
+      - name: Commitar dados do Senado + ICP
+        run: |
+          git config user.name "cofre-aberto-brasil[bot]"
+          git config user.email "bot@cofreabertobrasil.com.br"
+          git add dados/senado dados/icp.json && git add -f site/icp
+          git diff --cached --quiet && echo "sem mudança" && exit 0
+          git commit -m "coleta: Senado nacional + ICP por base"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  presidencia:
+    name: Coleta Presidência
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      (inputs.base == 'todas' || inputs.base == 'presidencia') ||
+      github.event.schedule == '47 5 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Coletar Presidência (Portal da Transparência, download público)
+        run: python3 scripts/coletar_presidencia.py
+      - name: Regenerar ICP por base
+        run: python3 scripts/gerar_icp.py
+      - name: Commitar dados da Presidência + ICP
+        run: |
+          git config user.name "cofre-aberto-brasil[bot]"
+          git config user.email "bot@cofreabertobrasil.com.br"
+          git add dados/presidencia dados/icp.json && git add -f site/icp
+          git diff --cached --quiet && echo "sem mudança" && exit 0
+          git commit -m "coleta: Presidência + ICP por base"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  stf:
+    name: Coleta STF
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      (inputs.base == 'todas' || inputs.base == 'stf') ||
+      github.event.schedule == '17 6 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Coletar STF (DadosJusBr + SICONFI)
+        run: python3 scripts/coletar_stf.py
+      - name: Regenerar ICP por base
+        run: python3 scripts/gerar_icp.py
+      - name: Commitar dados do STF + ICP
+        run: |
+          git config user.name "cofre-aberto-brasil[bot]"
+          git config user.email "bot@cofreabertobrasil.com.br"
+          git add dados/stf dados/icp.json && git add -f site/icp
+          git diff --cached --quiet && echo "sem mudança" && exit 0
+          git commit -m "coleta: STF + ICP por base"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  emendas:
+    name: Coleta Emendas parlamentares
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      (inputs.base == 'todas' || inputs.base == 'emendas') ||
+      github.event.schedule == '7 7 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      # Só o nome do secret; valor nunca no repo. Hoje o coletor usa o
+      # download público da CGU e não precisa da chave.
+      PORTAL_TRANSPARENCIA_API_KEY: ${{ secrets.PORTAL_TRANSPARENCIA_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Coletar emendas nacionais (download público da CGU)
+        run: python3 scripts/coletar_emendas.py
+      - name: Gerar página de emendas parlamentares
+        run: python3 scripts/gerar_emendas.py
+      - name: Regenerar ICP por base
+        run: python3 scripts/gerar_icp.py
+      - name: Commitar dados de emendas + ICP
+        run: |
+          git config user.name "cofre-aberto-brasil[bot]"
+          git config user.email "bot@cofreabertobrasil.com.br"
+          git add dados/emendas dados/icp.json && git add -f site/icp site/emendas
+          git diff --cached --quiet && echo "sem mudança" && exit 0
+          git commit -m "coleta: emendas nacionais + ICP por base"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+  ceap:
+    name: Coleta CEAP nacional (Câmara)
+    if: >-
+      github.event_name == 'workflow_dispatch' &&
+      (inputs.base == 'todas' || inputs.base == 'ceap') ||
+      github.event.schedule == '7 17 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Coletar CEAP nacional (arquivo anual oficial da Câmara)
+        run: python3 scripts/coletar_ceap.py
+      - name: Regenerar ICP por base
+        run: python3 scripts/gerar_icp.py
+      - name: Commitar dados da CEAP + ICP
+        run: |
+          git config user.name "cofre-aberto-brasil[bot]"
+          git config user.email "bot@cofreabertobrasil.com.br"
+          git add dados/deputados.json dados/ceap dados/icp.json && git add -f site/icp
+          git diff --cached --quiet && echo "sem mudança" && exit 0
+          git commit -m "coleta: CEAP nacional + ICP por base"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -1,0 +1,1477 @@
+{
+ "base": "emendas_parlamentares",
+ "ano": 2026,
+ "estado": "nacional_coletada",
+ "cobertura": "Brasil inteiro, emendas de 2026 como publicadas no arquivo em massa da CGU; autores individuais e coletivos (bancada/comissão/relator) separados",
+ "fonte": "Portal da Transparência (CGU), download em massa de emendas parlamentares",
+ "fonteUrl": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
+ "arquivoFonteModificadoEm": "Mon, 14 Dec 2026 18:13:02 GMT",
+ "coletadoEm": "2026-12-15T15:29:40-04:00",
+ "fuso": "America/Campo_Grande",
+ "etapas": {
+  "descricao": "etapas do gasto separadas, nunca somadas entre si; indicado não é publicado no arquivo em massa",
+  "indicado": null,
+  "indicadoStatus": "nao_verificado",
+  "indicadoMotivo": "o arquivo de download em massa da CGU publica empenhado/liquidado/pago/restos, mas não o valor indicado (dotação) por emenda",
+  "geral": {
+   "indicado": null,
+   "empenhado": 43524185979.19,
+   "liquidado": 31947679012.41,
+   "pago": 30747457057.49,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "autoresIndividuais": {
+   "indicado": null,
+   "empenhado": 25123747847.06,
+   "liquidado": 20968734109.93,
+   "pago": 20134149254.13,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "autoresColetivos": {
+   "indicado": null,
+   "empenhado": 18400438132.13,
+   "liquidado": 10978944902.48,
+   "pago": 10613307803.36,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "porTipo": {
+   "bancada": {
+    "indicado": null,
+    "empenhado": 7772807887.95,
+    "liquidado": 5229745172.1,
+    "pago": 4995109130.86,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "comissao": {
+    "indicado": null,
+    "empenhado": 10627630244.18,
+    "liquidado": 5749199730.38,
+    "pago": 5618198672.5,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "individual_definida": {
+    "indicado": null,
+    "empenhado": 18392046797.81,
+    "liquidado": 14237033060.68,
+    "pago": 14019539955.4,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "individual_especial_pix": {
+    "indicado": null,
+    "empenhado": 6731701049.25,
+    "liquidado": 6731701049.25,
+    "pago": 6114609298.73,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   }
+  }
+ },
+ "contagens": {
+  "emendasDoAno": 6164,
+  "autoresIndividuais": 592,
+  "autoresColetivos": 38,
+  "pagamentosFavorecidosNoAno": 100062,
+  "favorecidosDistintos": 23011
+ },
+ "porUfDestino": {
+  "AC": {
+   "indicado": null,
+   "empenhado": 682435197.45,
+   "liquidado": 496594706.0,
+   "pago": 470538557.98,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "AL": {
+   "indicado": null,
+   "empenhado": 875515954.19,
+   "liquidado": 783303763.56,
+   "pago": 771962071.72,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "AM": {
+   "indicado": null,
+   "empenhado": 929595514.15,
+   "liquidado": 821095980.17,
+   "pago": 794906809.41,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "AP": {
+   "indicado": null,
+   "empenhado": 803582352.07,
+   "liquidado": 698016631.26,
+   "pago": 656554286.77,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "BA": {
+   "indicado": null,
+   "empenhado": 1873048292.17,
+   "liquidado": 1665955286.06,
+   "pago": 1612603476.78,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "CE": {
+   "indicado": null,
+   "empenhado": 1457406624.39,
+   "liquidado": 1287505961.03,
+   "pago": 1260272585.82,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "DF": {
+   "indicado": null,
+   "empenhado": 268462337.67,
+   "liquidado": 158841296.93,
+   "pago": 128514927.12,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "ES": {
+   "indicado": null,
+   "empenhado": 797397466.92,
+   "liquidado": 598306554.38,
+   "pago": 589730606.19,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "GO": {
+   "indicado": null,
+   "empenhado": 1185404099.69,
+   "liquidado": 926978527.05,
+   "pago": 879592097.33,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "MA": {
+   "indicado": null,
+   "empenhado": 1293900096.23,
+   "liquidado": 1142821549.54,
+   "pago": 1087601578.17,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "MG": {
+   "indicado": null,
+   "empenhado": 2519986748.68,
+   "liquidado": 2158234042.66,
+   "pago": 2096967912.23,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "MS": {
+   "indicado": null,
+   "empenhado": 791003509.43,
+   "liquidado": 549748747.03,
+   "pago": 537209834.77,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "MT": {
+   "indicado": null,
+   "empenhado": 809990732.49,
+   "liquidado": 587744032.45,
+   "pago": 575417277.56,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "PA": {
+   "indicado": null,
+   "empenhado": 1285232680.99,
+   "liquidado": 1098367428.24,
+   "pago": 1083006322.31,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "PB": {
+   "indicado": null,
+   "empenhado": 901311503.68,
+   "liquidado": 690747675.04,
+   "pago": 657404146.09,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "PE": {
+   "indicado": null,
+   "empenhado": 1494888479.75,
+   "liquidado": 1296702958.82,
+   "pago": 1245597984.09,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "PI": {
+   "indicado": null,
+   "empenhado": 956879717.95,
+   "liquidado": 904502018.91,
+   "pago": 895018395.48,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "PR": {
+   "indicado": null,
+   "empenhado": 1551539986.66,
+   "liquidado": 1218078761.55,
+   "pago": 1188468498.61,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "RJ": {
+   "indicado": null,
+   "empenhado": 1968889014.33,
+   "liquidado": 1571975621.07,
+   "pago": 1498887618.06,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "RN": {
+   "indicado": null,
+   "empenhado": 795249777.7,
+   "liquidado": 619053575.43,
+   "pago": 597902687.03,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "RO": {
+   "indicado": null,
+   "empenhado": 687758319.84,
+   "liquidado": 497706411.56,
+   "pago": 481559241.62,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "RR": {
+   "indicado": null,
+   "empenhado": 801702765.16,
+   "liquidado": 501225621.9,
+   "pago": 470133263.1,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "RS": {
+   "indicado": null,
+   "empenhado": 1666885389.82,
+   "liquidado": 1296485162.95,
+   "pago": 1152472453.63,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "SC": {
+   "indicado": null,
+   "empenhado": 1081954935.42,
+   "liquidado": 784149614.22,
+   "pago": 754434898.42,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "SE": {
+   "indicado": null,
+   "empenhado": 764396476.95,
+   "liquidado": 603569714.43,
+   "pago": 580328595.55,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "SP": {
+   "indicado": null,
+   "empenhado": 3090083752.41,
+   "liquidado": 2230086479.06,
+   "pago": 2160316131.43,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "TO": {
+   "indicado": null,
+   "empenhado": 695762987.37,
+   "liquidado": 577000941.92,
+   "pago": 521257153.02,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  },
+  "sem_uf_na_fonte": {
+   "indicado": null,
+   "empenhado": 11493921265.63,
+   "liquidado": 6182879949.19,
+   "pago": 5998797647.2,
+   "restosInscritos": 0.0,
+   "restosCancelados": 0.0,
+   "restosPagos": 0.0
+  }
+ },
+ "maioresAutoresIndividuaisPorPago": [
+  {
+   "codigo": "4081",
+   "nome": "Cid Gomes",
+   "coletivo": false,
+   "totalEmendas": 3,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73961755.0,
+    "liquidado": 73961755.0,
+    "pago": 73961755.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4081-cid-gomes.json"
+  },
+  {
+   "codigo": "3787",
+   "nome": "Davi Alcolumbre",
+   "coletivo": false,
+   "totalEmendas": 2,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73831696.23,
+    "liquidado": 73831696.23,
+    "pago": 73831696.23,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/3787-davi-alcolumbre.json"
+  },
+  {
+   "codigo": "4266",
+   "nome": "Beto Faro",
+   "coletivo": false,
+   "totalEmendas": 17,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73334255.0,
+    "liquidado": 73334255.0,
+    "pago": 73334255.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4266-beto-faro.json"
+  },
+  {
+   "codigo": "2909",
+   "nome": "Eduardo Braga",
+   "coletivo": false,
+   "totalEmendas": 3,
+   "totais": {
+    "indicado": null,
+    "empenhado": 74011755.0,
+    "liquidado": 73291355.0,
+    "pago": 73291355.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/2909-eduardo-braga.json"
+  },
+  {
+   "codigo": "2263",
+   "nome": "Jader Barbalho",
+   "coletivo": false,
+   "totalEmendas": 8,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73484188.31,
+    "liquidado": 73317006.72,
+    "pago": 73113936.47,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/2263-jader-barbalho.json"
+  },
+  {
+   "codigo": "4221",
+   "nome": "Giordano",
+   "coletivo": false,
+   "totalEmendas": 5,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73797013.0,
+    "liquidado": 72797013.0,
+    "pago": 72797013.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4221-giordano.json"
+  },
+  {
+   "codigo": "4183",
+   "nome": "Marcelo Castro",
+   "coletivo": false,
+   "totalEmendas": 5,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73830225.62,
+    "liquidado": 73130225.62,
+    "pago": 72533225.62,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4183-marcelo-castro.json"
+  },
+  {
+   "codigo": "4143",
+   "nome": "Chico Rodrigues",
+   "coletivo": false,
+   "totalEmendas": 6,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73322736.84,
+    "liquidado": 72554293.45,
+    "pago": 72509841.48,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4143-chico-rodrigues.json"
+  },
+  {
+   "codigo": "3795",
+   "nome": "Otto Alencar",
+   "coletivo": false,
+   "totalEmendas": 3,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73366696.23,
+    "liquidado": 72866696.23,
+    "pago": 72369196.23,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/3795-otto-alencar.json"
+  },
+  {
+   "codigo": "4179",
+   "nome": "Angelo Coronel",
+   "coletivo": false,
+   "totalEmendas": 6,
+   "totais": {
+    "indicado": null,
+    "empenhado": 72951362.23,
+    "liquidado": 71248648.23,
+    "pago": 71248648.23,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4179-angelo-coronel.json"
+  },
+  {
+   "codigo": "4267",
+   "nome": "Cleitinho",
+   "coletivo": false,
+   "totalEmendas": 5,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73317767.23,
+    "liquidado": 71437767.23,
+    "pago": 71039767.23,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4267-cleitinho.json"
+  },
+  {
+   "codigo": "4142",
+   "nome": "Styvenson Valentim",
+   "coletivo": false,
+   "totalEmendas": 6,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73356676.0,
+    "liquidado": 73162778.0,
+    "pago": 70774778.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4142-styvenson-valentim.json"
+  },
+  {
+   "codigo": "4093",
+   "nome": "Mecias de Jesus",
+   "coletivo": false,
+   "totalEmendas": 10,
+   "totais": {
+    "indicado": null,
+    "empenhado": 72927790.7,
+    "liquidado": 71324487.2,
+    "pago": 70747323.04,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4093-mecias-de-jesus.json"
+  },
+  {
+   "codigo": "4496",
+   "nome": "Jussara Lima",
+   "coletivo": false,
+   "totalEmendas": 8,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73832120.96,
+    "liquidado": 73832120.96,
+    "pago": 70598370.96,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4496-jussara-lima.json"
+  },
+  {
+   "codigo": "4095",
+   "nome": "Rogerio Carvalho",
+   "coletivo": false,
+   "totalEmendas": 6,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73832725.62,
+    "liquidado": 73432725.62,
+    "pago": 70348225.62,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4095-rogerio-carvalho.json"
+  },
+  {
+   "codigo": "4094",
+   "nome": "Mara Gabrilli",
+   "coletivo": false,
+   "totalEmendas": 9,
+   "totais": {
+    "indicado": null,
+    "empenhado": 72851668.14,
+    "liquidado": 70213097.55,
+    "pago": 70108119.07,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4094-mara-gabrilli.json"
+  },
+  {
+   "codigo": "2900",
+   "nome": "Ciro Nogueira",
+   "coletivo": false,
+   "totalEmendas": 3,
+   "totais": {
+    "indicado": null,
+    "empenhado": 73831696.23,
+    "liquidado": 70423074.86,
+    "pago": 70025074.86,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/2900-ciro-nogueira.json"
+  },
+  {
+   "codigo": "4275",
+   "nome": "Professora Dorinha Seabra",
+   "coletivo": false,
+   "totalEmendas": 11,
+   "totais": {
+    "indicado": null,
+    "empenhado": 72001628.0,
+    "liquidado": 71155465.81,
+    "pago": 69961465.81,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4275-professora-dorinha-seabra.json"
+  },
+  {
+   "codigo": "4181",
+   "nome": "Nelsinho Trad",
+   "coletivo": false,
+   "totalEmendas": 10,
+   "totais": {
+    "indicado": null,
+    "empenhado": 70294030.61,
+    "liquidado": 69264773.77,
+    "pago": 69264773.77,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4181-nelsinho-trad.json"
+  },
+  {
+   "codigo": "4087",
+   "nome": "Carlos Viana",
+   "coletivo": false,
+   "totalEmendas": 11,
+   "totais": {
+    "indicado": null,
+    "empenhado": 69898036.66,
+    "liquidado": 69125867.18,
+    "pago": 69006140.78,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/autores/4087-carlos-viana.json"
+  }
+ ],
+ "autoresColetivos": [
+  {
+   "codigo": "5041",
+   "nome": "Com. da Saude",
+   "coletivo": true,
+   "totalEmendas": 4,
+   "totais": {
+    "indicado": null,
+    "empenhado": 4026587760.49,
+    "liquidado": 3541683217.28,
+    "pago": 3495867084.28,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/5041-com-da-saude.json"
+  },
+  {
+   "codigo": "6006",
+   "nome": "Com. Assuntos Sociais",
+   "coletivo": true,
+   "totalEmendas": 2,
+   "totais": {
+    "indicado": null,
+    "empenhado": 1903776864.0,
+    "liquidado": 1691296811.0,
+    "pago": 1691296811.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/6006-com-assuntos-sociais.json"
+  },
+  {
+   "codigo": "7104",
+   "nome": "Bancada do Amazonas",
+   "coletivo": true,
+   "totalEmendas": 6,
+   "totais": {
+    "indicado": null,
+    "empenhado": 403371467.0,
+    "liquidado": 340921046.0,
+    "pago": 340921046.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7104-bancada-do-amazonas.json"
+  },
+  {
+   "codigo": "7107",
+   "nome": "Bancada do Ceara",
+   "coletivo": true,
+   "totalEmendas": 7,
+   "totais": {
+    "indicado": null,
+    "empenhado": 382560083.18,
+    "liquidado": 326648042.02,
+    "pago": 321581303.33,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7107-bancada-do-ceara.json"
+  },
+  {
+   "codigo": "7119",
+   "nome": "Bancada do Piaui",
+   "coletivo": true,
+   "totalEmendas": 4,
+   "totais": {
+    "indicado": null,
+    "empenhado": 343394641.96,
+    "liquidado": 305799782.94,
+    "pago": 306346702.51,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7119-bancada-do-piaui.json"
+  },
+  {
+   "codigo": "7103",
+   "nome": "Bancada de Alagoas",
+   "coletivo": true,
+   "totalEmendas": 5,
+   "totais": {
+    "indicado": null,
+    "empenhado": 375076919.33,
+    "liquidado": 299460652.53,
+    "pago": 299033049.22,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7103-bancada-de-alagoas.json"
+  },
+  {
+   "codigo": "7111",
+   "nome": "Bancada do Maranhao",
+   "coletivo": true,
+   "totalEmendas": 3,
+   "totais": {
+    "indicado": null,
+    "empenhado": 360604187.0,
+    "liquidado": 279781902.52,
+    "pago": 278127554.22,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7111-bancada-do-maranhao.json"
+  },
+  {
+   "codigo": "7115",
+   "nome": "Bancada do Para",
+   "coletivo": true,
+   "totalEmendas": 4,
+   "totais": {
+    "indicado": null,
+    "empenhado": 396128410.0,
+    "liquidado": 277025605.08,
+    "pago": 277022519.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7115-bancada-do-para.json"
+  },
+  {
+   "codigo": "7114",
+   "nome": "Bancada de Minas Gerais",
+   "coletivo": true,
+   "totalEmendas": 3,
+   "totais": {
+    "indicado": null,
+    "empenhado": 316589156.06,
+    "liquidado": 249983000.58,
+    "pago": 243441961.5,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7114-bancada-de-minas-gerais.json"
+  },
+  {
+   "codigo": "7120",
+   "nome": "Bancada do Rio de Janeiro",
+   "coletivo": true,
+   "totalEmendas": 8,
+   "totais": {
+    "indicado": null,
+    "empenhado": 289483148.99,
+    "liquidado": 252661150.54,
+    "pago": 242720281.06,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7120-bancada-do-rio-de-janeiro.json"
+  },
+  {
+   "codigo": "7118",
+   "nome": "Bancada de Pernambuco",
+   "coletivo": true,
+   "totalEmendas": 7,
+   "totais": {
+    "indicado": null,
+    "empenhado": 346287565.44,
+    "liquidado": 244320881.13,
+    "pago": 238738501.31,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7118-bancada-de-pernambuco.json"
+  },
+  {
+   "codigo": "7105",
+   "nome": "Bancada do Amapa",
+   "coletivo": true,
+   "totalEmendas": 5,
+   "totais": {
+    "indicado": null,
+    "empenhado": 318907769.93,
+    "liquidado": 265909773.12,
+    "pago": 238382197.83,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7105-bancada-do-amapa.json"
+  },
+  {
+   "codigo": "7112",
+   "nome": "Bancada do Mato Grosso",
+   "coletivo": true,
+   "totalEmendas": 6,
+   "totais": {
+    "indicado": null,
+    "empenhado": 309632792.78,
+    "liquidado": 234002424.56,
+    "pago": 234002424.56,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7112-bancada-do-mato-grosso.json"
+  },
+  {
+   "codigo": "7121",
+   "nome": "Bancada do Rio Grande do Norte",
+   "coletivo": true,
+   "totalEmendas": 4,
+   "totais": {
+    "indicado": null,
+    "empenhado": 283235673.0,
+    "liquidado": 188205338.0,
+    "pago": 188205338.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7121-bancada-do-rio-grande-do-norte.json"
+  },
+  {
+   "codigo": "7126",
+   "nome": "Bancada de Santa Catarina",
+   "coletivo": true,
+   "totalEmendas": 2,
+   "totais": {
+    "indicado": null,
+    "empenhado": 255813003.0,
+    "liquidado": 185702045.0,
+    "pago": 185702045.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7126-bancada-de-santa-catarina.json"
+  },
+  {
+   "codigo": "5049",
+   "nome": "Com. de Previ., Assis. Soci, Infan., Adol. e Famil",
+   "coletivo": true,
+   "totalEmendas": 1,
+   "totais": {
+    "indicado": null,
+    "empenhado": 211135562.0,
+    "liquidado": 180387301.4,
+    "pago": 180387301.4,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/5049-com-de-previ-assis-soci-infan-adol-e-famil.json"
+  },
+  {
+   "codigo": "7125",
+   "nome": "Bancada de Sao Paulo",
+   "coletivo": true,
+   "totalEmendas": 2,
+   "totais": {
+    "indicado": null,
+    "empenhado": 341244101.57,
+    "liquidado": 172669157.1,
+    "pago": 172647563.32,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7125-bancada-de-sao-paulo.json"
+  },
+  {
+   "codigo": "7110",
+   "nome": "Bancada de Goias",
+   "coletivo": true,
+   "totalEmendas": 5,
+   "totais": {
+    "indicado": null,
+    "empenhado": 264196541.13,
+    "liquidado": 156452158.0,
+    "pago": 156452158.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7110-bancada-de-goias.json"
+  },
+  {
+   "codigo": "7113",
+   "nome": "Bancada do Mato Grosso do Sul",
+   "coletivo": true,
+   "totalEmendas": 6,
+   "totais": {
+    "indicado": null,
+    "empenhado": 315355741.0,
+    "liquidado": 143121224.8,
+    "pago": 143121224.8,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7113-bancada-do-mato-grosso-do-sul.json"
+  },
+  {
+   "codigo": "7117",
+   "nome": "Bancada do Parana",
+   "coletivo": true,
+   "totalEmendas": 2,
+   "totais": {
+    "indicado": null,
+    "empenhado": 230673171.0,
+    "liquidado": 142987671.0,
+    "pago": 142987671.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7117-bancada-do-parana.json"
+  },
+  {
+   "codigo": "7123",
+   "nome": "Bancada de Rondonia",
+   "coletivo": true,
+   "totalEmendas": 5,
+   "totais": {
+    "indicado": null,
+    "empenhado": 210293262.38,
+    "liquidado": 142413854.19,
+    "pago": 139324543.1,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7123-bancada-de-rondonia.json"
+  },
+  {
+   "codigo": "7127",
+   "nome": "Bancada de Sergipe",
+   "coletivo": true,
+   "totalEmendas": 4,
+   "totais": {
+    "indicado": null,
+    "empenhado": 256950137.49,
+    "liquidado": 141413778.44,
+    "pago": 136030687.43,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7127-bancada-de-sergipe.json"
+  },
+  {
+   "codigo": "7116",
+   "nome": "Bancada da Paraiba",
+   "coletivo": true,
+   "totalEmendas": 3,
+   "totais": {
+    "indicado": null,
+    "empenhado": 249448654.0,
+    "liquidado": 129677599.0,
+    "pago": 129677599.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7116-bancada-da-paraiba.json"
+  },
+  {
+   "codigo": "7109",
+   "nome": "Bancada do Espirito Santo",
+   "coletivo": true,
+   "totalEmendas": 4,
+   "totais": {
+    "indicado": null,
+    "empenhado": 229798737.31,
+    "liquidado": 129020235.0,
+    "pago": 129020235.0,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7109-bancada-do-espirito-santo.json"
+  },
+  {
+   "codigo": "7122",
+   "nome": "Bancada do Rio Grande do Sul",
+   "coletivo": true,
+   "totalEmendas": 9,
+   "totais": {
+    "indicado": null,
+    "empenhado": 289418752.52,
+    "liquidado": 211569280.06,
+    "pago": 114019280.06,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7122-bancada-do-rio-grande-do-sul.json"
+  },
+  {
+   "codigo": "7106",
+   "nome": "Bancada da Bahia",
+   "coletivo": true,
+   "totalEmendas": 6,
+   "totais": {
+    "indicado": null,
+    "empenhado": 167154354.51,
+    "liquidado": 114701732.95,
+    "pago": 102950206.51,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7106-bancada-da-bahia.json"
+  },
+  {
+   "codigo": "7128",
+   "nome": "Bancada de Tocantins",
+   "coletivo": true,
+   "totalEmendas": 7,
+   "totais": {
+    "indicado": null,
+    "empenhado": 198797941.78,
+    "liquidado": 109663368.91,
+    "pago": 98859361.61,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7128-bancada-de-tocantins.json"
+  },
+  {
+   "codigo": "7102",
+   "nome": "Bancada do Acre",
+   "coletivo": true,
+   "totalEmendas": 10,
+   "totais": {
+    "indicado": null,
+    "empenhado": 212051782.13,
+    "liquidado": 76847469.91,
+    "pago": 74653231.7,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7102-bancada-do-acre.json"
+  },
+  {
+   "codigo": "6012",
+   "nome": "Com. Agricultura e Reforma Agraria",
+   "coletivo": true,
+   "totalEmendas": 1,
+   "totais": {
+    "indicado": null,
+    "empenhado": 359790085.0,
+    "liquidado": 83048764.37,
+    "pago": 72141619.2,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/6012-com-agricultura-e-reforma-agraria.json"
+  },
+  {
+   "codigo": "5006",
+   "nome": "Com. Esporte",
+   "coletivo": true,
+   "totalEmendas": 2,
+   "totais": {
+    "indicado": null,
+    "empenhado": 584194120.35,
+    "liquidado": 61316148.2,
+    "pago": 58858986.95,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/5006-com-esporte.json"
+  },
+  {
+   "codigo": "7108",
+   "nome": "Bancada do Distrito Federal",
+   "coletivo": true,
+   "totalEmendas": 8,
+   "totais": {
+    "indicado": null,
+    "empenhado": 140209685.03,
+    "liquidado": 88671975.29,
+    "pago": 57660436.36,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7108-bancada-do-distrito-federal.json"
+  },
+  {
+   "codigo": "5007",
+   "nome": "Com. Turismo",
+   "coletivo": true,
+   "totalEmendas": 3,
+   "totais": {
+    "indicado": null,
+    "empenhado": 443926929.92,
+    "liquidado": 42224311.59,
+    "pago": 41925311.59,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/5007-com-turismo.json"
+  },
+  {
+   "codigo": "5048",
+   "nome": "Com. de Integracao Nacional e Des. Regional",
+   "coletivo": true,
+   "totalEmendas": 1,
+   "totais": {
+    "indicado": null,
+    "empenhado": 1059387506.81,
+    "liquidado": 86071236.99,
+    "pago": 27924193.43,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/5048-com-de-integracao-nacional-e-des-regional.json"
+  },
+  {
+   "codigo": "6011",
+   "nome": "Com. Desenv Regional e Turismo",
+   "coletivo": true,
+   "totalEmendas": 4,
+   "totais": {
+    "indicado": null,
+    "empenhado": 1167570476.62,
+    "liquidado": 31833777.91,
+    "pago": 23396573.97,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/6011-com-desenv-regional-e-turismo.json"
+  },
+  {
+   "codigo": "5010",
+   "nome": "Com. Agricultura Pec Abast D. Rural",
+   "coletivo": true,
+   "totalEmendas": 1,
+   "totais": {
+    "indicado": null,
+    "empenhado": 69999540.0,
+    "liquidado": 12585123.47,
+    "pago": 10986133.47,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/5010-com-agricultura-pec-abast-d-rural.json"
+  },
+  {
+   "codigo": "5004",
+   "nome": "Com. Cultura",
+   "coletivo": true,
+   "totalEmendas": 2,
+   "totais": {
+    "indicado": null,
+    "empenhado": 80438565.64,
+    "liquidado": 10028103.09,
+    "pago": 8517422.14,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/5004-com-cultura.json"
+  },
+  {
+   "codigo": "5023",
+   "nome": "Com. Desenv. Urbano",
+   "coletivo": true,
+   "totalEmendas": 1,
+   "totais": {
+    "indicado": null,
+    "empenhado": 720822833.35,
+    "liquidado": 8724935.08,
+    "pago": 6897235.07,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/5023-com-desenv-urbano.json"
+  },
+  {
+   "codigo": "7124",
+   "nome": "Bancada de Roraima",
+   "coletivo": true,
+   "totalEmendas": 7,
+   "totais": {
+    "indicado": null,
+    "empenhado": 286130208.43,
+    "liquidado": 20114023.43,
+    "pago": 3480009.43,
+    "restosInscritos": 0.0,
+    "restosCancelados": 0.0,
+    "restosPagos": 0.0
+   },
+   "arquivo": "dados/emendas/2026/coletivos/7124-bancada-de-roraima.json"
+  }
+ ],
+ "favorecidosPagamentosNoAno": {
+  "corte": "pagamentos feitos em 2026 (inclui emendas de anos anteriores); não somar com o pago das emendas do ano",
+  "totalRecebidoNoAno": 41376059573.74,
+  "maiores": [
+   {
+    "nome": "FUNDO DE SAUDE DO DISTRITO FEDERAL",
+    "rotulo": null,
+    "cnpj": "12.116.247/0001-57",
+    "uf": "DF",
+    "municipio": "Brasília",
+    "valorRecebidoNoAno": 316188594.68,
+    "pagamentos": 22
+   },
+   {
+    "nome": "XCMG BRASIL INDUSTRIA LTDA",
+    "rotulo": null,
+    "cnpj": "14.707.364/0001-10",
+    "uf": "MG",
+    "municipio": "Pouso Alegre",
+    "valorRecebidoNoAno": 290086080.21,
+    "pagamentos": 175
+   },
+   {
+    "nome": "FUNDO ESTADUAL DE SAUDE",
+    "rotulo": null,
+    "cnpj": "04.441.389/0001-61",
+    "uf": "MT",
+    "municipio": "Cuiabá",
+    "valorRecebidoNoAno": 277372006.0,
+    "pagamentos": 11
+   },
+   {
+    "nome": "FUNDO ESTADUAL DE SAUDE",
+    "rotulo": null,
+    "cnpj": "06.023.582/0001-08",
+    "uf": "AP",
+    "municipio": "Macapá",
+    "valorRecebidoNoAno": 239134650.12,
+    "pagamentos": 24
+   },
+   {
+    "nome": "FIOTEC - FUNDACAO PARA O DESENVOLVIMENTO CIENTIFICO E TECNOLOGICO EM SAUDE",
+    "rotulo": null,
+    "cnpj": "02.385.669/0001-74",
+    "uf": "RJ",
+    "municipio": "Rio de Janeiro",
+    "valorRecebidoNoAno": 232855441.35,
+    "pagamentos": 511
+   },
+   {
+    "nome": "FUNDO MUNICIPAL DE SAUDE DE DUQUE DE CAXIAS",
+    "rotulo": null,
+    "cnpj": "11.128.809/0001-10",
+    "uf": "RJ",
+    "municipio": "Duque de Caxias",
+    "valorRecebidoNoAno": 218753998.0,
+    "pagamentos": 36
+   },
+   {
+    "nome": "FUNDO ESTADUAL DE SAUDE - FUNDES",
+    "rotulo": null,
+    "cnpj": "13.851.748/0001-40",
+    "uf": "SP",
+    "municipio": "São Paulo",
+    "valorRecebidoNoAno": 212466103.0,
+    "pagamentos": 135
+   },
+   {
+    "nome": "CAIXA ECONOMICA FEDERAL",
+    "rotulo": null,
+    "cnpj": "00.360.305/0001-04",
+    "uf": "DF",
+    "municipio": "Brasília",
+    "valorRecebidoNoAno": 176686671.53,
+    "pagamentos": 769
+   },
+   {
+    "nome": "FUNDO ESTADUAL DE SAUDE",
+    "rotulo": null,
+    "cnpj": "80.673.411/0001-87",
+    "uf": "SC",
+    "municipio": "Florianópolis",
+    "valorRecebidoNoAno": 176662159.0,
+    "pagamentos": 22
+   },
+   {
+    "nome": "FUNDO ESTADUAL DE SAUDE",
+    "rotulo": null,
+    "cnpj": "74.031.865/0001-51",
+    "uf": "CE",
+    "municipio": "Fortaleza",
+    "valorRecebidoNoAno": 173207622.0,
+    "pagamentos": 10
+   },
+   {
+    "nome": "FUNDO ESTADUAL DE SAUDE DO PARANA - FUNSAUDE",
+    "rotulo": null,
+    "cnpj": "08.597.121/0001-74",
+    "uf": "PR",
+    "municipio": "Curitiba",
+    "valorRecebidoNoAno": 156467304.84,
+    "pagamentos": 65
+   },
+   {
+    "nome": "FUNDO ESTADUAL DE SAUDE DO ESTADO DA BAHIA",
+    "rotulo": null,
+    "cnpj": "05.816.630/0001-52",
+    "uf": "BA",
+    "municipio": "Salvador",
+    "valorRecebidoNoAno": 155680633.0,
+    "pagamentos": 39
+   },
+   {
+    "nome": "FUNDO ESTADUAL DE SAUDE - FES",
+    "rotulo": null,
+    "cnpj": "06.893.466/0001-40",
+    "uf": "ES",
+    "municipio": "Vitória",
+    "valorRecebidoNoAno": 149584115.04,
+    "pagamentos": 20
+   },
+   {
+    "nome": "FUNDO ESTADUAL DE SAUDE",
+    "rotulo": null,
+    "cnpj": "87.182.846/0001-78",
+    "uf": "RS",
+    "municipio": "Porto Alegre",
+    "valorRecebidoNoAno": 147659344.0,
+    "pagamentos": 53
+   },
+   {
+    "nome": "FUNDO MUNICIPAL DE SAUDE DO MUNICIPIO DE MACAPA",
+    "rotulo": null,
+    "cnpj": "18.604.334/0001-30",
+    "uf": "AP",
+    "municipio": "Macapá",
+    "valorRecebidoNoAno": 145015392.18,
+    "pagamentos": 42
+   },
+   {
+    "nome": "CONSORCIO INTERFEDERATIVO DE DESENVOLVIMENTO DO ESTADO DE RONDONIA",
+    "rotulo": null,
+    "cnpj": "47.615.394/0001-56",
+    "uf": "RO",
+    "municipio": "Porto Velho",
+    "valorRecebidoNoAno": 144654011.52,
+    "pagamentos": 3
+   },
+   {
+    "nome": "FUNDO ESTADUAL DE SAUDE",
+    "rotulo": null,
+    "cnpj": "11.659.171/0001-43",
+    "uf": "AL",
+    "municipio": "Maceió",
+    "valorRecebidoNoAno": 139519251.0,
+    "pagamentos": 6
+   },
+   {
+    "nome": "FUNDO MUNICIPAL DE SAUDE DE MACEIO",
+    "rotulo": null,
+    "cnpj": "07.792.137/0001-75",
+    "uf": "AL",
+    "municipio": "Maceió",
+    "valorRecebidoNoAno": 124571292.0,
+    "pagamentos": 13
+   },
+   {
+    "nome": null,
+    "rotulo": "Inscrição genérica (nome não publicado nesta base)",
+    "cnpj": null,
+    "uf": "DF",
+    "municipio": "Brasília",
+    "valorRecebidoNoAno": 119688849.18,
+    "pagamentos": 2071
+   },
+   {
+    "nome": "FUNDO MUNICIPAL DE SAUDE DE BOA VISTA",
+    "rotulo": null,
+    "cnpj": "13.464.636/0001-36",
+    "uf": "RR",
+    "municipio": "Boa Vista",
+    "valorRecebidoNoAno": 101862671.0,
+    "pagamentos": 11
+   }
+  ],
+  "arquivo": "dados/emendas/2026/favorecidos.json"
+ },
+ "conferencia": {
+  "arquivo": "dados/emendas/2026/conferencia.json",
+  "divergencias": 0,
+  "totalDeclaradoPelaFonteStatus": "nao_verificado"
+ },
+ "naoVerificado": [
+  {
+   "item": "valor indicado (dotação) por emenda",
+   "motivo": "o arquivo de download em massa da CGU publica empenhado/liquidado/pago/restos, mas não o valor indicado (dotação) por emenda"
+  },
+  {
+   "item": "total declarado pela fonte",
+   "motivo": "o arquivo de download em massa da CGU não traz total declarado para confrontar; a conferência é a recomputação linha a linha"
+  }
+ ]
+}

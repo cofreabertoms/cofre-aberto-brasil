@@ -1,0 +1,78 @@
+# Publicação no GitHub Pages — Cofre Aberto Brasil.
+#
+# Monta o site estático a partir de dados/ (fichas, capa/mapa/busca,
+# Presidência/STF, ICP por base), verifica (contagens, CPF = 0, nome
+# proibido = 0, HTML, links) e só então publica a pasta site/.
+# Se a verificação falhar, nada é publicado.
+#
+# Pré-requisitos fora deste arquivo (decisão e clique do responsável pelo
+# projeto, nada disso é feito aqui): repositório criado, Pages ligado em
+# Settings → Pages → Source: GitHub Actions, domínio registrado e apontado
+# (cofreabertobrasil.com.br, conforme o plano) e o arquivo CNAME criado só
+# depois do domínio existir — sem CNAME, o Pages serve no endereço
+# *.github.io. Este workflow não registra domínio nem cria conta.
+name: Publicar site (GitHub Pages)
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Coleta diária por base"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - "dados/**"
+      - "scripts/**"
+      - ".github/workflows/publicar.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publicar-pages
+  cancel-in-progress: false
+
+jobs:
+  montar-e-verificar:
+    name: Montar site/ e verificar
+    # Na coleta diária, só publica se a coleta terminou com sucesso.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Gerar fichas de deputados e senadores
+        run: python3 scripts/gerar_fichas.py
+      - name: Gerar capa, UFs, busca, ranking e sitemap
+        run: python3 scripts/gerar_site.py
+      - name: Gerar páginas de Presidência e STF
+        run: python3 scripts/gerar_presidencia_stf.py
+      - name: Gerar página de emendas parlamentares
+        run: python3 scripts/gerar_emendas.py
+      - name: Gerar ICP por base (dados/icp.json + site/icp/)
+        run: python3 scripts/gerar_icp.py
+      - name: Gerar CSVs das bases publicadas (site/dados/)
+        run: python3 scripts/gerar_csvs.py
+      - name: Verificar site (contagens, CPF, HTML, links)
+        run: python3 scripts/verificar_site.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  publicar:
+    name: Publicar no GitHub Pages
+    needs: montar-e-verificar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
