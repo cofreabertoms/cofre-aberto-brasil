@@ -40,7 +40,7 @@ DADOS, SITE = ROOT / "dados", ROOT / "site"
 AGORA = datetime.now(ZoneInfo("America/Campo_Grande"))
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from layout import pagina  # noqa: E402
+from layout import contador, pagina  # noqa: E402
 
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun",
          "jul", "ago", "set", "out", "nov", "dez"]
@@ -542,17 +542,27 @@ color:var(--ink-caption);text-transform:uppercase;letter-spacing:.04em}
 .filtros select,.filtros input{background:var(--surface-2);color:var(--ink);
 border:1px solid var(--border);border-radius:var(--raio-1);padding:9px 10px;
 font:inherit;font-size:.9rem;min-height:40px}
-.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:18px 0}
-.pcard{background:#161a23;border:1px solid var(--border);border-radius:var(--raio-2);
-padding:16px;text-decoration:none;color:var(--ink);display:block}
-.pcard:hover{border-color:var(--accent)}
-.pcard .topo{display:flex;justify-content:space-between;align-items:start}
-.pcard img{width:64px;height:64px;border-radius:50%;object-fit:cover;background:var(--surface-3)}
+.album{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:14px;margin:18px 0}
+.pcard{background:linear-gradient(165deg,var(--surface-2),var(--surface));border:1px solid var(--border);
+border-radius:var(--raio-3);padding:0 16px 16px;text-decoration:none;color:var(--ink);display:block;
+overflow:hidden;transition:transform .15s,border-color .15s}
+.pcard:hover{border-color:var(--accent);transform:translateY(-3px)}
+.pcard .topo{position:relative;margin:0 -16px 12px}
+.pcard img{width:100%;height:190px;object-fit:cover;object-position:top center;display:block;background:var(--surface-3)}
+.pcard .pos{position:absolute;top:10px;right:10px}
 .pcard .pos{background:var(--accent-soft);color:var(--accent);font-weight:700;
 border-radius:99px;padding:2px 9px;font-size:.78rem}
 .pcard .nome{font-family:Sora,Inter,sans-serif;font-weight:700;font-size:1rem;margin:10px 0 2px}
 .pcard .valor{font-family:Sora,Inter,sans-serif;font-weight:800;font-size:1.15rem;color:var(--accent);margin-top:8px}
-.meses{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;align-items:end;height:130px;margin:14px 0 4px}
+.donut-wrap{display:flex;gap:26px;align-items:center;flex-wrap:wrap;margin:16px 0;
+background:var(--surface);border:1px solid var(--border-soft);border-radius:var(--raio-3);padding:22px}
+.donut{width:190px;height:190px;border-radius:50%;flex:0 0 auto;position:relative}
+.donut::after{content:"";position:absolute;inset:26%;border-radius:50%;background:var(--surface)}
+.donut-legenda{flex:1;min-width:260px}
+.donut-legenda .linha{align-items:center}
+.ponto-cat{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:8px;vertical-align:-1px}
+.meses{display:grid;grid-template-columns:repeat(12,1fr);gap:7px;align-items:end;height:180px;margin:14px 0 4px;
+background:var(--surface);border:1px solid var(--border-soft);border-radius:var(--raio-3);padding:18px 16px 10px}
 .meses .mes{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center}
 .meses .col{background:linear-gradient(180deg,#f5c842,#c98500);border-radius:5px 5px 0 0;min-height:2px}
 .meses .rot{font-size:.68rem;color:var(--ink-caption);margin-top:5px;text-transform:uppercase}
@@ -909,24 +919,32 @@ def pagina_ficha(p, medias, coletas, referencias):
               f'<p class="meta">{esc(p["cargo"])} · {esc(p["casa_label"])} · '
               f'<a href="../../uf/{p["uf"].lower()}/">{esc(p["uf"])}</a>'
               + (f' · {esc(p["partido"])}' if p.get("partido") else "") + "</p>"]
-    if p.get("foto"):
-        partes.append(f'<img class="foto" src="{esc(p["foto"])}" alt="Foto oficial de '
-                      f'{esc(p["nome"])}" loading="lazy" '
-                      f'onerror="this.style.display=\'none\'">')
-    partes.append(f"<h1>{esc(p['nome'])}</h1>")
-    partes.append(compartilhar(p["nome"]))
+    foto_html = (f'<img class="foto-grande" src="{esc(p["foto"])}" alt="Foto oficial de '
+                 f'{esc(p["nome"])}" loading="lazy" '
+                 f'onerror="this.style.display=\'none\'">' if p.get("foto") else "")
+    partes.append(f'<div class="ficha-topo">{foto_html}<div>'
+                  f'<p class="eyebrow">{esc(p["cargo"])} · {esc(p["uf"])}'
+                  + (f' · {esc(p["partido"])}' if p.get("partido") else "") + '</p>'
+                  f"<h1>{esc(p['nome'])}</h1>"
+                  + compartilhar(p["nome"]) + "</div></div>")
     if p["total"] is not None:
         pos = (f'{p["posicao"]}º de {medias[p["casa"]]["com_cota"]} com cota coletada'
                if p["posicao"] else "não verificado")
-        partes.append('<div class="grade">'
-                      + cartao(brl(p["total"]),
-                               f'cota em 2026, soma de {inteiro(len(p["notas"]))} '
-                               f'notas lidas uma a uma')
-                      + cartao(brl(media), rotulo_media + " — a régua ao lado, sempre")
-                      + cartao(vezes(p["total"], media),
-                               "vezes a média da Casa; teto da cota varia por "
-                               "estado, então é sinal de atenção, não irregularidade")
-                      + cartao(pos, f'posição na {esc(p["casa_label"])} pelo uso da cota')
+        partes.append('<div class="contadores">'
+                      + contador(p["total"],
+                                 f'<b>cota em 2026</b>, soma de {inteiro(len(p["notas"]))} '
+                                 f'notas lidas uma a uma', "moeda")
+                      + contador(media, f'<b>{esc(rotulo_media)}</b> — a régua ao lado, sempre',
+                                 "moeda")
+                      + contador(p["total"] / media if media else None,
+                                 "<b>vezes a média da Casa</b>; teto varia por estado — "
+                                 "sinal de atenção, não irregularidade",
+                                 texto_final=vezes(p["total"], media))
+                      + contador(p["posicao"],
+                                 f'<b>posição</b> na {esc(p["casa_label"])} pelo uso da cota '
+                                 f'({esc(pos)})',
+                                 texto_final=(f'{p["posicao"]}º' if p["posicao"]
+                                              else "não verificado"))
                       + "</div>")
         partes.append('<div class="botoes">'
                       '<a class="principal" href="notas/">Todas as notas</a>'
@@ -970,12 +988,29 @@ def pagina_ficha(p, medias, coletas, referencias):
     partes.append(custo_camadas(p, referencias))
 
     if p["total"] is not None and p["categorias"]:
-        maximo = max(v for _, v in p["categorias"]) or 1
-        partes.append("<h2>Onde a cota foi usada</h2>" + "".join(
-            f'<div class="linha"><span>{esc(cat)} '
+        paleta = ["#f5c842", "#3987e5", "#2bb3a3", "#e8a020", "#7aa2c8",
+                  "#199e70", "#c98500", "#8b95aa", "#ff8a5c", "#b388ff"]
+        positivas = [(c, v) for c, v in p["categorias"] if v > 0]
+        soma_pos = sum(v for _, v in positivas) or 1
+        fatias, acumulado = [], 0.0
+        for i, (_c, v) in enumerate(positivas):
+            ini = acumulado / soma_pos * 360
+            acumulado += v
+            fim = acumulado / soma_pos * 360
+            fatias.append(f"{paleta[i % len(paleta)]} {ini:.1f}deg {fim:.1f}deg")
+        legenda = "".join(
+            f'<div class="linha"><span><span class="ponto-cat" '
+            f'style="background:{paleta[i % len(paleta)]}"></span>{esc(cat)} '
             f'<span class="meta">({pct(v, p["total"])})</span></span><b>{brl(v)}</b></div>'
-            f'<div class="barra"><i style="width:{max(2, min(100, v / maximo * 100)):.1f}%"></i></div>'
-            for cat, v in p["categorias"]))
+            for i, (cat, v) in enumerate(p["categorias"]))
+        partes.append("<h2>Onde a cota foi usada</h2>"
+                      '<div class="donut-wrap">'
+                      f'<div class="donut" role="img" aria-label="Distribuição da cota '
+                      f'por categoria" style="background:conic-gradient('
+                      f'{", ".join(fatias)})"></div>'
+                      f'<div class="donut-legenda">{legenda}</div></div>'
+                      '<p class="meta">Percentual sobre a cota total de 2026; '
+                      'estorno (valor negativo) fica na legenda e fora do gráfico.</p>')
         # série mensal
         teto = max(p["mensal"]) or 1
         colunas = "".join(
@@ -1183,6 +1218,14 @@ def pagina_album(pessoas, casa, medias, coletas):
                f'com o motivo na ficha — nunca como zero e nunca fora da lista. '
                f'Posição é sinal de atenção para olhar as notas, não irregularidade: '
                f'o teto da cota varia por estado.</p>'
+             + '<div class="contadores">'
+             + contador(medias[casa]["media"],
+                        '<b>média por parlamentar</b> com cota coletada em 2026', "moeda")
+             + contador(medias[casa]["com_cota"],
+                        f'<b>com cota detalhada</b> de {inteiro(len(da_casa))} na base')
+             + contador(sum(len(p["notas"]) for p in da_casa),
+                        '<b>notas</b> lidas uma a uma nesta Casa')
+             + '</div>'
              + f'<div class="botoes"><a class="principal" href="../{outra}/">'
                f'Ver {rotulo_outra}</a><a href="../ranking/">Ranking das duas Casas</a>'
                f'<a href="../comparar/">Comparar parlamentares</a></div>'

@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Layout único do Cofre Aberto Brasil — o mesmo do Cofre Aberto MS.
+"""Layout único do Cofre Aberto Brasil.
+
+Organização visual espelhada na referência de UX indicada pelo dono
+(header superior, hero com contadores, cards, gráficos e rankings),
+com implementação 100% própria e a paleta do Cofre (azul-marinho/
+dourado do Cofre Aberto MS). Nenhum código, texto ou asset de terceiro.
 
 Fonte única de CSS, menu lateral, rodapé com mapa do site e da função
 pagina(). Nenhum gerador monta navegação própria: todos chamam pagina()
@@ -136,135 +141,180 @@ MENU = [
 
 CSS = """
 :root{
---bg:#070910;--surface:#0f1117;--surface-2:#161a23;--surface-3:#1d2230;
+--bg:#070910;--bg-2:#0a0e1a;--surface:#0f1117;--surface-2:#161a23;--surface-3:#1d2230;
 --border:#232839;--border-soft:#1a1f2e;
---ink:#f0f3fa;--ink-soft:#8b95aa;--ink-faint:#454d60;--ink-caption:#6b7387;
---accent:#f5c842;--accent-soft:#251e08;--positive:#2dd4a0;--red:#ff5c5c;
---raio-1:8px;--raio-2:12px;--raio-3:18px;--raio-4:24px}
+--ink:#f0f3fa;--ink-soft:#a7b0c2;--ink-faint:#454d60;--ink-caption:#7d8699;
+--accent:#f5c842;--accent-2:#e8a020;--accent-soft:#251e08;--positive:#2dd4a0;--red:#ff5c5c;
+--azul:#3987e5;--verde:#199e70;--teal:#2bb3a3;
+--raio-1:8px;--raio-2:12px;--raio-3:18px;--raio-4:24px;
+--sombra:0 10px 30px rgba(0,0,0,.35)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);
+body{margin:0;color:var(--ink);font-size:15px;line-height:1.6;
 font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-font-size:14px;line-height:1.6}
+background:radial-gradient(1100px 520px at 85% -120px,rgba(245,200,66,.09),transparent 60%),
+radial-gradient(900px 500px at -10% 0,rgba(57,135,229,.10),transparent 55%),var(--bg)}
 a{color:var(--accent)}
-.layout{display:flex;max-width:1380px;margin:0 auto;min-height:100vh}
-/* ── lateral ── */
-.lateral{width:232px;flex:0 0 232px;position:sticky;top:0;height:100vh;
-display:flex;flex-direction:column;background:var(--surface);
-border-right:1px solid var(--border);padding:24px 14px}
-.marca{display:flex;align-items:center;gap:10px;padding:2px 10px 18px;
-text-decoration:none;color:var(--ink)}
+::selection{background:var(--accent);color:#070910}
+/* ── header superior ── */
+.topo{position:sticky;top:0;z-index:50;background:rgba(10,14,26,.88);
+backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.topo-in{max-width:1240px;margin:0 auto;padding:0 20px;min-height:64px;
+display:flex;align-items:center;gap:18px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:0 0 auto}
 .marca .nome{font-family:Sora,Inter,sans-serif;font-weight:800;font-size:15px;
-letter-spacing:.02em;line-height:1.15}
-.marca .nome b{color:var(--accent);font-weight:800}
-.marca .selo-br{margin-left:auto;background:var(--accent-soft);color:var(--accent);
-font-family:Sora,Inter,sans-serif;font-weight:700;font-size:.68rem;
-padding:2px 7px;border-radius:99px;letter-spacing:.06em}
-.menu-botao{display:none}
-.menu{flex:1;overflow-y:auto;min-height:0;padding-bottom:12px}
-.menu .grupo-rotulo{font-size:.76rem;font-weight:700;text-transform:uppercase;
-letter-spacing:.06em;padding:16px 10px 4px 12px}
-.menu a.item{display:flex;align-items:center;gap:9px;font-size:.875rem;
-font-weight:500;color:#8b95aa;text-decoration:none;padding:8px 10px;
-border-radius:var(--raio-1)}
-.menu a.item .icone{flex:0 0 16px;color:#6b7387}
-.menu a.item:hover{background:color-mix(in srgb,var(--cor) 10%,transparent);color:var(--ink)}
-.menu a.item.ativo{background:color-mix(in srgb,var(--cor) 18%,transparent);
-color:#f0f3fa;box-shadow:inset 3px 0 0 var(--cor)}
-.menu a.item.ativo .icone{color:#f5c842}
-.status{margin-top:12px;background:#161a23;border:1px solid var(--border);
-border-radius:var(--raio-2);padding:10px 12px;font-size:.7rem;
-color:var(--ink-soft);line-height:1.55}
-.status .ponto{color:var(--positive);animation:pulso 2s ease-in-out infinite}
-@keyframes pulso{0%,100%{opacity:1}50%{opacity:.25}}
+letter-spacing:.02em;line-height:1.12}
+.marca .nome b{color:var(--accent)}
+.marca .selo-br{background:var(--accent);color:#070910;font-family:Sora,Inter,sans-serif;
+font-weight:800;font-size:.68rem;padding:2px 7px;border-radius:99px;letter-spacing:.06em}
+.nav-topo{display:flex;align-items:center;gap:2px;margin-left:auto}
+.nav-topo>a,.nav-grupo>summary{color:var(--ink-soft);text-decoration:none;font-weight:600;
+font-size:.9rem;padding:9px 11px;border-radius:var(--raio-1);cursor:pointer;list-style:none;white-space:nowrap}
+.nav-topo>a:hover,.nav-grupo>summary:hover{color:var(--ink);background:var(--surface-2)}
+.nav-topo>a.ativo{color:var(--accent)}
+.nav-grupo{position:relative}
+.nav-grupo>summary::-webkit-details-marker{display:none}
+.nav-grupo>summary::after{content:"▾";margin-left:5px;font-size:.75em;color:var(--ink-caption)}
+.nav-grupo .drop{position:absolute;top:calc(100% + 8px);left:0;min-width:240px;
+background:var(--surface);border:1px solid var(--border);border-radius:var(--raio-2);
+box-shadow:var(--sombra);padding:8px;display:grid;gap:2px}
+.nav-grupo .drop a{display:flex;align-items:center;gap:9px;color:var(--ink-soft);
+text-decoration:none;font-size:.9rem;font-weight:500;padding:8px 10px;border-radius:var(--raio-1)}
+.nav-grupo .drop a:hover{background:color-mix(in srgb,var(--cor) 12%,transparent);color:var(--ink)}
+.nav-grupo .drop a.ativo{color:var(--accent);background:var(--accent-soft)}
+.nav-grupo .drop .icone{color:var(--cor)}
+.topo-busca{margin-left:6px;background:var(--accent);color:#070910!important;font-weight:700!important}
+.topo-busca:hover{background:#ffd75e!important}
+.menu-botao{display:none;margin-left:auto;background:var(--surface-2);border:1px solid var(--border);
+border-radius:var(--raio-1);color:var(--ink);font:inherit;font-weight:700;padding:9px 14px;cursor:pointer}
 /* ── conteúdo ── */
-.conteudo{flex:1;min-width:0;padding:28px 32px 72px}
+.conteudo{max-width:1240px;margin:0 auto;padding:30px 20px 76px}
 main{min-width:0}
-h1{font-family:Sora,Inter,sans-serif;font-weight:800;
-font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.15;margin:8px 0 10px}
-h2{font-family:Sora,Inter,sans-serif;font-weight:700;font-size:1.2rem;
-margin:34px 0 12px;scroll-margin-top:16px}
-h3{font-family:Sora,Inter,sans-serif;font-weight:700;font-size:1rem;margin:24px 0 8px}
-p{font-size:.93rem;color:var(--ink-soft);line-height:1.7}
-.meta{color:var(--ink-caption);font-size:.85rem}
-.nota{color:var(--ink-soft);font-size:.93rem;line-height:1.7}
-.foto{width:96px;height:96px;border-radius:50%;object-fit:cover;
-background:var(--surface-3);float:right;margin:0 0 12px 16px}
-.cota{font-family:Sora,Inter,sans-serif;font-size:1.35rem;font-weight:700;
-color:var(--ink);margin:18px 0}
-.cota b{color:var(--accent);font-weight:800}
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));
-gap:12px;margin:18px 0}
-.cartao{background:#161a23;border:1px solid var(--border);
-border-radius:var(--raio-2);padding:16px}
-.cartao .num{font-family:Sora,Inter,sans-serif;font-weight:800;
-font-size:1.45rem;line-height:1.2;color:var(--accent);overflow-wrap:anywhere}
-.cartao .rot{color:var(--ink-soft);font-size:.85rem;line-height:1.55;margin-top:4px}
-a.uf{display:block;text-decoration:none;color:var(--ink)}
-a.uf:hover{border-color:var(--accent)}
+h1{font-family:Sora,Inter,sans-serif;font-weight:800;letter-spacing:-.01em;
+font-size:clamp(1.7rem,4vw,2.6rem);line-height:1.12;margin:8px 0 10px}
+h2{font-family:Sora,Inter,sans-serif;font-weight:800;font-size:1.35rem;
+margin:40px 0 12px;scroll-margin-top:84px;letter-spacing:-.01em}
+h3{font-family:Sora,Inter,sans-serif;font-weight:700;font-size:1.05rem;margin:26px 0 8px}
+p{font-size:.95rem;color:var(--ink-soft);line-height:1.7}
+.meta{color:var(--ink-caption);font-size:.86rem}
+.nota{color:var(--ink-soft);font-size:.95rem;line-height:1.7}
+.eyebrow{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.74rem;
+letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+/* ── contadores / KPIs ── */
+.contadores{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:22px 0}
+.contador{background:linear-gradient(160deg,var(--surface-2),var(--surface));
+border:1px solid var(--border);border-radius:var(--raio-3);padding:20px 18px;position:relative;overflow:hidden}
+.contador::before{content:"";position:absolute;inset:0 0 auto;height:3px;
+background:linear-gradient(90deg,var(--accent-2),var(--accent))}
+.contador .num{font-family:Sora,Inter,sans-serif;font-weight:800;letter-spacing:-.02em;
+font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.1;color:var(--accent);overflow-wrap:anywhere}
+.contador .rot{color:var(--ink-soft);font-size:.87rem;line-height:1.55;margin-top:6px}
+.contador .rot b{color:var(--ink)}
+/* ── cards genéricos ── */
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;margin:18px 0}
+.cartao{background:linear-gradient(160deg,var(--surface-2),var(--surface));
+border:1px solid var(--border);border-radius:var(--raio-3);padding:18px}
+.cartao .num{font-family:Sora,Inter,sans-serif;font-weight:800;font-size:1.5rem;
+line-height:1.2;color:var(--accent);overflow-wrap:anywhere}
+.cartao .rot{color:var(--ink-soft);font-size:.88rem;line-height:1.55;margin-top:5px}
+a.uf{display:block;text-decoration:none;color:var(--ink);transition:transform .15s,border-color .15s}
+a.uf:hover{border-color:var(--accent);transform:translateY(-2px)}
 a.uf.destaque,.cartao.destaque{border-color:var(--accent)}
-.aviso{background:#251e08;border:1px solid rgba(245,200,66,.2);color:#e8d490;
-border-radius:var(--raio-2);padding:16px 18px;line-height:1.7;font-size:.93rem;
-margin:16px 0}
+.aviso{background:var(--accent-soft);border:1px solid rgba(245,200,66,.28);color:#e8d490;
+border-radius:var(--raio-2);padding:16px 18px;line-height:1.7;font-size:.94rem;margin:16px 0}
 .aviso a{color:var(--accent)}
-.barra{height:7px;background:#1d2230;border-radius:99px;overflow:hidden;margin:5px 0 12px}
-.barra i{display:block;height:100%;border-radius:99px;
-background:linear-gradient(90deg,#c98500,#f5c842)}
+/* ── barras e gráficos ── */
+.barra{height:8px;background:var(--surface-3);border-radius:99px;overflow:hidden;margin:5px 0 12px}
+.barra i{display:block;height:100%;border-radius:99px;transform-origin:left;
+background:linear-gradient(90deg,var(--accent-2),var(--accent));animation:crescer 1s ease both}
+@keyframes crescer{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.barra i{animation:none}html{scroll-behavior:auto}}
 .linha{display:flex;justify-content:space-between;gap:16px;padding:8px 0;
-border-bottom:1px solid var(--border-soft);font-size:.93rem;color:var(--ink-soft)}
+border-bottom:1px solid var(--border-soft);font-size:.94rem;color:var(--ink-soft)}
 .linha b{white-space:nowrap;font-family:"JetBrains Mono",ui-monospace,monospace;
 font-weight:600;color:var(--accent)}
 ul.lista{list-style:none;padding:0;margin:12px 0}
 ul.lista li{padding:8px 0;border-bottom:1px solid var(--border-soft);
-font-size:.93rem;color:var(--ink-soft);line-height:1.6}
-table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:.9rem}
-th{font-size:.65rem;font-weight:700;text-transform:uppercase;
-letter-spacing:.05em;color:#6b7387;background:#161a23;text-align:left;
-padding:10px 16px;border-bottom:1px solid var(--border)}
-td{padding:10px 16px;border-bottom:1px solid #1a1f2e;color:var(--ink-soft);
-vertical-align:top}
+font-size:.94rem;color:var(--ink-soft);line-height:1.6}
+/* ranking em linhas com avatar e barra */
+.ranking-lista{display:grid;gap:8px;margin:16px 0}
+.rank-linha{display:grid;grid-template-columns:44px 48px 1fr auto;gap:14px;align-items:center;
+background:var(--surface);border:1px solid var(--border-soft);border-radius:var(--raio-2);
+padding:10px 16px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.rank-linha:hover{border-color:var(--accent);transform:translateX(3px)}
+.rank-linha .pos{font-family:Sora,Inter,sans-serif;font-weight:800;font-size:1.25rem;
+color:var(--ink-caption);text-align:center}
+.rank-linha:nth-child(1) .pos{color:var(--accent)}
+.rank-linha img,.rank-linha .avatar-vazio{width:48px;height:48px;border-radius:50%;
+object-fit:cover;background:var(--surface-3)}
+.rank-linha .quem{font-weight:700;font-family:Sora,Inter,sans-serif}
+.rank-linha .quem small{display:block;font-family:Inter,sans-serif;font-weight:500;
+color:var(--ink-caption);font-size:.8rem}
+.rank-linha .barra{margin:6px 0 0}
+.rank-linha .valor{font-family:Sora,Inter,sans-serif;font-weight:800;color:var(--accent);
+text-align:right;white-space:nowrap}
+.rank-linha .valor small{display:block;font-family:Inter,sans-serif;font-weight:500;
+color:var(--ink-caption);font-size:.78rem}
+/* ficha */
+.ficha-topo{display:flex;gap:22px;align-items:center;flex-wrap:wrap;
+background:linear-gradient(150deg,var(--surface-2),var(--surface));
+border:1px solid var(--border);border-radius:var(--raio-4);padding:26px;margin:14px 0 20px}
+.ficha-topo .foto-grande{width:128px;height:128px;border-radius:50%;object-fit:cover;
+background:var(--surface-3);border:3px solid var(--accent);flex:0 0 auto}
+.ficha-topo h1{margin:2px 0 4px}
+.foto{width:96px;height:96px;border-radius:50%;object-fit:cover;
+background:var(--surface-3);float:right;margin:0 0 12px 16px}
+.cota{font-family:Sora,Inter,sans-serif;font-size:1.4rem;font-weight:700;color:var(--ink);margin:18px 0}
+.cota b{color:var(--accent);font-weight:800}
+.selo{display:inline-block;border-radius:99px;padding:2px 10px;font-size:.76rem;font-weight:700;
+background:var(--accent-soft);color:var(--accent)}
+/* tabelas */
+table{width:100%;border-collapse:collapse;margin:12px 0 18px;font-size:.92rem;
+background:var(--surface);border:1px solid var(--border-soft);border-radius:var(--raio-2);overflow:hidden}
+th{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;
+color:var(--ink-caption);background:var(--surface-2);text-align:left;
+padding:11px 16px;border-bottom:1px solid var(--border)}
+td{padding:11px 16px;border-bottom:1px solid var(--border-soft);color:var(--ink-soft);vertical-align:top}
+tbody tr:hover td{background:rgba(245,200,66,.04)}
 td.valor,th.valor{text-align:right;white-space:nowrap}
 td.valor{font-family:"JetBrains Mono",ui-monospace,monospace;color:var(--accent)}
 .rolagem{overflow-x:auto}
 code{background:var(--surface-2);padding:1px 6px;border-radius:6px;
 font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.85em}
-/* ── rodapé com mapa do site ── */
-footer{border-top:1px solid var(--border);padding:22px 0;margin-top:48px;
-font-size:.78rem;color:#6b7387;line-height:1.7}
-.mapa-site{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
-gap:18px;margin-bottom:20px}
-.mapa-site .grupo-rotulo{font-size:.72rem;font-weight:700;text-transform:uppercase;
-letter-spacing:.06em;margin-bottom:6px}
+/* rodapé */
+footer{border-top:1px solid var(--border);padding:26px 0 8px;margin-top:56px;
+font-size:.8rem;color:var(--ink-caption);line-height:1.7}
+.mapa-site{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:20px;margin-bottom:22px}
+.mapa-site .grupo-rotulo{font-size:.74rem;font-weight:700;text-transform:uppercase;
+letter-spacing:.06em;margin-bottom:7px}
 .mapa-site a{display:block;color:var(--ink-soft);text-decoration:none;padding:2px 0}
-.mapa-site a:hover{color:var(--ink)}
+.mapa-site a:hover{color:var(--accent)}
 footer .legal{color:var(--ink-caption)}
-/* ── celular ── */
-@media (max-width:900px){
-.layout{flex-direction:column}
-.lateral{width:100%;flex:none;height:auto;position:relative;
-border-right:none;border-bottom:1px solid var(--border);padding:16px}
-.marca{padding:0 2px 12px}
-.menu-botao{display:flex;align-items:center;gap:9px;width:100%;
-min-height:44px;padding:10px 12px;background:var(--surface-2);
-border:1px solid var(--border);border-radius:var(--raio-1);
-color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
-.menu{display:none;overflow:visible;padding-top:8px}
-.lateral.aberta .menu{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
-.status{display:none}
-.conteudo{padding:20px 16px 48px}
+.status-ponto{color:var(--positive);animation:pulso 2s ease-in-out infinite}
+@keyframes pulso{0%,100%{opacity:1}50%{opacity:.25}}
+/* mobile */
+@media (max-width:980px){
+.nav-topo{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;
+align-items:stretch;background:var(--bg-2);border-bottom:1px solid var(--border);
+padding:12px 16px 18px;gap:4px;max-height:calc(100vh - 64px);overflow-y:auto}
+.topo.aberto .nav-topo{display:flex}
+.nav-grupo .drop{position:static;box-shadow:none;border:none;background:transparent;padding:2px 0 8px 14px}
+.menu-botao{display:block}
+.conteudo{padding:22px 16px 56px}
+.rank-linha{grid-template-columns:34px 42px 1fr;gap:10px;padding:10px 12px}
+.rank-linha .valor{grid-column:3;text-align:left}
+.rank-linha img,.rank-linha .avatar-vazio{width:42px;height:42px}
 table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .rolagem table{display:table}
 }
 @media (max-width:640px){
-h1{font-size:1.55rem}
-h2{font-size:1.08rem;margin:26px 0 10px}
-.grade{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
-.cartao{padding:13px}
-.cartao .num{font-size:1.2rem}
-.foto{width:72px;height:72px}
-.cota{font-size:1.15rem}
-.linha{flex-wrap:wrap}
-td,th{padding:8px 10px}
+h1{font-size:1.6rem}h2{font-size:1.15rem;margin:30px 0 10px}
+.grade{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.contadores{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.cartao{padding:15px}.cartao .num{font-size:1.25rem}
+.ficha-topo{padding:20px}.ficha-topo .foto-grande{width:92px;height:92px}
+.foto{width:72px;height:72px}.cota{font-size:1.18rem}
+.linha{flex-wrap:wrap}td,th{padding:9px 10px}
 }
 """
 
@@ -280,9 +330,52 @@ FONTES = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
           '&family=JetBrains+Mono:wght@400;600&family=Sora:wght@600;700;800&display=swap" '
           'rel="stylesheet">')
 
-_JS_MENU = ("<script>document.querySelector('.menu-botao').addEventListener('click',function(){"
-            "var l=document.querySelector('.lateral');var aberto=l.classList.toggle('aberta');"
-            "this.setAttribute('aria-expanded',aberto);});</script>")
+_JS = ("<script>(function(){"
+       "var b=document.querySelector('.menu-botao');"
+       "if(b)b.addEventListener('click',function(){var t=document.querySelector('.topo');"
+       "var aberto=t.classList.toggle('aberto');this.setAttribute('aria-expanded',aberto)});"
+       # fecha dropdowns ao abrir outro / clicar fora
+       "var grupos=document.querySelectorAll('.nav-grupo');"
+       "grupos.forEach(function(g){g.addEventListener('toggle',function(){"
+       "if(g.open)grupos.forEach(function(o){if(o!==g)o.open=false})})});"
+       "document.addEventListener('click',function(e){"
+       "if(!e.target.closest('.nav-grupo'))grupos.forEach(function(g){g.open=false})});"
+       # contadores animados: valor final já vem no HTML (sem JS, número certo)
+       "var reduz=window.matchMedia('(prefers-reduced-motion: reduce)').matches;"
+       "function fmt(v,f){if(f==='moeda')return 'R$ '+v.toLocaleString('pt-BR',"
+       "{minimumFractionDigits:2,maximumFractionDigits:2});"
+       "return Math.round(v).toLocaleString('pt-BR')}"
+       "function anima(el){var alvo=parseFloat(el.dataset.contador);"
+       "if(isNaN(alvo)||reduz)return;var f=el.dataset.formato||'inteiro',ini=null;"
+       "function passo(t){if(!ini)ini=t;var k=Math.min(1,(t-ini)/1400);"
+       "var e=1-Math.pow(1-k,3);el.textContent=fmt(alvo*e,f);"
+       "if(k<1)requestAnimationFrame(passo);else el.textContent=fmt(alvo,f)}"
+       "requestAnimationFrame(passo)}"
+       "var els=document.querySelectorAll('[data-contador]');"
+       "if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){"
+       "es.forEach(function(en){if(en.isIntersecting){anima(en.target);io.unobserve(en.target)}})"
+       "},{threshold:.35});els.forEach(function(el){io.observe(el)})}"
+       "else els.forEach(anima);"
+       "})();</script>")
+
+
+def contador(valor, rotulo_html, formato="inteiro", texto_final=None):
+    """Contador animado com número real já renderizado no HTML.
+
+    valor None = dado ausente: mostra "não verificado", nunca zero animado.
+    """
+    if valor is None:
+        return ('<div class="contador"><div class="num">não verificado</div>'
+                f'<div class="rot">{rotulo_html}</div></div>')
+    if texto_final is None:
+        if formato == "moeda":
+            texto_final = ("R$ " + f"{valor:,.2f}".replace(",", "X")
+                           .replace(".", ",").replace("X", "."))
+        else:
+            texto_final = f"{int(round(valor)):,}".replace(",", ".")
+    return (f'<div class="contador"><div class="num" data-contador="{valor}" '
+            f'data-formato="{formato}">{esc(texto_final)}</div>'
+            f'<div class="rot">{rotulo_html}</div></div>')
 
 
 def esc(s):
@@ -295,20 +388,34 @@ def _href(destino, prefixo):
     return prefixo + destino, ""
 
 
-def _menu(prefixo, ativo):
+def _nav(prefixo, ativo):
+    """Header superior: links diretos + grupos do MENU em dropdown.
+
+    Nenhuma seção some: todos os itens do MENU aparecem aqui ou no
+    mapa do site do rodapé.
+    """
+    diretos = [("deputados", "Deputados", "deputados/"),
+               ("senadores", "Senadores", "senadores/"),
+               ("ranking", "Ranking", "ranking/"),
+               ("municipios", "Municípios", "municipios/"),
+               ("alertas", "Alertas", "alertas/")]
     partes = []
+    for item_id, texto, destino in diretos:
+        href, extra = _href(destino, prefixo)
+        classe = ' class="ativo"' if item_id == ativo else ""
+        partes.append(f'<a{classe} href="{esc(href)}"{extra}>{esc(texto)}</a>')
     for rotulo, cor, itens in MENU:
-        partes.append('<div class="grupo">')
-        if rotulo:
-            partes.append(f'<div class="grupo-rotulo" style="color:{cor}">{esc(rotulo)}</div>')
+        links = []
         for item_id, texto, destino in itens:
             href, extra = _href(destino, prefixo)
-            classe = "item ativo" if item_id == ativo else "item"
-            atual = ' aria-current="page"' if item_id == ativo else ""
+            classe = ' class="ativo"' if item_id == ativo else ""
             icone = ICONES.get(item_id) or ICONES["externo"]
-            partes.append(f'<a class="{classe}" style="--cor:{cor}" href="{esc(href)}"'
-                          f'{extra}{atual}>{icone}<span>{esc(texto)}</span></a>')
-        partes.append("</div>")
+            links.append(f'<a{classe} style="--cor:{cor}" href="{esc(href)}"'
+                         f'{extra}>{icone}<span>{esc(texto)}</span></a>')
+        partes.append(f'<details class="nav-grupo"><summary>{esc(rotulo or "Início")}'
+                      f'</summary><div class="drop">{"".join(links)}</div></details>')
+    href, _ = _href("busca/", prefixo)
+    partes.append(f'<a class="topo-busca" href="{esc(href)}">Buscar</a>')
     return "".join(partes)
 
 
@@ -325,7 +432,7 @@ def _mapa_site(prefixo):
 
 
 def pagina(titulo, corpo, rodape, prefixo="", ativo=None):
-    """Página completa: lateral com menu, conteúdo e rodapé com mapa.
+    """Página completa: header superior, conteúdo e rodapé com mapa.
 
     prefixo: caminho relativo até a raiz do site ("", "../", "../../").
     ativo: id do item do menu marcado como página atual (ver MENU).
@@ -336,21 +443,20 @@ def pagina(titulo, corpo, rodape, prefixo="", ativo=None):
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
         f'<title>{esc(titulo)} — Cofre Aberto Brasil</title>{FONTES}'
         f'<style>{CSS}</style></head><body>'
-        '<div class="layout">'
-        '<aside class="lateral">'
+        '<header class="topo"><div class="topo-in">'
         f'<a class="marca" href="{prefixo}index.html">{LOGO}'
         '<span class="nome"><b>COFRE</b> ABERTO<br>BRASIL</span>'
         '<span class="selo-br">BR</span></a>'
         '<button class="menu-botao" type="button" aria-expanded="false" '
-        'aria-controls="menu-lateral">☰ Todas as seções</button>'
-        f'<nav class="menu" id="menu-lateral" aria-label="Seções do site">'
-        f'{_menu(prefixo, ativo)}</nav>'
-        '<div class="status"><span class="ponto">●</span> Coleta diária ativa<br>'
-        'Fonte oficial, conferência visível</div>'
-        '</aside>'
+        'aria-controls="nav-topo">☰ Menu</button>'
+        f'<nav class="nav-topo" id="nav-topo" aria-label="Seções do site">'
+        f'{_nav(prefixo, ativo)}</nav>'
+        '</div></header>'
         f'<div class="conteudo"><main>{corpo}</main>'
-        f'<footer>{_mapa_site(prefixo)}<p>{rodape}</p>'
+        f'<footer>{_mapa_site(prefixo)}<p><span class="status-ponto">●</span> '
+        'Coleta diária ativa · fonte oficial, conferência visível</p>'
+        f'<p>{rodape}</p>'
         '<p class="legal">© 2026 Cofre Aberto Brasil · dados sob CC BY 4.0, '
         'código e layout: todos os direitos reservados</p></footer>'
-        '</div></div>'
-        f'{_JS_MENU}</body></html>\n')
+        '</div>'
+        f'{_JS}</body></html>\n')

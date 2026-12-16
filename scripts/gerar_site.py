@@ -17,6 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from gerar_fichas import AGORA, CSS, DADOS, SITE, brl, data_br, esc, pagina, slug
+from layout import contador
 
 BASE_URL = "https://cofreabertobrasil.com.br/"  # domínio do plano; ainda não registrado/publicado
 
@@ -52,9 +53,25 @@ CSS_EXTRA = """
 .busca input:focus,.busca select:focus{outline:2px solid var(--accent);outline-offset:1px}
 .busca input{flex:1;min-width:220px}
 @media (max-width:640px){.mapa{gap:4px}.bloco{font-size:.72rem}.bloco small{font-size:9px}}
+.hero-numero{font-family:Sora,Inter,sans-serif;font-weight:800;letter-spacing:-.02em;
+font-size:clamp(2rem,5.4vw,3.6rem);line-height:1.05;color:var(--accent);
+text-shadow:0 2px 26px rgba(0,0,0,.55);margin:0}
+.hero-numero-rot{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.76rem;
+letter-spacing:.12em;text-transform:uppercase;color:#c3c8d2;margin:0}
+.grafico-meses{display:grid;grid-template-columns:repeat(12,1fr);gap:8px;align-items:end;
+height:190px;margin:18px 0 6px;padding:18px 18px 10px;background:var(--surface);
+border:1px solid var(--border-soft);border-radius:var(--raio-3)}
+.grafico-meses .mes{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-align:center}
+.grafico-meses .col{background:linear-gradient(180deg,#f5c842,#c98500);border-radius:6px 6px 0 0;min-height:2px}
+.grafico-meses .val{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.64rem;color:var(--ink-soft);margin-bottom:5px}
+.grafico-meses .rot{font-size:.68rem;color:var(--ink-caption);margin-top:6px;text-transform:uppercase}
+.bloco{cursor:pointer}
+.bloco.selecionado{outline:3px solid var(--accent);outline-offset:2px}
+@media(max-width:700px){.grafico-meses{gap:4px;padding:12px 8px 8px;height:150px}
+.grafico-meses .val{display:none}}
 /* capa de abertura — mesma composição da Home do Cofre Aberto MS:
    foto do cofre em tela cheia, texto à direita sobre véu escuro */
-.hero{position:relative;margin:-28px -32px 36px;min-height:min(82vh,780px);
+.hero{position:relative;margin:-30px calc(50% - 50vw) 10px;min-height:min(82vh,780px);
 display:flex;align-items:center;overflow:hidden;isolation:isolate;background:#1d1e21}
 .hero-foto{position:absolute;inset:0;z-index:-2;display:block}
 .hero-foto img{width:100%;height:100%;object-fit:cover;object-position:left center;display:block}
@@ -84,7 +101,7 @@ font-weight:600;text-decoration:none}
 background:rgba(15,17,23,.7);backdrop-filter:blur(8px);border:1px solid var(--border);
 border-radius:20px;padding:5px 14px;font-size:.78rem;color:var(--ink-soft)}
 .hero-badge .ponto{color:var(--positive)}
-@media(max-width:900px){.hero{margin:-20px -16px 28px}}
+@media(max-width:900px){.hero{margin:-22px calc(50% - 50vw) 8px}}
 @media(max-width:860px){
 .hero{display:block;min-height:0;padding:0 0 40px}
 .hero-foto{position:relative;z-index:0}
@@ -250,6 +267,68 @@ def gerar():
         "// Troca por Pagefind prevista no workflow de publicação.\n"
         f"const INDICE_BUSCA = {json.dumps(indice, ensure_ascii=False)};\n", encoding="utf-8")
 
+    # ---------- números da home (contadores, gráfico, top 25) ----------
+    media_dep = round(total_ceap / len(dep_com), 2) if dep_com else None
+    total_congresso = round(total_ceap + total_sen, 2)
+    categorias = set()
+    mensal = [0.0] * 12
+    for dep in ceap.values():
+        for c in dep.get("categorias") or []:
+            categorias.add((c.get("categoria") or "").strip().rstrip(".").lower())
+        for n in dep.get("notas") or []:
+            d = str(n.get("data") or "")
+            if len(d) >= 7 and d[:4] == "2026" and d[5:7].isdigit():
+                mensal[int(d[5:7]) - 1] += n.get("valor") or 0
+    for f in glob.glob(str(DADOS / "senado/notas/??.json")):
+        for notas in json.load(open(f, encoding="utf-8"))["parlamentares"].values():
+            for n in notas:
+                d = str(n.get("data") or "")
+                if len(d) >= 7 and d[:4] == "2026" and d[5:7].isdigit():
+                    mensal[int(d[5:7]) - 1] += n.get("valor") or 0
+    mensal = [round(v, 2) for v in mensal]
+    teto_mes = max(mensal) or 1
+    MESES_ROT = ["jan", "fev", "mar", "abr", "mai", "jun",
+                 "jul", "ago", "set", "out", "nov", "dez"]
+    colunas_mes = "".join(
+        f'<div class="mes" title="{MESES_ROT[i]} de 2026: {brl(v)}">'
+        f'<div class="val">{v/1e6:.1f} mi</div>'
+        f'<div class="col" style="height:{max(1.5, v / teto_mes * 72):.1f}%"></div>'
+        f'<div class="rot">{MESES_ROT[i]}</div></div>'
+        for i, v in enumerate(mensal))
+    todos = []
+    for d in dep_com:
+        todos.append((ceap[str(d["id"])]["total"], d["nome"], d.get("partido"), d["uf"],
+                      d.get("foto"), f"deputados/{slug_dep[d['id']]}/", media_dep,
+                      "Deputado federal"))
+    for s_ in sen_com:
+        todos.append((s_["cotaGastaAno"], s_["nome"], s_.get("partido"), s_["uf"],
+                      s_.get("foto"), f"senadores/{slug_sen[s_['id']]}/", media_sen,
+                      "Senador"))
+    todos.sort(key=lambda x: -x[0])
+    teto_top = todos[0][0] if todos else 1
+    top25 = "".join(
+        f'<a class="rank-linha" data-uf="{uf}" href="{url}">'
+        f'<span class="pos">{i}</span>'
+        + (f'<img src="{esc(foto)}" alt="" loading="lazy" '
+           f'onerror="this.outerHTML=\'<span class=avatar-vazio></span>\'">' if foto
+           else '<span class="avatar-vazio"></span>')
+        + f'<span class="quem">{esc(nome)}<small>{esc(partido or "")} · {uf} · {cargo}</small>'
+          f'<span class="barra"><i style="width:{max(2, valor / teto_top * 100):.1f}%"></i></span></span>'
+          f'<span class="valor">{brl(valor)}<small>{valor / media:.2f}x a média da Casa '
+          f'({brl(media)})</small></span></a>'
+        for i, (valor, nome, partido, uf, foto, url, media, cargo)
+        in enumerate(todos[:25], 1))
+    contadores_html = (
+        '<div class="contadores">'
+        + contador(media_dep, f'<b>média por deputado</b> com cota coletada '
+                   f'({len(dep_com)} de {len(deputados)})', "moeda")
+        + contador(media_sen, f'<b>média por senador</b> com cota coletada '
+                   f'({len(sen_com)} de {len(senadores)})', "moeda")
+        + contador(len(categorias), '<b>categorias</b> de gasto na CEAP coletada')
+        + contador(notas_ceap + notas_senado, '<b>notas</b> lidas uma a uma em 2026 '
+                   '(Câmara + Senado)')
+        + '</div>')
+
     # ---------- capa ----------
     blocos = "".join(
         f'<a class="bloco" style="grid-column:{BLOCOS[uf][0] + 1};grid-row:{BLOCOS[uf][1] + 1};'
@@ -295,6 +374,8 @@ def gerar():
 <div class="hero-conteudo"><div class="hero-texto">
 <p class="hero-eyebrow">Plataforma independente de transparência pública</p>
 <h1>Fiscalize o dinheiro público do <em>Brasil inteiro</em></h1>
+<p class="hero-numero-rot">Cota do Congresso em 2026, nota a nota</p>
+<p class="hero-numero" data-contador="{total_congresso}" data-formato="moeda">{brl(total_congresso)}</p>
 <p class="hero-lead">Cota de deputados e senadores nota a nota, emendas, os
 {f'{len(municipios):,}'.replace(',', '.')} municípios e alertas de contratação, puxados das fontes
 oficiais e conferidos sem ajuste.</p>
@@ -311,18 +392,21 @@ oficiais e conferidos sem ajuste.</p>
 <p class="nota">Cota parlamentar de deputados federais e senadores em 2026, com as notas
 lidas uma a uma, quem recebeu e a média da Casa ao lado. Divergência com a fonte fica
 visível, sem ajuste. O que a base ainda não coletou entra como "não verificado", com o motivo.</p>
-<div class="grade">
-<div class="cartao"><div class="num">{brl(total_sen)}</div><div class="rot">cota do Senado em 2026
-({len(sen_com)} senadores com cota coletada, {f"{notas_senado:,}".replace(",", ".")} notas)</div></div>
-<div class="cartao"><div class="num">{brl(media_sen)}</div><div class="rot">cota média por senador
-com cota coletada em 2026 — a régua do <a href="ranking/">ranking</a></div></div>
-<div class="cartao"><div class="num">{len(deputados)}</div><div class="rot">deputados federais na base;
-cota detalhada coletada para {len(dep_com)} ({", ".join(sorted(ceap_ufs))}),
-{f"{notas_ceap:,}".replace(",", ".")} notas, {brl(total_ceap)}</div></div>
-<div class="cartao"><div class="num">{len(senadores)}</div><div class="rot">senadores na base coletada,
-nos 27 estados.{sem_cota_txt}</div></div>
-</div>
-<h2>Explore além da cota</h2>
+{contadores_html}
+<p class="meta">Totais do recorte coletado: Senado {brl(total_sen)} ({len(sen_com)} senadores,
+{f"{notas_senado:,}".replace(",", ".")} notas) · Câmara {brl(total_ceap)} ({len(dep_com)} deputados,
+{f"{notas_ceap:,}".replace(",", ".")} notas).{sem_cota_txt}</p>
+<h2>▆ Gasto mês a mês — 2026</h2>
+<p class="nota">Soma das notas de deputados e senadores pela data da nota. Mês recente pode
+subir com a defasagem de apresentação da fonte — é sinal de atenção, não queda comprovada.</p>
+<div class="grafico-meses">{colunas_mes}</div>
+<h2>▣ Ranking da cota — top 25 de 2026</h2>
+<p class="nota">Deputados e senadores juntos, sempre com a média da própria Casa ao lado.
+Clique num estado do mapa abaixo para filtrar; clique de novo para limpar.</p>
+<div class="ranking-lista" id="top25">{top25}</div>
+<p><a href="ranking/">Ranking completo, com filtros →</a> ·
+<a href="deputados/">Todos os deputados</a> · <a href="senadores/">Todos os senadores</a></p>
+<h2>🧭 Explore além da cota</h2>
 <div class="grade">
 <a class="cartao uf" href="comparar/"><div class="num">Comparar</div><div class="rot">dois parlamentares lado a lado: cota, categorias, emendas, patrimônio, equipe e passagens.</div></a>
 <a class="cartao uf" href="panorama/"><div class="num">Panorama</div><div class="rot">Congresso inteiro, média por partido e fornecedores que atendem mais gabinetes.</div></a>
@@ -392,6 +476,18 @@ sem entrega = "não verificado" com o bimestre faltante) e
 <a href="alertas/">alertas PNCP</a> (cobertura por estado declarada na página; estado não
 coletado é "não verificado", não zero contratação).
 </div>
+<script>(function(){{var blocos=document.querySelectorAll('.mapa .bloco');
+var linhas=document.querySelectorAll('#top25 .rank-linha');var ativo=null;
+blocos.forEach(function(b){{b.addEventListener('click',function(e){{
+var uf=b.textContent.trim().slice(0,2);
+if(ativo===uf){{ativo=null;b.classList.remove('selecionado');
+linhas.forEach(function(l){{l.style.display=''}});return}}
+e.preventDefault();ativo=uf;
+blocos.forEach(function(x){{x.classList.remove('selecionado')}});
+b.classList.add('selecionado');
+linhas.forEach(function(l){{l.style.display=l.dataset.uf===uf?'':'none'}});
+document.getElementById('top25').scrollIntoView({{behavior:'smooth',block:'start'}});
+}})}})}})();</script>
 """
     (SITE / "index.html").write_text(
         pagina("Capa", capa, rod, ativo="capa").replace("</style>", CSS_EXTRA + "</style>"), encoding="utf-8")
