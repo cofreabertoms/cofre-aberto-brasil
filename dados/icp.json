@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T22:48:54-04:00",
+  "geradoEm": "2026-12-16T11:40:17-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -17,21 +17,21 @@
       "nivel": 2,
       "nivelRotulo": "Conferência parcial",
       "ano": 2026,
-      "dataColeta": "2026-12-15T00:37:35",
-      "dataConferencia": "2026-12-15T00:37:35",
-      "fonte": "API do Senado Federal — 2026-12-15T00:37:35",
-      "origem": "migrado da base do Cofre Aberto MS, coleta de 2026-12-15T00:37:35",
+      "dataColeta": "2026-12-16T11:37:43",
+      "dataConferencia": "2026-12-16T11:37:43",
+      "fonte": "API do Senado Federal — 2026-12-16T11:37:43",
+      "origem": null,
       "metodoConferencia": "por unidade (senador): soma das notas da CEAPS lidas uma a uma × total declarado pela fonte oficial (cotaGastaAno), nos registros gravados da coleta; divergência sem tolerância",
       "cobertura": {
-        "unidadesBase": 80,
+        "unidadesBase": 81,
         "unidadesConferidas": 79,
         "unidade": "senador",
         "registrosBase": 17473,
         "registrosPorTotais": 17473,
         "registrosUmAUm": 0,
-        "percentualUnidades": 98.75,
+        "percentualUnidades": 97.53,
         "divergentes": 6,
-        "ls95": 8.75
+        "ls95": 8.64
       },
       "totais": {
         "somaNotas": 29099591.0,
@@ -42,7 +42,7 @@
         "P": 40,
         "A": 100,
         "I": 94.0,
-        "T": 100,
+        "T": 80,
         "R": 94.3,
         "F": null
       },
@@ -54,7 +54,7 @@
         },
         {
           "tipo": "cobertura",
-          "valor": 99.62,
+          "valor": 99.26,
           "limitou": false
         }
       ],
@@ -114,7 +114,7 @@
           "nivel": "ok"
         },
         {
-          "texto": "senadores sem total declarado na fonte (não verificado, fora da conferência): 1",
+          "texto": "senadores sem total declarado na fonte (não verificado, fora da conferência): 2",
           "nivel": "aviso"
         },
         {
@@ -150,7 +150,7 @@
         "totais"
       ],
       "limitacoes": [
-        "Sem total declarado na fonte (não verificado, fora da conferência): Jorge Kajuru (GO).",
+        "Sem total declarado na fonte (não verificado, fora da conferência): Gil Paraibano (PI), Jorge Kajuru (GO).",
         "A conferência compara os totais de cada senador; as notas individuais entram na soma, mas não são reconsultadas uma a uma na fonte a cada geração desta página.",
         "Integrações (F) não medida: ainda não há histórico de execuções da coleta registrado neste repositório."
       ],
