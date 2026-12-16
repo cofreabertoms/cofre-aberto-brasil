@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T20:15:18-04:00",
+  "geradoEm": "2026-12-15T22:48:54-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -525,7 +525,7 @@
       "nota": 50,
       "nivel": 1,
       "nivelRotulo": "Integridade interna",
-      "dataColeta": "2026-12-15T20:15:18-04:00",
+      "dataColeta": "2026-12-15T22:48:53-04:00",
       "dataConferencia": null,
       "fonte": "PNCP (Portal Nacional de Contratações Públicas); sanções CEIS/CNEP (CGU)",
       "fonteUrl": "https://pncp.gov.br",
@@ -550,6 +550,80 @@
       "limitacoes": [
         "Cobertura PNCP parcial e declarada por UF: listagem coletada em 4 de 27 UFs (AC, AL, AP, RR), completa em 0. UF não coletada é \"não verificado\", não zero contratação; PNCP sem registro localizado não prova que não houve contratação. Rodízio diário completa a cobertura.",
         "8081 compras analisadas e 58 alertas de regra objetiva publicados. Alerta é sinal de atenção por regra declarada, nunca acusação; valor de contrato não é valor pago. Sem conferência independente na fonte no formato do ICP, Precisão (P) e Integridade (I) valem 0."
+      ],
+      "arquivos": []
+    },
+    {
+      "id": "patrimonio-tse",
+      "nome": "Patrimônio declarado (TSE)",
+      "orgao": "TSE — dados abertos eleitorais",
+      "peso": 1,
+      "status": "so_testes_internos",
+      "statusRotulo": "Só testes internos (sem conferência na fonte)",
+      "nota": 50,
+      "nivel": 1,
+      "nivelRotulo": "Integridade interna",
+      "dataColeta": "2026-12-15T22:46:06-04:00",
+      "dataConferencia": null,
+      "fonte": "TSE — bens declarados na candidatura (2018/2022)",
+      "fonteUrl": "https://dadosabertos.tse.jus.br",
+      "metodoConferencia": "casamento único nome+UF+cargo; ambíguo descartado",
+      "cobertura": {
+        "unidadesBase": 593,
+        "unidadesConferidas": 509,
+        "unidade": "parlamentares com candidatura casada",
+        "percentualUnidades": 85.83,
+        "unidadesSemColeta": 84
+      },
+      "dimensoes": {
+        "P": null,
+        "A": 100,
+        "I": null,
+        "T": 100,
+        "R": null,
+        "F": null
+      },
+      "tetos": [],
+      "divergencias": [],
+      "limitacoes": [
+        "Valor declarado pelo candidato a custo de aquisição, sem auditoria do TSE; não é patrimônio atual nem prova de enriquecimento. Sem casamento exato = \"não verificado\" com motivo, nunca zero. Descrição dos bens não é publicada."
+      ],
+      "arquivos": []
+    },
+    {
+      "id": "parlamentares",
+      "nome": "Parlamentares — histórico, equipe e emendas na ficha",
+      "orgao": "Senado (adm) / CGU / Câmara e Senado (legislativo)",
+      "peso": 2,
+      "status": "so_testes_internos",
+      "statusRotulo": "Só testes internos (sem conferência na fonte)",
+      "nota": 50,
+      "nivel": 1,
+      "nivelRotulo": "Integridade interna",
+      "dataColeta": "2026-12-15T22:45:56-04:00",
+      "dataConferencia": null,
+      "fonte": "Senado administrativo (CEAPS histórico e servidores agregados), CGU (emendas por autor)",
+      "fonteUrl": "https://adm.senado.gov.br/adm-dadosabertos",
+      "metodoConferencia": "agregação com soma categorias = soma meses; equipe só agregada, sem nome de servidor",
+      "cobertura": {
+        "unidadesBase": 593,
+        "unidadesConferidas": 567,
+        "unidade": "parlamentares com emendas ligadas por nome exato revisado",
+        "percentualUnidades": 95.62,
+        "unidadesSemColeta": 26
+      },
+      "dimensoes": {
+        "P": null,
+        "A": 100,
+        "I": null,
+        "T": 100,
+        "R": null,
+        "F": null
+      },
+      "tetos": [],
+      "divergencias": [],
+      "limitacoes": [
+        "CEAPS histórico 2023–2025 agregado sem divergência interna; CEAP histórico, perfil, produção e votações da Câmara entram pela coleta legislativa no Actions (a fonte bloqueia a VM) e ficam \"não verificado\" até a primeira rodada fechar. Equipe da Câmara sem fonte estruturada confirmada: não verificado, sem nome de servidor."
       ],
       "arquivos": []
     }

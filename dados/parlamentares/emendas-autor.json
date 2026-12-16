@@ -1,0 +1,2977 @@
+{
+ "coletadoEm": "2026-12-15T22:46:06-04:00",
+ "fonte": "dados/emendas/2026/autores/*.json (autores individuais CGU já coletados)",
+ "metodologia": "Casamento por nome normalizado exato do autor CGU contra as listas atuais de deputados e senadores. Só casamento único entre as duas Casas; duvidoso não é forçado e entra em naoCasados com o motivo.",
+ "cobertura": {
+  "autores": 592,
+  "casados": 567,
+  "camara": 492,
+  "senado": 75,
+  "ambiguos": 0,
+  "semCasamento": 25
+ },
+ "autores": {
+  "1246": {
+   "casa": "camara",
+   "id": 74317,
+   "nome": "Júlio Cesar"
+  },
+  "1270": {
+   "casa": "camara",
+   "id": 141458,
+   "nome": "João Carlos Bacelar"
+  },
+  "1271": {
+   "casa": "camara",
+   "id": 74041,
+   "nome": "Luiz Couto"
+  },
+  "1277": {
+   "casa": "camara",
+   "id": 74043,
+   "nome": "Wellington Roberto"
+  },
+  "1283": {
+   "casa": "camara",
+   "id": 74044,
+   "nome": "Wilson Santiago"
+  },
+  "1310": {
+   "casa": "camara",
+   "id": 73701,
+   "nome": "Benedita da Silva"
+  },
+  "1331": {
+   "casa": "camara",
+   "id": 74057,
+   "nome": "Alice Portugal"
+  },
+  "1339": {
+   "casa": "camara",
+   "id": 74060,
+   "nome": "Daniel Almeida"
+  },
+  "1349": {
+   "casa": "camara",
+   "id": 74646,
+   "nome": "Aécio Neves"
+  },
+  "1403": {
+   "casa": "camara",
+   "id": 74156,
+   "nome": "Leonardo Monteiro"
+  },
+  "1405": {
+   "casa": "camara",
+   "id": 74158,
+   "nome": "Mário Heringer"
+  },
+  "1408": {
+   "casa": "camara",
+   "id": 74160,
+   "nome": "Patrus Ananias"
+  },
+  "1411": {
+   "casa": "camara",
+   "id": 74161,
+   "nome": "Reginaldo Lopes"
+  },
+  "1445": {
+   "casa": "camara",
+   "id": 74374,
+   "nome": "Geraldo Resende"
+  },
+  "1451": {
+   "casa": "camara",
+   "id": 74376,
+   "nome": "Vander Loubet"
+  },
+  "1468": {
+   "casa": "camara",
+   "id": 74171,
+   "nome": "Chico Alencar"
+  },
+  "1504": {
+   "casa": "camara",
+   "id": 74253,
+   "nome": "Julio Lopes"
+  },
+  "1527": {
+   "casa": "camara",
+   "id": 74262,
+   "nome": "Carlos Sampaio"
+  },
+  "1568": {
+   "casa": "camara",
+   "id": 74270,
+   "nome": "Gilberto Nascimento"
+  },
+  "1581": {
+   "casa": "camara",
+   "id": 74273,
+   "nome": "Jefferson Campos"
+  },
+  "1619": {
+   "casa": "camara",
+   "id": 74090,
+   "nome": "Átila Lins"
+  },
+  "1690": {
+   "casa": "camara",
+   "id": 73801,
+   "nome": "Renildo Calheiros"
+  },
+  "1775": {
+   "casa": "camara",
+   "id": 74848,
+   "nome": "Jandira Feghali"
+  },
+  "1867": {
+   "casa": "camara",
+   "id": 73778,
+   "nome": "Luiz Carlos Hauly"
+  },
+  "1960": {
+   "casa": "camara",
+   "id": 74371,
+   "nome": "Rubens Otoni"
+  },
+  "1983": {
+   "casa": "camara",
+   "id": 74398,
+   "nome": "Maria do Rosário"
+  },
+  "1986": {
+   "casa": "camara",
+   "id": 74400,
+   "nome": "Paulo Pimenta"
+  },
+  "2023": {
+   "casa": "senado",
+   "id": 825,
+   "nome": "Paulo Paim"
+  },
+  "2029": {
+   "casa": "senado",
+   "id": 631,
+   "nome": "Magno Malta"
+  },
+  "2038": {
+   "casa": "senado",
+   "id": 345,
+   "nome": "Flávio Arns"
+  },
+  "2083": {
+   "casa": "camara",
+   "id": 133439,
+   "nome": "André Figueiredo"
+  },
+  "2098": {
+   "casa": "camara",
+   "id": 136811,
+   "nome": "Afonso Hamm"
+  },
+  "2170": {
+   "casa": "camara",
+   "id": 141411,
+   "nome": "Dagoberto Nogueira"
+  },
+  "2210": {
+   "casa": "senado",
+   "id": 22,
+   "nome": "Esperidião Amin"
+  },
+  "2263": {
+   "casa": "senado",
+   "id": 35,
+   "nome": "Jader Barbalho"
+  },
+  "2289": {
+   "casa": "senado",
+   "id": 70,
+   "nome": "Renan Calheiros"
+  },
+  "2356": {
+   "casa": "camara",
+   "id": 141391,
+   "nome": "Arnaldo Jardim"
+  },
+  "2376": {
+   "casa": "senado",
+   "id": 4531,
+   "nome": "Jayme Campos"
+  },
+  "2388": {
+   "casa": "camara",
+   "id": 141408,
+   "nome": "Cleber Verde"
+  },
+  "2392": {
+   "casa": "camara",
+   "id": 141431,
+   "nome": "Fernando Coelho Filho"
+  },
+  "2397": {
+   "casa": "camara",
+   "id": 141450,
+   "nome": "Hugo Leal"
+  },
+  "2407": {
+   "casa": "camara",
+   "id": 141485,
+   "nome": "Luiz Carlos Busato"
+  },
+  "2441": {
+   "casa": "camara",
+   "id": 141464,
+   "nome": "José Airton Félix Cirilo"
+  },
+  "2446": {
+   "casa": "camara",
+   "id": 141459,
+   "nome": "João Maia"
+  },
+  "2456": {
+   "casa": "camara",
+   "id": 141421,
+   "nome": "Eduardo da Fonte"
+  },
+  "2468": {
+   "casa": "camara",
+   "id": 139285,
+   "nome": "Lídice da Mata"
+  },
+  "2471": {
+   "casa": "camara",
+   "id": 73808,
+   "nome": "Sérgio Brito"
+  },
+  "2482": {
+   "casa": "camara",
+   "id": 141487,
+   "nome": "Luiz Fernando Faria"
+  },
+  "2487": {
+   "casa": "camara",
+   "id": 141516,
+   "nome": "Paulo Abi-Ackel"
+  },
+  "2488": {
+   "casa": "camara",
+   "id": 141531,
+   "nome": "Rodrigo de Castro"
+  },
+  "2517": {
+   "casa": "camara",
+   "id": 141555,
+   "nome": "Vinicius Carvalho"
+  },
+  "2520": {
+   "casa": "camara",
+   "id": 141398,
+   "nome": "Carlos Zarattini"
+  },
+  "2528": {
+   "casa": "camara",
+   "id": 141456,
+   "nome": "Jilmar Tatto"
+  },
+  "2532": {
+   "casa": "camara",
+   "id": 141518,
+   "nome": "Paulinho da Força"
+  },
+  "2553": {
+   "casa": "camara",
+   "id": 141533,
+   "nome": "Rodrigo Rollemberg"
+  },
+  "2601": {
+   "casa": "camara",
+   "id": 150418,
+   "nome": "Márcio Marinho"
+  },
+  "2616": {
+   "casa": "camara",
+   "id": 152605,
+   "nome": "Glauber Braga"
+  },
+  "2675": {
+   "casa": "camara",
+   "id": 160641,
+   "nome": "Professora Marcivania"
+  },
+  "2676": {
+   "casa": "camara",
+   "id": 160591,
+   "nome": "Vinicius Gurgel"
+  },
+  "2686": {
+   "casa": "camara",
+   "id": 123756,
+   "nome": "Antônia Lúcia"
+  },
+  "2700": {
+   "casa": "camara",
+   "id": 62881,
+   "nome": "Danilo Forte"
+  },
+  "2701": {
+   "casa": "camara",
+   "id": 143632,
+   "nome": "Domingos Neto"
+  },
+  "2711": {
+   "casa": "camara",
+   "id": 160527,
+   "nome": "Aguinaldo Ribeiro"
+  },
+  "2712": {
+   "casa": "camara",
+   "id": 160674,
+   "nome": "Hugo Motta"
+  },
+  "2714": {
+   "casa": "camara",
+   "id": 160629,
+   "nome": "Romero Rodrigues"
+  },
+  "2715": {
+   "casa": "camara",
+   "id": 160635,
+   "nome": "Ruy Carneiro"
+  },
+  "2718": {
+   "casa": "camara",
+   "id": 160665,
+   "nome": "Augusto Coutinho"
+  },
+  "2724": {
+   "casa": "camara",
+   "id": 160642,
+   "nome": "Pastor Eurico"
+  },
+  "2726": {
+   "casa": "camara",
+   "id": 160541,
+   "nome": "Arthur Lira"
+  },
+  "2737": {
+   "casa": "camara",
+   "id": 160553,
+   "nome": "Antonio Brito"
+  },
+  "2739": {
+   "casa": "camara",
+   "id": 160600,
+   "nome": "Arthur Oliveira Maia"
+  },
+  "2742": {
+   "casa": "camara",
+   "id": 160666,
+   "nome": "Félix Mendonça Júnior"
+  },
+  "2750": {
+   "casa": "camara",
+   "id": 160610,
+   "nome": "Valmir Assunção"
+  },
+  "2751": {
+   "casa": "camara",
+   "id": 160569,
+   "nome": "Waldenor Pereira"
+  },
+  "2754": {
+   "casa": "camara",
+   "id": 160588,
+   "nome": "Diego Andrade"
+  },
+  "2755": {
+   "casa": "camara",
+   "id": 160599,
+   "nome": "Dimas Fabiano"
+  },
+  "2756": {
+   "casa": "camara",
+   "id": 160758,
+   "nome": "Domingos Sávio"
+  },
+  "2759": {
+   "casa": "camara",
+   "id": 160640,
+   "nome": "Eros Biondini"
+  },
+  "2762": {
+   "casa": "camara",
+   "id": 160510,
+   "nome": "Luis Tibé"
+  },
+  "2764": {
+   "casa": "camara",
+   "id": 160556,
+   "nome": "Padre João"
+  },
+  "2768": {
+   "casa": "camara",
+   "id": 160518,
+   "nome": "Weliton Prado"
+  },
+  "2769": {
+   "casa": "camara",
+   "id": 160632,
+   "nome": "Zé Silva"
+  },
+  "2774": {
+   "casa": "camara",
+   "id": 160517,
+   "nome": "Paulo Folletto"
+  },
+  "2778": {
+   "casa": "camara",
+   "id": 160512,
+   "nome": "Aureo Ribeiro"
+  },
+  "2787": {
+   "casa": "camara",
+   "id": 122158,
+   "nome": "Pedro Paulo"
+  },
+  "2796": {
+   "casa": "camara",
+   "id": 160545,
+   "nome": "Alexandre Leite"
+  },
+  "2802": {
+   "casa": "camara",
+   "id": 160548,
+   "nome": "Jonas Donizette"
+  },
+  "2812": {
+   "casa": "camara",
+   "id": 160601,
+   "nome": "Pr. Marco Feliciano"
+  },
+  "2813": {
+   "casa": "camara",
+   "id": 160558,
+   "nome": "Paulo Freire Costa"
+  },
+  "2818": {
+   "casa": "camara",
+   "id": 160976,
+   "nome": "Tiririca"
+  },
+  "2826": {
+   "casa": "camara",
+   "id": 160575,
+   "nome": "Erika Kokay"
+  },
+  "2833": {
+   "casa": "camara",
+   "id": 160598,
+   "nome": "Flávia Morais"
+  },
+  "2847": {
+   "casa": "camara",
+   "id": 160621,
+   "nome": "Sandro Alex"
+  },
+  "2849": {
+   "casa": "camara",
+   "id": 160592,
+   "nome": "Zeca Dirceu"
+  },
+  "2855": {
+   "casa": "camara",
+   "id": 160604,
+   "nome": "Pedro Uczai"
+  },
+  "2858": {
+   "casa": "camara",
+   "id": 160559,
+   "nome": "Alceu Moreira"
+  },
+  "2861": {
+   "casa": "camara",
+   "id": 160552,
+   "nome": "Danrlei de Deus Hinterholz"
+  },
+  "2862": {
+   "casa": "camara",
+   "id": 160538,
+   "nome": "Bohn Gass"
+  },
+  "2863": {
+   "casa": "camara",
+   "id": 160673,
+   "nome": "Giovani Cherini"
+  },
+  "2867": {
+   "casa": "camara",
+   "id": 160535,
+   "nome": "Marcon"
+  },
+  "2871": {
+   "casa": "camara",
+   "id": 160508,
+   "nome": "Afonso Florence"
+  },
+  "2874": {
+   "casa": "camara",
+   "id": 162332,
+   "nome": "Luiz Nishimori"
+  },
+  "2885": {
+   "casa": "senado",
+   "id": 5008,
+   "nome": "Humberto Costa"
+  },
+  "2909": {
+   "casa": "senado",
+   "id": 4994,
+   "nome": "Eduardo Braga"
+  },
+  "2914": {
+   "casa": "senado",
+   "id": 4560,
+   "nome": "Sérgio Petecão"
+  },
+  "2919": {
+   "casa": "senado",
+   "id": 5012,
+   "nome": "Randolfe Rodrigues"
+  },
+  "2924": {
+   "casa": "camara",
+   "id": 92776,
+   "nome": "Stefano Aguiar"
+  },
+  "2935": {
+   "casa": "camara",
+   "id": 166402,
+   "nome": "Magda Mofatto"
+  },
+  "2969": {
+   "casa": "senado",
+   "id": 5070,
+   "nome": "Wilder Morais"
+  },
+  "2973": {
+   "casa": "camara",
+   "id": 171617,
+   "nome": "Paulão"
+  },
+  "2979": {
+   "casa": "camara",
+   "id": 171623,
+   "nome": "Fabio Reis"
+  },
+  "3020": {
+   "casa": "camara",
+   "id": 178835,
+   "nome": "Afonso Motta"
+  },
+  "3037": {
+   "casa": "camara",
+   "id": 178972,
+   "nome": "Alex Manente"
+  },
+  "3041": {
+   "casa": "camara",
+   "id": 178927,
+   "nome": "Aliel Machado"
+  },
+  "3042": {
+   "casa": "camara",
+   "id": 178937,
+   "nome": "Altineu Côrtes"
+  },
+  "3043": {
+   "casa": "camara",
+   "id": 178881,
+   "nome": "Aluisio Mendes"
+  },
+  "3045": {
+   "casa": "camara",
+   "id": 178831,
+   "nome": "André Abdon"
+  },
+  "3046": {
+   "casa": "camara",
+   "id": 178882,
+   "nome": "André Fufuca"
+  },
+  "3051": {
+   "casa": "camara",
+   "id": 69871,
+   "nome": "Bacelar"
+  },
+  "3052": {
+   "casa": "camara",
+   "id": 178975,
+   "nome": "Baleia Rossi"
+  },
+  "3064": {
+   "casa": "camara",
+   "id": 178829,
+   "nome": "Capitão Augusto"
+  },
+  "3067": {
+   "casa": "camara",
+   "id": 178962,
+   "nome": "Carlos Gomes"
+  },
+  "3068": {
+   "casa": "camara",
+   "id": 178993,
+   "nome": "Carlos Henrique Gaguim"
+  },
+  "3070": {
+   "casa": "camara",
+   "id": 178876,
+   "nome": "Célio Silveira"
+  },
+  "3077": {
+   "casa": "camara",
+   "id": 178963,
+   "nome": "Covatti Filho"
+  },
+  "3082": {
+   "casa": "camara",
+   "id": 178908,
+   "nome": "Delegado Éder Mauro"
+  },
+  "3084": {
+   "casa": "camara",
+   "id": 178929,
+   "nome": "Diego Garcia"
+  },
+  "3091": {
+   "casa": "camara",
+   "id": 178854,
+   "nome": "Elmar Nascimento"
+  },
+  "3093": {
+   "casa": "camara",
+   "id": 178871,
+   "nome": "Evair Vieira de Melo"
+  },
+  "3101": {
+   "casa": "camara",
+   "id": 178905,
+   "nome": "Fabio Garcia"
+  },
+  "3134": {
+   "casa": "camara",
+   "id": 66828,
+   "nome": "Fausto Pinato"
+  },
+  "3135": {
+   "casa": "camara",
+   "id": 73433,
+   "nome": "Arlindo Chinaglia"
+  },
+  "3160": {
+   "casa": "camara",
+   "id": 73441,
+   "nome": "Celso Russomanno"
+  },
+  "3166": {
+   "casa": "camara",
+   "id": 74537,
+   "nome": "Claudio Cajado"
+  },
+  "3176": {
+   "casa": "camara",
+   "id": 73768,
+   "nome": "Dilceu Sperafico"
+  },
+  "3187": {
+   "casa": "camara",
+   "id": 72442,
+   "nome": "Felipe Carreras"
+  },
+  "3188": {
+   "casa": "camara",
+   "id": 74075,
+   "nome": "Elcione Barbalho"
+  },
+  "3235": {
+   "casa": "camara",
+   "id": 178966,
+   "nome": "Geovania de Sá"
+  },
+  "3239": {
+   "casa": "camara",
+   "id": 74550,
+   "nome": "João Leão"
+  },
+  "3260": {
+   "casa": "camara",
+   "id": 74079,
+   "nome": "José Priante"
+  },
+  "3262": {
+   "casa": "camara",
+   "id": 74554,
+   "nome": "José Rocha"
+  },
+  "3268": {
+   "casa": "camara",
+   "id": 74856,
+   "nome": "Laura Carneiro"
+  },
+  "3273": {
+   "casa": "camara",
+   "id": 74858,
+   "nome": "Lindbergh Farias"
+  },
+  "3298": {
+   "casa": "camara",
+   "id": 178964,
+   "nome": "Heitor Schuch"
+  },
+  "3299": {
+   "casa": "camara",
+   "id": 74428,
+   "nome": "Mendonça Filho"
+  },
+  "3312": {
+   "casa": "camara",
+   "id": 178873,
+   "nome": "Helder Salomão"
+  },
+  "3328": {
+   "casa": "camara",
+   "id": 74084,
+   "nome": "Raimundo Santos"
+  },
+  "3332": {
+   "casa": "camara",
+   "id": 73788,
+   "nome": "Ricardo Barros"
+  },
+  "3393": {
+   "casa": "camara",
+   "id": 178884,
+   "nome": "Hildo Rocha"
+  },
+  "3496": {
+   "casa": "camara",
+   "id": 74356,
+   "nome": "Silas Câmara"
+  },
+  "3530": {
+   "casa": "camara",
+   "id": 74467,
+   "nome": "Damião Feliciano"
+  },
+  "3539": {
+   "casa": "camara",
+   "id": 74478,
+   "nome": "Luciano Bivar"
+  },
+  "3568": {
+   "casa": "camara",
+   "id": 74574,
+   "nome": "Paulo Magalhães"
+  },
+  "3595": {
+   "casa": "camara",
+   "id": 74585,
+   "nome": "Lincoln Portela"
+  },
+  "3611": {
+   "casa": "camara",
+   "id": 74784,
+   "nome": "Luiza Erundina"
+  },
+  "3630": {
+   "casa": "camara",
+   "id": 73579,
+   "nome": "Alberto Fraga"
+  },
+  "3666": {
+   "casa": "camara",
+   "id": 73486,
+   "nome": "Pompeo de Mattos"
+  },
+  "3691": {
+   "casa": "camara",
+   "id": 178970,
+   "nome": "João Daniel"
+  },
+  "3692": {
+   "casa": "camara",
+   "id": 178910,
+   "nome": "Joaquim Passarinho"
+  },
+  "3694": {
+   "casa": "camara",
+   "id": 178857,
+   "nome": "Jorge Solla"
+  },
+  "3699": {
+   "casa": "camara",
+   "id": 178886,
+   "nome": "Juscelino Filho"
+  },
+  "3702": {
+   "casa": "camara",
+   "id": 178832,
+   "nome": "Leandre"
+  },
+  "3705": {
+   "casa": "camara",
+   "id": 178931,
+   "nome": "Luciano Ducci"
+  },
+  "3706": {
+   "casa": "camara",
+   "id": 178954,
+   "nome": "Lucio Mosquini"
+  },
+  "3710": {
+   "casa": "camara",
+   "id": 178866,
+   "nome": "Luizianne Lins"
+  },
+  "3713": {
+   "casa": "camara",
+   "id": 179000,
+   "nome": "Marcelo Álvaro Antônio"
+  },
+  "3717": {
+   "casa": "camara",
+   "id": 178983,
+   "nome": "Marcio Alvino"
+  },
+  "3718": {
+   "casa": "camara",
+   "id": 179001,
+   "nome": "Márcio Biolchi"
+  },
+  "3724": {
+   "casa": "camara",
+   "id": 178943,
+   "nome": "Marcos Soares"
+  },
+  "3727": {
+   "casa": "camara",
+   "id": 178858,
+   "nome": "Mário Negromonte Jr."
+  },
+  "3728": {
+   "casa": "camara",
+   "id": 178843,
+   "nome": "Marx Beltrão"
+  },
+  "3730": {
+   "casa": "camara",
+   "id": 178985,
+   "nome": "Miguel Lombardi"
+  },
+  "3731": {
+   "casa": "camara",
+   "id": 178895,
+   "nome": "Misael Varella"
+  },
+  "3733": {
+   "casa": "camara",
+   "id": 178997,
+   "nome": "Moses Rodrigues"
+  },
+  "3734": {
+   "casa": "camara",
+   "id": 178896,
+   "nome": "Newton Cardoso Jr"
+  },
+  "3735": {
+   "casa": "camara",
+   "id": 178986,
+   "nome": "Nilto Tatto"
+  },
+  "3737": {
+   "casa": "camara",
+   "id": 178987,
+   "nome": "Orlando Silva"
+  },
+  "3738": {
+   "casa": "camara",
+   "id": 178860,
+   "nome": "Paulo Azi"
+  },
+  "3746": {
+   "casa": "camara",
+   "id": 178989,
+   "nome": "Renata Abreu"
+  },
+  "3756": {
+   "casa": "camara",
+   "id": 178945,
+   "nome": "Rosangela Gomes"
+  },
+  "3758": {
+   "casa": "camara",
+   "id": 178887,
+   "nome": "Rubens Pereira Júnior"
+  },
+  "3765": {
+   "casa": "camara",
+   "id": 178946,
+   "nome": "Soraya Santos"
+  },
+  "3766": {
+   "casa": "camara",
+   "id": 178947,
+   "nome": "Sóstenes Cavalcante"
+  },
+  "3771": {
+   "casa": "camara",
+   "id": 178934,
+   "nome": "Toninho Wandscheer"
+  },
+  "3775": {
+   "casa": "camara",
+   "id": 137070,
+   "nome": "Vicentinho Júnior"
+  },
+  "3777": {
+   "casa": "camara",
+   "id": 178992,
+   "nome": "Vitor Lippi"
+  },
+  "3787": {
+   "casa": "senado",
+   "id": 3830,
+   "nome": "Davi Alcolumbre"
+  },
+  "3794": {
+   "casa": "senado",
+   "id": 5525,
+   "nome": "Omar Aziz"
+  },
+  "3795": {
+   "casa": "senado",
+   "id": 5523,
+   "nome": "Otto Alencar"
+  },
+  "3799": {
+   "casa": "senado",
+   "id": 5322,
+   "nome": "Romário"
+  },
+  "3805": {
+   "casa": "senado",
+   "id": 1173,
+   "nome": "Wellington Fagundes"
+  },
+  "3809": {
+   "casa": "camara",
+   "id": 178933,
+   "nome": "Sergio Souza"
+  },
+  "3813": {
+   "casa": "camara",
+   "id": 92699,
+   "nome": "Fernando Monteiro"
+  },
+  "3822": {
+   "casa": "camara",
+   "id": 188097,
+   "nome": "Merlong Solano"
+  },
+  "3827": {
+   "casa": "camara",
+   "id": 191923,
+   "nome": "Flávio Nogueira"
+  },
+  "3893": {
+   "casa": "camara",
+   "id": 81055,
+   "nome": "Márcio Jerry"
+  },
+  "3897": {
+   "casa": "camara",
+   "id": 204379,
+   "nome": "Acácio Favacho"
+  },
+  "3898": {
+   "casa": "camara",
+   "id": 204560,
+   "nome": "Adolfo Viana"
+  },
+  "3899": {
+   "casa": "camara",
+   "id": 204528,
+   "nome": "Adriana Ventura"
+  },
+  "3900": {
+   "casa": "camara",
+   "id": 121948,
+   "nome": "Adriano do Baldy"
+  },
+  "3901": {
+   "casa": "camara",
+   "id": 204495,
+   "nome": "Airton Faleiro"
+  },
+  "3902": {
+   "casa": "camara",
+   "id": 204549,
+   "nome": "AJ Albuquerque"
+  },
+  "3905": {
+   "casa": "camara",
+   "id": 204501,
+   "nome": "Alencar Santana"
+  },
+  "3912": {
+   "casa": "camara",
+   "id": 204356,
+   "nome": "Amaro Neto"
+  },
+  "3913": {
+   "casa": "camara",
+   "id": 204423,
+   "nome": "André Ferreira"
+  },
+  "3914": {
+   "casa": "camara",
+   "id": 204515,
+   "nome": "André Janones"
+  },
+  "3917": {
+   "casa": "camara",
+   "id": 109429,
+   "nome": "Benes Leocádio"
+  },
+  "3918": {
+   "casa": "camara",
+   "id": 204358,
+   "nome": "Beto Pereira"
+  },
+  "3919": {
+   "casa": "camara",
+   "id": 204374,
+   "nome": "Bia Kicis"
+  },
+  "3920": {
+   "casa": "camara",
+   "id": 204388,
+   "nome": "Bibo Nunes"
+  },
+  "3924": {
+   "casa": "camara",
+   "id": 204520,
+   "nome": "Junio Amaral"
+  },
+  "3926": {
+   "casa": "camara",
+   "id": 204572,
+   "nome": "Capitão Alberto Neto"
+  },
+  "3929": {
+   "casa": "camara",
+   "id": 204361,
+   "nome": "Carlos Chiodini"
+  },
+  "3930": {
+   "casa": "camara",
+   "id": 204460,
+   "nome": "Carlos Jordy"
+  },
+  "3931": {
+   "casa": "camara",
+   "id": 204426,
+   "nome": "Carlos Veras"
+  },
+  "3932": {
+   "casa": "camara",
+   "id": 204369,
+   "nome": "Caroline de Toni"
+  },
+  "3936": {
+   "casa": "camara",
+   "id": 204488,
+   "nome": "Célio Studart"
+  },
+  "3937": {
+   "casa": "camara",
+   "id": 204496,
+   "nome": "Celso Sabino"
+  },
+  "3938": {
+   "casa": "camara",
+   "id": 204504,
+   "nome": "Cezinha de Madureira"
+  },
+  "3942": {
+   "casa": "camara",
+   "id": 204462,
+   "nome": "Chris Tonietto"
+  },
+  "3945": {
+   "casa": "camara",
+   "id": 204378,
+   "nome": "Coronel Chrisóstomo"
+  },
+  "3948": {
+   "casa": "camara",
+   "id": 204355,
+   "nome": "Da Vitoria"
+  },
+  "3949": {
+   "casa": "camara",
+   "id": 204367,
+   "nome": "Daniel Freitas"
+  },
+  "3951": {
+   "casa": "camara",
+   "id": 204409,
+   "nome": "Daniel Trzeciak"
+  },
+  "3952": {
+   "casa": "camara",
+   "id": 204459,
+   "nome": "Daniela do Waguinho"
+  },
+  "3955": {
+   "casa": "camara",
+   "id": 204511,
+   "nome": "David Soares"
+  },
+  "3957": {
+   "casa": "camara",
+   "id": 204512,
+   "nome": "Delegado Marcelo Freitas"
+  },
+  "3960": {
+   "casa": "camara",
+   "id": 204518,
+   "nome": "Dr. Frederico"
+  },
+  "3961": {
+   "casa": "camara",
+   "id": 204481,
+   "nome": "Dr. Jaziel"
+  },
+  "3963": {
+   "casa": "camara",
+   "id": 204450,
+   "nome": "Doutor Luizinho"
+  },
+  "3964": {
+   "casa": "camara",
+   "id": 204351,
+   "nome": "Dr. Luiz Ovando"
+  },
+  "3965": {
+   "casa": "camara",
+   "id": 204412,
+   "nome": "Dr. Zacharias Calil"
+  },
+  "3970": {
+   "casa": "camara",
+   "id": 204541,
+   "nome": "Eduardo Bismarck"
+  },
+  "3973": {
+   "casa": "camara",
+   "id": 204364,
+   "nome": "Eli Borges"
+  },
+  "3975": {
+   "casa": "camara",
+   "id": 198783,
+   "nome": "Emanuel Pinheiro Neto"
+  },
+  "3976": {
+   "casa": "camara",
+   "id": 161550,
+   "nome": "Emidinho Madeira"
+  },
+  "3978": {
+   "casa": "camara",
+   "id": 204482,
+   "nome": "Euclydes Pettersen"
+  },
+  "3980": {
+   "casa": "camara",
+   "id": 204368,
+   "nome": "Fabio Schiochet"
+  },
+  "3982": {
+   "casa": "camara",
+   "id": 204398,
+   "nome": "Felipe Francischini"
+  },
+  "3984": {
+   "casa": "camara",
+   "id": 204407,
+   "nome": "Fernanda Melchionna"
+  },
+  "3985": {
+   "casa": "camara",
+   "id": 204427,
+   "nome": "Fernando Rodolfo"
+  },
+  "3986": {
+   "casa": "camara",
+   "id": 204411,
+   "nome": "Filipe Barros"
+  },
+  "3991": {
+   "casa": "camara",
+   "id": 204494,
+   "nome": "Fred Costa"
+  },
+  "3994": {
+   "casa": "camara",
+   "id": 204473,
+   "nome": "General Girão"
+  },
+  "3997": {
+   "casa": "camara",
+   "id": 204394,
+   "nome": "Gervásio Maia"
+  },
+  "3999": {
+   "casa": "camara",
+   "id": 204491,
+   "nome": "Gilberto Abramo"
+  },
+  "4014": {
+   "casa": "camara",
+   "id": 204456,
+   "nome": "Gutemberg Reis"
+  },
+  "4016": {
+   "casa": "camara",
+   "id": 204539,
+   "nome": "Hercílio Coelho Diniz"
+  },
+  "4018": {
+   "casa": "camara",
+   "id": 204436,
+   "nome": "Isnaldo Bulhões Jr."
+  },
+  "4023": {
+   "casa": "camara",
+   "id": 204391,
+   "nome": "José Nelto"
+  },
+  "4024": {
+   "casa": "camara",
+   "id": 204563,
+   "nome": "Josimar Maranhãozinho"
+  },
+  "4026": {
+   "casa": "camara",
+   "id": 204457,
+   "nome": "Juninho do Pneu"
+  },
+  "4027": {
+   "casa": "camara",
+   "id": 204497,
+   "nome": "Júnior Ferrari"
+  },
+  "4028": {
+   "casa": "camara",
+   "id": 204550,
+   "nome": "Júnior Mano"
+  },
+  "4029": {
+   "casa": "camara",
+   "id": 98057,
+   "nome": "Lafayette de Andrada"
+  },
+  "4031": {
+   "casa": "camara",
+   "id": 92102,
+   "nome": "Leur Lomanto Júnior"
+  },
+  "4033": {
+   "casa": "camara",
+   "id": 204404,
+   "nome": "Lucas Redecker"
+  },
+  "4034": {
+   "casa": "camara",
+   "id": 204410,
+   "nome": "Luisa Canziani"
+  },
+  "4035": {
+   "casa": "camara",
+   "id": 204485,
+   "nome": "Luiz Carlos Motta"
+  },
+  "4036": {
+   "casa": "camara",
+   "id": 204526,
+   "nome": "Luiz Philippe de Orleans e Bragança"
+  },
+  "4040": {
+   "casa": "camara",
+   "id": 133810,
+   "nome": "Marcelo Moraes"
+  },
+  "4042": {
+   "casa": "camara",
+   "id": 204431,
+   "nome": "Marcos Aurélio Sampaio"
+  },
+  "4046": {
+   "casa": "camara",
+   "id": 204486,
+   "nome": "Mauro Benevides Filho"
+  },
+  "4047": {
+   "casa": "camara",
+   "id": 204449,
+   "nome": "Nelson Barbudo"
+  },
+  "4049": {
+   "casa": "camara",
+   "id": 204498,
+   "nome": "Olival Marques"
+  },
+  "4051": {
+   "casa": "camara",
+   "id": 204441,
+   "nome": "Otoni de Paula"
+  },
+  "4052": {
+   "casa": "camara",
+   "id": 204570,
+   "nome": "Pastor Gil"
+  },
+  "4056": {
+   "casa": "camara",
+   "id": 204395,
+   "nome": "Pedro Lupion"
+  },
+  "4057": {
+   "casa": "camara",
+   "id": 204524,
+   "nome": "Pinheirinho"
+  },
+  "4058": {
+   "casa": "camara",
+   "id": 204390,
+   "nome": "Professor Alcides"
+  },
+  "4062": {
+   "casa": "camara",
+   "id": 204362,
+   "nome": "Ricardo Guidi"
+  },
+  "4064": {
+   "casa": "camara",
+   "id": 204480,
+   "nome": "Rogério Correia"
+  },
+  "4066": {
+   "casa": "camara",
+   "id": 204387,
+   "nome": "Sargento Fahur"
+  },
+  "4068": {
+   "casa": "camara",
+   "id": 204557,
+   "nome": "Sidney Leite"
+  },
+  "4070": {
+   "casa": "camara",
+   "id": 204464,
+   "nome": "Talíria Petrone"
+  },
+  "4071": {
+   "casa": "camara",
+   "id": 143084,
+   "nome": "Tiago Dimas"
+  },
+  "4073": {
+   "casa": "camara",
+   "id": 204416,
+   "nome": "Sanderson"
+  },
+  "4074": {
+   "casa": "camara",
+   "id": 204396,
+   "nome": "Vermelho"
+  },
+  "4077": {
+   "casa": "camara",
+   "id": 204517,
+   "nome": "Zé Vitor"
+  },
+  "4078": {
+   "casa": "senado",
+   "id": 285,
+   "nome": "Marcio Bittar"
+  },
+  "4079": {
+   "casa": "senado",
+   "id": 5926,
+   "nome": "Lucas Barreto"
+  },
+  "4080": {
+   "casa": "senado",
+   "id": 581,
+   "nome": "Jaques Wagner"
+  },
+  "4081": {
+   "casa": "senado",
+   "id": 5973,
+   "nome": "Cid Gomes"
+  },
+  "4083": {
+   "casa": "senado",
+   "id": 5899,
+   "nome": "Vanderlan Cardoso"
+  },
+  "4084": {
+   "casa": "senado",
+   "id": 5411,
+   "nome": "Weverton"
+  },
+  "4086": {
+   "casa": "senado",
+   "id": 5988,
+   "nome": "Soraya Thronicke"
+  },
+  "4087": {
+   "casa": "senado",
+   "id": 5990,
+   "nome": "Carlos Viana"
+  },
+  "4088": {
+   "casa": "senado",
+   "id": 5748,
+   "nome": "Veneziano Vital do Rêgo"
+  },
+  "4089": {
+   "casa": "senado",
+   "id": 5924,
+   "nome": "Oriovisto Guimarães"
+  },
+  "4091": {
+   "casa": "senado",
+   "id": 5783,
+   "nome": "Zenaide Maia"
+  },
+  "4092": {
+   "casa": "senado",
+   "id": 475,
+   "nome": "Confúcio Moura"
+  },
+  "4094": {
+   "casa": "senado",
+   "id": 5376,
+   "nome": "Mara Gabrilli"
+  },
+  "4095": {
+   "casa": "senado",
+   "id": 5352,
+   "nome": "Rogério Carvalho"
+  },
+  "4096": {
+   "casa": "senado",
+   "id": 5385,
+   "nome": "Irajá"
+  },
+  "4100": {
+   "casa": "camara",
+   "id": 198197,
+   "nome": "Greyce Elias"
+  },
+  "4101": {
+   "casa": "camara",
+   "id": 204408,
+   "nome": "Gustinho Ribeiro"
+  },
+  "4102": {
+   "casa": "camara",
+   "id": 204444,
+   "nome": "Helio Lopes"
+  },
+  "4110": {
+   "casa": "camara",
+   "id": 204372,
+   "nome": "Julio Cesar Ribeiro"
+  },
+  "4111": {
+   "casa": "camara",
+   "id": 204574,
+   "nome": "Junior Lourenço"
+  },
+  "4116": {
+   "casa": "camara",
+   "id": 156190,
+   "nome": "Marcel van Hattem"
+  },
+  "4119": {
+   "casa": "camara",
+   "id": 204540,
+   "nome": "Maria Rosas"
+  },
+  "4120": {
+   "casa": "camara",
+   "id": 204566,
+   "nome": "Marreca Filho"
+  },
+  "4125": {
+   "casa": "camara",
+   "id": 122974,
+   "nome": "Pedro Lucas Fernandes"
+  },
+  "4128": {
+   "casa": "camara",
+   "id": 204567,
+   "nome": "Raimundo Costa"
+  },
+  "4130": {
+   "casa": "camara",
+   "id": 204535,
+   "nome": "Sâmia Bomfim"
+  },
+  "4132": {
+   "casa": "camara",
+   "id": 204534,
+   "nome": "Tabata Amaral"
+  },
+  "4136": {
+   "casa": "senado",
+   "id": 4770,
+   "nome": "Izalci Lucas"
+  },
+  "4137": {
+   "casa": "senado",
+   "id": 5502,
+   "nome": "Plínio Valério"
+  },
+  "4138": {
+   "casa": "senado",
+   "id": 5976,
+   "nome": "Eduardo Girão"
+  },
+  "4139": {
+   "casa": "senado",
+   "id": 5718,
+   "nome": "Eliziane Gama"
+  },
+  "4141": {
+   "casa": "senado",
+   "id": 5998,
+   "nome": "Daniella Ribeiro"
+  },
+  "4142": {
+   "casa": "senado",
+   "id": 5959,
+   "nome": "Styvenson Valentim"
+  },
+  "4143": {
+   "casa": "senado",
+   "id": 470,
+   "nome": "Chico Rodrigues"
+  },
+  "4144": {
+   "casa": "senado",
+   "id": 5982,
+   "nome": "Alessandro Vieira"
+  },
+  "4148": {
+   "casa": "camara",
+   "id": 204508,
+   "nome": "Igor Timo"
+  },
+  "4152": {
+   "casa": "camara",
+   "id": 205550,
+   "nome": "Jorge Braz"
+  },
+  "4153": {
+   "casa": "camara",
+   "id": 204472,
+   "nome": "José Medeiros"
+  },
+  "4154": {
+   "casa": "camara",
+   "id": 204474,
+   "nome": "Juarez Costa"
+  },
+  "4155": {
+   "casa": "camara",
+   "id": 204536,
+   "nome": "Kim Kataguiri"
+  },
+  "4158": {
+   "casa": "camara",
+   "id": 204455,
+   "nome": "Luiz Lima"
+  },
+  "4161": {
+   "casa": "camara",
+   "id": 204506,
+   "nome": "Marcos Pereira"
+  },
+  "4163": {
+   "casa": "camara",
+   "id": 204453,
+   "nome": "Natália Bonavides"
+  },
+  "4164": {
+   "casa": "camara",
+   "id": 204479,
+   "nome": "Nicoletti"
+  },
+  "4166": {
+   "casa": "camara",
+   "id": 204553,
+   "nome": "Pastor Sargento Isidório"
+  },
+  "4167": {
+   "casa": "camara",
+   "id": 204492,
+   "nome": "Paulo Guedes"
+  },
+  "4168": {
+   "casa": "camara",
+   "id": 204406,
+   "nome": "Pedro Westphalen"
+  },
+  "4171": {
+   "casa": "camara",
+   "id": 204525,
+   "nome": "Rosana Valle"
+  },
+  "4173": {
+   "casa": "camara",
+   "id": 204360,
+   "nome": "Silvia Cristina"
+  },
+  "4175": {
+   "casa": "camara",
+   "id": 157130,
+   "nome": "Túlio Gadêlha"
+  },
+  "4179": {
+   "casa": "senado",
+   "id": 5967,
+   "nome": "Angelo Coronel"
+  },
+  "4180": {
+   "casa": "senado",
+   "id": 5953,
+   "nome": "Fabiano Contarato"
+  },
+  "4181": {
+   "casa": "senado",
+   "id": 5985,
+   "nome": "Nelsinho Trad"
+  },
+  "4182": {
+   "casa": "senado",
+   "id": 3806,
+   "nome": "Zequinha Marinho"
+  },
+  "4183": {
+   "casa": "senado",
+   "id": 742,
+   "nome": "Marcelo Castro"
+  },
+  "4184": {
+   "casa": "senado",
+   "id": 1186,
+   "nome": "Luis Carlos Heinze"
+  },
+  "4186": {
+   "casa": "senado",
+   "id": 3777,
+   "nome": "Eduardo Gomes"
+  },
+  "4190": {
+   "casa": "camara",
+   "id": 209189,
+   "nome": "Joseildo Ramos"
+  },
+  "4201": {
+   "casa": "senado",
+   "id": 6295,
+   "nome": "Carlos Fávaro"
+  },
+  "4202": {
+   "casa": "camara",
+   "id": 213762,
+   "nome": "Carla Dickson"
+  },
+  "4209": {
+   "casa": "camara",
+   "id": 214694,
+   "nome": "Jorge Goetten"
+  },
+  "4210": {
+   "casa": "senado",
+   "id": 5936,
+   "nome": "Carlos Portinho"
+  },
+  "4212": {
+   "casa": "camara",
+   "id": 215043,
+   "nome": "Josivaldo JP"
+  },
+  "4221": {
+   "casa": "senado",
+   "id": 6008,
+   "nome": "Giordano"
+  },
+  "4239": {
+   "casa": "senado",
+   "id": 5906,
+   "nome": "Dra. Eudócia"
+  },
+  "4251": {
+   "casa": "senado",
+   "id": 6010,
+   "nome": "Ivete da Silveira"
+  },
+  "4252": {
+   "casa": "senado",
+   "id": 5917,
+   "nome": "Fernando Dueire"
+  },
+  "4258": {
+   "casa": "camara",
+   "id": 221148,
+   "nome": "Alfredinho"
+  },
+  "4265": {
+   "casa": "senado",
+   "id": 6009,
+   "nome": "Astronauta Marcos Pontes"
+  },
+  "4266": {
+   "casa": "senado",
+   "id": 4639,
+   "nome": "Beto Faro"
+  },
+  "4267": {
+   "casa": "senado",
+   "id": 6337,
+   "nome": "Cleitinho"
+  },
+  "4268": {
+   "casa": "senado",
+   "id": 6335,
+   "nome": "Damares Alves"
+  },
+  "4269": {
+   "casa": "senado",
+   "id": 5793,
+   "nome": "Dr. Hiran"
+  },
+  "4270": {
+   "casa": "senado",
+   "id": 4642,
+   "nome": "Efraim Filho"
+  },
+  "4271": {
+   "casa": "senado",
+   "id": 6341,
+   "nome": "Hamilton Mourão"
+  },
+  "4272": {
+   "casa": "senado",
+   "id": 6340,
+   "nome": "Jaime Bagattoli"
+  },
+  "4273": {
+   "casa": "senado",
+   "id": 6342,
+   "nome": "Jorge Seif"
+  },
+  "4274": {
+   "casa": "senado",
+   "id": 4811,
+   "nome": "Laércio Oliveira"
+  },
+  "4275": {
+   "casa": "senado",
+   "id": 5386,
+   "nome": "Professora Dorinha Seabra"
+  },
+  "4276": {
+   "casa": "senado",
+   "id": 4694,
+   "nome": "Rogerio Marinho"
+  },
+  "4277": {
+   "casa": "senado",
+   "id": 6331,
+   "nome": "Sergio Moro"
+  },
+  "4278": {
+   "casa": "senado",
+   "id": 6338,
+   "nome": "Teresa Leitão"
+  },
+  "4279": {
+   "casa": "senado",
+   "id": 5736,
+   "nome": "Tereza Cristina"
+  },
+  "4283": {
+   "casa": "senado",
+   "id": 6358,
+   "nome": "Ana Paula Lobato"
+  },
+  "4289": {
+   "casa": "camara",
+   "id": 220642,
+   "nome": "Delegado Bruno Lima"
+  },
+  "4291": {
+   "casa": "camara",
+   "id": 220714,
+   "nome": "Adail Filho"
+  },
+  "4293": {
+   "casa": "camara",
+   "id": 220538,
+   "nome": "Albuquerque"
+  },
+  "4294": {
+   "casa": "camara",
+   "id": 220542,
+   "nome": "Alexandre Guimarães"
+  },
+  "4295": {
+   "casa": "camara",
+   "id": 220554,
+   "nome": "Alexandre Lindenmeyer"
+  },
+  "4296": {
+   "casa": "camara",
+   "id": 220576,
+   "nome": "Alfredo Gaspar"
+  },
+  "4298": {
+   "casa": "camara",
+   "id": 220707,
+   "nome": "Amanda Gentil"
+  },
+  "4299": {
+   "casa": "camara",
+   "id": 220715,
+   "nome": "Amom Mandel"
+  },
+  "4300": {
+   "casa": "camara",
+   "id": 107970,
+   "nome": "Ana Paula Leão"
+  },
+  "4301": {
+   "casa": "camara",
+   "id": 220556,
+   "nome": "Ana Paula Lima"
+  },
+  "4302": {
+   "casa": "camara",
+   "id": 220632,
+   "nome": "Ana Pimentel"
+  },
+  "4303": {
+   "casa": "camara",
+   "id": 220657,
+   "nome": "André Fernandes"
+  },
+  "4304": {
+   "casa": "camara",
+   "id": 220676,
+   "nome": "Andreia Siqueira"
+  },
+  "4305": {
+   "casa": "camara",
+   "id": 220544,
+   "nome": "Antonio Andrade"
+  },
+  "4306": {
+   "casa": "camara",
+   "id": 220638,
+   "nome": "Antonio Carlos Rodrigues"
+  },
+  "4307": {
+   "casa": "camara",
+   "id": 220675,
+   "nome": "Antônio Doido"
+  },
+  "4308": {
+   "casa": "camara",
+   "id": 220549,
+   "nome": "Any Ortiz"
+  },
+  "4309": {
+   "casa": "camara",
+   "id": 123086,
+   "nome": "Átila Lira"
+  },
+  "4311": {
+   "casa": "camara",
+   "id": 220605,
+   "nome": "Bandeira de Mello"
+  },
+  "4312": {
+   "casa": "camara",
+   "id": 220612,
+   "nome": "Bebeto"
+  },
+  "4313": {
+   "casa": "camara",
+   "id": 220698,
+   "nome": "Beto Preto"
+  },
+  "4314": {
+   "casa": "camara",
+   "id": 220683,
+   "nome": "Beto Richa"
+  },
+  "4315": {
+   "casa": "camara",
+   "id": 210989,
+   "nome": "Bruno Farias"
+  },
+  "4316": {
+   "casa": "camara",
+   "id": 220635,
+   "nome": "Bruno Ganem"
+  },
+  "4317": {
+   "casa": "camara",
+   "id": 220574,
+   "nome": "Cabo Gilberto Silva"
+  },
+  "4318": {
+   "casa": "camara",
+   "id": 220548,
+   "nome": "Camila Jara"
+  },
+  "4319": {
+   "casa": "camara",
+   "id": 220690,
+   "nome": "Capitão Alden"
+  },
+  "4320": {
+   "casa": "camara",
+   "id": 220704,
+   "nome": "Carol Dartora"
+  },
+  "4321": {
+   "casa": "camara",
+   "id": 220699,
+   "nome": "Castro Neto"
+  },
+  "4322": {
+   "casa": "camara",
+   "id": 206018,
+   "nome": "Célia Xakriabá"
+  },
+  "4323": {
+   "casa": "camara",
+   "id": 220665,
+   "nome": "Clarissa Tércio"
+  },
+  "4324": {
+   "casa": "camara",
+   "id": 88256,
+   "nome": "Clodoaldo Magalhães"
+  },
+  "4325": {
+   "casa": "camara",
+   "id": 98148,
+   "nome": "Cobalchini"
+  },
+  "4326": {
+   "casa": "camara",
+   "id": 220594,
+   "nome": "Coronel Assis"
+  },
+  "4327": {
+   "casa": "camara",
+   "id": 220595,
+   "nome": "Coronel Fernanda"
+  },
+  "4328": {
+   "casa": "camara",
+   "id": 220666,
+   "nome": "Coronel Meira"
+  },
+  "4330": {
+   "casa": "camara",
+   "id": 220590,
+   "nome": "Coronel Ulysses"
+  },
+  "4331": {
+   "casa": "camara",
+   "id": 220608,
+   "nome": "Cristiane Lopes"
+  },
+  "4332": {
+   "casa": "camara",
+   "id": 220555,
+   "nome": "Daiana Santos"
+  },
+  "4333": {
+   "casa": "camara",
+   "id": 220692,
+   "nome": "Dal Barreto"
+  },
+  "4334": {
+   "casa": "camara",
+   "id": 220629,
+   "nome": "Dandara"
+  },
+  "4335": {
+   "casa": "camara",
+   "id": 220603,
+   "nome": "Dani Cunha"
+  },
+  "4336": {
+   "casa": "camara",
+   "id": 220571,
+   "nome": "Daniel Agrobom"
+  },
+  "4337": {
+   "casa": "camara",
+   "id": 220582,
+   "nome": "Daniel Barbosa"
+  },
+  "4338": {
+   "casa": "camara",
+   "id": 220614,
+   "nome": "Dr. Daniel Soranz"
+  },
+  "4339": {
+   "casa": "camara",
+   "id": 220557,
+   "nome": "Daniela Reinehr"
+  },
+  "4341": {
+   "casa": "camara",
+   "id": 220539,
+   "nome": "Defensor Stélio Dener"
+  },
+  "4342": {
+   "casa": "camara",
+   "id": 220565,
+   "nome": "Delegada Adriana Accorsi"
+  },
+  "4343": {
+   "casa": "camara",
+   "id": 220625,
+   "nome": "Delegada Ione"
+  },
+  "4344": {
+   "casa": "camara",
+   "id": 220561,
+   "nome": "Delegada Katarina"
+  },
+  "4345": {
+   "casa": "camara",
+   "id": 220673,
+   "nome": "Delegado Caveira"
+  },
+  "4346": {
+   "casa": "camara",
+   "id": 220649,
+   "nome": "Delegado da Cunha"
+  },
+  "4347": {
+   "casa": "camara",
+   "id": 220583,
+   "nome": "Delegado Fabio Costa"
+  },
+  "4348": {
+   "casa": "camara",
+   "id": 220701,
+   "nome": "Delegado Matheus Laiola"
+  },
+  "4349": {
+   "casa": "camara",
+   "id": 220652,
+   "nome": "Delegado Palumbo"
+  },
+  "4350": {
+   "casa": "camara",
+   "id": 220654,
+   "nome": "Delegado Paulo Bilynskyj"
+  },
+  "4353": {
+   "casa": "camara",
+   "id": 220553,
+   "nome": "Denise Pessôa"
+  },
+  "4354": {
+   "casa": "camara",
+   "id": 220689,
+   "nome": "Detinha"
+  },
+  "4355": {
+   "casa": "camara",
+   "id": 220691,
+   "nome": "Diego Coronel"
+  },
+  "4356": {
+   "casa": "camara",
+   "id": 220671,
+   "nome": "Dilvanda Faro"
+  },
+  "4357": {
+   "casa": "camara",
+   "id": 220602,
+   "nome": "Dimas Gadelha"
+  },
+  "4358": {
+   "casa": "camara",
+   "id": 220573,
+   "nome": "Dorinaldo Malafaia"
+  },
+  "4360": {
+   "casa": "camara",
+   "id": 220610,
+   "nome": "Dr. Fernando Máximo"
+  },
+  "4361": {
+   "casa": "camara",
+   "id": 220688,
+   "nome": "Dr. Francisco"
+  },
+  "4362": {
+   "casa": "camara",
+   "id": 220528,
+   "nome": "Dr. Victor Linhalis"
+  },
+  "4363": {
+   "casa": "camara",
+   "id": 220674,
+   "nome": "Dra. Alessandra Haber"
+  },
+  "4364": {
+   "casa": "camara",
+   "id": 220686,
+   "nome": "Duarte Jr."
+  },
+  "4365": {
+   "casa": "camara",
+   "id": 220540,
+   "nome": "Duda Ramos"
+  },
+  "4366": {
+   "casa": "camara",
+   "id": 220623,
+   "nome": "Duda Salabert"
+  },
+  "4367": {
+   "casa": "camara",
+   "id": 220663,
+   "nome": "Eriberto Medeiros"
+  },
+  "4368": {
+   "casa": "camara",
+   "id": 220645,
+   "nome": "Erika Hilton"
+  },
+  "4369": {
+   "casa": "camara",
+   "id": 220681,
+   "nome": "Fábio Macedo"
+  },
+  "4370": {
+   "casa": "camara",
+   "id": 220653,
+   "nome": "Fábio Teruel"
+  },
+  "4371": {
+   "casa": "camara",
+   "id": 220712,
+   "nome": "Fausto Jr."
+  },
+  "4372": {
+   "casa": "camara",
+   "id": 220646,
+   "nome": "Felipe Becari"
+  },
+  "4373": {
+   "casa": "camara",
+   "id": 220656,
+   "nome": "Fernanda Pessoa"
+  },
+  "4374": {
+   "casa": "camara",
+   "id": 204445,
+   "nome": "Fernando Mineiro"
+  },
+  "4375": {
+   "casa": "camara",
+   "id": 220545,
+   "nome": "Filipe Martins"
+  },
+  "4376": {
+   "casa": "camara",
+   "id": 220700,
+   "nome": "Florentino Neto"
+  },
+  "4377": {
+   "casa": "camara",
+   "id": 220551,
+   "nome": "Franciane Bayer"
+  },
+  "4378": {
+   "casa": "camara",
+   "id": 220534,
+   "nome": "Fred Linhares"
+  },
+  "4379": {
+   "casa": "camara",
+   "id": 220708,
+   "nome": "Gabriel Nunes"
+  },
+  "4380": {
+   "casa": "camara",
+   "id": 220611,
+   "nome": "General Pazuello"
+  },
+  "4381": {
+   "casa": "camara",
+   "id": 220702,
+   "nome": "Geraldo Mendes"
+  },
+  "4383": {
+   "casa": "camara",
+   "id": 220529,
+   "nome": "Gilson Daniel"
+  },
+  "4384": {
+   "casa": "camara",
+   "id": 220526,
+   "nome": "Gilvan da Federal"
+  },
+  "4387": {
+   "casa": "camara",
+   "id": 220664,
+   "nome": "Guilherme Uchoa"
+  },
+  "4389": {
+   "casa": "camara",
+   "id": 220537,
+   "nome": "Helena Lima"
+  },
+  "4390": {
+   "casa": "camara",
+   "id": 220672,
+   "nome": "Henderson Pinto"
+  },
+  "4391": {
+   "casa": "camara",
+   "id": 220563,
+   "nome": "Icaro de Valmir"
+  },
+  "4392": {
+   "casa": "camara",
+   "id": 98615,
+   "nome": "Ismael"
+  },
+  "4393": {
+   "casa": "camara",
+   "id": 220570,
+   "nome": "Dr. Ismael Alexandrino"
+  },
+  "4394": {
+   "casa": "senado",
+   "id": 5672,
+   "nome": "Alan Rick"
+  },
+  "4395": {
+   "casa": "camara",
+   "id": 220696,
+   "nome": "Ivoneide Caetano"
+  },
+  "4396": {
+   "casa": "camara",
+   "id": 220670,
+   "nome": "Iza Arruda"
+  },
+  "4397": {
+   "casa": "camara",
+   "id": 220527,
+   "nome": "Jack Rocha"
+  },
+  "4398": {
+   "casa": "camara",
+   "id": 220697,
+   "nome": "Jadyel Alencar"
+  },
+  "4399": {
+   "casa": "camara",
+   "id": 220567,
+   "nome": "Jeferson Rodrigues"
+  },
+  "4400": {
+   "casa": "camara",
+   "id": 220578,
+   "nome": "Josenildo"
+  },
+  "4401": {
+   "casa": "camara",
+   "id": 220559,
+   "nome": "Julia Zanatta"
+  },
+  "4402": {
+   "casa": "camara",
+   "id": 220640,
+   "nome": "Juliana Cardoso"
+  },
+  "4403": {
+   "casa": "camara",
+   "id": 66385,
+   "nome": "Julio Arcoverde"
+  },
+  "4404": {
+   "casa": "camara",
+   "id": 220677,
+   "nome": "Keniston Braga"
+  },
+  "4405": {
+   "casa": "camara",
+   "id": 162067,
+   "nome": "Kiko Celeguim"
+  },
+  "4407": {
+   "casa": "camara",
+   "id": 220566,
+   "nome": "Lêda Borges"
+  },
+  "4408": {
+   "casa": "camara",
+   "id": 80815,
+   "nome": "Leo Prates"
+  },
+  "4409": {
+   "casa": "camara",
+   "id": 220662,
+   "nome": "Lucas Ramos"
+  },
+  "4410": {
+   "casa": "camara",
+   "id": 220581,
+   "nome": "Luciano Amaral"
+  },
+  "4411": {
+   "casa": "camara",
+   "id": 220616,
+   "nome": "Luciano Vieira"
+  },
+  "4413": {
+   "casa": "camara",
+   "id": 220658,
+   "nome": "Luiz Gastão"
+  },
+  "4414": {
+   "casa": "camara",
+   "id": 220669,
+   "nome": "Lula da Fonte"
+  },
+  "4415": {
+   "casa": "camara",
+   "id": 220648,
+   "nome": "Marangoni"
+  },
+  "4416": {
+   "casa": "camara",
+   "id": 220599,
+   "nome": "Marcelo Crivella"
+  },
+  "4418": {
+   "casa": "camara",
+   "id": 160161,
+   "nome": "Marcelo Queiroz"
+  },
+  "4419": {
+   "casa": "camara",
+   "id": 220687,
+   "nome": "Márcio Honaiser"
+  },
+  "4420": {
+   "casa": "camara",
+   "id": 220547,
+   "nome": "Marcos Pollon"
+  },
+  "4421": {
+   "casa": "camara",
+   "id": 220604,
+   "nome": "Marcos Tavares"
+  },
+  "4422": {
+   "casa": "camara",
+   "id": 220668,
+   "nome": "Maria Arraes"
+  },
+  "4423": {
+   "casa": "camara",
+   "id": 220655,
+   "nome": "Mario Frias"
+  },
+  "4424": {
+   "casa": "camara",
+   "id": 220572,
+   "nome": "Marussa Boldrin"
+  },
+  "4425": {
+   "casa": "camara",
+   "id": 220661,
+   "nome": "Matheus Noronha"
+  },
+  "4426": {
+   "casa": "camara",
+   "id": 220609,
+   "nome": "Maurício Carvalho"
+  },
+  "4427": {
+   "casa": "camara",
+   "id": 220628,
+   "nome": "Mauricio do Vôlei"
+  },
+  "4428": {
+   "casa": "camara",
+   "id": 220550,
+   "nome": "Mauricio Marcon"
+  },
+  "4429": {
+   "casa": "camara",
+   "id": 220647,
+   "nome": "Mauricio Neves"
+  },
+  "4430": {
+   "casa": "camara",
+   "id": 220607,
+   "nome": "Max Lemos"
+  },
+  "4431": {
+   "casa": "camara",
+   "id": 220591,
+   "nome": "Meire Serafim"
+  },
+  "4432": {
+   "casa": "camara",
+   "id": 220585,
+   "nome": "Mersinho Lucena"
+  },
+  "4433": {
+   "casa": "camara",
+   "id": 220530,
+   "nome": "Messias Donato"
+  },
+  "4434": {
+   "casa": "camara",
+   "id": 171786,
+   "nome": "Miguel Ângelo"
+  },
+  "4435": {
+   "casa": "camara",
+   "id": 220617,
+   "nome": "Murillo Gouvea"
+  },
+  "4436": {
+   "casa": "camara",
+   "id": 220584,
+   "nome": "Murilo Galdino"
+  },
+  "4437": {
+   "casa": "camara",
+   "id": 220622,
+   "nome": "Nely Aquino"
+  },
+  "4438": {
+   "casa": "camara",
+   "id": 220703,
+   "nome": "Neto Carletto"
+  },
+  "4439": {
+   "casa": "camara",
+   "id": 209787,
+   "nome": "Nikolas Ferreira"
+  },
+  "4440": {
+   "casa": "camara",
+   "id": 220706,
+   "nome": "Padovani"
+  },
+  "4441": {
+   "casa": "camara",
+   "id": 180214,
+   "nome": "Pastor Diniz"
+  },
+  "4442": {
+   "casa": "camara",
+   "id": 220615,
+   "nome": "Pastor Henrique Vieira"
+  },
+  "4444": {
+   "casa": "camara",
+   "id": 220650,
+   "nome": "Paulo Alexandre Barbosa"
+  },
+  "4445": {
+   "casa": "camara",
+   "id": 220685,
+   "nome": "Paulo Litro"
+  },
+  "4446": {
+   "casa": "camara",
+   "id": 220630,
+   "nome": "Pedro Aihara"
+  },
+  "4447": {
+   "casa": "camara",
+   "id": 220667,
+   "nome": "Pedro Campos"
+  },
+  "4448": {
+   "casa": "camara",
+   "id": 161440,
+   "nome": "Pezenti"
+  },
+  "4449": {
+   "casa": "camara",
+   "id": 220533,
+   "nome": "Prof. Reginaldo Veras"
+  },
+  "4451": {
+   "casa": "camara",
+   "id": 221338,
+   "nome": "Professora Luciene Cavalcante"
+  },
+  "4452": {
+   "casa": "camara",
+   "id": 220586,
+   "nome": "Rafael Brito"
+  },
+  "4453": {
+   "casa": "camara",
+   "id": 220532,
+   "nome": "Rafael Prudente"
+  },
+  "4454": {
+   "casa": "camara",
+   "id": 220626,
+   "nome": "Rafael Simoes"
+  },
+  "4456": {
+   "casa": "camara",
+   "id": 220606,
+   "nome": "Reimont"
+  },
+  "4457": {
+   "casa": "camara",
+   "id": 153423,
+   "nome": "Renilce Nicodemos"
+  },
+  "4458": {
+   "casa": "camara",
+   "id": 221329,
+   "nome": "Ricardo Abrão"
+  },
+  "4459": {
+   "casa": "camara",
+   "id": 220543,
+   "nome": "Ricardo Ayres"
+  },
+  "4460": {
+   "casa": "camara",
+   "id": 220694,
+   "nome": "Ricardo Maia"
+  },
+  "4461": {
+   "casa": "camara",
+   "id": 220633,
+   "nome": "Ricardo Salles"
+  },
+  "4462": {
+   "casa": "camara",
+   "id": 220693,
+   "nome": "Roberta Roma"
+  },
+  "4463": {
+   "casa": "camara",
+   "id": 220588,
+   "nome": "Roberto Duarte"
+  },
+  "4464": {
+   "casa": "camara",
+   "id": 220613,
+   "nome": "Roberto Monteiro Pai"
+  },
+  "4465": {
+   "casa": "camara",
+   "id": 220624,
+   "nome": "Robinson Faria"
+  },
+  "4466": {
+   "casa": "camara",
+   "id": 220546,
+   "nome": "Rodolfo Nogueira"
+  },
+  "4468": {
+   "casa": "camara",
+   "id": 220641,
+   "nome": "Rodrigo Gambale"
+  },
+  "4469": {
+   "casa": "camara",
+   "id": 165470,
+   "nome": "Rodrigo Valadares"
+  },
+  "4470": {
+   "casa": "camara",
+   "id": 220695,
+   "nome": "Rogéria Santos"
+  },
+  "4471": {
+   "casa": "camara",
+   "id": 220644,
+   "nome": "Rosangela Moro"
+  },
+  "4472": {
+   "casa": "camara",
+   "id": 220620,
+   "nome": "Rosângela Reis"
+  },
+  "4473": {
+   "casa": "camara",
+   "id": 220631,
+   "nome": "Samuel Viana"
+  },
+  "4474": {
+   "casa": "camara",
+   "id": 220621,
+   "nome": "Sargento Gonçalves"
+  },
+  "4475": {
+   "casa": "camara",
+   "id": 220618,
+   "nome": "Sargento Portugal"
+  },
+  "4476": {
+   "casa": "camara",
+   "id": 220713,
+   "nome": "Saullo Vianna"
+  },
+  "4478": {
+   "casa": "camara",
+   "id": 220569,
+   "nome": "Silvye Alves"
+  },
+  "4479": {
+   "casa": "camara",
+   "id": 220651,
+   "nome": "Simone Marquetto"
+  },
+  "4480": {
+   "casa": "camara",
+   "id": 104552,
+   "nome": "Socorro Neri"
+  },
+  "4482": {
+   "casa": "camara",
+   "id": 220682,
+   "nome": "Tadeu Veneri"
+  },
+  "4483": {
+   "casa": "camara",
+   "id": 220598,
+   "nome": "Tarcísio Motta"
+  },
+  "4484": {
+   "casa": "camara",
+   "id": 220552,
+   "nome": "Zucco"
+  },
+  "4485": {
+   "casa": "camara",
+   "id": 220560,
+   "nome": "Thiago de Joaldo"
+  },
+  "4486": {
+   "casa": "camara",
+   "id": 220597,
+   "nome": "Thiago Flores"
+  },
+  "4487": {
+   "casa": "camara",
+   "id": 220684,
+   "nome": "Tião Medeiros"
+  },
+  "4488": {
+   "casa": "camara",
+   "id": 91228,
+   "nome": "Waldemar Oliveira"
+  },
+  "4490": {
+   "casa": "camara",
+   "id": 220564,
+   "nome": "Yandra Moura"
+  },
+  "4492": {
+   "casa": "camara",
+   "id": 220536,
+   "nome": "Zé Haroldo Cathedral"
+  },
+  "4493": {
+   "casa": "camara",
+   "id": 220558,
+   "nome": "Zé Trovão"
+  },
+  "4494": {
+   "casa": "camara",
+   "id": 220592,
+   "nome": "Zezinho Barbary"
+  },
+  "4496": {
+   "casa": "senado",
+   "id": 6369,
+   "nome": "Jussara Lima"
+  },
+  "4498": {
+   "casa": "camara",
+   "id": 224117,
+   "nome": "Gabriel Mota"
+  },
+  "4499": {
+   "casa": "camara",
+   "id": 220589,
+   "nome": "Eduardo Velloso"
+  },
+  "4500": {
+   "casa": "camara",
+   "id": 224333,
+   "nome": "Welter"
+  },
+  "4512": {
+   "casa": "camara",
+   "id": 226837,
+   "nome": "Saulo Pedroso"
+  },
+  "4545": {
+   "casa": "camara",
+   "id": 175765,
+   "nome": "Ribamar Silva"
+  },
+  "4546": {
+   "casa": "camara",
+   "id": 230768,
+   "nome": "Zé Adriano"
+  },
+  "4548": {
+   "casa": "camara",
+   "id": 230767,
+   "nome": "Rodrigo da Zaeli"
+  },
+  "4550": {
+   "casa": "camara",
+   "id": 230765,
+   "nome": "Enfermeira Rejane"
+  },
+  "4551": {
+   "casa": "camara",
+   "id": 230957,
+   "nome": "João Cury"
+  },
+  "4556": {
+   "casa": "camara",
+   "id": 233592,
+   "nome": "Paulo Lemos"
+  },
+  "4557": {
+   "casa": "camara",
+   "id": 233594,
+   "nome": "Rafael Fera"
+  },
+  "9032": {
+   "casa": "camara",
+   "id": 73604,
+   "nome": "Rui Falcão"
+  },
+  "9048": {
+   "casa": "camara",
+   "id": 73692,
+   "nome": "Osmar Terra"
+  },
+  "9055": {
+   "casa": "camara",
+   "id": 204365,
+   "nome": "Gilson Marques"
+  },
+  "9060": {
+   "casa": "camara",
+   "id": 204531,
+   "nome": "Guilherme Derrite"
+  },
+  "9162": {
+   "casa": "camara",
+   "id": 204489,
+   "nome": "Robério Monteiro"
+  },
+  "9191": {
+   "casa": "camara",
+   "id": 204559,
+   "nome": "Zé Neto"
+  },
+  "9204": {
+   "casa": "senado",
+   "id": 5942,
+   "nome": "Marcos do Val"
+  },
+  "9206": {
+   "casa": "senado",
+   "id": 5895,
+   "nome": "Jorge Kajuru"
+  },
+  "9219": {
+   "casa": "senado",
+   "id": 5894,
+   "nome": "Flávio Bolsonaro"
+  },
+  "9224": {
+   "casa": "senado",
+   "id": 5422,
+   "nome": "Marcos Rogério"
+  }
+ },
+ "naoCasados": [
+  {
+   "codigo": "1407",
+   "nome": "Odair Cunha",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "1968",
+   "nome": "Giacobo",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "1997",
+   "nome": "Vicentinho",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "2442",
+   "nome": "Jose Guimaraes",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "2900",
+   "nome": "Ciro Nogueira",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "3088",
+   "nome": "Eduardo Bolsonaro",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "3228",
+   "nome": "Ivan Valente",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "3270",
+   "nome": "Leonidas Cristino",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "3520",
+   "nome": "Eunicio Oliveira",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "3906",
+   "nome": "Alex Santana",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4050",
+   "nome": "Ossesio Silva",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4082",
+   "nome": "Leila Barros",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4093",
+   "nome": "Mecias de Jesus",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4123",
+   "nome": "Otto Alencar Filho",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4140",
+   "nome": "Rodrigo Pacheco",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4229",
+   "nome": "Ely Santos",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4281",
+   "nome": "Augusta Brito",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4285",
+   "nome": "Fernando Farias",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4340",
+   "nome": "Dayany Bittencourt",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4351",
+   "nome": "Delegado Ramagem",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4386",
+   "nome": "Guilherme Boulos",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4491",
+   "nome": "Yury do Paredao",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4553",
+   "nome": "Lenir de Assis",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4559",
+   "nome": "Fatima Pelaes",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  },
+  {
+   "codigo": "4560",
+   "nome": "Samuel Santos",
+   "motivo": "sem deputado/senador atual com nome normalizado exatamente igual (não verificado; pode ser ex-parlamentar, suplente não em exercício ou nome parlamentar divergente)"
+  }
+ ]
+}

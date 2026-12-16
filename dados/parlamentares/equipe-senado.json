@@ -1,0 +1,2697 @@
+{
+ "coletadoEm": "2026-12-15T22:45:56-04:00",
+ "fonte": "https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores?formato=json",
+ "metodologia": "Servidores cuja hierarquiaCompleta contém 'GABINETE DO SENADOR/DA SENADORA <nome>', contados por gabinete e agregados por vínculo, função, cargo e categoria. Nome de servidor nunca é gravado. Cargo/categoria ausentes na fonte (típico de comissionado) entram como 'Não informado na fonte'. Casamento gabinete->senador por nome normalizado exato contra dados/senado/senadores.json; gabinete sem casamento fica agregado à parte, sem atribuição a um id.",
+ "cobertura": {
+  "servidoresNaFonte": 6610,
+  "servidoresEmGabinetesDeSenador": 1696,
+  "gabinetesNaFonte": 81,
+  "senadoresCasados": 79,
+  "senadoresNaListaAtual": 80,
+  "gabinetesNaoCasados": 2,
+  "senadoresSemGabineteCasado": [
+   {
+    "id": 5411,
+    "nome": "Weverton",
+    "uf": "MA"
+   }
+  ]
+ },
+ "gabinetes": {
+  "senador:5672": {
+   "casa": "senado",
+   "id": 5672,
+   "nome": "Alan Rick",
+   "uf": "AC",
+   "gabineteFonte": "ALAN RICK",
+   "total": 19,
+   "porVinculo": {
+    "COMISSIONADO": 16,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 2,
+    "AJUDANTE PARLAMENTAR PLENO": 3,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 6,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "SUBCHEFE DE GABINETE": 1
+   },
+   "porCargo": {
+    "ANALISTA DE COMUNICAÇÃO SOCIAL": 1,
+    "ENGENHEIRO": 1,
+    "Não informado na fonte": 16,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 16,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:5982": {
+   "casa": "senado",
+   "id": 5982,
+   "nome": "Alessandro Vieira",
+   "uf": "SE",
+   "gabineteFonte": "ALESSANDRO VIEIRA",
+   "total": 15,
+   "porVinculo": {
+    "COMISSIONADO": 14,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 2,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 14
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 14
+   }
+  },
+  "senador:6358": {
+   "casa": "senado",
+   "id": 6358,
+   "nome": "Ana Paula Lobato",
+   "uf": "MA",
+   "gabineteFonte": "ANA PAULA LOBATO",
+   "total": 13,
+   "porVinculo": {
+    "COMISSIONADO": 12,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 3,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 12
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 12
+   }
+  },
+  "senador:5967": {
+   "casa": "senado",
+   "id": 5967,
+   "nome": "Angelo Coronel",
+   "uf": "BA",
+   "gabineteFonte": "ANGELO CORONEL",
+   "total": 41,
+   "porVinculo": {
+    "COMISSIONADO": 39,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 2,
+    "AJUDANTE PARLAMENTAR PLENO": 2,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 6,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 4,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 3,
+    "ASSISTENTE PARLAMENTAR PLENO": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 3,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 4,
+    "AUXILIAR PARLAMENTAR PLENO": 4,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO LEGISLATIVO": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 39,
+    "TÉCNICO DE COMUNICAÇÃO SOCIAL": 1,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 39,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:6009": {
+   "casa": "senado",
+   "id": 6009,
+   "nome": "Astronauta Marcos Pontes",
+   "uf": "SP",
+   "gabineteFonte": "ASTRONAUTA MARCOS PONTES",
+   "total": 20,
+   "porVinculo": {
+    "COMISSIONADO": 19,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR PLENO": 2,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 6,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "Não informado na fonte": 19
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 19
+   }
+  },
+  "senador:4639": {
+   "casa": "senado",
+   "id": 4639,
+   "nome": "Beto Faro",
+   "uf": "PA",
+   "gabineteFonte": "BETO FARO",
+   "total": 70,
+   "porVinculo": {
+    "COMISSIONADO": 68,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 7,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 21,
+    "AJUDANTE PARLAMENTAR PLENO": 10,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 6,
+    "ASSESSOR LEGISLATIVO": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 5,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 4,
+    "AUXILIAR PARLAMENTAR PLENO": 7,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 2,
+    "Não informado na fonte": 68
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 68
+   }
+  },
+  "senador:6336": {
+   "casa": "senado",
+   "id": 6336,
+   "nome": "Camilo Santana",
+   "uf": "CE",
+   "gabineteFonte": "CAMILO SANTANA",
+   "total": 27,
+   "porVinculo": {
+    "COMISSIONADO": 27
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 7,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR PLENO": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 27
+   },
+   "porCategoria": {
+    "Não informado na fonte": 27
+   }
+  },
+  "senador:6295": {
+   "casa": "senado",
+   "id": 6295,
+   "nome": "Carlos Fávaro",
+   "uf": "MT",
+   "gabineteFonte": "CARLOS FÁVARO",
+   "total": 9,
+   "porVinculo": {
+    "COMISSIONADO": 9
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 9
+   },
+   "porCategoria": {
+    "Não informado na fonte": 9
+   }
+  },
+  "senador:5936": {
+   "casa": "senado",
+   "id": 5936,
+   "nome": "Carlos Portinho",
+   "uf": "RJ",
+   "gabineteFonte": "CARLOS PORTINHO",
+   "total": 11,
+   "porVinculo": {
+    "COMISSIONADO": 11
+   },
+   "porFuncao": {
+    "ASSESSOR PARLAMENTAR": 2,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "Não informado na fonte": 11
+   },
+   "porCategoria": {
+    "Não informado na fonte": 11
+   }
+  },
+  "senador:5990": {
+   "casa": "senado",
+   "id": 5990,
+   "nome": "Carlos Viana",
+   "uf": "MG",
+   "gabineteFonte": "CARLOS VIANA",
+   "total": 14,
+   "porVinculo": {
+    "COMISSIONADO": 13,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "ASSESSOR LEGISLATIVO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1
+   },
+   "porCargo": {
+    "CONTADOR": 1,
+    "Não informado na fonte": 13
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 13
+   }
+  },
+  "senador:470": {
+   "casa": "senado",
+   "id": 470,
+   "nome": "Chico Rodrigues",
+   "uf": "RR",
+   "gabineteFonte": "CHICO RODRIGUES",
+   "total": 13,
+   "porVinculo": {
+    "COMISSIONADO": 13
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 13
+   },
+   "porCategoria": {
+    "Não informado na fonte": 13
+   }
+  },
+  "senador:5973": {
+   "casa": "senado",
+   "id": 5973,
+   "nome": "Cid Gomes",
+   "uf": "CE",
+   "gabineteFonte": "CID GOMES",
+   "total": 26,
+   "porVinculo": {
+    "COMISSIONADO": 22,
+    "EFETIVO": 4
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 6,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 3,
+    "AJUDANTE PARLAMENTAR PLENO": 3,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 3,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "ANALISTA DE COMUNICAÇÃO SOCIAL": 1,
+    "CONSULTOR DE ASSESSORAMENTO EM ORÇAMENTOS": 1,
+    "Não informado na fonte": 22,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1,
+    "TÉCNICO DE PROCESSO INDUSTRIAL GRÁFICO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "CONSULTOR LEGISLATIVO": 1,
+    "Não informado na fonte": 22,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:6337": {
+   "casa": "senado",
+   "id": 6337,
+   "nome": "Cleitinho",
+   "uf": "MG",
+   "gabineteFonte": "CLEITINHO",
+   "total": 19,
+   "porVinculo": {
+    "COMISSIONADO": 19
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 5,
+    "AUXILIAR PARLAMENTAR PLENO": 6,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 19
+   },
+   "porCategoria": {
+    "Não informado na fonte": 19
+   }
+  },
+  "senador:475": {
+   "casa": "senado",
+   "id": 475,
+   "nome": "Confúcio Moura",
+   "uf": "RO",
+   "gabineteFonte": "CONFÚCIO MOURA",
+   "total": 14,
+   "porVinculo": {
+    "COMISSIONADO": 12,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR SÊNIOR": 2,
+    "ASSESSOR PARLAMENTAR": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE": 1,
+    "SECRETÁRIO PARLAMENTAR": 3,
+    "SUBCHEFE DE GABINETE": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 12,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 12,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:6335": {
+   "casa": "senado",
+   "id": 6335,
+   "nome": "Damares Alves",
+   "uf": "DF",
+   "gabineteFonte": "DAMARES ALVES",
+   "total": 26,
+   "porVinculo": {
+    "COMISSIONADO": 26
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR PLENO": 3,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 3,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 3,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 8,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 26
+   },
+   "porCategoria": {
+    "Não informado na fonte": 26
+   }
+  },
+  "senador:5998": {
+   "casa": "senado",
+   "id": 5998,
+   "nome": "Daniella Ribeiro",
+   "uf": "PB",
+   "gabineteFonte": "DANIELLA RIBEIRO",
+   "total": 9,
+   "porVinculo": {
+    "COMISSIONADO": 9
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSESSOR LEGISLATIVO": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 9
+   },
+   "porCategoria": {
+    "Não informado na fonte": 9
+   }
+  },
+  "senador:3830": {
+   "casa": "senado",
+   "id": 3830,
+   "nome": "Davi Alcolumbre",
+   "uf": "AP",
+   "gabineteFonte": "DAVI ALCOLUMBRE",
+   "total": 9,
+   "porVinculo": {
+    "COMISSIONADO": 9
+   },
+   "porFuncao": {
+    "ASSESSOR LEGISLATIVO": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 3,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 4
+   },
+   "porCargo": {
+    "Não informado na fonte": 9
+   },
+   "porCategoria": {
+    "Não informado na fonte": 9
+   }
+  },
+  "senador:5793": {
+   "casa": "senado",
+   "id": 5793,
+   "nome": "Dr. Hiran",
+   "uf": "RR",
+   "gabineteFonte": "DR. HIRAN",
+   "total": 12,
+   "porVinculo": {
+    "COMISSIONADO": 10,
+    "EFETIVO": 1,
+    "REQUISITADO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR SÊNIOR": 2,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 1,
+    "REQUISITADO SEM CARGO": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 11,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 11,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:5906": {
+   "casa": "senado",
+   "id": 5906,
+   "nome": "Dra. Eudócia",
+   "uf": "AL",
+   "gabineteFonte": "DRA. EUDÓCIA",
+   "total": 21,
+   "porVinculo": {
+    "COMISSIONADO": 19,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 3,
+    "AJUDANTE PARLAMENTAR PLENO": 2,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 3,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 4,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 19,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 19,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:4994": {
+   "casa": "senado",
+   "id": 4994,
+   "nome": "Eduardo Braga",
+   "uf": "AM",
+   "gabineteFonte": "EDUARDO BRAGA",
+   "total": 18,
+   "porVinculo": {
+    "COMISSIONADO": 17,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 5,
+    "ASSESSOR LEGISLATIVO": 1,
+    "ASSESSOR PARLAMENTAR": 2,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 17,
+    "POLICIAL LEGISLATIVO FEDERAL": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 17,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:5976": {
+   "casa": "senado",
+   "id": 5976,
+   "nome": "Eduardo Girão",
+   "uf": "CE",
+   "gabineteFonte": "EDUARDO GIRÃO",
+   "total": 8,
+   "porVinculo": {
+    "COMISSIONADO": 7,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 7,
+    "POLICIAL LEGISLATIVO FEDERAL": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 7,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:3777": {
+   "casa": "senado",
+   "id": 3777,
+   "nome": "Eduardo Gomes",
+   "uf": "TO",
+   "gabineteFonte": "EDUARDO GOMES",
+   "total": 47,
+   "porVinculo": {
+    "COMISSIONADO": 42,
+    "EFETIVO": 5
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 5,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 6,
+    "AJUDANTE PARLAMENTAR PLENO": 4,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 6,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE TÉCNICO": 2,
+    "ASSISTENTE TÉCNICO PARLAMENTAR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 5,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 5,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 3
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 42,
+    "SECRETÁRIO PARLAMENTAR": 2,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1,
+    "TÉCNICO DE PROCESSO INDUSTRIAL GRÁFICO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 42,
+    "SECRETÁRIO PARLAMENTAR": 2,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:4642": {
+   "casa": "senado",
+   "id": 4642,
+   "nome": "Efraim Filho",
+   "uf": "PB",
+   "gabineteFonte": "EFRAIM FILHO",
+   "total": 25,
+   "porVinculo": {
+    "COMISSIONADO": 24,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 5,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 3,
+    "ASSESSOR PARLAMENTAR": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 2,
+    "SECRETÁRIO LEGISLATIVO": 1,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "CONSULTOR DE ASSESSORAMENTO LEGISLATIVO": 1,
+    "Não informado na fonte": 24
+   },
+   "porCategoria": {
+    "CONSULTOR LEGISLATIVO": 1,
+    "Não informado na fonte": 24
+   }
+  },
+  "senador:5718": {
+   "casa": "senado",
+   "id": 5718,
+   "nome": "Eliziane Gama",
+   "uf": "MA",
+   "gabineteFonte": "ELIZIANE GAMA",
+   "total": 31,
+   "porVinculo": {
+    "COMISSIONADO": 29,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 14,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "SECRETÁRIO PARLAMENTAR": 3
+   },
+   "porCargo": {
+    "ANALISTA DE COMUNICAÇÃO SOCIAL": 2,
+    "Não informado na fonte": 29
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 29
+   }
+  },
+  "senador:22": {
+   "casa": "senado",
+   "id": 22,
+   "nome": "Esperidião Amin",
+   "uf": "SC",
+   "gabineteFonte": "ESPERIDIÃO AMIN",
+   "total": 15,
+   "porVinculo": {
+    "COMISSIONADO": 14,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 3,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 14,
+    "POLICIAL LEGISLATIVO FEDERAL": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 14,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:5953": {
+   "casa": "senado",
+   "id": 5953,
+   "nome": "Fabiano Contarato",
+   "uf": "ES",
+   "gabineteFonte": "FABIANO CONTARATO",
+   "total": 16,
+   "porVinculo": {
+    "COMISSIONADO": 16
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 4,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 3,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 16
+   },
+   "porCategoria": {
+    "Não informado na fonte": 16
+   }
+  },
+  "senador:5917": {
+   "casa": "senado",
+   "id": 5917,
+   "nome": "Fernando Dueire",
+   "uf": "PE",
+   "gabineteFonte": "FERNANDO DUEIRE",
+   "total": 13,
+   "porVinculo": {
+    "COMISSIONADO": 11,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 2,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 11,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 11,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:345": {
+   "casa": "senado",
+   "id": 345,
+   "nome": "Flávio Arns",
+   "uf": "PR",
+   "gabineteFonte": "FLÁVIO ARNS",
+   "total": 13,
+   "porVinculo": {
+    "COMISSIONADO": 11,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 3,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 3,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 11,
+    "TÉCNICO DE TECNOLOGIA DA INFORMAÇÃO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 11,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:5894": {
+   "casa": "senado",
+   "id": 5894,
+   "nome": "Flávio Bolsonaro",
+   "uf": "RJ",
+   "gabineteFonte": "FLÁVIO BOLSONARO",
+   "total": 19,
+   "porVinculo": {
+    "COMISSIONADO": 18,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "ASSESSOR PARLAMENTAR": 3,
+    "ASSISTENTE PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 4,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 5,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "AUXILIAR DE PROCESSO INDUSTRIAL GRÁFICO": 1,
+    "Não informado na fonte": 18
+   },
+   "porCategoria": {
+    "AUXILIAR LEGISLATIVO": 1,
+    "Não informado na fonte": 18
+   }
+  },
+  "senador:6008": {
+   "casa": "senado",
+   "id": 6008,
+   "nome": "Giordano",
+   "uf": "SP",
+   "gabineteFonte": "GIORDANO",
+   "total": 6,
+   "porVinculo": {
+    "COMISSIONADO": 5,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "CHEFE DE GABINETE": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 5,
+    "POLICIAL LEGISLATIVO FEDERAL": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 5,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:6341": {
+   "casa": "senado",
+   "id": 6341,
+   "nome": "Hamilton Mourão",
+   "uf": "RS",
+   "gabineteFonte": "HAMILTON MOURÃO",
+   "total": 21,
+   "porVinculo": {
+    "COMISSIONADO": 19,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 3,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 7,
+    "AUXILIAR PARLAMENTAR PLENO": 4,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 19
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 19
+   }
+  },
+  "senador:5008": {
+   "casa": "senado",
+   "id": 5008,
+   "nome": "Humberto Costa",
+   "uf": "PE",
+   "gabineteFonte": "HUMBERTO COSTA",
+   "total": 14,
+   "porVinculo": {
+    "COMISSIONADO": 13,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR LEGISLATIVO": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "ASSISTENTE TÉCNICO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "ANALISTA DE TECNOLOGIA DA INFORMAÇÃO": 1,
+    "Não informado na fonte": 13
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 13
+   }
+  },
+  "senador:5385": {
+   "casa": "senado",
+   "id": 5385,
+   "nome": "Irajá",
+   "uf": "TO",
+   "gabineteFonte": "IRAJÁ",
+   "total": 20,
+   "porVinculo": {
+    "COMISSIONADO": 17,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR LEGISLATIVO": 3,
+    "ASSESSOR PARLAMENTAR": 8,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "ANALISTA DE TECNOLOGIA DA INFORMAÇÃO": 1,
+    "Não informado na fonte": 17,
+    "POLICIAL LEGISLATIVO FEDERAL": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 17,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:6010": {
+   "casa": "senado",
+   "id": 6010,
+   "nome": "Ivete da Silveira",
+   "uf": "SC",
+   "gabineteFonte": "IVETE DA SILVEIRA",
+   "total": 13,
+   "porVinculo": {
+    "COMISSIONADO": 11,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 8,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "Não informado na fonte": 11,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 11,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:4770": {
+   "casa": "senado",
+   "id": 4770,
+   "nome": "Izalci Lucas",
+   "uf": "DF",
+   "gabineteFonte": "IZALCI LUCAS",
+   "total": 23,
+   "porVinculo": {
+    "COMISSIONADO": 20,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 4,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 3,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 3,
+    "ASSISTENTE TÉCNICO": 1,
+    "ASSISTENTE TÉCNICO PARLAMENTAR": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 5,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 2
+   },
+   "porCargo": {
+    "AUXILIAR DE PROCESSO INDUSTRIAL GRÁFICO": 1,
+    "CONSULTOR DE ASSESSORAMENTO EM ORÇAMENTOS": 1,
+    "CONSULTOR DE ASSESSORAMENTO LEGISLATIVO": 1,
+    "Não informado na fonte": 20
+   },
+   "porCategoria": {
+    "AUXILIAR LEGISLATIVO": 1,
+    "CONSULTOR LEGISLATIVO": 2,
+    "Não informado na fonte": 20
+   }
+  },
+  "senador:35": {
+   "casa": "senado",
+   "id": 35,
+   "nome": "Jader Barbalho",
+   "uf": "PA",
+   "gabineteFonte": "JADER BARBALHO",
+   "total": 12,
+   "porVinculo": {
+    "COMISSIONADO": 12
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 12
+   },
+   "porCategoria": {
+    "Não informado na fonte": 12
+   }
+  },
+  "senador:6340": {
+   "casa": "senado",
+   "id": 6340,
+   "nome": "Jaime Bagattoli",
+   "uf": "RO",
+   "gabineteFonte": "JAIME BAGATTOLI",
+   "total": 10,
+   "porVinculo": {
+    "COMISSIONADO": 9,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "Não informado na fonte": 9,
+    "POLICIAL LEGISLATIVO FEDERAL": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 9,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:581": {
+   "casa": "senado",
+   "id": 581,
+   "nome": "Jaques Wagner",
+   "uf": "BA",
+   "gabineteFonte": "JAQUES WAGNER",
+   "total": 25,
+   "porVinculo": {
+    "COMISSIONADO": 23,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 2,
+    "AJUDANTE PARLAMENTAR PLENO": 2,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 5,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 3,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 2
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "Não informado na fonte": 23,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 23,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:4531": {
+   "casa": "senado",
+   "id": 4531,
+   "nome": "Jayme Campos",
+   "uf": "MT",
+   "gabineteFonte": "JAYME CAMPOS",
+   "total": 29,
+   "porVinculo": {
+    "COMISSIONADO": 26,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 4,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 4,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 4,
+    "AUXILIAR PARLAMENTAR PLENO": 7,
+    "FUNÇÃO COMISSIONADA": 2,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 26,
+    "POLICIAL LEGISLATIVO FEDERAL": 1,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 26,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:5895": {
+   "casa": "senado",
+   "id": 5895,
+   "nome": "Jorge Kajuru",
+   "uf": "GO",
+   "gabineteFonte": "JORGE KAJURU",
+   "total": 23,
+   "porVinculo": {
+    "COMISSIONADO": 23
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR SÊNIOR": 3,
+    "ASSESSOR PARLAMENTAR": 4,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 5,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO LEGISLATIVO": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 23
+   },
+   "porCategoria": {
+    "Não informado na fonte": 23
+   }
+  },
+  "senador:6342": {
+   "casa": "senado",
+   "id": 6342,
+   "nome": "Jorge Seif",
+   "uf": "SC",
+   "gabineteFonte": "JORGE SEIF",
+   "total": 21,
+   "porVinculo": {
+    "COMISSIONADO": 18,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 2,
+    "ASSESSOR PARLAMENTAR": 5,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE TÉCNICO PARLAMENTAR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 18,
+    "POLICIAL LEGISLATIVO FEDERAL": 2
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 18,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:6369": {
+   "casa": "senado",
+   "id": 6369,
+   "nome": "Jussara Lima",
+   "uf": "PI",
+   "gabineteFonte": "JUSSARA LIMA",
+   "total": 19,
+   "porVinculo": {
+    "COMISSIONADO": 16,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 4,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 3,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ENGENHEIRO": 1,
+    "Não informado na fonte": 16,
+    "REDATOR E REVISOR": 1,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 16,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:4811": {
+   "casa": "senado",
+   "id": 4811,
+   "nome": "Laércio Oliveira",
+   "uf": "SE",
+   "gabineteFonte": "LAÉRCIO OLIVEIRA",
+   "total": 15,
+   "porVinculo": {
+    "COMISSIONADO": 15
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSESSOR PARLAMENTAR": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 4,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 4,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "Não informado na fonte": 15
+   },
+   "porCategoria": {
+    "Não informado na fonte": 15
+   }
+  },
+  "senador:5977": {
+   "casa": "senado",
+   "id": 5977,
+   "nome": "Leany Lemos",
+   "uf": "DF",
+   "gabineteFonte": "LEANY LEMOS",
+   "total": 45,
+   "porVinculo": {
+    "COMISSIONADO": 41,
+    "EFETIVO": 4
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 2,
+    "AJUDANTE PARLAMENTAR PLENO": 3,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 8,
+    "ASSESSOR PARLAMENTAR": 3,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE TÉCNICO": 3,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 7,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 4,
+    "AUXILIAR PARLAMENTAR PLENO": 4,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 5,
+    "CHEFE DE GABINETE": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "CONSULTOR DE ASSESSORAMENTO EM ORÇAMENTOS": 1,
+    "CONSULTOR DE ASSESSORAMENTO LEGISLATIVO": 1,
+    "Não informado na fonte": 41
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "CONSULTOR LEGISLATIVO": 2,
+    "Não informado na fonte": 41
+   }
+  },
+  "senador:5926": {
+   "casa": "senado",
+   "id": 5926,
+   "nome": "Lucas Barreto",
+   "uf": "AP",
+   "gabineteFonte": "LUCAS BARRETO",
+   "total": 35,
+   "porVinculo": {
+    "COMISSIONADO": 33,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 2,
+    "AJUDANTE PARLAMENTAR PLENO": 5,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 3,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 7,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 5,
+    "AUXILIAR PARLAMENTAR PLENO": 5,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE": 1,
+    "CHEFE DE GABINETE – em substituição": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 33,
+    "POLICIAL LEGISLATIVO FEDERAL": 1,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 33,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:1186": {
+   "casa": "senado",
+   "id": 1186,
+   "nome": "Luis Carlos Heinze",
+   "uf": "RS",
+   "gabineteFonte": "LUIS CARLOS HEINZE",
+   "total": 18,
+   "porVinculo": {
+    "COMISSIONADO": 17,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 2,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 3,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "MOTORISTA": 2,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "Não informado na fonte": 17
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 17
+   }
+  },
+  "senador:631": {
+   "casa": "senado",
+   "id": 631,
+   "nome": "Magno Malta",
+   "uf": "ES",
+   "gabineteFonte": "MAGNO MALTA",
+   "total": 14,
+   "porVinculo": {
+    "COMISSIONADO": 14
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AJUDANTE PARLAMENTAR PLENO": 2,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 14
+   },
+   "porCategoria": {
+    "Não informado na fonte": 14
+   }
+  },
+  "senador:5376": {
+   "casa": "senado",
+   "id": 5376,
+   "nome": "Mara Gabrilli",
+   "uf": "SP",
+   "gabineteFonte": "MARA GABRILLI",
+   "total": 15,
+   "porVinculo": {
+    "COMISSIONADO": 13,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 2,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 4,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 13,
+    "TÉCNICO DE COMUNICAÇÃO SOCIAL": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 13,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:742": {
+   "casa": "senado",
+   "id": 742,
+   "nome": "Marcelo Castro",
+   "uf": "PI",
+   "gabineteFonte": "MARCELO CASTRO",
+   "total": 31,
+   "porVinculo": {
+    "COMISSIONADO": 28,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 4,
+    "AJUDANTE PARLAMENTAR PLENO": 2,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 3,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 7,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO LEGISLATIVO": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 3,
+    "Não informado na fonte": 28
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 3,
+    "Não informado na fonte": 28
+   }
+  },
+  "senador:285": {
+   "casa": "senado",
+   "id": 285,
+   "nome": "Marcio Bittar",
+   "uf": "AC",
+   "gabineteFonte": "MARCIO BITTAR",
+   "total": 27,
+   "porVinculo": {
+    "COMISSIONADO": 25,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 2,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 3,
+    "ASSISTENTE PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 5,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 6
+   },
+   "porCargo": {
+    "Não informado na fonte": 25,
+    "POLICIAL LEGISLATIVO FEDERAL": 1,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 25,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:5942": {
+   "casa": "senado",
+   "id": 5942,
+   "nome": "Marcos do Val",
+   "uf": "ES",
+   "gabineteFonte": "MARCOS DO VAL",
+   "total": 9,
+   "porVinculo": {
+    "COMISSIONADO": 9
+   },
+   "porFuncao": {
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 4,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 9
+   },
+   "porCategoria": {
+    "Não informado na fonte": 9
+   }
+  },
+  "senador:5422": {
+   "casa": "senado",
+   "id": 5422,
+   "nome": "Marcos Rogério",
+   "uf": "RO",
+   "gabineteFonte": "MARCOS ROGÉRIO",
+   "total": 28,
+   "porVinculo": {
+    "COMISSIONADO": 27,
+    "EFETIVO": 1
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 2,
+    "ASSESSOR PARLAMENTAR": 6,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 8,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 27,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1
+   },
+   "porCategoria": {
+    "Não informado na fonte": 27,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:5985": {
+   "casa": "senado",
+   "id": 5985,
+   "nome": "Nelsinho Trad",
+   "uf": "MS",
+   "gabineteFonte": "NELSINHO TRAD",
+   "total": 53,
+   "porVinculo": {
+    "COMISSIONADO": 51,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 5,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 7,
+    "AJUDANTE PARLAMENTAR PLENO": 2,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 3,
+    "ASSESSOR LEGISLATIVO": 1,
+    "ASSESSOR PARLAMENTAR": 10,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 3,
+    "ASSISTENTE PARLAMENTAR PLENO": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE TÉCNICO PARLAMENTAR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 6,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO LEGISLATIVO": 1,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 51,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 51,
+    "SECRETÁRIO PARLAMENTAR": 1
+   }
+  },
+  "senador:5525": {
+   "casa": "senado",
+   "id": 5525,
+   "nome": "Omar Aziz",
+   "uf": "AM",
+   "gabineteFonte": "OMAR AZIZ",
+   "total": 28,
+   "porVinculo": {
+    "COMISSIONADO": 25,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR PLENO": 2,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR PLENO": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 5,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 3,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "SECRETÁRIO PARLAMENTAR": 3
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "FISIOTERAPEUTA": 1,
+    "Não informado na fonte": 25,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 25,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:5924": {
+   "casa": "senado",
+   "id": 5924,
+   "nome": "Oriovisto Guimarães",
+   "uf": "PR",
+   "gabineteFonte": "ORIOVISTO GUIMARÃES",
+   "total": 12,
+   "porVinculo": {
+    "COMISSIONADO": 12
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "ASSESSOR PARLAMENTAR": 3,
+    "ASSISTENTE PARLAMENTAR PLENO": 3,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 12
+   },
+   "porCategoria": {
+    "Não informado na fonte": 12
+   }
+  },
+  "senador:5523": {
+   "casa": "senado",
+   "id": 5523,
+   "nome": "Otto Alencar",
+   "uf": "BA",
+   "gabineteFonte": "OTTO ALENCAR",
+   "total": 13,
+   "porVinculo": {
+    "COMISSIONADO": 13
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 3,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 4
+   },
+   "porCargo": {
+    "Não informado na fonte": 13
+   },
+   "porCategoria": {
+    "Não informado na fonte": 13
+   }
+  },
+  "senador:825": {
+   "casa": "senado",
+   "id": 825,
+   "nome": "Paulo Paim",
+   "uf": "RS",
+   "gabineteFonte": "PAULO PAIM",
+   "total": 15,
+   "porVinculo": {
+    "COMISSIONADO": 15
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 2,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 4,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 15
+   },
+   "porCategoria": {
+    "Não informado na fonte": 15
+   }
+  },
+  "senador:5502": {
+   "casa": "senado",
+   "id": 5502,
+   "nome": "Plínio Valério",
+   "uf": "AM",
+   "gabineteFonte": "PLÍNIO VALÉRIO",
+   "total": 11,
+   "porVinculo": {
+    "COMISSIONADO": 8,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE TÉCNICO PARLAMENTAR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 2,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "ANALISTA DE COMUNICAÇÃO SOCIAL": 1,
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 8
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 3,
+    "Não informado na fonte": 8
+   }
+  },
+  "senador:5386": {
+   "casa": "senado",
+   "id": 5386,
+   "nome": "Professora Dorinha Seabra",
+   "uf": "TO",
+   "gabineteFonte": "PROFESSORA DORINHA SEABRA",
+   "total": 24,
+   "porVinculo": {
+    "COMISSIONADO": 22,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 3,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 3,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 22
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 22
+   }
+  },
+  "senador:5012": {
+   "casa": "senado",
+   "id": 5012,
+   "nome": "Randolfe Rodrigues",
+   "uf": "AP",
+   "gabineteFonte": "RANDOLFE RODRIGUES",
+   "total": 24,
+   "porVinculo": {
+    "COMISSIONADO": 21,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 6,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 2,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "ANALISTA DE COMUNICAÇÃO SOCIAL": 1,
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 21
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 3,
+    "Não informado na fonte": 21
+   }
+  },
+  "senador:70": {
+   "casa": "senado",
+   "id": 70,
+   "nome": "Renan Calheiros",
+   "uf": "AL",
+   "gabineteFonte": "RENAN CALHEIROS",
+   "total": 27,
+   "porVinculo": {
+    "COMISSIONADO": 21,
+    "EFETIVO": 6
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR SÊNIOR": 2,
+    "ASSESSOR LEGISLATIVO": 2,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE TÉCNICO PARLAMENTAR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 4,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 4,
+    "SECRETÁRIO LEGISLATIVO": 2,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "ANALISTA DE COMUNICAÇÃO SOCIAL": 1,
+    "CONSULTOR DE ASSESSORAMENTO EM ORÇAMENTOS": 1,
+    "Não informado na fonte": 21,
+    "POLICIAL LEGISLATIVO FEDERAL": 1,
+    "TÉCNICO DE ADMINISTRAÇÃO": 2,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "CONSULTOR LEGISLATIVO": 1,
+    "Não informado na fonte": 21,
+    "TECNICO LEGISLATIVO": 4
+   }
+  },
+  "senador:5207": {
+   "casa": "senado",
+   "id": 5207,
+   "nome": "Renan Filho",
+   "uf": "AL",
+   "gabineteFonte": "RENAN FILHO",
+   "total": 10,
+   "porVinculo": {
+    "COMISSIONADO": 10
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "Não informado na fonte": 10
+   },
+   "porCategoria": {
+    "Não informado na fonte": 10
+   }
+  },
+  "senador:5257": {
+   "casa": "senado",
+   "id": 5257,
+   "nome": "Renzo Braz",
+   "uf": "MG",
+   "gabineteFonte": "RENZO BRAZ",
+   "total": 14,
+   "porVinculo": {
+    "COMISSIONADO": 12,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 12,
+    "TÉCNICO DE ADMINISTRAÇÃO": 2
+   },
+   "porCategoria": {
+    "Não informado na fonte": 12,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:6025": {
+   "casa": "senado",
+   "id": 6025,
+   "nome": "Roberta Acioly",
+   "uf": "RR",
+   "gabineteFonte": "ROBERTA ACIOLY",
+   "total": 12,
+   "porVinculo": {
+    "COMISSIONADO": 12
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 2,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 2
+   },
+   "porCargo": {
+    "Não informado na fonte": 12
+   },
+   "porCategoria": {
+    "Não informado na fonte": 12
+   }
+  },
+  "senador:5352": {
+   "casa": "senado",
+   "id": 5352,
+   "nome": "Rogério Carvalho",
+   "uf": "SE",
+   "gabineteFonte": "ROGÉRIO CARVALHO",
+   "total": 46,
+   "porVinculo": {
+    "COMISSIONADO": 41,
+    "EFETIVO": 5
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 10,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 18,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 4,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE TÉCNICO PARLAMENTAR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 3,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 3,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 2,
+    "CONTADOR": 1,
+    "Não informado na fonte": 41,
+    "POLICIAL LEGISLATIVO FEDERAL": 1,
+    "TÉCNICO DE ARQUIVOLOGIA": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 3,
+    "Não informado na fonte": 41,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:4694": {
+   "casa": "senado",
+   "id": 4694,
+   "nome": "Rogerio Marinho",
+   "uf": "RN",
+   "gabineteFonte": "ROGÉRIO MARINHO",
+   "total": 16,
+   "porVinculo": {
+    "COMISSIONADO": 16
+   },
+   "porFuncao": {
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 3,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 4,
+    "AUXILIAR PARLAMENTAR PLENO": 4,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 16
+   },
+   "porCategoria": {
+    "Não informado na fonte": 16
+   }
+  },
+  "senador:5322": {
+   "casa": "senado",
+   "id": 5322,
+   "nome": "Romário",
+   "uf": "RJ",
+   "gabineteFonte": "ROMÁRIO",
+   "total": 17,
+   "porVinculo": {
+    "COMISSIONADO": 14,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "ASSESSOR LEGISLATIVO": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 3,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE TECNOLOGIA DA INFORMAÇÃO": 1,
+    "CONSULTOR DE ASSESSORAMENTO LEGISLATIVO": 1,
+    "Não informado na fonte": 14,
+    "TÉCNICO DE COMUNICAÇÃO SOCIAL": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "CONSULTOR LEGISLATIVO": 1,
+    "Não informado na fonte": 14,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:6331": {
+   "casa": "senado",
+   "id": 6331,
+   "nome": "Sergio Moro",
+   "uf": "PR",
+   "gabineteFonte": "SERGIO MORO",
+   "total": 12,
+   "porVinculo": {
+    "COMISSIONADO": 10,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "SECRETÁRIO PARLAMENTAR": 4
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "Não informado na fonte": 10,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 10,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:5988": {
+   "casa": "senado",
+   "id": 5988,
+   "nome": "Soraya Thronicke",
+   "uf": "MS",
+   "gabineteFonte": "SORAYA THRONICKE",
+   "total": 20,
+   "porVinculo": {
+    "COMISSIONADO": 17,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 3,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "Não informado na fonte": 17,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 3
+   },
+   "porCategoria": {
+    "Não informado na fonte": 17,
+    "TECNICO LEGISLATIVO": 3
+   }
+  },
+  "senador:5959": {
+   "casa": "senado",
+   "id": 5959,
+   "nome": "Styvenson Valentim",
+   "uf": "RN",
+   "gabineteFonte": "STYVENSON VALENTIM",
+   "total": 8,
+   "porVinculo": {
+    "COMISSIONADO": 6,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSESSOR PARLAMENTAR": 3,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "CONSULTOR DE ASSESSORAMENTO LEGISLATIVO": 1,
+    "Não informado na fonte": 6
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "CONSULTOR LEGISLATIVO": 1,
+    "Não informado na fonte": 6
+   }
+  },
+  "senador:4560": {
+   "casa": "senado",
+   "id": 4560,
+   "nome": "Sérgio Petecão",
+   "uf": "AC",
+   "gabineteFonte": "SÉRGIO PETECÃO",
+   "total": 18,
+   "porVinculo": {
+    "COMISSIONADO": 15,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "ASSESSOR LEGISLATIVO": 1,
+    "ASSESSOR PARLAMENTAR": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE TÉCNICO": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 3,
+    "CHEFE DE GABINETE": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 3,
+    "SUBCHEFE DE GABINETE": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 15,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 15,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:6338": {
+   "casa": "senado",
+   "id": 6338,
+   "nome": "Teresa Leitão",
+   "uf": "PE",
+   "gabineteFonte": "TERESA LEITÃO",
+   "total": 16,
+   "porVinculo": {
+    "COMISSIONADO": 13,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 4,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "ANALISTA DE COMUNICAÇÃO SOCIAL": 1,
+    "ANALISTA DE PROCESSO LEGISLATIVO": 2,
+    "Não informado na fonte": 13
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 3,
+    "Não informado na fonte": 13
+   }
+  },
+  "senador:5736": {
+   "casa": "senado",
+   "id": 5736,
+   "nome": "Tereza Cristina",
+   "uf": "MS",
+   "gabineteFonte": "TEREZA CRISTINA",
+   "total": 15,
+   "porVinculo": {
+    "COMISSIONADO": 15
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 4,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "Não informado na fonte": 15
+   },
+   "porCategoria": {
+    "Não informado na fonte": 15
+   }
+  },
+  "senador:5899": {
+   "casa": "senado",
+   "id": 5899,
+   "nome": "Vanderlan Cardoso",
+   "uf": "GO",
+   "gabineteFonte": "VANDERLAN CARDOSO",
+   "total": 12,
+   "porVinculo": {
+    "COMISSIONADO": 12
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 3,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "Não informado na fonte": 12
+   },
+   "porCategoria": {
+    "Não informado na fonte": 12
+   }
+  },
+  "senador:5748": {
+   "casa": "senado",
+   "id": 5748,
+   "nome": "Veneziano Vital do Rêgo",
+   "uf": "PB",
+   "gabineteFonte": "VENEZIANO VITAL DO RÊGO",
+   "total": 50,
+   "porVinculo": {
+    "COMISSIONADO": 48,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 5,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 10,
+    "AJUDANTE PARLAMENTAR PLENO": 4,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 3,
+    "ASSESSOR PARLAMENTAR": 3,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 5,
+    "AUXILIAR PARLAMENTAR PLENO": 9,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 2,
+    "CHEFE DE GABINETE COMISSIONADO": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "MOTORISTA": 1,
+    "SECRETÁRIO PARLAMENTAR": 1
+   },
+   "porCargo": {
+    "ANALISTA DE PROCESSO LEGISLATIVO": 2,
+    "Não informado na fonte": 48
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 48
+   }
+  },
+  "senador:1173": {
+   "casa": "senado",
+   "id": 1173,
+   "nome": "Wellington Fagundes",
+   "uf": "MT",
+   "gabineteFonte": "WELLINGTON FAGUNDES",
+   "total": 29,
+   "porVinculo": {
+    "COMISSIONADO": 26,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 4,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 4,
+    "ASSISTENTE PARLAMENTAR PLENO": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE TÉCNICO PARLAMENTAR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 3,
+    "AUXILIAR PARLAMENTAR PLENO": 3,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 2,
+    "SECRETÁRIO PARLAMENTAR": 2
+   },
+   "porCargo": {
+    "CONSULTOR DE ASSESSORAMENTO EM ORÇAMENTOS": 1,
+    "Não informado na fonte": 26,
+    "TÉCNICO DE ADMINISTRAÇÃO": 2
+   },
+   "porCategoria": {
+    "CONSULTOR LEGISLATIVO": 1,
+    "Não informado na fonte": 26,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:5070": {
+   "casa": "senado",
+   "id": 5070,
+   "nome": "Wilder Morais",
+   "uf": "GO",
+   "gabineteFonte": "WILDER MORAIS",
+   "total": 10,
+   "porVinculo": {
+    "COMISSIONADO": 8,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR PLENO": 3,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "FUNÇÃO COMISSIONADA": 2,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "Não informado na fonte": 8,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 1,
+    "Não informado na fonte": 8,
+    "TECNICO LEGISLATIVO": 1
+   }
+  },
+  "senador:5783": {
+   "casa": "senado",
+   "id": 5783,
+   "nome": "Zenaide Maia",
+   "uf": "RN",
+   "gabineteFonte": "ZENAIDE MAIA",
+   "total": 11,
+   "porVinculo": {
+    "COMISSIONADO": 8,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR SÊNIOR": 1,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 2,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "AUXILIAR DE PROCESSO INDUSTRIAL GRÁFICO": 1,
+    "Não informado na fonte": 8,
+    "POLICIAL LEGISLATIVO FEDERAL": 1,
+    "TÉCNICO DE ADMINISTRAÇÃO": 1
+   },
+   "porCategoria": {
+    "AUXILIAR LEGISLATIVO": 1,
+    "Não informado na fonte": 8,
+    "TECNICO LEGISLATIVO": 2
+   }
+  },
+  "senador:3806": {
+   "casa": "senado",
+   "id": 3806,
+   "nome": "Zequinha Marinho",
+   "uf": "PA",
+   "gabineteFonte": "ZEQUINHA MARINHO",
+   "total": 27,
+   "porVinculo": {
+    "COMISSIONADO": 25,
+    "EFETIVO": 2
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 4,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 2,
+    "AJUDANTE PARLAMENTAR PLENO": 2,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 2,
+    "ASSESSOR PARLAMENTAR": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 3,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 25
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 25
+   }
+  }
+ },
+ "gabinetesNaoCasados": [
+  {
+   "gabineteFonte": "CIRO NOGUEIRA",
+   "total": 35,
+   "porVinculo": {
+    "COMISSIONADO": 32,
+    "EFETIVO": 3
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 5,
+    "AJUDANTE PARLAMENTAR PLENO": 1,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 3,
+    "ASSESSOR PARLAMENTAR": 3,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR PLENO": 3,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 3,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 6,
+    "CHEFE DE GABINETE": 1,
+    "FUNÇÃO COMISSIONADA": 1,
+    "MOTORISTA": 1,
+    "SUBCHEFE DE GABINETE": 1
+   },
+   "porCargo": {
+    "ANALISTA DE COMUNICAÇÃO SOCIAL": 2,
+    "CONSULTOR DE ASSESSORAMENTO LEGISLATIVO": 1,
+    "Não informado na fonte": 32
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "CONSULTOR LEGISLATIVO": 1,
+    "Não informado na fonte": 32
+   },
+   "motivo": "gabinete sem senador correspondente na lista atual por nome normalizado exato (não verificado; pode ser nome parlamentar divergente ou senador fora da lista)"
+  },
+  {
+   "gabineteFonte": "WEVERTON ROCHA",
+   "total": 45,
+   "porVinculo": {
+    "COMISSIONADO": 41,
+    "EFETIVO": 4
+   },
+   "porFuncao": {
+    "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 4,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 7,
+    "AJUDANTE PARLAMENTAR PLENO": 5,
+    "AJUDANTE PARLAMENTAR SÊNIOR": 5,
+    "ASSESSOR PARLAMENTAR": 2,
+    "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 3,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "ASSISTENTE TÉCNICO PARLAMENTAR": 2,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 5,
+    "AUXILIAR PARLAMENTAR PLENO": 2,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
+    "CHEFE DE GABINETE": 1,
+    "SUBCHEFE DE GABINETE": 1
+   },
+   "porCargo": {
+    "ANALISTA DE ADMINISTRAÇÃO": 1,
+    "ANALISTA DE PROCESSO LEGISLATIVO": 1,
+    "Não informado na fonte": 41,
+    "TÉCNICO DE COMUNICAÇÃO SOCIAL": 1,
+    "TÉCNICO DE PROCESSO LEGISLATIVO": 1
+   },
+   "porCategoria": {
+    "ANALISTA LEGISLATIVO": 2,
+    "Não informado na fonte": 41,
+    "TECNICO LEGISLATIVO": 2
+   },
+   "motivo": "gabinete sem senador correspondente na lista atual por nome normalizado exato (não verificado; pode ser nome parlamentar divergente ou senador fora da lista)"
+  }
+ ]
+}

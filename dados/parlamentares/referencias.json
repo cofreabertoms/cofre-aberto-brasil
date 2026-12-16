@@ -1,0 +1,51 @@
+{
+ "coletadoEm": "2026-12-15T22:45:56-04:00",
+ "metodologia": "Tetos/valores de referência do mandato, iguais para todos os parlamentares da Casa; não são gasto nem recebimento individual (auxílio-moradia depende de não ocupar imóvel funcional; verba de gabinete paga a equipe, não o parlamentar).",
+ "ressalvaGeral": "valor de referência, não gasto individual; confirmar na Casa",
+ "referencias": [
+  {
+   "id": "subsidio-parlamentar",
+   "titulo": "Subsídio mensal de deputado federal e senador",
+   "casa": "camara_e_senado",
+   "valorMensal": 46366.19,
+   "ato": "Decreto Legislativo nº 172/2022",
+   "vigencia": "desde fevereiro de 2025 (último degrau do decreto)",
+   "fonte": "Decreto Legislativo nº 172/2022 (Congresso Nacional)",
+   "statusVerificacao": "não reconferido no ato oficial nesta coleta; valor corrente em fontes públicas secundárias recentes — confirmar na Casa antes de publicar como conferido",
+   "ressalva": "valor de referência, não gasto individual; confirmar na Casa"
+  },
+  {
+   "id": "auxilio-moradia-camara",
+   "titulo": "Auxílio-moradia de deputado federal",
+   "casa": "camara",
+   "valorMensal": 4253.0,
+   "ato": "não verificado nesta coleta (ato da Mesa da Câmara)",
+   "vigencia": "não verificado nesta coleta",
+   "fonte": "Câmara dos Deputados (confirmar no portal da Casa)",
+   "statusVerificacao": "não reconferido no ato oficial nesta coleta; valor corrente em fontes públicas secundárias recentes — confirmar na Casa antes de publicar como conferido",
+   "ressalva": "valor de referência, não gasto individual; confirmar na Casa"
+  },
+  {
+   "id": "auxilio-moradia-senado",
+   "titulo": "Auxílio-moradia de senador (até)",
+   "casa": "senado",
+   "valorMensal": 5500.0,
+   "ato": "não verificado nesta coleta (ato do Senado Federal)",
+   "vigencia": "não verificado nesta coleta",
+   "fonte": "Senado Federal (confirmar no portal da Casa)",
+   "statusVerificacao": "não reconferido no ato oficial nesta coleta; valor corrente em fontes públicas secundárias recentes — confirmar na Casa antes de publicar como conferido",
+   "ressalva": "valor de referência, não gasto individual; confirmar na Casa"
+  },
+  {
+   "id": "verba-gabinete-camara",
+   "titulo": "Verba de gabinete de deputado federal (até, para a equipe)",
+   "casa": "camara",
+   "valorMensal": 165806.07,
+   "ato": "Ato da Mesa nº 243/2026 (Câmara dos Deputados)",
+   "vigencia": "não verificado nesta coleta",
+   "fonte": "Câmara dos Deputados (confirmar no portal da Casa)",
+   "statusVerificacao": "não reconferido no ato oficial nesta coleta; valor corrente em fontes públicas secundárias recentes — confirmar na Casa antes de publicar como conferido",
+   "ressalva": "valor de referência, não gasto individual; confirmar na Casa"
+  }
+ ]
+}

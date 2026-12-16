@@ -43,6 +43,43 @@ ICONES = {
                          '<path d="M7 8h.01M7 12h.01M7 16h.01M13 12h.01M13 16h.01"/>'),
     "alertas": _icone('<path d="M12 3 2.5 20h19z"/><path d="M12 10v4M12 17.5h.01"/>'),
     "cobertura": _icone('<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>'),
+    "explorar": _icone('<rect x="3" y="3" width="7" height="7" rx="1.5"/>'
+                       '<rect x="14" y="3" width="7" height="7" rx="1.5"/>'
+                       '<rect x="3" y="14" width="7" height="7" rx="1.5"/>'
+                       '<path d="M17.5 14v7M14 17.5h7"/>'),
+    "comparar": _icone('<path d="M8 3v18M8 7H4m4 4H4m4 4H4"/>'
+                       '<path d="M16 3v18m0 4h4m-4-4h4m-4-4h4"/>'
+                       '<path d="M4 7l-1.5-2M4 7l1.5-2M20 17l-1.5 2M20 17l1.5 2"/>'),
+    "voos": _icone('<path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/>'),
+    "equipes": _icone('<circle cx="12" cy="8" r="3.2"/>'
+                      '<path d="M5.5 20c.7-3 3.4-4.7 6.5-4.7s5.8 1.7 6.5 4.7"/>'
+                      '<path d="M4 10.5a3 3 0 0 1 2-4.6M20 10.5a3 3 0 0 0-2-4.6"/>'),
+    "panorama": _icone('<rect x="2.5" y="5" width="19" height="14" rx="2"/>'
+                       '<path d="m2.5 16 5.5-5 4 3.5L17 9l4.5 5"/>'
+                       '<circle cx="17.5" cy="8.5" r="1.3"/>'),
+    "bussola": _icone('<circle cx="12" cy="12" r="9"/>'
+                      '<path d="m15.5 8.5-2 5-5 2 2-5z"/><circle cx="12" cy="12" r=".6"/>'),
+    "favorecidos": _icone('<path d="M3 21h18M5 21V9l7-5 7 5v12"/>'
+                          '<path d="M9.5 21v-5h5v5M12 9.5h.01"/>'),
+    "cidades": _icone('<path d="M12 21s-6.5-5.2-6.5-10.2a6.5 6.5 0 0 1 13 0C18.5 15.8 12 21 12 21z"/>'
+                      '<path d="M9.5 13.5v-4l2.5-1.2 2.5 1.2v4M11 13.5v-2h2v2"/>'),
+    "estaduais": _icone('<path d="M4 21h16M6 21v-9M10 21v-9M14 21v-9M18 21v-9"/>'
+                        '<path d="m12 3 8 5H4z"/><path d="M12 8v2"/>'),
+    "executivo": _icone('<path d="M5 21V4"/><path d="M5 4c4-2 7 2 14 0v8c-7 2-10-2-14 0"/>'
+                        '<path d="M3 21h7"/>'),
+    "viagens-gov": _icone('<rect x="3" y="8" width="18" height="12" rx="2"/>'
+                          '<path d="M9 8V6a3 3 0 0 1 6 0v2M3 13h18M10 13v2h4v-2"/>'),
+    "salarios": _icone('<rect x="2.5" y="6" width="19" height="12" rx="2"/>'
+                       '<circle cx="12" cy="12" r="2.8"/>'
+                       '<path d="M6 9.5h.01M18 14.5h.01"/>'),
+    "sobre": _icone('<circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/>'),
+    "duvidas": _icone('<circle cx="12" cy="12" r="9"/>'
+                      '<path d="M9.6 9.3A2.6 2.6 0 1 1 12 12.6V14M12 17.2h.01"/>'),
+    "quanto": _icone('<path d="M4 20h16"/><path d="M6 20v-6M11 20V9M16 20v-9M21 20V5"/>'
+                     '<path d="m5 8 5-3 4 3 6-4"/>'),
+    "roleta": _icone('<circle cx="12" cy="12" r="9"/>'
+                     '<path d="M12 3v9l6.4 6.4M12 12 5.6 5.6M12 12h9"/>'
+                     '<circle cx="12" cy="12" r="1.3"/>'),
 }
 
 # Menu único: (rótulo do grupo ou None, cor do grupo, itens).
@@ -53,30 +90,46 @@ MENU = [
     (None, "#f5c842", [
         ("capa", "Capa", "index.html"),
         ("busca", "Busca", "busca/"),
+        ("explorar", "Explore além da cota", "explore/"),
     ]),
     ("Parlamentares", "#3987e5", [
         ("deputados", "Deputados federais", "deputados/"),
         ("senadores", "Senadores", "senadores/"),
         ("ranking", "Ranking", "ranking/"),
+        ("comparar", "Comparar", "comparar/"),
+        ("voos", "Voos", "voos/"),
+        ("equipes", "Equipes", "equipes/"),
+        ("panorama", "Panorama", "panorama/"),
     ]),
     ("Estados", "#199e70", [
         ("estados", "Os 27 estados", "index.html#estados"),
         ("municipios", "Municípios", "municipios/"),
+        ("estaduais", "Assembleias estaduais", "estaduais/"),
         ("ms", "Mato Grosso do Sul", "uf/ms/"),
         ("cofre-ms", "Cofre Aberto MS ↗", "https://cofreabertoms.com.br"),
     ]),
     ("Fiscalização", "#c98500", [
         ("emendas", "Emendas", "emendas/"),
+        ("favorecidos", "Favorecidos", "favorecidos/"),
+        ("cidades", "Minha cidade", "cidades/"),
+        ("bussola", "Bússola de gastos", "bussola/"),
         ("alertas", "Alertas PNCP", "alertas/"),
         ("icp", "ICP por base", "icp/"),
         ("dados", "Dados abertos (CSV)", "dados/"),
     ]),
     ("Brasil", "#2bb3a3", [
         ("presidencia", "Presidência", "presidencia/"),
+        ("executivo", "Executivo", "executivo/"),
+        ("viagens-gov", "Viagens do governo", "viagens-gov/"),
+        ("salarios", "Salários", "salarios/"),
         ("stf", "STF", "stf/"),
     ]),
     ("Sobre o projeto", "#7aa2c8", [
+        ("sobre", "Sobre e metodologia", "sobre/"),
         ("metodologia", "Metodologia e ICP", "icp/"),
+        ("duvidas", "Dúvidas", "duvidas/"),
+        ("quanto", "Quanto custa em escala", "quanto/"),
+        ("roleta", "Roleta", "roleta/"),
         ("cobertura", "Cobertura e limites", "index.html#cobertura"),
     ]),
 ]

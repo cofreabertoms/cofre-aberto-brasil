@@ -138,7 +138,7 @@ def main():
             erros.append(f"CPF/nome proibido em dados/{arq.name}")
     urls = (SITE / "sitemap.xml").read_text(encoding="utf-8").count("<url>") \
         if (SITE / "sitemap.xml").exists() else 0
-    esperado_urls = 12 + 27 + len(dep) + len(sen) + len(municipios)
+    esperado_urls = sum(1 for _ in SITE.rglob("index.html"))
     if urls != esperado_urls:
         erros.append(f"sitemap: {urls} URLs (esperado {esperado_urls})")
     total_bytes = sum(p.stat().st_size for p in SITE.rglob("*") if p.is_file())

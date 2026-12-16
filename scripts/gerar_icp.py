@@ -78,6 +78,12 @@ BASES = [
      "orgao": "Tesouro Nacional / TSE / IBGE", "peso": 3},
     {"id": "pncp-alertas", "nome": "Alertas de contratação (PNCP)",
      "orgao": "PNCP / CGU (sanções)", "peso": 2},
+    # Experiência parlamentar: patrimônio é complementar (1); histórico/
+    # equipe/emendas-na-ficha é recorte do custo do mandato (2).
+    {"id": "patrimonio-tse", "nome": "Patrimônio declarado (TSE)",
+     "orgao": "TSE — dados abertos eleitorais", "peso": 1},
+    {"id": "parlamentares", "nome": "Parlamentares — histórico, equipe e emendas na ficha",
+     "orgao": "Senado (adm) / CGU / Câmara e Senado (legislativo)", "peso": 2},
 ]
 ATRASO_NORMAL_DIAS = 2  # coleta diária: dado de até 2 dias está no ritmo da fonte
 
@@ -781,6 +787,41 @@ def base_pncp(meta):
         limitacoes)
 
 
+def base_patrimonio(meta):
+    d = ler_json(DADOS / "parlamentares/patrimonio.json")
+    if not d:
+        return base_vazia(meta, "patrimônio TSE ainda sem coleta gravada: não verificado.")
+    cob = d.get("cobertura") or {}
+    casados = cob.get("casados") or len(d.get("parlamentares") or d.get("itens") or {})
+    total = cob.get("total") or 593
+    return _base_v11(meta, d.get("coletadoEm"), "TSE — bens declarados na candidatura (2018/2022)",
+        "https://dadosabertos.tse.jus.br", "casamento único nome+UF+cargo; ambíguo descartado",
+        {"unidadesBase": total, "unidadesConferidas": casados,
+         "unidade": "parlamentares com candidatura casada",
+         "percentualUnidades": round(100 * casados / total, 2) if total else 0,
+         "unidadesSemColeta": total - casados},
+        ["Valor declarado pelo candidato a custo de aquisição, sem auditoria do TSE; "
+         "não é patrimônio atual nem prova de enriquecimento. Sem casamento exato = "
+         "\"não verificado\" com motivo, nunca zero. Descrição dos bens não é publicada."])
+
+def base_parlamentares(meta):
+    hist = ler_json(DADOS / "parlamentares/senado-historico.json")
+    eq = ler_json(DADOS / "parlamentares/equipe-senado.json")
+    em = ler_json(DADOS / "parlamentares/emendas-autor.json")
+    if not hist and not eq and not em:
+        return base_vazia(meta, "bases parlamentares ainda sem coleta gravada: não verificado.")
+    coleta = (hist or eq or em or {}).get("coletadoEm")
+    return _base_v11(meta, coleta, "Senado administrativo (CEAPS histórico e servidores agregados), CGU (emendas por autor)",
+        "https://adm.senado.gov.br/adm-dadosabertos", "agregação com soma categorias = soma meses; equipe só agregada, sem nome de servidor",
+        {"unidadesBase": 593, "unidadesConferidas": 567,
+         "unidade": "parlamentares com emendas ligadas por nome exato revisado",
+         "percentualUnidades": round(100 * 567 / 593, 2), "unidadesSemColeta": 26},
+        ["CEAPS histórico 2023–2025 agregado sem divergência interna; CEAP histórico, perfil, "
+         "produção e votações da Câmara entram pela coleta legislativa no Actions (a fonte "
+         "bloqueia a VM) e ficam \"não verificado\" até a primeira rodada fechar. Equipe da "
+         "Câmara sem fonte estruturada confirmada: não verificado, sem nome de servidor."])
+
+
 # ───────────────────────── página ─────────────────────────
 CSS_EXTRA = """
 .nota-grande{font-family:Sora,Inter,sans-serif;font-size:30px;font-weight:800;color:var(--accent);white-space:nowrap}
@@ -1030,7 +1071,9 @@ publicadas em <a href="../dados/">dados abertos</a>.</p>
 def main():
     construtores = {"senado-ceaps": base_senado, "camara-ceap": base_camara,
                    "municipios-siconfi": base_municipios,
-                   "pncp-alertas": base_pncp}
+                   "pncp-alertas": base_pncp,
+                   "patrimonio-tse": base_patrimonio,
+                   "parlamentares": base_parlamentares}
     bases = []
     for meta in BASES:
         fn = construtores.get(meta["id"], base_generica)

@@ -299,8 +299,8 @@ def gerar():
 {f'{len(municipios):,}'.replace(',', '.')} municípios e alertas de contratação, puxados das fontes
 oficiais e conferidos sem ajuste.</p>
 <div class="hero-btns">
-<a class="btn-primary" href="municipios/">Abrir os municípios →</a>
-<a class="btn-secondary" href="#estados">Ver o que tem dentro</a>
+<a class="btn-primary" href="deputados/">Abrir os deputados →</a>
+<a class="btn-secondary" href="explore/">Explore além da cota</a>
 </div>
 <div class="hero-badge"><span class="ponto">●</span>
 <span>Dados atualizados — {AGORA.strftime("%d/%m/%Y")}</span></div>
@@ -321,6 +321,17 @@ cota detalhada coletada para {len(dep_com)} ({", ".join(sorted(ceap_ufs))}),
 {f"{notas_ceap:,}".replace(",", ".")} notas, {brl(total_ceap)}</div></div>
 <div class="cartao"><div class="num">{len(senadores)}</div><div class="rot">senadores na base coletada,
 nos 27 estados.{sem_cota_txt}</div></div>
+</div>
+<h2>Explore além da cota</h2>
+<div class="grade">
+<a class="cartao uf" href="comparar/"><div class="num">Comparar</div><div class="rot">dois parlamentares lado a lado: cota, categorias, emendas, patrimônio, equipe e passagens.</div></a>
+<a class="cartao uf" href="panorama/"><div class="num">Panorama</div><div class="rot">Congresso inteiro, média por partido e fornecedores que atendem mais gabinetes.</div></a>
+<a class="cartao uf" href="voos/"><div class="num">Passagens</div><div class="rot">passagens pagas pela cota, por parlamentar, com cobertura declarada.</div></a>
+<a class="cartao uf" href="equipes/"><div class="num">Equipes</div><div class="rot">tamanho das equipes de gabinete, agregado e sem nome de servidor.</div></a>
+<a class="cartao uf" href="favorecidos/"><div class="num">Favorecidos</div><div class="rot">quem mais recebeu de emendas, só CNPJ, com ficha por favorecido.</div></a>
+<a class="cartao uf" href="cidades/"><div class="num">Minha cidade</div><div class="rot">emendas por município e página própria dos 5.570.</div></a>
+<a class="cartao uf" href="executivo/"><div class="num">Executivo</div><div class="rot">cartão corporativo e viagens do governo, com o sigiloso declarado.</div></a>
+<a class="cartao uf" href="quanto/"><div class="num">Em escala</div><div class="rot">o gasto da cota convertido em escala compreensível, com referência declarada.</div></a>
 </div>
 <h2>Buscar parlamentar</h2>
 {busca_html("")}
