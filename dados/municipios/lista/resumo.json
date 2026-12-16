@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "coletadoEm": "2026-12-16T15:05:14-04:00",
  "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
  "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
  "anoPopulacao": 2026,
@@ -39,28 +39,33 @@
   "Fernando de Noronha (PE) consta na lista do IBGE e foi mantido; é distrito estadual, sem prefeito/câmara eleitos — eleitos ficam 'não verificado' com motivo"
  ],
  "projecaoColetaSiconfi": {
-  "medidoEm": "2026-12-15T17:53:07-04:00",
-  "amostraMunicipios": 40,
+  "medidoEm": "2026-12-16T15:42:35-04:00",
+  "amostraMunicipios": 2408,
   "threads": 4,
-  "segundosPorMunicipioMedia": 2.07,
-  "segundosParedePorMunicipio": 0.54,
-  "estimativaBrasilInteiroMinutos": 50,
-  "municipiosPorRodada50MinMedido": 5557,
-  "municipiosPorRodadaRecomendado": 2778,
+  "segundosPorMunicipioMedia": 3.71,
+  "segundosParedePorMunicipio": 0.93,
+  "estimativaBrasilInteiroMinutos": 86,
+  "municipiosPorRodada50MinMedido": 3224,
+  "municipiosPorRodadaRecomendado": 1612,
   "rodizioRecomendado": [
    {
     "ufs": [
      "MG",
-     "SP",
-     "RS",
-     "BA"
+     "SP"
     ],
-    "municipios": 2412
+    "municipios": 1498
    },
    {
     "ufs": [
+     "RS",
+     "BA",
      "PR",
-     "SC",
+     "SC"
+    ],
+    "municipios": 1608
+   },
+   {
+    "ufs": [
      "GO",
      "PI",
      "PB",
@@ -68,16 +73,16 @@
      "PE",
      "CE",
      "RN",
-     "PA",
-     "MT",
-     "TO",
-     "AL",
-     "RJ"
+     "PA"
     ],
-    "municipios": 2759
+    "municipios": 1590
    },
    {
     "ufs": [
+     "MT",
+     "TO",
+     "AL",
+     "RJ",
      "MS",
      "ES",
      "SE",
@@ -87,7 +92,7 @@
      "AP",
      "RR"
     ],
-    "municipios": 399
+    "municipios": 874
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
