@@ -1,0 +1,1036 @@
+{
+ "uf": "MS",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "5000252",
+   "nome": "Alcinópolis",
+   "uf": "MS",
+   "slug": "alcinopolis",
+   "populacao": {
+    "valor": 4651,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5000609",
+   "nome": "Amambai",
+   "uf": "MS",
+   "slug": "amambai",
+   "populacao": {
+    "valor": 42071,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5000708",
+   "nome": "Anastácio",
+   "uf": "MS",
+   "slug": "anastacio",
+   "populacao": {
+    "valor": 24820,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5000807",
+   "nome": "Anaurilândia",
+   "uf": "MS",
+   "slug": "anaurilandia",
+   "populacao": {
+    "valor": 7643,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5000856",
+   "nome": "Angélica",
+   "uf": "MS",
+   "slug": "angelica",
+   "populacao": {
+    "valor": 11408,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5000906",
+   "nome": "Antônio João",
+   "uf": "MS",
+   "slug": "antonio-joao",
+   "populacao": {
+    "valor": 9790,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5001003",
+   "nome": "Aparecida do Taboado",
+   "uf": "MS",
+   "slug": "aparecida-do-taboado",
+   "populacao": {
+    "valor": 30189,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5001102",
+   "nome": "Aquidauana",
+   "uf": "MS",
+   "slug": "aquidauana",
+   "populacao": {
+    "valor": 48810,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5001243",
+   "nome": "Aral Moreira",
+   "uf": "MS",
+   "slug": "aral-moreira",
+   "populacao": {
+    "valor": 11163,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5001508",
+   "nome": "Bandeirantes",
+   "uf": "MS",
+   "slug": "bandeirantes",
+   "populacao": {
+    "valor": 8406,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5001904",
+   "nome": "Bataguassu",
+   "uf": "MS",
+   "slug": "bataguassu",
+   "populacao": {
+    "valor": 24430,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002001",
+   "nome": "Batayporã",
+   "uf": "MS",
+   "slug": "bataypora",
+   "populacao": {
+    "valor": 10935,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002100",
+   "nome": "Bela Vista",
+   "uf": "MS",
+   "slug": "bela-vista",
+   "populacao": {
+    "valor": 21800,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002159",
+   "nome": "Bodoquena",
+   "uf": "MS",
+   "slug": "bodoquena",
+   "populacao": {
+    "valor": 8923,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002209",
+   "nome": "Bonito",
+   "uf": "MS",
+   "slug": "bonito",
+   "populacao": {
+    "valor": 25294,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002308",
+   "nome": "Brasilândia",
+   "uf": "MS",
+   "slug": "brasilandia",
+   "populacao": {
+    "valor": 11826,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002407",
+   "nome": "Caarapó",
+   "uf": "MS",
+   "slug": "caarapo",
+   "populacao": {
+    "valor": 33074,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002605",
+   "nome": "Camapuã",
+   "uf": "MS",
+   "slug": "camapua",
+   "populacao": {
+    "valor": 13935,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002704",
+   "nome": "Campo Grande",
+   "uf": "MS",
+   "slug": "campo-grande",
+   "populacao": {
+    "valor": 970843,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002803",
+   "nome": "Caracol",
+   "uf": "MS",
+   "slug": "caracol",
+   "populacao": {
+    "valor": 5078,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002902",
+   "nome": "Cassilândia",
+   "uf": "MS",
+   "slug": "cassilandia",
+   "populacao": {
+    "valor": 21581,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5002951",
+   "nome": "Chapadão do Sul",
+   "uf": "MS",
+   "slug": "chapadao-do-sul",
+   "populacao": {
+    "valor": 35384,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003108",
+   "nome": "Corguinho",
+   "uf": "MS",
+   "slug": "corguinho",
+   "populacao": {
+    "valor": 4890,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003157",
+   "nome": "Coronel Sapucaia",
+   "uf": "MS",
+   "slug": "coronel-sapucaia",
+   "populacao": {
+    "valor": 14708,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003207",
+   "nome": "Corumbá",
+   "uf": "MS",
+   "slug": "corumba",
+   "populacao": {
+    "valor": 96334,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003256",
+   "nome": "Costa Rica",
+   "uf": "MS",
+   "slug": "costa-rica",
+   "populacao": {
+    "valor": 29292,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003306",
+   "nome": "Coxim",
+   "uf": "MS",
+   "slug": "coxim",
+   "populacao": {
+    "valor": 33488,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003454",
+   "nome": "Deodápolis",
+   "uf": "MS",
+   "slug": "deodapolis",
+   "populacao": {
+    "valor": 14419,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003488",
+   "nome": "Dois Irmãos do Buriti",
+   "uf": "MS",
+   "slug": "dois-irmaos-do-buriti",
+   "populacao": {
+    "valor": 11570,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003504",
+   "nome": "Douradina",
+   "uf": "MS",
+   "slug": "douradina",
+   "populacao": {
+    "valor": 5785,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003702",
+   "nome": "Dourados",
+   "uf": "MS",
+   "slug": "dourados",
+   "populacao": {
+    "valor": 266950,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003751",
+   "nome": "Eldorado",
+   "uf": "MS",
+   "slug": "eldorado",
+   "populacao": {
+    "valor": 11612,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003900",
+   "nome": "Figueirão",
+   "uf": "MS",
+   "slug": "figueirao",
+   "populacao": {
+    "valor": 3790,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5003801",
+   "nome": "Fátima do Sul",
+   "uf": "MS",
+   "slug": "fatima-do-sul",
+   "populacao": {
+    "valor": 21615,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5004007",
+   "nome": "Glória de Dourados",
+   "uf": "MS",
+   "slug": "gloria-de-dourados",
+   "populacao": {
+    "valor": 10856,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5004106",
+   "nome": "Guia Lopes da Laguna",
+   "uf": "MS",
+   "slug": "guia-lopes-da-laguna",
+   "populacao": {
+    "valor": 10097,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5004304",
+   "nome": "Iguatemi",
+   "uf": "MS",
+   "slug": "iguatemi",
+   "populacao": {
+    "valor": 13906,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5004403",
+   "nome": "Inocência",
+   "uf": "MS",
+   "slug": "inocencia",
+   "populacao": {
+    "valor": 8814,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5004502",
+   "nome": "Itaporã",
+   "uf": "MS",
+   "slug": "itapora",
+   "populacao": {
+    "valor": 25732,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5004601",
+   "nome": "Itaquiraí",
+   "uf": "MS",
+   "slug": "itaquirai",
+   "populacao": {
+    "valor": 20122,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5004700",
+   "nome": "Ivinhema",
+   "uf": "MS",
+   "slug": "ivinhema",
+   "populacao": {
+    "valor": 30371,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5004809",
+   "nome": "Japorã",
+   "uf": "MS",
+   "slug": "japora",
+   "populacao": {
+    "valor": 8472,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5004908",
+   "nome": "Jaraguari",
+   "uf": "MS",
+   "slug": "jaraguari",
+   "populacao": {
+    "valor": 7533,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5005004",
+   "nome": "Jardim",
+   "uf": "MS",
+   "slug": "jardim",
+   "populacao": {
+    "valor": 24499,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5005103",
+   "nome": "Jateí",
+   "uf": "MS",
+   "slug": "jatei",
+   "populacao": {
+    "valor": 3573,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5005152",
+   "nome": "Juti",
+   "uf": "MS",
+   "slug": "juti",
+   "populacao": {
+    "valor": 7122,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5005202",
+   "nome": "Ladário",
+   "uf": "MS",
+   "slug": "ladario",
+   "populacao": {
+    "valor": 24631,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5005251",
+   "nome": "Laguna Carapã",
+   "uf": "MS",
+   "slug": "laguna-carapa",
+   "populacao": {
+    "valor": 7060,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5005400",
+   "nome": "Maracaju",
+   "uf": "MS",
+   "slug": "maracaju",
+   "populacao": {
+    "valor": 48564,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5005608",
+   "nome": "Miranda",
+   "uf": "MS",
+   "slug": "miranda",
+   "populacao": {
+    "valor": 26535,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5005681",
+   "nome": "Mundo Novo",
+   "uf": "MS",
+   "slug": "mundo-novo",
+   "populacao": {
+    "valor": 20229,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5005707",
+   "nome": "Naviraí",
+   "uf": "MS",
+   "slug": "navirai",
+   "populacao": {
+    "valor": 53307,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5005806",
+   "nome": "Nioaque",
+   "uf": "MS",
+   "slug": "nioaque",
+   "populacao": {
+    "valor": 13298,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5006002",
+   "nome": "Nova Alvorada do Sul",
+   "uf": "MS",
+   "slug": "nova-alvorada-do-sul",
+   "populacao": {
+    "valor": 23747,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5006200",
+   "nome": "Nova Andradina",
+   "uf": "MS",
+   "slug": "nova-andradina",
+   "populacao": {
+    "valor": 51081,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5006259",
+   "nome": "Novo Horizonte do Sul",
+   "uf": "MS",
+   "slug": "novo-horizonte-do-sul",
+   "populacao": {
+    "valor": 4791,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5006309",
+   "nome": "Paranaíba",
+   "uf": "MS",
+   "slug": "paranaiba",
+   "populacao": {
+    "valor": 42728,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5006358",
+   "nome": "Paranhos",
+   "uf": "MS",
+   "slug": "paranhos",
+   "populacao": {
+    "valor": 13412,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5006275",
+   "nome": "Paraíso das Águas",
+   "uf": "MS",
+   "slug": "paraiso-das-aguas",
+   "populacao": {
+    "valor": 5904,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5006408",
+   "nome": "Pedro Gomes",
+   "uf": "MS",
+   "slug": "pedro-gomes",
+   "populacao": {
+    "valor": 6850,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5006606",
+   "nome": "Ponta Porã",
+   "uf": "MS",
+   "slug": "ponta-pora",
+   "populacao": {
+    "valor": 99572,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5006903",
+   "nome": "Porto Murtinho",
+   "uf": "MS",
+   "slug": "porto-murtinho",
+   "populacao": {
+    "valor": 12584,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007109",
+   "nome": "Ribas do Rio Pardo",
+   "uf": "MS",
+   "slug": "ribas-do-rio-pardo",
+   "populacao": {
+    "valor": 24300,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007208",
+   "nome": "Rio Brilhante",
+   "uf": "MS",
+   "slug": "rio-brilhante",
+   "populacao": {
+    "valor": 40880,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007307",
+   "nome": "Rio Negro",
+   "uf": "MS",
+   "slug": "rio-negro",
+   "populacao": {
+    "valor": 4911,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007406",
+   "nome": "Rio Verde de Mato Grosso",
+   "uf": "MS",
+   "slug": "rio-verde-de-mato-grosso",
+   "populacao": {
+    "valor": 20513,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007505",
+   "nome": "Rochedo",
+   "uf": "MS",
+   "slug": "rochedo",
+   "populacao": {
+    "valor": 5494,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007554",
+   "nome": "Santa Rita do Pardo",
+   "uf": "MS",
+   "slug": "santa-rita-do-pardo",
+   "populacao": {
+    "valor": 7156,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007802",
+   "nome": "Selvíria",
+   "uf": "MS",
+   "slug": "selviria",
+   "populacao": {
+    "valor": 8834,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007703",
+   "nome": "Sete Quedas",
+   "uf": "MS",
+   "slug": "sete-quedas",
+   "populacao": {
+    "valor": 11343,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007901",
+   "nome": "Sidrolândia",
+   "uf": "MS",
+   "slug": "sidrolandia",
+   "populacao": {
+    "valor": 50079,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007935",
+   "nome": "Sonora",
+   "uf": "MS",
+   "slug": "sonora",
+   "populacao": {
+    "valor": 14804,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007695",
+   "nome": "São Gabriel do Oeste",
+   "uf": "MS",
+   "slug": "sao-gabriel-do-oeste",
+   "populacao": {
+    "valor": 32696,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007950",
+   "nome": "Tacuru",
+   "uf": "MS",
+   "slug": "tacuru",
+   "populacao": {
+    "valor": 11248,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5007976",
+   "nome": "Taquarussu",
+   "uf": "MS",
+   "slug": "taquarussu",
+   "populacao": {
+    "valor": 3748,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5008008",
+   "nome": "Terenos",
+   "uf": "MS",
+   "slug": "terenos",
+   "populacao": {
+    "valor": 18223,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5008305",
+   "nome": "Três Lagoas",
+   "uf": "MS",
+   "slug": "tres-lagoas",
+   "populacao": {
+    "valor": 145514,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5008404",
+   "nome": "Vicentina",
+   "uf": "MS",
+   "slug": "vicentina",
+   "populacao": {
+    "valor": 6534,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5000203",
+   "nome": "Água Clara",
+   "uf": "MS",
+   "slug": "agua-clara",
+   "populacao": {
+    "valor": 18143,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

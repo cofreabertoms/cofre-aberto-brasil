@@ -1,0 +1,204 @@
+{
+ "uf": "RR",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "1400050",
+   "nome": "Alto Alegre",
+   "uf": "RR",
+   "slug": "alto-alegre",
+   "populacao": {
+    "valor": 24135,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400027",
+   "nome": "Amajari",
+   "uf": "RR",
+   "slug": "amajari",
+   "populacao": {
+    "valor": 16647,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400100",
+   "nome": "Boa Vista",
+   "uf": "RR",
+   "slug": "boa-vista",
+   "populacao": {
+    "valor": 500965,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400159",
+   "nome": "Bonfim",
+   "uf": "RR",
+   "slug": "bonfim",
+   "populacao": {
+    "valor": 15922,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400175",
+   "nome": "Cantá",
+   "uf": "RR",
+   "slug": "canta",
+   "populacao": {
+    "valor": 21659,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400209",
+   "nome": "Caracaraí",
+   "uf": "RR",
+   "slug": "caracarai",
+   "populacao": {
+    "valor": 23061,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400233",
+   "nome": "Caroebe",
+   "uf": "RR",
+   "slug": "caroebe",
+   "populacao": {
+    "valor": 12303,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400282",
+   "nome": "Iracema",
+   "uf": "RR",
+   "slug": "iracema",
+   "populacao": {
+    "valor": 11098,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400308",
+   "nome": "Mucajaí",
+   "uf": "RR",
+   "slug": "mucajai",
+   "populacao": {
+    "valor": 20398,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400407",
+   "nome": "Normandia",
+   "uf": "RR",
+   "slug": "normandia",
+   "populacao": {
+    "valor": 16908,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400456",
+   "nome": "Pacaraima",
+   "uf": "RR",
+   "slug": "pacaraima",
+   "populacao": {
+    "valor": 24132,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400472",
+   "nome": "Rorainópolis",
+   "uf": "RR",
+   "slug": "rorainopolis",
+   "populacao": {
+    "valor": 38840,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400506",
+   "nome": "São João da Baliza",
+   "uf": "RR",
+   "slug": "sao-joao-da-baliza",
+   "populacao": {
+    "valor": 10215,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400605",
+   "nome": "São Luiz do Anauá",
+   "uf": "RR",
+   "slug": "sao-luiz-do-anaua",
+   "populacao": {
+    "valor": 7920,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1400704",
+   "nome": "Uiramutã",
+   "uf": "RR",
+   "slug": "uiramuta",
+   "populacao": {
+    "valor": 16809,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "geradoEm": "2026-12-15T17:53:07-04:00",
+ "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
+ "totalMunicipios": 5570,
+ "tentados": 40,
+ "comEntregaRreo": 40,
+ "comEntregaRgf": 40,
+ "aguardandoRodizio": 5530,
+ "definicao": "com entrega = RREO (completo ou simplificado) encontrado no SICONFI no período mais recente consultado; aguardando rodízio = ainda não tentado nesta base, nunca zero",
+ "porUf": {
+  "AC": {
+   "municipios": 22,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 21
+  },
+  "AL": {
+   "municipios": 102,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 101
+  },
+  "AM": {
+   "municipios": 62,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 61
+  },
+  "AP": {
+   "municipios": 16,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 15
+  },
+  "BA": {
+   "municipios": 417,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 416
+  },
+  "CE": {
+   "municipios": 184,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 183
+  },
+  "ES": {
+   "municipios": 78,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 77
+  },
+  "GO": {
+   "municipios": 246,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 245
+  },
+  "MA": {
+   "municipios": 217,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 216
+  },
+  "MG": {
+   "municipios": 853,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 852
+  },
+  "MS": {
+   "municipios": 79,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 78
+  },
+  "MT": {
+   "municipios": 142,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 141
+  },
+  "PA": {
+   "municipios": 144,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 143
+  },
+  "PB": {
+   "municipios": 223,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 222
+  },
+  "PE": {
+   "municipios": 185,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 184
+  },
+  "PI": {
+   "municipios": 224,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 223
+  },
+  "PR": {
+   "municipios": 399,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 398
+  },
+  "RJ": {
+   "municipios": 92,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 91
+  },
+  "RN": {
+   "municipios": 167,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 166
+  },
+  "RO": {
+   "municipios": 52,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 51
+  },
+  "RR": {
+   "municipios": 15,
+   "tentados": 15,
+   "comEntregaRreo": 15,
+   "comEntregaRgf": 15,
+   "semEntrega": 0,
+   "aguardandoRodizio": 0
+  },
+  "RS": {
+   "municipios": 497,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 496
+  },
+  "SC": {
+   "municipios": 295,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 294
+  },
+  "SE": {
+   "municipios": 75,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 74
+  },
+  "SP": {
+   "municipios": 645,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 644
+  },
+  "TO": {
+   "municipios": 139,
+   "tentados": 1,
+   "comEntregaRreo": 1,
+   "comEntregaRgf": 1,
+   "semEntrega": 0,
+   "aguardandoRodizio": 138
+  }
+ },
+ "semEntrega": [],
+ "projecao": {
+  "medidoEm": "2026-12-15T17:53:07-04:00",
+  "amostraMunicipios": 40,
+  "threads": 4,
+  "segundosPorMunicipioMedia": 2.07,
+  "segundosParedePorMunicipio": 0.54,
+  "estimativaBrasilInteiroMinutos": 50,
+  "municipiosPorRodada50MinMedido": 5557,
+  "municipiosPorRodadaRecomendado": 2778,
+  "rodizioRecomendado": [
+   {
+    "ufs": [
+     "MG",
+     "SP",
+     "RS",
+     "BA"
+    ],
+    "municipios": 2412
+   },
+   {
+    "ufs": [
+     "PR",
+     "SC",
+     "GO",
+     "PI",
+     "PB",
+     "MA",
+     "PE",
+     "CE",
+     "RN",
+     "PA",
+     "MT",
+     "TO",
+     "AL",
+     "RJ"
+    ],
+    "municipios": 2759
+   },
+   {
+    "ufs": [
+     "MS",
+     "ES",
+     "SE",
+     "AM",
+     "RO",
+     "AC",
+     "AP",
+     "RR"
+    ],
+    "municipios": 399
+   }
+  ],
+  "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
+ }
+}

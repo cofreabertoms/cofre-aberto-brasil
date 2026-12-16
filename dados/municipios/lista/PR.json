@@ -1,0 +1,5196 @@
+{
+ "uf": "PR",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "4100103",
+   "nome": "Abatiá",
+   "uf": "PR",
+   "slug": "abatia",
+   "populacao": {
+    "valor": 7201,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4100202",
+   "nome": "Adrianópolis",
+   "uf": "PR",
+   "slug": "adrianopolis",
+   "populacao": {
+    "valor": 6312,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4100301",
+   "nome": "Agudos do Sul",
+   "uf": "PR",
+   "slug": "agudos-do-sul",
+   "populacao": {
+    "valor": 10891,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4100400",
+   "nome": "Almirante Tamandaré",
+   "uf": "PR",
+   "slug": "almirante-tamandare",
+   "populacao": {
+    "valor": 127031,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4100459",
+   "nome": "Altamira do Paraná",
+   "uf": "PR",
+   "slug": "altamira-do-parana",
+   "populacao": {
+    "valor": 3452,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4100608",
+   "nome": "Alto Paraná",
+   "uf": "PR",
+   "slug": "alto-parana",
+   "populacao": {
+    "valor": 14198,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128625",
+   "nome": "Alto Paraíso",
+   "uf": "PR",
+   "slug": "alto-paraiso",
+   "populacao": {
+    "valor": 3058,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4100707",
+   "nome": "Alto Piquiri",
+   "uf": "PR",
+   "slug": "alto-piquiri",
+   "populacao": {
+    "valor": 9744,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4100509",
+   "nome": "Altônia",
+   "uf": "PR",
+   "slug": "altonia",
+   "populacao": {
+    "valor": 18525,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4100806",
+   "nome": "Alvorada do Sul",
+   "uf": "PR",
+   "slug": "alvorada-do-sul",
+   "populacao": {
+    "valor": 10483,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4100905",
+   "nome": "Amaporã",
+   "uf": "PR",
+   "slug": "amapora",
+   "populacao": {
+    "valor": 4646,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101002",
+   "nome": "Ampére",
+   "uf": "PR",
+   "slug": "ampere",
+   "populacao": {
+    "valor": 20479,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101051",
+   "nome": "Anahy",
+   "uf": "PR",
+   "slug": "anahy",
+   "populacao": {
+    "valor": 2973,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101101",
+   "nome": "Andirá",
+   "uf": "PR",
+   "slug": "andira",
+   "populacao": {
+    "valor": 19944,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101200",
+   "nome": "Antonina",
+   "uf": "PR",
+   "slug": "antonina",
+   "populacao": {
+    "valor": 18091,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101309",
+   "nome": "Antônio Olinto",
+   "uf": "PR",
+   "slug": "antonio-olinto",
+   "populacao": {
+    "valor": 7027,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101408",
+   "nome": "Apucarana",
+   "uf": "PR",
+   "slug": "apucarana",
+   "populacao": {
+    "valor": 135481,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101507",
+   "nome": "Arapongas",
+   "uf": "PR",
+   "slug": "arapongas",
+   "populacao": {
+    "valor": 125767,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101606",
+   "nome": "Arapoti",
+   "uf": "PR",
+   "slug": "arapoti",
+   "populacao": {
+    "valor": 26321,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101655",
+   "nome": "Arapuã",
+   "uf": "PR",
+   "slug": "arapua",
+   "populacao": {
+    "valor": 3571,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101705",
+   "nome": "Araruna",
+   "uf": "PR",
+   "slug": "araruna",
+   "populacao": {
+    "valor": 14958,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101804",
+   "nome": "Araucária",
+   "uf": "PR",
+   "slug": "araucaria",
+   "populacao": {
+    "valor": 164291,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101853",
+   "nome": "Ariranha do Ivaí",
+   "uf": "PR",
+   "slug": "ariranha-do-ivai",
+   "populacao": {
+    "valor": 2346,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101903",
+   "nome": "Assaí",
+   "uf": "PR",
+   "slug": "assai",
+   "populacao": {
+    "valor": 13320,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102000",
+   "nome": "Assis Chateaubriand",
+   "uf": "PR",
+   "slug": "assis-chateaubriand",
+   "populacao": {
+    "valor": 38591,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102109",
+   "nome": "Astorga",
+   "uf": "PR",
+   "slug": "astorga",
+   "populacao": {
+    "valor": 26262,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102208",
+   "nome": "Atalaia",
+   "uf": "PR",
+   "slug": "atalaia",
+   "populacao": {
+    "valor": 4050,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102307",
+   "nome": "Balsa Nova",
+   "uf": "PR",
+   "slug": "balsa-nova",
+   "populacao": {
+    "valor": 13994,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102406",
+   "nome": "Bandeirantes",
+   "uf": "PR",
+   "slug": "bandeirantes",
+   "populacao": {
+    "valor": 31690,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102505",
+   "nome": "Barbosa Ferraz",
+   "uf": "PR",
+   "slug": "barbosa-ferraz",
+   "populacao": {
+    "valor": 10465,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102703",
+   "nome": "Barra do Jacaré",
+   "uf": "PR",
+   "slug": "barra-do-jacare",
+   "populacao": {
+    "valor": 2877,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102604",
+   "nome": "Barracão",
+   "uf": "PR",
+   "slug": "barracao",
+   "populacao": {
+    "valor": 9904,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102752",
+   "nome": "Bela Vista da Caroba",
+   "uf": "PR",
+   "slug": "bela-vista-da-caroba",
+   "populacao": {
+    "valor": 4128,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102802",
+   "nome": "Bela Vista do Paraíso",
+   "uf": "PR",
+   "slug": "bela-vista-do-paraiso",
+   "populacao": {
+    "valor": 14967,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4102901",
+   "nome": "Bituruna",
+   "uf": "PR",
+   "slug": "bituruna",
+   "populacao": {
+    "valor": 15615,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103008",
+   "nome": "Boa Esperança",
+   "uf": "PR",
+   "slug": "boa-esperanca",
+   "populacao": {
+    "valor": 4595,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103024",
+   "nome": "Boa Esperança do Iguaçu",
+   "uf": "PR",
+   "slug": "boa-esperanca-do-iguacu",
+   "populacao": {
+    "valor": 2402,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103040",
+   "nome": "Boa Ventura de São Roque",
+   "uf": "PR",
+   "slug": "boa-ventura-de-sao-roque",
+   "populacao": {
+    "valor": 6235,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103057",
+   "nome": "Boa Vista da Aparecida",
+   "uf": "PR",
+   "slug": "boa-vista-da-aparecida",
+   "populacao": {
+    "valor": 8022,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103107",
+   "nome": "Bocaiúva do Sul",
+   "uf": "PR",
+   "slug": "bocaiuva-do-sul",
+   "populacao": {
+    "valor": 13541,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103156",
+   "nome": "Bom Jesus do Sul",
+   "uf": "PR",
+   "slug": "bom-jesus-do-sul",
+   "populacao": {
+    "valor": 4083,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103206",
+   "nome": "Bom Sucesso",
+   "uf": "PR",
+   "slug": "bom-sucesso",
+   "populacao": {
+    "valor": 6675,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103222",
+   "nome": "Bom Sucesso do Sul",
+   "uf": "PR",
+   "slug": "bom-sucesso-do-sul",
+   "populacao": {
+    "valor": 3239,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103305",
+   "nome": "Borrazópolis",
+   "uf": "PR",
+   "slug": "borrazopolis",
+   "populacao": {
+    "valor": 7809,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103354",
+   "nome": "Braganey",
+   "uf": "PR",
+   "slug": "braganey",
+   "populacao": {
+    "valor": 4691,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103370",
+   "nome": "Brasilândia do Sul",
+   "uf": "PR",
+   "slug": "brasilandia-do-sul",
+   "populacao": {
+    "valor": 3891,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103404",
+   "nome": "Cafeara",
+   "uf": "PR",
+   "slug": "cafeara",
+   "populacao": {
+    "valor": 2644,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103453",
+   "nome": "Cafelândia",
+   "uf": "PR",
+   "slug": "cafelandia",
+   "populacao": {
+    "valor": 20411,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103479",
+   "nome": "Cafezal do Sul",
+   "uf": "PR",
+   "slug": "cafezal-do-sul",
+   "populacao": {
+    "valor": 4591,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103503",
+   "nome": "Califórnia",
+   "uf": "PR",
+   "slug": "california",
+   "populacao": {
+    "valor": 9002,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103602",
+   "nome": "Cambará",
+   "uf": "PR",
+   "slug": "cambara",
+   "populacao": {
+    "valor": 23352,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103800",
+   "nome": "Cambira",
+   "uf": "PR",
+   "slug": "cambira",
+   "populacao": {
+    "valor": 10182,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103701",
+   "nome": "Cambé",
+   "uf": "PR",
+   "slug": "cambe",
+   "populacao": {
+    "valor": 111553,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104006",
+   "nome": "Campina Grande do Sul",
+   "uf": "PR",
+   "slug": "campina-grande-do-sul",
+   "populacao": {
+    "valor": 51154,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103909",
+   "nome": "Campina da Lagoa",
+   "uf": "PR",
+   "slug": "campina-da-lagoa",
+   "populacao": {
+    "valor": 16035,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4103958",
+   "nome": "Campina do Simão",
+   "uf": "PR",
+   "slug": "campina-do-simao",
+   "populacao": {
+    "valor": 3945,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104055",
+   "nome": "Campo Bonito",
+   "uf": "PR",
+   "slug": "campo-bonito",
+   "populacao": {
+    "valor": 3974,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104204",
+   "nome": "Campo Largo",
+   "uf": "PR",
+   "slug": "campo-largo",
+   "populacao": {
+    "valor": 146002,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104253",
+   "nome": "Campo Magro",
+   "uf": "PR",
+   "slug": "campo-magro",
+   "populacao": {
+    "valor": 32227,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104303",
+   "nome": "Campo Mourão",
+   "uf": "PR",
+   "slug": "campo-mourao",
+   "populacao": {
+    "valor": 104881,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104105",
+   "nome": "Campo do Tenente",
+   "uf": "PR",
+   "slug": "campo-do-tenente",
+   "populacao": {
+    "valor": 7717,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104428",
+   "nome": "Candói",
+   "uf": "PR",
+   "slug": "candoi",
+   "populacao": {
+    "valor": 15173,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104451",
+   "nome": "Cantagalo",
+   "uf": "PR",
+   "slug": "cantagalo",
+   "populacao": {
+    "valor": 10548,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104501",
+   "nome": "Capanema",
+   "uf": "PR",
+   "slug": "capanema",
+   "populacao": {
+    "valor": 21208,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104600",
+   "nome": "Capitão Leônidas Marques",
+   "uf": "PR",
+   "slug": "capitao-leonidas-marques",
+   "populacao": {
+    "valor": 14754,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104659",
+   "nome": "Carambeí",
+   "uf": "PR",
+   "slug": "carambei",
+   "populacao": {
+    "valor": 24721,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104709",
+   "nome": "Carlópolis",
+   "uf": "PR",
+   "slug": "carlopolis",
+   "populacao": {
+    "valor": 17985,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104808",
+   "nome": "Cascavel",
+   "uf": "PR",
+   "slug": "cascavel",
+   "populacao": {
+    "valor": 372026,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104907",
+   "nome": "Castro",
+   "uf": "PR",
+   "slug": "castro",
+   "populacao": {
+    "valor": 76015,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4105003",
+   "nome": "Catanduvas",
+   "uf": "PR",
+   "slug": "catanduvas",
+   "populacao": {
+    "valor": 10636,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4105102",
+   "nome": "Centenário do Sul",
+   "uf": "PR",
+   "slug": "centenario-do-sul",
+   "populacao": {
+    "valor": 10881,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4105201",
+   "nome": "Cerro Azul",
+   "uf": "PR",
+   "slug": "cerro-azul",
+   "populacao": {
+    "valor": 15681,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4105409",
+   "nome": "Chopinzinho",
+   "uf": "PR",
+   "slug": "chopinzinho",
+   "populacao": {
+    "valor": 21690,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4105508",
+   "nome": "Cianorte",
+   "uf": "PR",
+   "slug": "cianorte",
+   "populacao": {
+    "valor": 83579,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4105607",
+   "nome": "Cidade Gaúcha",
+   "uf": "PR",
+   "slug": "cidade-gaucha",
+   "populacao": {
+    "valor": 11730,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4105706",
+   "nome": "Clevelândia",
+   "uf": "PR",
+   "slug": "clevelandia",
+   "populacao": {
+    "valor": 14699,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4105805",
+   "nome": "Colombo",
+   "uf": "PR",
+   "slug": "colombo",
+   "populacao": {
+    "valor": 242698,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4105904",
+   "nome": "Colorado",
+   "uf": "PR",
+   "slug": "colorado",
+   "populacao": {
+    "valor": 23347,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106001",
+   "nome": "Congonhinhas",
+   "uf": "PR",
+   "slug": "congonhinhas",
+   "populacao": {
+    "valor": 8447,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106100",
+   "nome": "Conselheiro Mairinck",
+   "uf": "PR",
+   "slug": "conselheiro-mairinck",
+   "populacao": {
+    "valor": 3464,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106209",
+   "nome": "Contenda",
+   "uf": "PR",
+   "slug": "contenda",
+   "populacao": {
+    "valor": 20205,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106308",
+   "nome": "Corbélia",
+   "uf": "PR",
+   "slug": "corbelia",
+   "populacao": {
+    "valor": 18004,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106407",
+   "nome": "Cornélio Procópio",
+   "uf": "PR",
+   "slug": "cornelio-procopio",
+   "populacao": {
+    "valor": 45614,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106456",
+   "nome": "Coronel Domingos Soares",
+   "uf": "PR",
+   "slug": "coronel-domingos-soares",
+   "populacao": {
+    "valor": 5342,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106506",
+   "nome": "Coronel Vivida",
+   "uf": "PR",
+   "slug": "coronel-vivida",
+   "populacao": {
+    "valor": 24107,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106555",
+   "nome": "Corumbataí do Sul",
+   "uf": "PR",
+   "slug": "corumbatai-do-sul",
+   "populacao": {
+    "valor": 3755,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106803",
+   "nome": "Cruz Machado",
+   "uf": "PR",
+   "slug": "cruz-machado",
+   "populacao": {
+    "valor": 15632,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106571",
+   "nome": "Cruzeiro do Iguaçu",
+   "uf": "PR",
+   "slug": "cruzeiro-do-iguacu",
+   "populacao": {
+    "valor": 4120,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106605",
+   "nome": "Cruzeiro do Oeste",
+   "uf": "PR",
+   "slug": "cruzeiro-do-oeste",
+   "populacao": {
+    "valor": 25071,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106704",
+   "nome": "Cruzeiro do Sul",
+   "uf": "PR",
+   "slug": "cruzeiro-do-sul",
+   "populacao": {
+    "valor": 4539,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106852",
+   "nome": "Cruzmaltina",
+   "uf": "PR",
+   "slug": "cruzmaltina",
+   "populacao": {
+    "valor": 2854,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4106902",
+   "nome": "Curitiba",
+   "uf": "PR",
+   "slug": "curitiba",
+   "populacao": {
+    "valor": 1832183,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107009",
+   "nome": "Curiúva",
+   "uf": "PR",
+   "slug": "curiuva",
+   "populacao": {
+    "valor": 13767,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4104402",
+   "nome": "Cândido de Abreu",
+   "uf": "PR",
+   "slug": "candido-de-abreu",
+   "populacao": {
+    "valor": 14995,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4105300",
+   "nome": "Céu Azul",
+   "uf": "PR",
+   "slug": "ceu-azul",
+   "populacao": {
+    "valor": 11258,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107157",
+   "nome": "Diamante D'Oeste",
+   "uf": "PR",
+   "slug": "diamante-d-oeste",
+   "populacao": {
+    "valor": 4484,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107108",
+   "nome": "Diamante do Norte",
+   "uf": "PR",
+   "slug": "diamante-do-norte",
+   "populacao": {
+    "valor": 5116,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107124",
+   "nome": "Diamante do Sul",
+   "uf": "PR",
+   "slug": "diamante-do-sul",
+   "populacao": {
+    "valor": 3126,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107207",
+   "nome": "Dois Vizinhos",
+   "uf": "PR",
+   "slug": "dois-vizinhos",
+   "populacao": {
+    "valor": 48127,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107256",
+   "nome": "Douradina",
+   "uf": "PR",
+   "slug": "douradina",
+   "populacao": {
+    "valor": 9737,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107306",
+   "nome": "Doutor Camargo",
+   "uf": "PR",
+   "slug": "doutor-camargo",
+   "populacao": {
+    "valor": 6547,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128633",
+   "nome": "Doutor Ulysses",
+   "uf": "PR",
+   "slug": "doutor-ulysses",
+   "populacao": {
+    "valor": 5742,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107504",
+   "nome": "Engenheiro Beltrão",
+   "uf": "PR",
+   "slug": "engenheiro-beltrao",
+   "populacao": {
+    "valor": 12258,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107538",
+   "nome": "Entre Rios do Oeste",
+   "uf": "PR",
+   "slug": "entre-rios-do-oeste",
+   "populacao": {
+    "valor": 4810,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107405",
+   "nome": "Enéas Marques",
+   "uf": "PR",
+   "slug": "eneas-marques",
+   "populacao": {
+    "valor": 6140,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107520",
+   "nome": "Esperança Nova",
+   "uf": "PR",
+   "slug": "esperanca-nova",
+   "populacao": {
+    "valor": 1844,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107546",
+   "nome": "Espigão Alto do Iguaçu",
+   "uf": "PR",
+   "slug": "espigao-alto-do-iguacu",
+   "populacao": {
+    "valor": 4888,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107553",
+   "nome": "Farol",
+   "uf": "PR",
+   "slug": "farol",
+   "populacao": {
+    "valor": 2968,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107603",
+   "nome": "Faxinal",
+   "uf": "PR",
+   "slug": "faxinal",
+   "populacao": {
+    "valor": 16548,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107652",
+   "nome": "Fazenda Rio Grande",
+   "uf": "PR",
+   "slug": "fazenda-rio-grande",
+   "populacao": {
+    "valor": 170123,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107736",
+   "nome": "Fernandes Pinheiro",
+   "uf": "PR",
+   "slug": "fernandes-pinheiro",
+   "populacao": {
+    "valor": 6420,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107751",
+   "nome": "Figueira",
+   "uf": "PR",
+   "slug": "figueira",
+   "populacao": {
+    "valor": 8115,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107850",
+   "nome": "Flor da Serra do Sul",
+   "uf": "PR",
+   "slug": "flor-da-serra-do-sul",
+   "populacao": {
+    "valor": 4315,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107801",
+   "nome": "Floraí",
+   "uf": "PR",
+   "slug": "florai",
+   "populacao": {
+    "valor": 4789,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107900",
+   "nome": "Floresta",
+   "uf": "PR",
+   "slug": "floresta",
+   "populacao": {
+    "valor": 11801,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108007",
+   "nome": "Florestópolis",
+   "uf": "PR",
+   "slug": "florestopolis",
+   "populacao": {
+    "valor": 11667,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108106",
+   "nome": "Flórida",
+   "uf": "PR",
+   "slug": "florida",
+   "populacao": {
+    "valor": 2718,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108205",
+   "nome": "Formosa do Oeste",
+   "uf": "PR",
+   "slug": "formosa-do-oeste",
+   "populacao": {
+    "valor": 7769,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108304",
+   "nome": "Foz do Iguaçu",
+   "uf": "PR",
+   "slug": "foz-do-iguacu",
+   "populacao": {
+    "valor": 299112,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108452",
+   "nome": "Foz do Jordão",
+   "uf": "PR",
+   "slug": "foz-do-jordao",
+   "populacao": {
+    "valor": 4863,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108320",
+   "nome": "Francisco Alves",
+   "uf": "PR",
+   "slug": "francisco-alves",
+   "populacao": {
+    "valor": 8677,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108403",
+   "nome": "Francisco Beltrão",
+   "uf": "PR",
+   "slug": "francisco-beltrao",
+   "populacao": {
+    "valor": 103424,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4107702",
+   "nome": "Fênix",
+   "uf": "PR",
+   "slug": "fenix",
+   "populacao": {
+    "valor": 4469,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108502",
+   "nome": "General Carneiro",
+   "uf": "PR",
+   "slug": "general-carneiro",
+   "populacao": {
+    "valor": 10531,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108551",
+   "nome": "Godoy Moreira",
+   "uf": "PR",
+   "slug": "godoy-moreira",
+   "populacao": {
+    "valor": 2889,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108601",
+   "nome": "Goioerê",
+   "uf": "PR",
+   "slug": "goioere",
+   "populacao": {
+    "valor": 28895,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108650",
+   "nome": "Goioxim",
+   "uf": "PR",
+   "slug": "goioxim",
+   "populacao": {
+    "valor": 6412,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108700",
+   "nome": "Grandes Rios",
+   "uf": "PR",
+   "slug": "grandes-rios",
+   "populacao": {
+    "valor": 5466,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108908",
+   "nome": "Guairaçá",
+   "uf": "PR",
+   "slug": "guairaca",
+   "populacao": {
+    "valor": 6786,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108957",
+   "nome": "Guamiranga",
+   "uf": "PR",
+   "slug": "guamiranga",
+   "populacao": {
+    "valor": 7913,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109005",
+   "nome": "Guapirama",
+   "uf": "PR",
+   "slug": "guapirama",
+   "populacao": {
+    "valor": 4902,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109104",
+   "nome": "Guaporema",
+   "uf": "PR",
+   "slug": "guaporema",
+   "populacao": {
+    "valor": 2208,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109203",
+   "nome": "Guaraci",
+   "uf": "PR",
+   "slug": "guaraci",
+   "populacao": {
+    "valor": 4719,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109302",
+   "nome": "Guaraniaçu",
+   "uf": "PR",
+   "slug": "guaraniacu",
+   "populacao": {
+    "valor": 13718,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109401",
+   "nome": "Guarapuava",
+   "uf": "PR",
+   "slug": "guarapuava",
+   "populacao": {
+    "valor": 190542,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109500",
+   "nome": "Guaraqueçaba",
+   "uf": "PR",
+   "slug": "guaraquecaba",
+   "populacao": {
+    "valor": 7418,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109609",
+   "nome": "Guaratuba",
+   "uf": "PR",
+   "slug": "guaratuba",
+   "populacao": {
+    "valor": 45529,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4108809",
+   "nome": "Guaíra",
+   "uf": "PR",
+   "slug": "guaira",
+   "populacao": {
+    "valor": 33145,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109658",
+   "nome": "Honório Serpa",
+   "uf": "PR",
+   "slug": "honorio-serpa",
+   "populacao": {
+    "valor": 4740,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109708",
+   "nome": "Ibaiti",
+   "uf": "PR",
+   "slug": "ibaiti",
+   "populacao": {
+    "valor": 29465,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109757",
+   "nome": "Ibema",
+   "uf": "PR",
+   "slug": "ibema",
+   "populacao": {
+    "valor": 6352,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109807",
+   "nome": "Ibiporã",
+   "uf": "PR",
+   "slug": "ibipora",
+   "populacao": {
+    "valor": 53486,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4109906",
+   "nome": "Icaraíma",
+   "uf": "PR",
+   "slug": "icaraima",
+   "populacao": {
+    "valor": 9158,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110003",
+   "nome": "Iguaraçu",
+   "uf": "PR",
+   "slug": "iguaracu",
+   "populacao": {
+    "valor": 5777,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110052",
+   "nome": "Iguatu",
+   "uf": "PR",
+   "slug": "iguatu",
+   "populacao": {
+    "valor": 2150,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110078",
+   "nome": "Imbaú",
+   "uf": "PR",
+   "slug": "imbau",
+   "populacao": {
+    "valor": 15235,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110102",
+   "nome": "Imbituva",
+   "uf": "PR",
+   "slug": "imbituva",
+   "populacao": {
+    "valor": 30940,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110300",
+   "nome": "Inajá",
+   "uf": "PR",
+   "slug": "inaja",
+   "populacao": {
+    "valor": 2453,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110409",
+   "nome": "Indianópolis",
+   "uf": "PR",
+   "slug": "indianopolis",
+   "populacao": {
+    "valor": 4553,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110201",
+   "nome": "Inácio Martins",
+   "uf": "PR",
+   "slug": "inacio-martins",
+   "populacao": {
+    "valor": 9477,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110508",
+   "nome": "Ipiranga",
+   "uf": "PR",
+   "slug": "ipiranga",
+   "populacao": {
+    "valor": 14321,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110607",
+   "nome": "Iporã",
+   "uf": "PR",
+   "slug": "ipora",
+   "populacao": {
+    "valor": 16149,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110656",
+   "nome": "Iracema do Oeste",
+   "uf": "PR",
+   "slug": "iracema-do-oeste",
+   "populacao": {
+    "valor": 2314,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110706",
+   "nome": "Irati",
+   "uf": "PR",
+   "slug": "irati",
+   "populacao": {
+    "valor": 61192,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110805",
+   "nome": "Iretama",
+   "uf": "PR",
+   "slug": "iretama",
+   "populacao": {
+    "valor": 10836,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110904",
+   "nome": "Itaguajé",
+   "uf": "PR",
+   "slug": "itaguaje",
+   "populacao": {
+    "valor": 4525,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4110953",
+   "nome": "Itaipulândia",
+   "uf": "PR",
+   "slug": "itaipulandia",
+   "populacao": {
+    "valor": 12267,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111001",
+   "nome": "Itambaracá",
+   "uf": "PR",
+   "slug": "itambaraca",
+   "populacao": {
+    "valor": 5766,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111100",
+   "nome": "Itambé",
+   "uf": "PR",
+   "slug": "itambe",
+   "populacao": {
+    "valor": 6236,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111209",
+   "nome": "Itapejara d'Oeste",
+   "uf": "PR",
+   "slug": "itapejara-d-oeste",
+   "populacao": {
+    "valor": 12980,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111258",
+   "nome": "Itaperuçu",
+   "uf": "PR",
+   "slug": "itaperucu",
+   "populacao": {
+    "valor": 33763,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111308",
+   "nome": "Itaúna do Sul",
+   "uf": "PR",
+   "slug": "itauna-do-sul",
+   "populacao": {
+    "valor": 3606,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111506",
+   "nome": "Ivaiporã",
+   "uf": "PR",
+   "slug": "ivaipora",
+   "populacao": {
+    "valor": 33619,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111605",
+   "nome": "Ivatuba",
+   "uf": "PR",
+   "slug": "ivatuba",
+   "populacao": {
+    "valor": 2666,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111555",
+   "nome": "Ivaté",
+   "uf": "PR",
+   "slug": "ivate",
+   "populacao": {
+    "valor": 6746,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111407",
+   "nome": "Ivaí",
+   "uf": "PR",
+   "slug": "ivai",
+   "populacao": {
+    "valor": 13501,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111704",
+   "nome": "Jaboti",
+   "uf": "PR",
+   "slug": "jaboti",
+   "populacao": {
+    "valor": 5687,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111803",
+   "nome": "Jacarezinho",
+   "uf": "PR",
+   "slug": "jacarezinho",
+   "populacao": {
+    "valor": 41571,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4111902",
+   "nome": "Jaguapitã",
+   "uf": "PR",
+   "slug": "jaguapita",
+   "populacao": {
+    "valor": 16085,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112009",
+   "nome": "Jaguariaíva",
+   "uf": "PR",
+   "slug": "jaguariaiva",
+   "populacao": {
+    "valor": 36575,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112108",
+   "nome": "Jandaia do Sul",
+   "uf": "PR",
+   "slug": "jandaia-do-sul",
+   "populacao": {
+    "valor": 22000,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112207",
+   "nome": "Janiópolis",
+   "uf": "PR",
+   "slug": "janiopolis",
+   "populacao": {
+    "valor": 5766,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112306",
+   "nome": "Japira",
+   "uf": "PR",
+   "slug": "japira",
+   "populacao": {
+    "valor": 5062,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112405",
+   "nome": "Japurá",
+   "uf": "PR",
+   "slug": "japura",
+   "populacao": {
+    "valor": 9430,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112504",
+   "nome": "Jardim Alegre",
+   "uf": "PR",
+   "slug": "jardim-alegre",
+   "populacao": {
+    "valor": 12118,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112603",
+   "nome": "Jardim Olinda",
+   "uf": "PR",
+   "slug": "jardim-olinda",
+   "populacao": {
+    "valor": 1345,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112702",
+   "nome": "Jataizinho",
+   "uf": "PR",
+   "slug": "jataizinho",
+   "populacao": {
+    "valor": 11992,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112751",
+   "nome": "Jesuítas",
+   "uf": "PR",
+   "slug": "jesuitas",
+   "populacao": {
+    "valor": 11047,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112801",
+   "nome": "Joaquim Távora",
+   "uf": "PR",
+   "slug": "joaquim-tavora",
+   "populacao": {
+    "valor": 12415,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112900",
+   "nome": "Jundiaí do Sul",
+   "uf": "PR",
+   "slug": "jundiai-do-sul",
+   "populacao": {
+    "valor": 3366,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4112959",
+   "nome": "Juranda",
+   "uf": "PR",
+   "slug": "juranda",
+   "populacao": {
+    "valor": 7906,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113007",
+   "nome": "Jussara",
+   "uf": "PR",
+   "slug": "jussara",
+   "populacao": {
+    "valor": 6791,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113106",
+   "nome": "Kaloré",
+   "uf": "PR",
+   "slug": "kalore",
+   "populacao": {
+    "valor": 4671,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113205",
+   "nome": "Lapa",
+   "uf": "PR",
+   "slug": "lapa",
+   "populacao": {
+    "valor": 45877,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113254",
+   "nome": "Laranjal",
+   "uf": "PR",
+   "slug": "laranjal",
+   "populacao": {
+    "valor": 5478,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113304",
+   "nome": "Laranjeiras do Sul",
+   "uf": "PR",
+   "slug": "laranjeiras-do-sul",
+   "populacao": {
+    "valor": 33267,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113403",
+   "nome": "Leópolis",
+   "uf": "PR",
+   "slug": "leopolis",
+   "populacao": {
+    "valor": 3701,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113429",
+   "nome": "Lidianópolis",
+   "uf": "PR",
+   "slug": "lidianopolis",
+   "populacao": {
+    "valor": 3985,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113452",
+   "nome": "Lindoeste",
+   "uf": "PR",
+   "slug": "lindoeste",
+   "populacao": {
+    "valor": 5208,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113502",
+   "nome": "Loanda",
+   "uf": "PR",
+   "slug": "loanda",
+   "populacao": {
+    "valor": 24090,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113601",
+   "nome": "Lobato",
+   "uf": "PR",
+   "slug": "lobato",
+   "populacao": {
+    "valor": 4719,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113700",
+   "nome": "Londrina",
+   "uf": "PR",
+   "slug": "londrina",
+   "populacao": {
+    "valor": 584465,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113734",
+   "nome": "Luiziana",
+   "uf": "PR",
+   "slug": "luiziana",
+   "populacao": {
+    "valor": 6619,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113759",
+   "nome": "Lunardelli",
+   "uf": "PR",
+   "slug": "lunardelli",
+   "populacao": {
+    "valor": 4846,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113809",
+   "nome": "Lupionópolis",
+   "uf": "PR",
+   "slug": "lupionopolis",
+   "populacao": {
+    "valor": 4942,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4113908",
+   "nome": "Mallet",
+   "uf": "PR",
+   "slug": "mallet",
+   "populacao": {
+    "valor": 13698,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114005",
+   "nome": "Mamborê",
+   "uf": "PR",
+   "slug": "mambore",
+   "populacao": {
+    "valor": 13519,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114203",
+   "nome": "Mandaguari",
+   "uf": "PR",
+   "slug": "mandaguari",
+   "populacao": {
+    "valor": 38564,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114104",
+   "nome": "Mandaguaçu",
+   "uf": "PR",
+   "slug": "mandaguacu",
+   "populacao": {
+    "valor": 35253,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114302",
+   "nome": "Mandirituba",
+   "uf": "PR",
+   "slug": "mandirituba",
+   "populacao": {
+    "valor": 29437,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114351",
+   "nome": "Manfrinópolis",
+   "uf": "PR",
+   "slug": "manfrinopolis",
+   "populacao": {
+    "valor": 2770,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114401",
+   "nome": "Mangueirinha",
+   "uf": "PR",
+   "slug": "mangueirinha",
+   "populacao": {
+    "valor": 16709,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114500",
+   "nome": "Manoel Ribas",
+   "uf": "PR",
+   "slug": "manoel-ribas",
+   "populacao": {
+    "valor": 14740,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114609",
+   "nome": "Marechal Cândido Rondon",
+   "uf": "PR",
+   "slug": "marechal-candido-rondon",
+   "populacao": {
+    "valor": 59291,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114708",
+   "nome": "Maria Helena",
+   "uf": "PR",
+   "slug": "maria-helena",
+   "populacao": {
+    "valor": 5921,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114807",
+   "nome": "Marialva",
+   "uf": "PR",
+   "slug": "marialva",
+   "populacao": {
+    "valor": 45360,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115002",
+   "nome": "Marilena",
+   "uf": "PR",
+   "slug": "marilena",
+   "populacao": {
+    "valor": 7474,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115101",
+   "nome": "Mariluz",
+   "uf": "PR",
+   "slug": "mariluz",
+   "populacao": {
+    "valor": 9886,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4114906",
+   "nome": "Marilândia do Sul",
+   "uf": "PR",
+   "slug": "marilandia-do-sul",
+   "populacao": {
+    "valor": 8750,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115200",
+   "nome": "Maringá",
+   "uf": "PR",
+   "slug": "maringa",
+   "populacao": {
+    "valor": 432635,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115358",
+   "nome": "Maripá",
+   "uf": "PR",
+   "slug": "maripa",
+   "populacao": {
+    "valor": 6878,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115309",
+   "nome": "Mariópolis",
+   "uf": "PR",
+   "slug": "mariopolis",
+   "populacao": {
+    "valor": 6535,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115408",
+   "nome": "Marmeleiro",
+   "uf": "PR",
+   "slug": "marmeleiro",
+   "populacao": {
+    "valor": 16728,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115457",
+   "nome": "Marquinho",
+   "uf": "PR",
+   "slug": "marquinho",
+   "populacao": {
+    "valor": 4465,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115507",
+   "nome": "Marumbi",
+   "uf": "PR",
+   "slug": "marumbi",
+   "populacao": {
+    "valor": 4786,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115606",
+   "nome": "Matelândia",
+   "uf": "PR",
+   "slug": "matelandia",
+   "populacao": {
+    "valor": 19368,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115705",
+   "nome": "Matinhos",
+   "uf": "PR",
+   "slug": "matinhos",
+   "populacao": {
+    "valor": 42671,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115739",
+   "nome": "Mato Rico",
+   "uf": "PR",
+   "slug": "mato-rico",
+   "populacao": {
+    "valor": 3216,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115754",
+   "nome": "Mauá da Serra",
+   "uf": "PR",
+   "slug": "maua-da-serra",
+   "populacao": {
+    "valor": 9740,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115804",
+   "nome": "Medianeira",
+   "uf": "PR",
+   "slug": "medianeira",
+   "populacao": {
+    "valor": 58681,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115853",
+   "nome": "Mercedes",
+   "uf": "PR",
+   "slug": "mercedes",
+   "populacao": {
+    "valor": 6248,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4115903",
+   "nome": "Mirador",
+   "uf": "PR",
+   "slug": "mirador",
+   "populacao": {
+    "valor": 2243,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116000",
+   "nome": "Miraselva",
+   "uf": "PR",
+   "slug": "miraselva",
+   "populacao": {
+    "valor": 2024,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116059",
+   "nome": "Missal",
+   "uf": "PR",
+   "slug": "missal",
+   "populacao": {
+    "valor": 11459,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116109",
+   "nome": "Moreira Sales",
+   "uf": "PR",
+   "slug": "moreira-sales",
+   "populacao": {
+    "valor": 10955,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116208",
+   "nome": "Morretes",
+   "uf": "PR",
+   "slug": "morretes",
+   "populacao": {
+    "valor": 19248,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116307",
+   "nome": "Munhoz de Melo",
+   "uf": "PR",
+   "slug": "munhoz-de-melo",
+   "populacao": {
+    "valor": 4075,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116406",
+   "nome": "Nossa Senhora das Graças",
+   "uf": "PR",
+   "slug": "nossa-senhora-das-gracas",
+   "populacao": {
+    "valor": 3653,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116505",
+   "nome": "Nova Aliança do Ivaí",
+   "uf": "PR",
+   "slug": "nova-alianca-do-ivai",
+   "populacao": {
+    "valor": 1316,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116604",
+   "nome": "Nova América da Colina",
+   "uf": "PR",
+   "slug": "nova-america-da-colina",
+   "populacao": {
+    "valor": 3274,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116703",
+   "nome": "Nova Aurora",
+   "uf": "PR",
+   "slug": "nova-aurora",
+   "populacao": {
+    "valor": 14448,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116802",
+   "nome": "Nova Cantu",
+   "uf": "PR",
+   "slug": "nova-cantu",
+   "populacao": {
+    "valor": 6700,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116901",
+   "nome": "Nova Esperança",
+   "uf": "PR",
+   "slug": "nova-esperanca",
+   "populacao": {
+    "valor": 27140,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4116950",
+   "nome": "Nova Esperança do Sudoeste",
+   "uf": "PR",
+   "slug": "nova-esperanca-do-sudoeste",
+   "populacao": {
+    "valor": 5814,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117008",
+   "nome": "Nova Fátima",
+   "uf": "PR",
+   "slug": "nova-fatima",
+   "populacao": {
+    "valor": 7083,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117057",
+   "nome": "Nova Laranjeiras",
+   "uf": "PR",
+   "slug": "nova-laranjeiras",
+   "populacao": {
+    "valor": 12318,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117107",
+   "nome": "Nova Londrina",
+   "uf": "PR",
+   "slug": "nova-londrina",
+   "populacao": {
+    "valor": 13065,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117206",
+   "nome": "Nova Olímpia",
+   "uf": "PR",
+   "slug": "nova-olimpia",
+   "populacao": {
+    "valor": 6002,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117255",
+   "nome": "Nova Prata do Iguaçu",
+   "uf": "PR",
+   "slug": "nova-prata-do-iguacu",
+   "populacao": {
+    "valor": 13482,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117214",
+   "nome": "Nova Santa Bárbara",
+   "uf": "PR",
+   "slug": "nova-santa-barbara",
+   "populacao": {
+    "valor": 4325,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117222",
+   "nome": "Nova Santa Rosa",
+   "uf": "PR",
+   "slug": "nova-santa-rosa",
+   "populacao": {
+    "valor": 8624,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117271",
+   "nome": "Nova Tebas",
+   "uf": "PR",
+   "slug": "nova-tebas",
+   "populacao": {
+    "valor": 6818,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117297",
+   "nome": "Novo Itacolomi",
+   "uf": "PR",
+   "slug": "novo-itacolomi",
+   "populacao": {
+    "valor": 3246,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117305",
+   "nome": "Ortigueira",
+   "uf": "PR",
+   "slug": "ortigueira",
+   "populacao": {
+    "valor": 24808,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117404",
+   "nome": "Ourizona",
+   "uf": "PR",
+   "slug": "ourizona",
+   "populacao": {
+    "valor": 3181,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117453",
+   "nome": "Ouro Verde do Oeste",
+   "uf": "PR",
+   "slug": "ouro-verde-do-oeste",
+   "populacao": {
+    "valor": 7169,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117503",
+   "nome": "Paiçandu",
+   "uf": "PR",
+   "slug": "paicandu",
+   "populacao": {
+    "valor": 49694,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117602",
+   "nome": "Palmas",
+   "uf": "PR",
+   "slug": "palmas",
+   "populacao": {
+    "valor": 50564,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117701",
+   "nome": "Palmeira",
+   "uf": "PR",
+   "slug": "palmeira",
+   "populacao": {
+    "valor": 35054,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117800",
+   "nome": "Palmital",
+   "uf": "PR",
+   "slug": "palmital",
+   "populacao": {
+    "valor": 12766,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4117909",
+   "nome": "Palotina",
+   "uf": "PR",
+   "slug": "palotina",
+   "populacao": {
+    "valor": 37431,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118105",
+   "nome": "Paranacity",
+   "uf": "PR",
+   "slug": "paranacity",
+   "populacao": {
+    "valor": 9506,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118204",
+   "nome": "Paranaguá",
+   "uf": "PR",
+   "slug": "paranagua",
+   "populacao": {
+    "valor": 150436,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118303",
+   "nome": "Paranapoema",
+   "uf": "PR",
+   "slug": "paranapoema",
+   "populacao": {
+    "valor": 2328,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118402",
+   "nome": "Paranavaí",
+   "uf": "PR",
+   "slug": "paranavai",
+   "populacao": {
+    "valor": 96870,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118006",
+   "nome": "Paraíso do Norte",
+   "uf": "PR",
+   "slug": "paraiso-do-norte",
+   "populacao": {
+    "valor": 13819,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118451",
+   "nome": "Pato Bragado",
+   "uf": "PR",
+   "slug": "pato-bragado",
+   "populacao": {
+    "valor": 6060,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118501",
+   "nome": "Pato Branco",
+   "uf": "PR",
+   "slug": "pato-branco",
+   "populacao": {
+    "valor": 99041,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118600",
+   "nome": "Paula Freitas",
+   "uf": "PR",
+   "slug": "paula-freitas",
+   "populacao": {
+    "valor": 5720,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118709",
+   "nome": "Paulo Frontin",
+   "uf": "PR",
+   "slug": "paulo-frontin",
+   "populacao": {
+    "valor": 6385,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118808",
+   "nome": "Peabiru",
+   "uf": "PR",
+   "slug": "peabiru",
+   "populacao": {
+    "valor": 13476,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118857",
+   "nome": "Perobal",
+   "uf": "PR",
+   "slug": "perobal",
+   "populacao": {
+    "valor": 7691,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119152",
+   "nome": "Pinhais",
+   "uf": "PR",
+   "slug": "pinhais",
+   "populacao": {
+    "valor": 131857,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119251",
+   "nome": "Pinhal de São Bento",
+   "uf": "PR",
+   "slug": "pinhal-de-sao-bento",
+   "populacao": {
+    "valor": 2813,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119202",
+   "nome": "Pinhalão",
+   "uf": "PR",
+   "slug": "pinhalao",
+   "populacao": {
+    "valor": 6698,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119301",
+   "nome": "Pinhão",
+   "uf": "PR",
+   "slug": "pinhao",
+   "populacao": {
+    "valor": 30431,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119509",
+   "nome": "Piraquara",
+   "uf": "PR",
+   "slug": "piraquara",
+   "populacao": {
+    "valor": 129035,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119400",
+   "nome": "Piraí do Sul",
+   "uf": "PR",
+   "slug": "pirai-do-sul",
+   "populacao": {
+    "valor": 23991,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119608",
+   "nome": "Pitanga",
+   "uf": "PR",
+   "slug": "pitanga",
+   "populacao": {
+    "valor": 34583,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119657",
+   "nome": "Pitangueiras",
+   "uf": "PR",
+   "slug": "pitangueiras",
+   "populacao": {
+    "valor": 3155,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119103",
+   "nome": "Piên",
+   "uf": "PR",
+   "slug": "pien",
+   "populacao": {
+    "valor": 14557,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119707",
+   "nome": "Planaltina do Paraná",
+   "uf": "PR",
+   "slug": "planaltina-do-parana",
+   "populacao": {
+    "valor": 4123,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119806",
+   "nome": "Planalto",
+   "uf": "PR",
+   "slug": "planalto",
+   "populacao": {
+    "valor": 14766,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119905",
+   "nome": "Ponta Grossa",
+   "uf": "PR",
+   "slug": "ponta-grossa",
+   "populacao": {
+    "valor": 378527,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119954",
+   "nome": "Pontal do Paraná",
+   "uf": "PR",
+   "slug": "pontal-do-parana",
+   "populacao": {
+    "valor": 33730,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120002",
+   "nome": "Porecatu",
+   "uf": "PR",
+   "slug": "porecatu",
+   "populacao": {
+    "valor": 11113,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120101",
+   "nome": "Porto Amazonas",
+   "uf": "PR",
+   "slug": "porto-amazonas",
+   "populacao": {
+    "valor": 4046,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120150",
+   "nome": "Porto Barreiro",
+   "uf": "PR",
+   "slug": "porto-barreiro",
+   "populacao": {
+    "valor": 3023,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120200",
+   "nome": "Porto Rico",
+   "uf": "PR",
+   "slug": "porto-rico",
+   "populacao": {
+    "valor": 3410,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120309",
+   "nome": "Porto Vitória",
+   "uf": "PR",
+   "slug": "porto-vitoria",
+   "populacao": {
+    "valor": 3487,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120333",
+   "nome": "Prado Ferreira",
+   "uf": "PR",
+   "slug": "prado-ferreira",
+   "populacao": {
+    "valor": 3833,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120358",
+   "nome": "Pranchita",
+   "uf": "PR",
+   "slug": "pranchita",
+   "populacao": {
+    "valor": 5838,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120408",
+   "nome": "Presidente Castelo Branco",
+   "uf": "PR",
+   "slug": "presidente-castelo-branco",
+   "populacao": {
+    "valor": 4277,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120507",
+   "nome": "Primeiro de Maio",
+   "uf": "PR",
+   "slug": "primeiro-de-maio",
+   "populacao": {
+    "valor": 10018,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120606",
+   "nome": "Prudentópolis",
+   "uf": "PR",
+   "slug": "prudentopolis",
+   "populacao": {
+    "valor": 50988,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4118907",
+   "nome": "Pérola",
+   "uf": "PR",
+   "slug": "perola",
+   "populacao": {
+    "valor": 12493,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4119004",
+   "nome": "Pérola d'Oeste",
+   "uf": "PR",
+   "slug": "perola-d-oeste",
+   "populacao": {
+    "valor": 6184,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120655",
+   "nome": "Quarto Centenário",
+   "uf": "PR",
+   "slug": "quarto-centenario",
+   "populacao": {
+    "valor": 4087,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120705",
+   "nome": "Quatiguá",
+   "uf": "PR",
+   "slug": "quatigua",
+   "populacao": {
+    "valor": 8491,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120804",
+   "nome": "Quatro Barras",
+   "uf": "PR",
+   "slug": "quatro-barras",
+   "populacao": {
+    "valor": 25663,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120853",
+   "nome": "Quatro Pontes",
+   "uf": "PR",
+   "slug": "quatro-pontes",
+   "populacao": {
+    "valor": 4714,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4120903",
+   "nome": "Quedas do Iguaçu",
+   "uf": "PR",
+   "slug": "quedas-do-iguacu",
+   "populacao": {
+    "valor": 31431,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121000",
+   "nome": "Querência do Norte",
+   "uf": "PR",
+   "slug": "querencia-do-norte",
+   "populacao": {
+    "valor": 10560,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121109",
+   "nome": "Quinta do Sol",
+   "uf": "PR",
+   "slug": "quinta-do-sol",
+   "populacao": {
+    "valor": 5047,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121208",
+   "nome": "Quitandinha",
+   "uf": "PR",
+   "slug": "quitandinha",
+   "populacao": {
+    "valor": 18963,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121257",
+   "nome": "Ramilândia",
+   "uf": "PR",
+   "slug": "ramilandia",
+   "populacao": {
+    "valor": 4284,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121307",
+   "nome": "Rancho Alegre",
+   "uf": "PR",
+   "slug": "rancho-alegre",
+   "populacao": {
+    "valor": 3445,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121356",
+   "nome": "Rancho Alegre D'Oeste",
+   "uf": "PR",
+   "slug": "rancho-alegre-d-oeste",
+   "populacao": {
+    "valor": 2609,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121406",
+   "nome": "Realeza",
+   "uf": "PR",
+   "slug": "realeza",
+   "populacao": {
+    "valor": 20276,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121505",
+   "nome": "Rebouças",
+   "uf": "PR",
+   "slug": "reboucas",
+   "populacao": {
+    "valor": 14846,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121604",
+   "nome": "Renascença",
+   "uf": "PR",
+   "slug": "renascenca",
+   "populacao": {
+    "valor": 6947,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121703",
+   "nome": "Reserva",
+   "uf": "PR",
+   "slug": "reserva",
+   "populacao": {
+    "valor": 24856,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121752",
+   "nome": "Reserva do Iguaçu",
+   "uf": "PR",
+   "slug": "reserva-do-iguacu",
+   "populacao": {
+    "valor": 6447,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121802",
+   "nome": "Ribeirão Claro",
+   "uf": "PR",
+   "slug": "ribeirao-claro",
+   "populacao": {
+    "valor": 12959,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4121901",
+   "nome": "Ribeirão do Pinhal",
+   "uf": "PR",
+   "slug": "ribeirao-do-pinhal",
+   "populacao": {
+    "valor": 13129,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122008",
+   "nome": "Rio Azul",
+   "uf": "PR",
+   "slug": "rio-azul",
+   "populacao": {
+    "valor": 14174,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122107",
+   "nome": "Rio Bom",
+   "uf": "PR",
+   "slug": "rio-bom",
+   "populacao": {
+    "valor": 3206,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122156",
+   "nome": "Rio Bonito do Iguaçu",
+   "uf": "PR",
+   "slug": "rio-bonito-do-iguacu",
+   "populacao": {
+    "valor": 14345,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122172",
+   "nome": "Rio Branco do Ivaí",
+   "uf": "PR",
+   "slug": "rio-branco-do-ivai",
+   "populacao": {
+    "valor": 3835,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122206",
+   "nome": "Rio Branco do Sul",
+   "uf": "PR",
+   "slug": "rio-branco-do-sul",
+   "populacao": {
+    "valor": 40745,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122305",
+   "nome": "Rio Negro",
+   "uf": "PR",
+   "slug": "rio-negro",
+   "populacao": {
+    "valor": 31954,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122404",
+   "nome": "Rolândia",
+   "uf": "PR",
+   "slug": "rolandia",
+   "populacao": {
+    "valor": 76671,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122503",
+   "nome": "Roncador",
+   "uf": "PR",
+   "slug": "roncador",
+   "populacao": {
+    "valor": 11321,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122602",
+   "nome": "Rondon",
+   "uf": "PR",
+   "slug": "rondon",
+   "populacao": {
+    "valor": 9261,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122651",
+   "nome": "Rosário do Ivaí",
+   "uf": "PR",
+   "slug": "rosario-do-ivai",
+   "populacao": {
+    "valor": 5475,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122701",
+   "nome": "Sabáudia",
+   "uf": "PR",
+   "slug": "sabaudia",
+   "populacao": {
+    "valor": 9678,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122800",
+   "nome": "Salgado Filho",
+   "uf": "PR",
+   "slug": "salgado-filho",
+   "populacao": {
+    "valor": 4074,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4122909",
+   "nome": "Salto do Itararé",
+   "uf": "PR",
+   "slug": "salto-do-itarare",
+   "populacao": {
+    "valor": 5214,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123006",
+   "nome": "Salto do Lontra",
+   "uf": "PR",
+   "slug": "salto-do-lontra",
+   "populacao": {
+    "valor": 15800,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123105",
+   "nome": "Santa Amélia",
+   "uf": "PR",
+   "slug": "santa-amelia",
+   "populacao": {
+    "valor": 3333,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123204",
+   "nome": "Santa Cecília do Pavão",
+   "uf": "PR",
+   "slug": "santa-cecilia-do-pavao",
+   "populacao": {
+    "valor": 3340,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123303",
+   "nome": "Santa Cruz de Monte Castelo",
+   "uf": "PR",
+   "slug": "santa-cruz-de-monte-castelo",
+   "populacao": {
+    "valor": 8872,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123402",
+   "nome": "Santa Fé",
+   "uf": "PR",
+   "slug": "santa-fe",
+   "populacao": {
+    "valor": 11789,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123501",
+   "nome": "Santa Helena",
+   "uf": "PR",
+   "slug": "santa-helena",
+   "populacao": {
+    "valor": 26601,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123600",
+   "nome": "Santa Inês",
+   "uf": "PR",
+   "slug": "santa-ines",
+   "populacao": {
+    "valor": 1739,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123709",
+   "nome": "Santa Isabel do Ivaí",
+   "uf": "PR",
+   "slug": "santa-isabel-do-ivai",
+   "populacao": {
+    "valor": 9052,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123808",
+   "nome": "Santa Izabel do Oeste",
+   "uf": "PR",
+   "slug": "santa-izabel-do-oeste",
+   "populacao": {
+    "valor": 14519,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123824",
+   "nome": "Santa Lúcia",
+   "uf": "PR",
+   "slug": "santa-lucia",
+   "populacao": {
+    "valor": 3621,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123857",
+   "nome": "Santa Maria do Oeste",
+   "uf": "PR",
+   "slug": "santa-maria-do-oeste",
+   "populacao": {
+    "valor": 9786,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123907",
+   "nome": "Santa Mariana",
+   "uf": "PR",
+   "slug": "santa-mariana",
+   "populacao": {
+    "valor": 10856,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4123956",
+   "nome": "Santa Mônica",
+   "uf": "PR",
+   "slug": "santa-monica",
+   "populacao": {
+    "valor": 3348,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124020",
+   "nome": "Santa Tereza do Oeste",
+   "uf": "PR",
+   "slug": "santa-tereza-do-oeste",
+   "populacao": {
+    "valor": 14113,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124053",
+   "nome": "Santa Terezinha de Itaipu",
+   "uf": "PR",
+   "slug": "santa-terezinha-de-itaipu",
+   "populacao": {
+    "valor": 25510,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124004",
+   "nome": "Santana do Itararé",
+   "uf": "PR",
+   "slug": "santana-do-itarare",
+   "populacao": {
+    "valor": 5663,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124103",
+   "nome": "Santo Antônio da Platina",
+   "uf": "PR",
+   "slug": "santo-antonio-da-platina",
+   "populacao": {
+    "valor": 45730,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124202",
+   "nome": "Santo Antônio do Caiuá",
+   "uf": "PR",
+   "slug": "santo-antonio-do-caiua",
+   "populacao": {
+    "valor": 2460,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124301",
+   "nome": "Santo Antônio do Paraíso",
+   "uf": "PR",
+   "slug": "santo-antonio-do-paraiso",
+   "populacao": {
+    "valor": 2070,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124400",
+   "nome": "Santo Antônio do Sudoeste",
+   "uf": "PR",
+   "slug": "santo-antonio-do-sudoeste",
+   "populacao": {
+    "valor": 25273,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124509",
+   "nome": "Santo Inácio",
+   "uf": "PR",
+   "slug": "santo-inacio",
+   "populacao": {
+    "valor": 6521,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126207",
+   "nome": "Sapopema",
+   "uf": "PR",
+   "slug": "sapopema",
+   "populacao": {
+    "valor": 6775,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126256",
+   "nome": "Sarandi",
+   "uf": "PR",
+   "slug": "sarandi",
+   "populacao": {
+    "valor": 130211,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126272",
+   "nome": "Saudade do Iguaçu",
+   "uf": "PR",
+   "slug": "saudade-do-iguacu",
+   "populacao": {
+    "valor": 6479,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126306",
+   "nome": "Sengés",
+   "uf": "PR",
+   "slug": "senges",
+   "populacao": {
+    "valor": 17151,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126355",
+   "nome": "Serranópolis do Iguaçu",
+   "uf": "PR",
+   "slug": "serranopolis-do-iguacu",
+   "populacao": {
+    "valor": 5188,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126405",
+   "nome": "Sertaneja",
+   "uf": "PR",
+   "slug": "sertaneja",
+   "populacao": {
+    "valor": 5642,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126504",
+   "nome": "Sertanópolis",
+   "uf": "PR",
+   "slug": "sertanopolis",
+   "populacao": {
+    "valor": 16228,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126603",
+   "nome": "Siqueira Campos",
+   "uf": "PR",
+   "slug": "siqueira-campos",
+   "populacao": {
+    "valor": 24299,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126652",
+   "nome": "Sulina",
+   "uf": "PR",
+   "slug": "sulina",
+   "populacao": {
+    "valor": 3501,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124608",
+   "nome": "São Carlos do Ivaí",
+   "uf": "PR",
+   "slug": "sao-carlos-do-ivai",
+   "populacao": {
+    "valor": 6741,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124707",
+   "nome": "São Jerônimo da Serra",
+   "uf": "PR",
+   "slug": "sao-jeronimo-da-serra",
+   "populacao": {
+    "valor": 10853,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125209",
+   "nome": "São Jorge d'Oeste",
+   "uf": "PR",
+   "slug": "sao-jorge-d-oeste",
+   "populacao": {
+    "valor": 9605,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125308",
+   "nome": "São Jorge do Ivaí",
+   "uf": "PR",
+   "slug": "sao-jorge-do-ivai",
+   "populacao": {
+    "valor": 5149,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125357",
+   "nome": "São Jorge do Patrocínio",
+   "uf": "PR",
+   "slug": "sao-jorge-do-patrocinio",
+   "populacao": {
+    "valor": 6718,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125407",
+   "nome": "São José da Boa Vista",
+   "uf": "PR",
+   "slug": "sao-jose-da-boa-vista",
+   "populacao": {
+    "valor": 5994,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125456",
+   "nome": "São José das Palmeiras",
+   "uf": "PR",
+   "slug": "sao-jose-das-palmeiras",
+   "populacao": {
+    "valor": 4039,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125506",
+   "nome": "São José dos Pinhais",
+   "uf": "PR",
+   "slug": "sao-jose-dos-pinhais",
+   "populacao": {
+    "valor": 353874,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124806",
+   "nome": "São João",
+   "uf": "PR",
+   "slug": "sao-joao",
+   "populacao": {
+    "valor": 12377,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4124905",
+   "nome": "São João do Caiuá",
+   "uf": "PR",
+   "slug": "sao-joao-do-caiua",
+   "populacao": {
+    "valor": 5587,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125001",
+   "nome": "São João do Ivaí",
+   "uf": "PR",
+   "slug": "sao-joao-do-ivai",
+   "populacao": {
+    "valor": 10586,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125100",
+   "nome": "São João do Triunfo",
+   "uf": "PR",
+   "slug": "sao-joao-do-triunfo",
+   "populacao": {
+    "valor": 13900,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125555",
+   "nome": "São Manoel do Paraná",
+   "uf": "PR",
+   "slug": "sao-manoel-do-parana",
+   "populacao": {
+    "valor": 2178,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125605",
+   "nome": "São Mateus do Sul",
+   "uf": "PR",
+   "slug": "sao-mateus-do-sul",
+   "populacao": {
+    "valor": 43558,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125704",
+   "nome": "São Miguel do Iguaçu",
+   "uf": "PR",
+   "slug": "sao-miguel-do-iguacu",
+   "populacao": {
+    "valor": 30624,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125753",
+   "nome": "São Pedro do Iguaçu",
+   "uf": "PR",
+   "slug": "sao-pedro-do-iguacu",
+   "populacao": {
+    "valor": 5686,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125803",
+   "nome": "São Pedro do Ivaí",
+   "uf": "PR",
+   "slug": "sao-pedro-do-ivai",
+   "populacao": {
+    "valor": 8423,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4125902",
+   "nome": "São Pedro do Paraná",
+   "uf": "PR",
+   "slug": "sao-pedro-do-parana",
+   "populacao": {
+    "valor": 2736,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126009",
+   "nome": "São Sebastião da Amoreira",
+   "uf": "PR",
+   "slug": "sao-sebastiao-da-amoreira",
+   "populacao": {
+    "valor": 8028,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126108",
+   "nome": "São Tomé",
+   "uf": "PR",
+   "slug": "sao-tome",
+   "populacao": {
+    "valor": 5275,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126678",
+   "nome": "Tamarana",
+   "uf": "PR",
+   "slug": "tamarana",
+   "populacao": {
+    "valor": 10444,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126702",
+   "nome": "Tamboara",
+   "uf": "PR",
+   "slug": "tamboara",
+   "populacao": {
+    "valor": 4999,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126801",
+   "nome": "Tapejara",
+   "uf": "PR",
+   "slug": "tapejara",
+   "populacao": {
+    "valor": 16404,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4126900",
+   "nome": "Tapira",
+   "uf": "PR",
+   "slug": "tapira",
+   "populacao": {
+    "valor": 5802,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127007",
+   "nome": "Teixeira Soares",
+   "uf": "PR",
+   "slug": "teixeira-soares",
+   "populacao": {
+    "valor": 9495,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127106",
+   "nome": "Telêmaco Borba",
+   "uf": "PR",
+   "slug": "telemaco-borba",
+   "populacao": {
+    "valor": 77798,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127205",
+   "nome": "Terra Boa",
+   "uf": "PR",
+   "slug": "terra-boa",
+   "populacao": {
+    "valor": 18278,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127304",
+   "nome": "Terra Rica",
+   "uf": "PR",
+   "slug": "terra-rica",
+   "populacao": {
+    "valor": 14938,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127403",
+   "nome": "Terra Roxa",
+   "uf": "PR",
+   "slug": "terra-roxa",
+   "populacao": {
+    "valor": 18719,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127502",
+   "nome": "Tibagi",
+   "uf": "PR",
+   "slug": "tibagi",
+   "populacao": {
+    "valor": 20408,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127601",
+   "nome": "Tijucas do Sul",
+   "uf": "PR",
+   "slug": "tijucas-do-sul",
+   "populacao": {
+    "valor": 18646,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127700",
+   "nome": "Toledo",
+   "uf": "PR",
+   "slug": "toledo",
+   "populacao": {
+    "valor": 162658,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127809",
+   "nome": "Tomazina",
+   "uf": "PR",
+   "slug": "tomazina",
+   "populacao": {
+    "valor": 8500,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127858",
+   "nome": "Três Barras do Paraná",
+   "uf": "PR",
+   "slug": "tres-barras-do-parana",
+   "populacao": {
+    "valor": 11115,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127882",
+   "nome": "Tunas do Paraná",
+   "uf": "PR",
+   "slug": "tunas-do-parana",
+   "populacao": {
+    "valor": 6859,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127908",
+   "nome": "Tuneiras do Oeste",
+   "uf": "PR",
+   "slug": "tuneiras-do-oeste",
+   "populacao": {
+    "valor": 8028,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127957",
+   "nome": "Tupãssi",
+   "uf": "PR",
+   "slug": "tupassi",
+   "populacao": {
+    "valor": 8213,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4127965",
+   "nome": "Turvo",
+   "uf": "PR",
+   "slug": "turvo",
+   "populacao": {
+    "valor": 14110,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128005",
+   "nome": "Ubiratã",
+   "uf": "PR",
+   "slug": "ubirata",
+   "populacao": {
+    "valor": 25928,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128104",
+   "nome": "Umuarama",
+   "uf": "PR",
+   "slug": "umuarama",
+   "populacao": {
+    "valor": 124077,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128302",
+   "nome": "Uniflor",
+   "uf": "PR",
+   "slug": "uniflor",
+   "populacao": {
+    "valor": 2086,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128203",
+   "nome": "União da Vitória",
+   "uf": "PR",
+   "slug": "uniao-da-vitoria",
+   "populacao": {
+    "valor": 56701,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128401",
+   "nome": "Uraí",
+   "uf": "PR",
+   "slug": "urai",
+   "populacao": {
+    "valor": 10242,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128534",
+   "nome": "Ventania",
+   "uf": "PR",
+   "slug": "ventania",
+   "populacao": {
+    "valor": 9742,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128559",
+   "nome": "Vera Cruz do Oeste",
+   "uf": "PR",
+   "slug": "vera-cruz-do-oeste",
+   "populacao": {
+    "valor": 8131,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128609",
+   "nome": "Verê",
+   "uf": "PR",
+   "slug": "vere",
+   "populacao": {
+    "valor": 8080,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128658",
+   "nome": "Virmond",
+   "uf": "PR",
+   "slug": "virmond",
+   "populacao": {
+    "valor": 3818,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128708",
+   "nome": "Vitorino",
+   "uf": "PR",
+   "slug": "vitorino",
+   "populacao": {
+    "valor": 10724,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128500",
+   "nome": "Wenceslau Braz",
+   "uf": "PR",
+   "slug": "wenceslau-braz",
+   "populacao": {
+    "valor": 19392,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4128807",
+   "nome": "Xambrê",
+   "uf": "PR",
+   "slug": "xambre",
+   "populacao": {
+    "valor": 5822,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4101150",
+   "nome": "Ângulo",
+   "uf": "PR",
+   "slug": "angulo",
+   "populacao": {
+    "valor": 3380,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

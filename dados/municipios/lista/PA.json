@@ -1,0 +1,1881 @@
+{
+ "uf": "PA",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "1500107",
+   "nome": "Abaetetuba",
+   "uf": "PA",
+   "slug": "abaetetuba",
+   "populacao": {
+    "valor": 173638,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500131",
+   "nome": "Abel Figueiredo",
+   "uf": "PA",
+   "slug": "abel-figueiredo",
+   "populacao": {
+    "valor": 6250,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500206",
+   "nome": "Acará",
+   "uf": "PA",
+   "slug": "acara",
+   "populacao": {
+    "valor": 63503,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500305",
+   "nome": "Afuá",
+   "uf": "PA",
+   "slug": "afua",
+   "populacao": {
+    "valor": 40692,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500404",
+   "nome": "Alenquer",
+   "uf": "PA",
+   "slug": "alenquer",
+   "populacao": {
+    "valor": 76889,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500503",
+   "nome": "Almeirim",
+   "uf": "PA",
+   "slug": "almeirim",
+   "populacao": {
+    "valor": 36545,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500602",
+   "nome": "Altamira",
+   "uf": "PA",
+   "slug": "altamira",
+   "populacao": {
+    "valor": 140450,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500701",
+   "nome": "Anajás",
+   "uf": "PA",
+   "slug": "anajas",
+   "populacao": {
+    "valor": 30482,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500800",
+   "nome": "Ananindeua",
+   "uf": "PA",
+   "slug": "ananindeua",
+   "populacao": {
+    "valor": 510563,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500859",
+   "nome": "Anapu",
+   "uf": "PA",
+   "slug": "anapu",
+   "populacao": {
+    "valor": 36304,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500909",
+   "nome": "Augusto Corrêa",
+   "uf": "PA",
+   "slug": "augusto-correa",
+   "populacao": {
+    "valor": 48216,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500958",
+   "nome": "Aurora do Pará",
+   "uf": "PA",
+   "slug": "aurora-do-para",
+   "populacao": {
+    "valor": 24070,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501006",
+   "nome": "Aveiro",
+   "uf": "PA",
+   "slug": "aveiro",
+   "populacao": {
+    "valor": 19531,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501105",
+   "nome": "Bagre",
+   "uf": "PA",
+   "slug": "bagre",
+   "populacao": {
+    "valor": 35640,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501204",
+   "nome": "Baião",
+   "uf": "PA",
+   "slug": "baiao",
+   "populacao": {
+    "valor": 57717,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501253",
+   "nome": "Bannach",
+   "uf": "PA",
+   "slug": "bannach",
+   "populacao": {
+    "valor": 4327,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501303",
+   "nome": "Barcarena",
+   "uf": "PA",
+   "slug": "barcarena",
+   "populacao": {
+    "valor": 140756,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501451",
+   "nome": "Belterra",
+   "uf": "PA",
+   "slug": "belterra",
+   "populacao": {
+    "valor": 19191,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501402",
+   "nome": "Belém",
+   "uf": "PA",
+   "slug": "belem",
+   "populacao": {
+    "valor": 1396157,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501501",
+   "nome": "Benevides",
+   "uf": "PA",
+   "slug": "benevides",
+   "populacao": {
+    "valor": 69703,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501576",
+   "nome": "Bom Jesus do Tocantins",
+   "uf": "PA",
+   "slug": "bom-jesus-do-tocantins",
+   "populacao": {
+    "valor": 19294,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501600",
+   "nome": "Bonito",
+   "uf": "PA",
+   "slug": "bonito",
+   "populacao": {
+    "valor": 12925,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501709",
+   "nome": "Bragança",
+   "uf": "PA",
+   "slug": "braganca",
+   "populacao": {
+    "valor": 133268,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501725",
+   "nome": "Brasil Novo",
+   "uf": "PA",
+   "slug": "brasil-novo",
+   "populacao": {
+    "valor": 27635,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501758",
+   "nome": "Brejo Grande do Araguaia",
+   "uf": "PA",
+   "slug": "brejo-grande-do-araguaia",
+   "populacao": {
+    "valor": 6947,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501782",
+   "nome": "Breu Branco",
+   "uf": "PA",
+   "slug": "breu-branco",
+   "populacao": {
+    "valor": 46792,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501808",
+   "nome": "Breves",
+   "uf": "PA",
+   "slug": "breves",
+   "populacao": {
+    "valor": 117028,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501907",
+   "nome": "Bujaru",
+   "uf": "PA",
+   "slug": "bujaru",
+   "populacao": {
+    "valor": 25019,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502004",
+   "nome": "Cachoeira do Arari",
+   "uf": "PA",
+   "slug": "cachoeira-do-arari",
+   "populacao": {
+    "valor": 25683,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1501956",
+   "nome": "Cachoeira do Piriá",
+   "uf": "PA",
+   "slug": "cachoeira-do-piria",
+   "populacao": {
+    "valor": 18881,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502103",
+   "nome": "Cametá",
+   "uf": "PA",
+   "slug": "cameta",
+   "populacao": {
+    "valor": 145843,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502152",
+   "nome": "Canaã dos Carajás",
+   "uf": "PA",
+   "slug": "canaa-dos-carajas",
+   "populacao": {
+    "valor": 92311,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502202",
+   "nome": "Capanema",
+   "uf": "PA",
+   "slug": "capanema",
+   "populacao": {
+    "valor": 75791,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502301",
+   "nome": "Capitão Poço",
+   "uf": "PA",
+   "slug": "capitao-poco",
+   "populacao": {
+    "valor": 60663,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502400",
+   "nome": "Castanhal",
+   "uf": "PA",
+   "slug": "castanhal",
+   "populacao": {
+    "valor": 210592,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502509",
+   "nome": "Chaves",
+   "uf": "PA",
+   "slug": "chaves",
+   "populacao": {
+    "valor": 21514,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502608",
+   "nome": "Colares",
+   "uf": "PA",
+   "slug": "colares",
+   "populacao": {
+    "valor": 13720,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502707",
+   "nome": "Conceição do Araguaia",
+   "uf": "PA",
+   "slug": "conceicao-do-araguaia",
+   "populacao": {
+    "valor": 47187,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502756",
+   "nome": "Concórdia do Pará",
+   "uf": "PA",
+   "slug": "concordia-do-para",
+   "populacao": {
+    "valor": 28253,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502764",
+   "nome": "Cumaru do Norte",
+   "uf": "PA",
+   "slug": "cumaru-do-norte",
+   "populacao": {
+    "valor": 15354,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502772",
+   "nome": "Curionópolis",
+   "uf": "PA",
+   "slug": "curionopolis",
+   "populacao": {
+    "valor": 21088,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502806",
+   "nome": "Curralinho",
+   "uf": "PA",
+   "slug": "curralinho",
+   "populacao": {
+    "valor": 37164,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502855",
+   "nome": "Curuá",
+   "uf": "PA",
+   "slug": "curua",
+   "populacao": {
+    "valor": 15069,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502905",
+   "nome": "Curuçá",
+   "uf": "PA",
+   "slug": "curuca",
+   "populacao": {
+    "valor": 45330,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502939",
+   "nome": "Dom Eliseu",
+   "uf": "PA",
+   "slug": "dom-eliseu",
+   "populacao": {
+    "valor": 63306,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1502954",
+   "nome": "Eldorado do Carajás",
+   "uf": "PA",
+   "slug": "eldorado-do-carajas",
+   "populacao": {
+    "valor": 29154,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503002",
+   "nome": "Faro",
+   "uf": "PA",
+   "slug": "faro",
+   "populacao": {
+    "valor": 9208,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503044",
+   "nome": "Floresta do Araguaia",
+   "uf": "PA",
+   "slug": "floresta-do-araguaia",
+   "populacao": {
+    "valor": 18625,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503077",
+   "nome": "Garrafão do Norte",
+   "uf": "PA",
+   "slug": "garrafao-do-norte",
+   "populacao": {
+    "valor": 25565,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503093",
+   "nome": "Goianésia do Pará",
+   "uf": "PA",
+   "slug": "goianesia-do-para",
+   "populacao": {
+    "valor": 26361,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503101",
+   "nome": "Gurupá",
+   "uf": "PA",
+   "slug": "gurupa",
+   "populacao": {
+    "valor": 34344,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503200",
+   "nome": "Igarapé-Açu",
+   "uf": "PA",
+   "slug": "igarape-acu",
+   "populacao": {
+    "valor": 37992,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503309",
+   "nome": "Igarapé-Miri",
+   "uf": "PA",
+   "slug": "igarape-miri",
+   "populacao": {
+    "valor": 69918,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503408",
+   "nome": "Inhangapi",
+   "uf": "PA",
+   "slug": "inhangapi",
+   "populacao": {
+    "valor": 10813,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503457",
+   "nome": "Ipixuna do Pará",
+   "uf": "PA",
+   "slug": "ipixuna-do-para",
+   "populacao": {
+    "valor": 28403,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503507",
+   "nome": "Irituia",
+   "uf": "PA",
+   "slug": "irituia",
+   "populacao": {
+    "valor": 32780,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503606",
+   "nome": "Itaituba",
+   "uf": "PA",
+   "slug": "itaituba",
+   "populacao": {
+    "valor": 136990,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503705",
+   "nome": "Itupiranga",
+   "uf": "PA",
+   "slug": "itupiranga",
+   "populacao": {
+    "valor": 52213,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503754",
+   "nome": "Jacareacanga",
+   "uf": "PA",
+   "slug": "jacareacanga",
+   "populacao": {
+    "valor": 27130,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503804",
+   "nome": "Jacundá",
+   "uf": "PA",
+   "slug": "jacunda",
+   "populacao": {
+    "valor": 37086,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1503903",
+   "nome": "Juruti",
+   "uf": "PA",
+   "slug": "juruti",
+   "populacao": {
+    "valor": 54546,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504000",
+   "nome": "Limoeiro do Ajuru",
+   "uf": "PA",
+   "slug": "limoeiro-do-ajuru",
+   "populacao": {
+    "valor": 32387,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504109",
+   "nome": "Magalhães Barata",
+   "uf": "PA",
+   "slug": "magalhaes-barata",
+   "populacao": {
+    "valor": 8450,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504208",
+   "nome": "Marabá",
+   "uf": "PA",
+   "slug": "maraba",
+   "populacao": {
+    "valor": 293344,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504307",
+   "nome": "Maracanã",
+   "uf": "PA",
+   "slug": "maracana",
+   "populacao": {
+    "valor": 27054,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504406",
+   "nome": "Marapanim",
+   "uf": "PA",
+   "slug": "marapanim",
+   "populacao": {
+    "valor": 28210,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504422",
+   "nome": "Marituba",
+   "uf": "PA",
+   "slug": "marituba",
+   "populacao": {
+    "valor": 119859,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504455",
+   "nome": "Medicilândia",
+   "uf": "PA",
+   "slug": "medicilandia",
+   "populacao": {
+    "valor": 28718,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504505",
+   "nome": "Melgaço",
+   "uf": "PA",
+   "slug": "melgaco",
+   "populacao": {
+    "valor": 30305,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504604",
+   "nome": "Mocajuba",
+   "uf": "PA",
+   "slug": "mocajuba",
+   "populacao": {
+    "valor": 28982,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504703",
+   "nome": "Moju",
+   "uf": "PA",
+   "slug": "moju",
+   "populacao": {
+    "valor": 92688,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504752",
+   "nome": "Mojuí dos Campos",
+   "uf": "PA",
+   "slug": "mojui-dos-campos",
+   "populacao": {
+    "valor": 26305,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504802",
+   "nome": "Monte Alegre",
+   "uf": "PA",
+   "slug": "monte-alegre",
+   "populacao": {
+    "valor": 64350,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504901",
+   "nome": "Muaná",
+   "uf": "PA",
+   "slug": "muana",
+   "populacao": {
+    "valor": 50314,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504059",
+   "nome": "Mãe do Rio",
+   "uf": "PA",
+   "slug": "mae-do-rio",
+   "populacao": {
+    "valor": 37881,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504950",
+   "nome": "Nova Esperança do Piriá",
+   "uf": "PA",
+   "slug": "nova-esperanca-do-piria",
+   "populacao": {
+    "valor": 21346,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1504976",
+   "nome": "Nova Ipixuna",
+   "uf": "PA",
+   "slug": "nova-ipixuna",
+   "populacao": {
+    "valor": 14383,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505007",
+   "nome": "Nova Timboteua",
+   "uf": "PA",
+   "slug": "nova-timboteua",
+   "populacao": {
+    "valor": 13147,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505031",
+   "nome": "Novo Progresso",
+   "uf": "PA",
+   "slug": "novo-progresso",
+   "populacao": {
+    "valor": 37570,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505064",
+   "nome": "Novo Repartimento",
+   "uf": "PA",
+   "slug": "novo-repartimento",
+   "populacao": {
+    "valor": 63836,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505205",
+   "nome": "Oeiras do Pará",
+   "uf": "PA",
+   "slug": "oeiras-do-para",
+   "populacao": {
+    "valor": 37078,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505304",
+   "nome": "Oriximiná",
+   "uf": "PA",
+   "slug": "oriximina",
+   "populacao": {
+    "valor": 73301,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505437",
+   "nome": "Ourilândia do Norte",
+   "uf": "PA",
+   "slug": "ourilandia-do-norte",
+   "populacao": {
+    "valor": 35585,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505403",
+   "nome": "Ourém",
+   "uf": "PA",
+   "slug": "ourem",
+   "populacao": {
+    "valor": 18886,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505486",
+   "nome": "Pacajá",
+   "uf": "PA",
+   "slug": "pacaja",
+   "populacao": {
+    "valor": 43882,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505494",
+   "nome": "Palestina do Pará",
+   "uf": "PA",
+   "slug": "palestina-do-para",
+   "populacao": {
+    "valor": 7041,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505502",
+   "nome": "Paragominas",
+   "uf": "PA",
+   "slug": "paragominas",
+   "populacao": {
+    "valor": 114128,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505536",
+   "nome": "Parauapebas",
+   "uf": "PA",
+   "slug": "parauapebas",
+   "populacao": {
+    "valor": 312427,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505551",
+   "nome": "Pau D'Arco",
+   "uf": "PA",
+   "slug": "pau-d-arco",
+   "populacao": {
+    "valor": 7410,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505601",
+   "nome": "Peixe-Boi",
+   "uf": "PA",
+   "slug": "peixe-boi",
+   "populacao": {
+    "valor": 8720,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505635",
+   "nome": "Piçarra",
+   "uf": "PA",
+   "slug": "picarra",
+   "populacao": {
+    "valor": 13390,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505650",
+   "nome": "Placas",
+   "uf": "PA",
+   "slug": "placas",
+   "populacao": {
+    "valor": 18258,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505700",
+   "nome": "Ponta de Pedras",
+   "uf": "PA",
+   "slug": "ponta-de-pedras",
+   "populacao": {
+    "valor": 25707,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505809",
+   "nome": "Portel",
+   "uf": "PA",
+   "slug": "portel",
+   "populacao": {
+    "valor": 68236,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505908",
+   "nome": "Porto de Moz",
+   "uf": "PA",
+   "slug": "porto-de-moz",
+   "populacao": {
+    "valor": 44552,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506005",
+   "nome": "Prainha",
+   "uf": "PA",
+   "slug": "prainha",
+   "populacao": {
+    "valor": 39132,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506104",
+   "nome": "Primavera",
+   "uf": "PA",
+   "slug": "primavera",
+   "populacao": {
+    "valor": 11424,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506112",
+   "nome": "Quatipuru",
+   "uf": "PA",
+   "slug": "quatipuru",
+   "populacao": {
+    "valor": 11807,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506138",
+   "nome": "Redenção",
+   "uf": "PA",
+   "slug": "redencao",
+   "populacao": {
+    "valor": 93414,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506161",
+   "nome": "Rio Maria",
+   "uf": "PA",
+   "slug": "rio-maria",
+   "populacao": {
+    "valor": 19250,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506187",
+   "nome": "Rondon do Pará",
+   "uf": "PA",
+   "slug": "rondon-do-para",
+   "populacao": {
+    "valor": 57452,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506195",
+   "nome": "Rurópolis",
+   "uf": "PA",
+   "slug": "ruropolis",
+   "populacao": {
+    "valor": 37042,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506203",
+   "nome": "Salinópolis",
+   "uf": "PA",
+   "slug": "salinopolis",
+   "populacao": {
+    "valor": 49140,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506302",
+   "nome": "Salvaterra",
+   "uf": "PA",
+   "slug": "salvaterra",
+   "populacao": {
+    "valor": 25925,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506351",
+   "nome": "Santa Bárbara do Pará",
+   "uf": "PA",
+   "slug": "santa-barbara-do-para",
+   "populacao": {
+    "valor": 22764,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506401",
+   "nome": "Santa Cruz do Arari",
+   "uf": "PA",
+   "slug": "santa-cruz-do-arari",
+   "populacao": {
+    "valor": 7599,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506500",
+   "nome": "Santa Izabel do Pará",
+   "uf": "PA",
+   "slug": "santa-izabel-do-para",
+   "populacao": {
+    "valor": 80039,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506559",
+   "nome": "Santa Luzia do Pará",
+   "uf": "PA",
+   "slug": "santa-luzia-do-para",
+   "populacao": {
+    "valor": 21370,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506583",
+   "nome": "Santa Maria das Barreiras",
+   "uf": "PA",
+   "slug": "santa-maria-das-barreiras",
+   "populacao": {
+    "valor": 17051,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506609",
+   "nome": "Santa Maria do Pará",
+   "uf": "PA",
+   "slug": "santa-maria-do-para",
+   "populacao": {
+    "valor": 25930,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506708",
+   "nome": "Santana do Araguaia",
+   "uf": "PA",
+   "slug": "santana-do-araguaia",
+   "populacao": {
+    "valor": 29273,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506807",
+   "nome": "Santarém",
+   "uf": "PA",
+   "slug": "santarem",
+   "populacao": {
+    "valor": 364298,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1506906",
+   "nome": "Santarém Novo",
+   "uf": "PA",
+   "slug": "santarem-novo",
+   "populacao": {
+    "valor": 6362,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507003",
+   "nome": "Santo Antônio do Tauá",
+   "uf": "PA",
+   "slug": "santo-antonio-do-taua",
+   "populacao": {
+    "valor": 29330,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507755",
+   "nome": "Sapucaia",
+   "uf": "PA",
+   "slug": "sapucaia",
+   "populacao": {
+    "valor": 6261,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507805",
+   "nome": "Senador José Porfírio",
+   "uf": "PA",
+   "slug": "senador-jose-porfirio",
+   "populacao": {
+    "valor": 25517,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507904",
+   "nome": "Soure",
+   "uf": "PA",
+   "slug": "soure",
+   "populacao": {
+    "valor": 25409,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507102",
+   "nome": "São Caetano de Odivelas",
+   "uf": "PA",
+   "slug": "sao-caetano-de-odivelas",
+   "populacao": {
+    "valor": 17267,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507151",
+   "nome": "São Domingos do Araguaia",
+   "uf": "PA",
+   "slug": "sao-domingos-do-araguaia",
+   "populacao": {
+    "valor": 21475,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507201",
+   "nome": "São Domingos do Capim",
+   "uf": "PA",
+   "slug": "sao-domingos-do-capim",
+   "populacao": {
+    "valor": 32655,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507409",
+   "nome": "São Francisco do Pará",
+   "uf": "PA",
+   "slug": "sao-francisco-do-para",
+   "populacao": {
+    "valor": 15439,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507300",
+   "nome": "São Félix do Xingu",
+   "uf": "PA",
+   "slug": "sao-felix-do-xingu",
+   "populacao": {
+    "valor": 63393,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507458",
+   "nome": "São Geraldo do Araguaia",
+   "uf": "PA",
+   "slug": "sao-geraldo-do-araguaia",
+   "populacao": {
+    "valor": 24882,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507466",
+   "nome": "São João da Ponta",
+   "uf": "PA",
+   "slug": "sao-joao-da-ponta",
+   "populacao": {
+    "valor": 4432,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507474",
+   "nome": "São João de Pirabas",
+   "uf": "PA",
+   "slug": "sao-joao-de-pirabas",
+   "populacao": {
+    "valor": 21505,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507508",
+   "nome": "São João do Araguaia",
+   "uf": "PA",
+   "slug": "sao-joao-do-araguaia",
+   "populacao": {
+    "valor": 14338,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507607",
+   "nome": "São Miguel do Guamá",
+   "uf": "PA",
+   "slug": "sao-miguel-do-guama",
+   "populacao": {
+    "valor": 56135,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507706",
+   "nome": "São Sebastião da Boa Vista",
+   "uf": "PA",
+   "slug": "sao-sebastiao-da-boa-vista",
+   "populacao": {
+    "valor": 27853,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507953",
+   "nome": "Tailândia",
+   "uf": "PA",
+   "slug": "tailandia",
+   "populacao": {
+    "valor": 75062,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507961",
+   "nome": "Terra Alta",
+   "uf": "PA",
+   "slug": "terra-alta",
+   "populacao": {
+    "valor": 10858,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1507979",
+   "nome": "Terra Santa",
+   "uf": "PA",
+   "slug": "terra-santa",
+   "populacao": {
+    "valor": 19912,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508001",
+   "nome": "Tomé-Açu",
+   "uf": "PA",
+   "slug": "tome-acu",
+   "populacao": {
+    "valor": 73762,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508035",
+   "nome": "Tracuateua",
+   "uf": "PA",
+   "slug": "tracuateua",
+   "populacao": {
+    "valor": 30612,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508050",
+   "nome": "Trairão",
+   "uf": "PA",
+   "slug": "trairao",
+   "populacao": {
+    "valor": 15484,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508084",
+   "nome": "Tucumã",
+   "uf": "PA",
+   "slug": "tucuma",
+   "populacao": {
+    "valor": 43270,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508100",
+   "nome": "Tucuruí",
+   "uf": "PA",
+   "slug": "tucurui",
+   "populacao": {
+    "valor": 96004,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508126",
+   "nome": "Ulianópolis",
+   "uf": "PA",
+   "slug": "ulianopolis",
+   "populacao": {
+    "valor": 39153,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508159",
+   "nome": "Uruará",
+   "uf": "PA",
+   "slug": "uruara",
+   "populacao": {
+    "valor": 45984,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508209",
+   "nome": "Vigia",
+   "uf": "PA",
+   "slug": "vigia",
+   "populacao": {
+    "valor": 54309,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508308",
+   "nome": "Viseu",
+   "uf": "PA",
+   "slug": "viseu",
+   "populacao": {
+    "valor": 62398,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508357",
+   "nome": "Vitória do Xingu",
+   "uf": "PA",
+   "slug": "vitoria-do-xingu",
+   "populacao": {
+    "valor": 16686,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1508407",
+   "nome": "Xinguara",
+   "uf": "PA",
+   "slug": "xinguara",
+   "populacao": {
+    "valor": 58508,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1500347",
+   "nome": "Água Azul do Norte",
+   "uf": "PA",
+   "slug": "agua-azul-do-norte",
+   "populacao": {
+    "valor": 17246,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1505106",
+   "nome": "Óbidos",
+   "uf": "PA",
+   "slug": "obidos",
+   "populacao": {
+    "valor": 55774,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

@@ -1,0 +1,217 @@
+{
+ "uf": "AP",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "1600105",
+   "nome": "Amapá",
+   "uf": "AP",
+   "slug": "amapa",
+   "populacao": {
+    "valor": 8447,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600204",
+   "nome": "Calçoene",
+   "uf": "AP",
+   "slug": "calcoene",
+   "populacao": {
+    "valor": 11527,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600212",
+   "nome": "Cutias",
+   "uf": "AP",
+   "slug": "cutias",
+   "populacao": {
+    "valor": 4722,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600238",
+   "nome": "Ferreira Gomes",
+   "uf": "AP",
+   "slug": "ferreira-gomes",
+   "populacao": {
+    "valor": 7220,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600253",
+   "nome": "Itaubal",
+   "uf": "AP",
+   "slug": "itaubal",
+   "populacao": {
+    "valor": 6147,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600279",
+   "nome": "Laranjal do Jari",
+   "uf": "AP",
+   "slug": "laranjal-do-jari",
+   "populacao": {
+    "valor": 37781,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600303",
+   "nome": "Macapá",
+   "uf": "AP",
+   "slug": "macapa",
+   "populacao": {
+    "valor": 491987,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600402",
+   "nome": "Mazagão",
+   "uf": "AP",
+   "slug": "mazagao",
+   "populacao": {
+    "valor": 23958,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600501",
+   "nome": "Oiapoque",
+   "uf": "AP",
+   "slug": "oiapoque",
+   "populacao": {
+    "valor": 31071,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600154",
+   "nome": "Pedra Branca do Amapari",
+   "uf": "AP",
+   "slug": "pedra-branca-do-amapari",
+   "populacao": {
+    "valor": 13971,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600535",
+   "nome": "Porto Grande",
+   "uf": "AP",
+   "slug": "porto-grande",
+   "populacao": {
+    "valor": 19103,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600550",
+   "nome": "Pracuúba",
+   "uf": "AP",
+   "slug": "pracuuba",
+   "populacao": {
+    "valor": 4053,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600600",
+   "nome": "Santana",
+   "uf": "AP",
+   "slug": "santana",
+   "populacao": {
+    "valor": 119224,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600055",
+   "nome": "Serra do Navio",
+   "uf": "AP",
+   "slug": "serra-do-navio",
+   "populacao": {
+    "valor": 5019,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600709",
+   "nome": "Tartarugalzinho",
+   "uf": "AP",
+   "slug": "tartarugalzinho",
+   "populacao": {
+    "valor": 13846,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1600808",
+   "nome": "Vitória do Jari",
+   "uf": "AP",
+   "slug": "vitoria-do-jari",
+   "populacao": {
+    "valor": 11877,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

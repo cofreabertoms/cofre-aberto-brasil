@@ -1,0 +1,295 @@
+{
+ "uf": "AC",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "1200013",
+   "nome": "Acrelândia",
+   "uf": "AC",
+   "slug": "acrelandia",
+   "populacao": {
+    "valor": 14762,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200054",
+   "nome": "Assis Brasil",
+   "uf": "AC",
+   "slug": "assis-brasil",
+   "populacao": {
+    "valor": 8716,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200104",
+   "nome": "Brasiléia",
+   "uf": "AC",
+   "slug": "brasileia",
+   "populacao": {
+    "valor": 28198,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200138",
+   "nome": "Bujari",
+   "uf": "AC",
+   "slug": "bujari",
+   "populacao": {
+    "valor": 14076,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200179",
+   "nome": "Capixaba",
+   "uf": "AC",
+   "slug": "capixaba",
+   "populacao": {
+    "valor": 11035,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200203",
+   "nome": "Cruzeiro do Sul",
+   "uf": "AC",
+   "slug": "cruzeiro-do-sul",
+   "populacao": {
+    "valor": 99404,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200252",
+   "nome": "Epitaciolândia",
+   "uf": "AC",
+   "slug": "epitaciolandia",
+   "populacao": {
+    "valor": 19997,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200302",
+   "nome": "Feijó",
+   "uf": "AC",
+   "slug": "feijo",
+   "populacao": {
+    "valor": 37874,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200328",
+   "nome": "Jordão",
+   "uf": "AC",
+   "slug": "jordao",
+   "populacao": {
+    "valor": 9972,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200344",
+   "nome": "Manoel Urbano",
+   "uf": "AC",
+   "slug": "manoel-urbano",
+   "populacao": {
+    "valor": 13057,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200351",
+   "nome": "Marechal Thaumaturgo",
+   "uf": "AC",
+   "slug": "marechal-thaumaturgo",
+   "populacao": {
+    "valor": 18154,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200336",
+   "nome": "Mâncio Lima",
+   "uf": "AC",
+   "slug": "mancio-lima",
+   "populacao": {
+    "valor": 20616,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200385",
+   "nome": "Plácido de Castro",
+   "uf": "AC",
+   "slug": "placido-de-castro",
+   "populacao": {
+    "valor": 17088,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200807",
+   "nome": "Porto Acre",
+   "uf": "AC",
+   "slug": "porto-acre",
+   "populacao": {
+    "valor": 17585,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200393",
+   "nome": "Porto Walter",
+   "uf": "AC",
+   "slug": "porto-walter",
+   "populacao": {
+    "valor": 11386,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200401",
+   "nome": "Rio Branco",
+   "uf": "AC",
+   "slug": "rio-branco",
+   "populacao": {
+    "valor": 390058,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200427",
+   "nome": "Rodrigues Alves",
+   "uf": "AC",
+   "slug": "rodrigues-alves",
+   "populacao": {
+    "valor": 15580,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200435",
+   "nome": "Santa Rosa do Purus",
+   "uf": "AC",
+   "slug": "santa-rosa-do-purus",
+   "populacao": {
+    "valor": 7285,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200500",
+   "nome": "Sena Madureira",
+   "uf": "AC",
+   "slug": "sena-madureira",
+   "populacao": {
+    "valor": 44170,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200450",
+   "nome": "Senador Guiomard",
+   "uf": "AC",
+   "slug": "senador-guiomard",
+   "populacao": {
+    "valor": 22447,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200609",
+   "nome": "Tarauacá",
+   "uf": "AC",
+   "slug": "tarauaca",
+   "populacao": {
+    "valor": 47090,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1200708",
+   "nome": "Xapuri",
+   "uf": "AC",
+   "slug": "xapuri",
+   "populacao": {
+    "valor": 19244,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

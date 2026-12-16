@@ -1,0 +1,815 @@
+{
+ "uf": "AM",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "1300029",
+   "nome": "Alvarães",
+   "uf": "AM",
+   "slug": "alvaraes",
+   "populacao": {
+    "valor": 16938,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300060",
+   "nome": "Amaturá",
+   "uf": "AM",
+   "slug": "amatura",
+   "populacao": {
+    "valor": 11633,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300086",
+   "nome": "Anamã",
+   "uf": "AM",
+   "slug": "anama",
+   "populacao": {
+    "valor": 9981,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300102",
+   "nome": "Anori",
+   "uf": "AM",
+   "slug": "anori",
+   "populacao": {
+    "valor": 18135,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300144",
+   "nome": "Apuí",
+   "uf": "AM",
+   "slug": "apui",
+   "populacao": {
+    "valor": 21971,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300201",
+   "nome": "Atalaia do Norte",
+   "uf": "AM",
+   "slug": "atalaia-do-norte",
+   "populacao": {
+    "valor": 15920,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300300",
+   "nome": "Autazes",
+   "uf": "AM",
+   "slug": "autazes",
+   "populacao": {
+    "valor": 46641,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300409",
+   "nome": "Barcelos",
+   "uf": "AM",
+   "slug": "barcelos",
+   "populacao": {
+    "valor": 17805,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300508",
+   "nome": "Barreirinha",
+   "uf": "AM",
+   "slug": "barreirinha",
+   "populacao": {
+    "valor": 34025,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300607",
+   "nome": "Benjamin Constant",
+   "uf": "AM",
+   "slug": "benjamin-constant",
+   "populacao": {
+    "valor": 41261,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300631",
+   "nome": "Beruri",
+   "uf": "AM",
+   "slug": "beruri",
+   "populacao": {
+    "valor": 22842,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300680",
+   "nome": "Boa Vista do Ramos",
+   "uf": "AM",
+   "slug": "boa-vista-do-ramos",
+   "populacao": {
+    "valor": 27052,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300706",
+   "nome": "Boca do Acre",
+   "uf": "AM",
+   "slug": "boca-do-acre",
+   "populacao": {
+    "valor": 39176,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300805",
+   "nome": "Borba",
+   "uf": "AM",
+   "slug": "borba",
+   "populacao": {
+    "valor": 34836,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300839",
+   "nome": "Caapiranga",
+   "uf": "AM",
+   "slug": "caapiranga",
+   "populacao": {
+    "valor": 14980,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1300904",
+   "nome": "Canutama",
+   "uf": "AM",
+   "slug": "canutama",
+   "populacao": {
+    "valor": 18327,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301001",
+   "nome": "Carauari",
+   "uf": "AM",
+   "slug": "carauari",
+   "populacao": {
+    "valor": 31383,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301100",
+   "nome": "Careiro",
+   "uf": "AM",
+   "slug": "careiro",
+   "populacao": {
+    "valor": 32289,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301159",
+   "nome": "Careiro da Várzea",
+   "uf": "AM",
+   "slug": "careiro-da-varzea",
+   "populacao": {
+    "valor": 20081,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301209",
+   "nome": "Coari",
+   "uf": "AM",
+   "slug": "coari",
+   "populacao": {
+    "valor": 73403,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301308",
+   "nome": "Codajás",
+   "uf": "AM",
+   "slug": "codajas",
+   "populacao": {
+    "valor": 24627,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301407",
+   "nome": "Eirunepé",
+   "uf": "AM",
+   "slug": "eirunepe",
+   "populacao": {
+    "valor": 36027,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301506",
+   "nome": "Envira",
+   "uf": "AM",
+   "slug": "envira",
+   "populacao": {
+    "valor": 18062,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301605",
+   "nome": "Fonte Boa",
+   "uf": "AM",
+   "slug": "fonte-boa",
+   "populacao": {
+    "valor": 28491,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301654",
+   "nome": "Guajará",
+   "uf": "AM",
+   "slug": "guajara",
+   "populacao": {
+    "valor": 14356,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301704",
+   "nome": "Humaitá",
+   "uf": "AM",
+   "slug": "humaita",
+   "populacao": {
+    "valor": 64390,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301803",
+   "nome": "Ipixuna",
+   "uf": "AM",
+   "slug": "ipixuna",
+   "populacao": {
+    "valor": 25792,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301852",
+   "nome": "Iranduba",
+   "uf": "AM",
+   "slug": "iranduba",
+   "populacao": {
+    "valor": 70248,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301902",
+   "nome": "Itacoatiara",
+   "uf": "AM",
+   "slug": "itacoatiara",
+   "populacao": {
+    "valor": 115218,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1301951",
+   "nome": "Itamarati",
+   "uf": "AM",
+   "slug": "itamarati",
+   "populacao": {
+    "valor": 12150,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302009",
+   "nome": "Itapiranga",
+   "uf": "AM",
+   "slug": "itapiranga",
+   "populacao": {
+    "valor": 11090,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302108",
+   "nome": "Japurá",
+   "uf": "AM",
+   "slug": "japura",
+   "populacao": {
+    "valor": 9527,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302207",
+   "nome": "Juruá",
+   "uf": "AM",
+   "slug": "jurua",
+   "populacao": {
+    "valor": 11106,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302306",
+   "nome": "Jutaí",
+   "uf": "AM",
+   "slug": "jutai",
+   "populacao": {
+    "valor": 28712,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302405",
+   "nome": "Lábrea",
+   "uf": "AM",
+   "slug": "labrea",
+   "populacao": {
+    "valor": 50040,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302504",
+   "nome": "Manacapuru",
+   "uf": "AM",
+   "slug": "manacapuru",
+   "populacao": {
+    "valor": 113042,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302553",
+   "nome": "Manaquiri",
+   "uf": "AM",
+   "slug": "manaquiri",
+   "populacao": {
+    "valor": 15902,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302603",
+   "nome": "Manaus",
+   "uf": "AM",
+   "slug": "manaus",
+   "populacao": {
+    "valor": 2327101,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302702",
+   "nome": "Manicoré",
+   "uf": "AM",
+   "slug": "manicore",
+   "populacao": {
+    "valor": 58557,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302801",
+   "nome": "Maraã",
+   "uf": "AM",
+   "slug": "maraa",
+   "populacao": {
+    "valor": 15716,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1302900",
+   "nome": "Maués",
+   "uf": "AM",
+   "slug": "maues",
+   "populacao": {
+    "valor": 67021,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303007",
+   "nome": "Nhamundá",
+   "uf": "AM",
+   "slug": "nhamunda",
+   "populacao": {
+    "valor": 21394,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303106",
+   "nome": "Nova Olinda do Norte",
+   "uf": "AM",
+   "slug": "nova-olinda-do-norte",
+   "populacao": {
+    "valor": 27965,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303205",
+   "nome": "Novo Airão",
+   "uf": "AM",
+   "slug": "novo-airao",
+   "populacao": {
+    "valor": 16648,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303304",
+   "nome": "Novo Aripuanã",
+   "uf": "AM",
+   "slug": "novo-aripuana",
+   "populacao": {
+    "valor": 25506,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303403",
+   "nome": "Parintins",
+   "uf": "AM",
+   "slug": "parintins",
+   "populacao": {
+    "valor": 101754,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303502",
+   "nome": "Pauini",
+   "uf": "AM",
+   "slug": "pauini",
+   "populacao": {
+    "valor": 20330,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303536",
+   "nome": "Presidente Figueiredo",
+   "uf": "AM",
+   "slug": "presidente-figueiredo",
+   "populacao": {
+    "valor": 33580,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303569",
+   "nome": "Rio Preto da Eva",
+   "uf": "AM",
+   "slug": "rio-preto-da-eva",
+   "populacao": {
+    "valor": 25342,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303601",
+   "nome": "Santa Isabel do Rio Negro",
+   "uf": "AM",
+   "slug": "santa-isabel-do-rio-negro",
+   "populacao": {
+    "valor": 13724,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303700",
+   "nome": "Santo Antônio do Içá",
+   "uf": "AM",
+   "slug": "santo-antonio-do-ica",
+   "populacao": {
+    "valor": 30987,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1304005",
+   "nome": "Silves",
+   "uf": "AM",
+   "slug": "silves",
+   "populacao": {
+    "valor": 12827,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303809",
+   "nome": "São Gabriel da Cachoeira",
+   "uf": "AM",
+   "slug": "sao-gabriel-da-cachoeira",
+   "populacao": {
+    "valor": 58359,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303908",
+   "nome": "São Paulo de Olivença",
+   "uf": "AM",
+   "slug": "sao-paulo-de-olivenca",
+   "populacao": {
+    "valor": 35619,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1303957",
+   "nome": "São Sebastião do Uatumã",
+   "uf": "AM",
+   "slug": "sao-sebastiao-do-uatuma",
+   "populacao": {
+    "valor": 12415,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1304062",
+   "nome": "Tabatinga",
+   "uf": "AM",
+   "slug": "tabatinga",
+   "populacao": {
+    "valor": 74384,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1304104",
+   "nome": "Tapauá",
+   "uf": "AM",
+   "slug": "tapaua",
+   "populacao": {
+    "valor": 20849,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1304203",
+   "nome": "Tefé",
+   "uf": "AM",
+   "slug": "tefe",
+   "populacao": {
+    "valor": 81046,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1304237",
+   "nome": "Tonantins",
+   "uf": "AM",
+   "slug": "tonantins",
+   "populacao": {
+    "valor": 20417,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1304260",
+   "nome": "Uarini",
+   "uf": "AM",
+   "slug": "uarini",
+   "populacao": {
+    "valor": 15815,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1304302",
+   "nome": "Urucará",
+   "uf": "AM",
+   "slug": "urucara",
+   "populacao": {
+    "valor": 19738,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1304401",
+   "nome": "Urucurituba",
+   "uf": "AM",
+   "slug": "urucurituba",
+   "populacao": {
+    "valor": 26373,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

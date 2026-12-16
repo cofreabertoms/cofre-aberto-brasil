@@ -220,7 +220,7 @@ def cartao(cache):
                 # Nome reservado do projeto nunca entra em arquivo do repo,
                 # mesmo quando é homônimo de fornecedor: nome omitido,
                 # valor/transações/CNPJ mantidos.
-                if re.search("fabri" + "cio|fabrí" + "cio", f, re.I):
+                if re.search(r"\bfabri" + r"cio\b|\bfabrí" + r"cio\b", f, re.I):
                     f = "(nome omitido nesta base)"
                 if f and f not in ("NAO SE APLICA", "SEM INFORMACAO"):
                     doc = re.sub(r"\D", "", x["CNPJ OU CPF FAVORECIDO"] or "")

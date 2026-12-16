@@ -1,0 +1,685 @@
+{
+ "uf": "RO",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "1100015",
+   "nome": "Alta Floresta D'Oeste",
+   "uf": "RO",
+   "slug": "alta-floresta-d-oeste",
+   "populacao": {
+    "valor": 22724,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100379",
+   "nome": "Alto Alegre dos Parecis",
+   "uf": "RO",
+   "slug": "alto-alegre-dos-parecis",
+   "populacao": {
+    "valor": 12213,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100403",
+   "nome": "Alto Paraíso",
+   "uf": "RO",
+   "slug": "alto-paraiso",
+   "populacao": {
+    "valor": 17471,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100346",
+   "nome": "Alvorada D'Oeste",
+   "uf": "RO",
+   "slug": "alvorada-d-oeste",
+   "populacao": {
+    "valor": 13611,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100023",
+   "nome": "Ariquemes",
+   "uf": "RO",
+   "slug": "ariquemes",
+   "populacao": {
+    "valor": 109731,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100452",
+   "nome": "Buritis",
+   "uf": "RO",
+   "slug": "buritis",
+   "populacao": {
+    "valor": 30573,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100031",
+   "nome": "Cabixi",
+   "uf": "RO",
+   "slug": "cabixi",
+   "populacao": {
+    "valor": 5640,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100601",
+   "nome": "Cacaulândia",
+   "uf": "RO",
+   "slug": "cacaulandia",
+   "populacao": {
+    "valor": 4242,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100049",
+   "nome": "Cacoal",
+   "uf": "RO",
+   "slug": "cacoal",
+   "populacao": {
+    "valor": 98884,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100700",
+   "nome": "Campo Novo de Rondônia",
+   "uf": "RO",
+   "slug": "campo-novo-de-rondonia",
+   "populacao": {
+    "valor": 8972,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100809",
+   "nome": "Candeias do Jamari",
+   "uf": "RO",
+   "slug": "candeias-do-jamari",
+   "populacao": {
+    "valor": 24454,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100908",
+   "nome": "Castanheiras",
+   "uf": "RO",
+   "slug": "castanheiras",
+   "populacao": {
+    "valor": 3445,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100056",
+   "nome": "Cerejeiras",
+   "uf": "RO",
+   "slug": "cerejeiras",
+   "populacao": {
+    "valor": 16957,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100924",
+   "nome": "Chupinguaia",
+   "uf": "RO",
+   "slug": "chupinguaia",
+   "populacao": {
+    "valor": 10250,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100064",
+   "nome": "Colorado do Oeste",
+   "uf": "RO",
+   "slug": "colorado-do-oeste",
+   "populacao": {
+    "valor": 16432,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100072",
+   "nome": "Corumbiara",
+   "uf": "RO",
+   "slug": "corumbiara",
+   "populacao": {
+    "valor": 7938,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100080",
+   "nome": "Costa Marques",
+   "uf": "RO",
+   "slug": "costa-marques",
+   "populacao": {
+    "valor": 13499,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100940",
+   "nome": "Cujubim",
+   "uf": "RO",
+   "slug": "cujubim",
+   "populacao": {
+    "valor": 15872,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100098",
+   "nome": "Espigão D'Oeste",
+   "uf": "RO",
+   "slug": "espigao-d-oeste",
+   "populacao": {
+    "valor": 32960,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101005",
+   "nome": "Governador Jorge Teixeira",
+   "uf": "RO",
+   "slug": "governador-jorge-teixeira",
+   "populacao": {
+    "valor": 8264,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100106",
+   "nome": "Guajará-Mirim",
+   "uf": "RO",
+   "slug": "guajara-mirim",
+   "populacao": {
+    "valor": 43633,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101104",
+   "nome": "Itapuã do Oeste",
+   "uf": "RO",
+   "slug": "itapua-do-oeste",
+   "populacao": {
+    "valor": 9247,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100114",
+   "nome": "Jaru",
+   "uf": "RO",
+   "slug": "jaru",
+   "populacao": {
+    "valor": 55774,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100122",
+   "nome": "Ji-Paraná",
+   "uf": "RO",
+   "slug": "ji-parana",
+   "populacao": {
+    "valor": 140800,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100130",
+   "nome": "Machadinho D'Oeste",
+   "uf": "RO",
+   "slug": "machadinho-d-oeste",
+   "populacao": {
+    "valor": 34229,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101203",
+   "nome": "Ministro Andreazza",
+   "uf": "RO",
+   "slug": "ministro-andreazza",
+   "populacao": {
+    "valor": 6389,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101302",
+   "nome": "Mirante da Serra",
+   "uf": "RO",
+   "slug": "mirante-da-serra",
+   "populacao": {
+    "valor": 9579,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101401",
+   "nome": "Monte Negro",
+   "uf": "RO",
+   "slug": "monte-negro",
+   "populacao": {
+    "valor": 12100,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100148",
+   "nome": "Nova Brasilândia D'Oeste",
+   "uf": "RO",
+   "slug": "nova-brasilandia-d-oeste",
+   "populacao": {
+    "valor": 16251,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100338",
+   "nome": "Nova Mamoré",
+   "uf": "RO",
+   "slug": "nova-mamore",
+   "populacao": {
+    "valor": 28894,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101435",
+   "nome": "Nova União",
+   "uf": "RO",
+   "slug": "nova-uniao",
+   "populacao": {
+    "valor": 6506,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100502",
+   "nome": "Novo Horizonte do Oeste",
+   "uf": "RO",
+   "slug": "novo-horizonte-do-oeste",
+   "populacao": {
+    "valor": 7894,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100155",
+   "nome": "Ouro Preto do Oeste",
+   "uf": "RO",
+   "slug": "ouro-preto-do-oeste",
+   "populacao": {
+    "valor": 38686,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101450",
+   "nome": "Parecis",
+   "uf": "RO",
+   "slug": "parecis",
+   "populacao": {
+    "valor": 4356,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100189",
+   "nome": "Pimenta Bueno",
+   "uf": "RO",
+   "slug": "pimenta-bueno",
+   "populacao": {
+    "valor": 39377,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101468",
+   "nome": "Pimenteiras do Oeste",
+   "uf": "RO",
+   "slug": "pimenteiras-do-oeste",
+   "populacao": {
+    "valor": 2308,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100205",
+   "nome": "Porto Velho",
+   "uf": "RO",
+   "slug": "porto-velho",
+   "populacao": {
+    "valor": 520379,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100254",
+   "nome": "Presidente Médici",
+   "uf": "RO",
+   "slug": "presidente-medici",
+   "populacao": {
+    "valor": 20372,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101476",
+   "nome": "Primavera de Rondônia",
+   "uf": "RO",
+   "slug": "primavera-de-rondonia",
+   "populacao": {
+    "valor": 3259,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100262",
+   "nome": "Rio Crespo",
+   "uf": "RO",
+   "slug": "rio-crespo",
+   "populacao": {
+    "valor": 3781,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100288",
+   "nome": "Rolim de Moura",
+   "uf": "RO",
+   "slug": "rolim-de-moura",
+   "populacao": {
+    "valor": 63336,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100296",
+   "nome": "Santa Luzia D'Oeste",
+   "uf": "RO",
+   "slug": "santa-luzia-d-oeste",
+   "populacao": {
+    "valor": 7798,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101500",
+   "nome": "Seringueiras",
+   "uf": "RO",
+   "slug": "seringueiras",
+   "populacao": {
+    "valor": 12973,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101484",
+   "nome": "São Felipe D'Oeste",
+   "uf": "RO",
+   "slug": "sao-felipe-d-oeste",
+   "populacao": {
+    "valor": 5571,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101492",
+   "nome": "São Francisco do Guaporé",
+   "uf": "RO",
+   "slug": "sao-francisco-do-guapore",
+   "populacao": {
+    "valor": 17601,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100320",
+   "nome": "São Miguel do Guaporé",
+   "uf": "RO",
+   "slug": "sao-miguel-do-guapore",
+   "populacao": {
+    "valor": 22343,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101559",
+   "nome": "Teixeirópolis",
+   "uf": "RO",
+   "slug": "teixeiropolis",
+   "populacao": {
+    "valor": 4507,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101609",
+   "nome": "Theobroma",
+   "uf": "RO",
+   "slug": "theobroma",
+   "populacao": {
+    "valor": 8383,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101708",
+   "nome": "Urupá",
+   "uf": "RO",
+   "slug": "urupa",
+   "populacao": {
+    "valor": 11254,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101757",
+   "nome": "Vale do Anari",
+   "uf": "RO",
+   "slug": "vale-do-anari",
+   "populacao": {
+    "valor": 8178,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1101807",
+   "nome": "Vale do Paraíso",
+   "uf": "RO",
+   "slug": "vale-do-paraiso",
+   "populacao": {
+    "valor": 6740,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "1100304",
+   "nome": "Vilhena",
+   "uf": "RO",
+   "slug": "vilhena",
+   "populacao": {
+    "valor": 110708,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

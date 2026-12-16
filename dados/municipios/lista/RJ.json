@@ -1,0 +1,1205 @@
+{
+ "uf": "RJ",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "3300100",
+   "nome": "Angra dos Reis",
+   "uf": "RJ",
+   "slug": "angra-dos-reis",
+   "populacao": {
+    "valor": 179152,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300159",
+   "nome": "Aperibé",
+   "uf": "RJ",
+   "slug": "aperibe",
+   "populacao": {
+    "valor": 11429,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300209",
+   "nome": "Araruama",
+   "uf": "RJ",
+   "slug": "araruama",
+   "populacao": {
+    "valor": 137922,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300225",
+   "nome": "Areal",
+   "uf": "RJ",
+   "slug": "areal",
+   "populacao": {
+    "valor": 12213,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300233",
+   "nome": "Armação dos Búzios",
+   "uf": "RJ",
+   "slug": "armacao-dos-buzios",
+   "populacao": {
+    "valor": 44365,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300258",
+   "nome": "Arraial do Cabo",
+   "uf": "RJ",
+   "slug": "arraial-do-cabo",
+   "populacao": {
+    "valor": 32835,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300407",
+   "nome": "Barra Mansa",
+   "uf": "RJ",
+   "slug": "barra-mansa",
+   "populacao": {
+    "valor": 181675,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300308",
+   "nome": "Barra do Piraí",
+   "uf": "RJ",
+   "slug": "barra-do-pirai",
+   "populacao": {
+    "valor": 98508,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300456",
+   "nome": "Belford Roxo",
+   "uf": "RJ",
+   "slug": "belford-roxo",
+   "populacao": {
+    "valor": 518442,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300506",
+   "nome": "Bom Jardim",
+   "uf": "RJ",
+   "slug": "bom-jardim",
+   "populacao": {
+    "valor": 29769,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300605",
+   "nome": "Bom Jesus do Itabapoana",
+   "uf": "RJ",
+   "slug": "bom-jesus-do-itabapoana",
+   "populacao": {
+    "valor": 37178,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300704",
+   "nome": "Cabo Frio",
+   "uf": "RJ",
+   "slug": "cabo-frio",
+   "populacao": {
+    "valor": 236772,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300803",
+   "nome": "Cachoeiras de Macacu",
+   "uf": "RJ",
+   "slug": "cachoeiras-de-macacu",
+   "populacao": {
+    "valor": 59873,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300902",
+   "nome": "Cambuci",
+   "uf": "RJ",
+   "slug": "cambuci",
+   "populacao": {
+    "valor": 15060,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301009",
+   "nome": "Campos dos Goytacazes",
+   "uf": "RJ",
+   "slug": "campos-dos-goytacazes",
+   "populacao": {
+    "valor": 519378,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301108",
+   "nome": "Cantagalo",
+   "uf": "RJ",
+   "slug": "cantagalo",
+   "populacao": {
+    "valor": 20023,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300936",
+   "nome": "Carapebus",
+   "uf": "RJ",
+   "slug": "carapebus",
+   "populacao": {
+    "valor": 14331,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301157",
+   "nome": "Cardoso Moreira",
+   "uf": "RJ",
+   "slug": "cardoso-moreira",
+   "populacao": {
+    "valor": 13418,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301207",
+   "nome": "Carmo",
+   "uf": "RJ",
+   "slug": "carmo",
+   "populacao": {
+    "valor": 17741,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301306",
+   "nome": "Casimiro de Abreu",
+   "uf": "RJ",
+   "slug": "casimiro-de-abreu",
+   "populacao": {
+    "valor": 48672,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3300951",
+   "nome": "Comendador Levy Gasparian",
+   "uf": "RJ",
+   "slug": "comendador-levy-gasparian",
+   "populacao": {
+    "valor": 9050,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301405",
+   "nome": "Conceição de Macabu",
+   "uf": "RJ",
+   "slug": "conceicao-de-macabu",
+   "populacao": {
+    "valor": 21771,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301504",
+   "nome": "Cordeiro",
+   "uf": "RJ",
+   "slug": "cordeiro",
+   "populacao": {
+    "valor": 21422,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301603",
+   "nome": "Duas Barras",
+   "uf": "RJ",
+   "slug": "duas-barras",
+   "populacao": {
+    "valor": 11356,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301702",
+   "nome": "Duque de Caxias",
+   "uf": "RJ",
+   "slug": "duque-de-caxias",
+   "populacao": {
+    "valor": 866167,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301801",
+   "nome": "Engenheiro Paulo de Frontin",
+   "uf": "RJ",
+   "slug": "engenheiro-paulo-de-frontin",
+   "populacao": {
+    "valor": 12804,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301850",
+   "nome": "Guapimirim",
+   "uf": "RJ",
+   "slug": "guapimirim",
+   "populacao": {
+    "valor": 54316,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301876",
+   "nome": "Iguaba Grande",
+   "uf": "RJ",
+   "slug": "iguaba-grande",
+   "populacao": {
+    "valor": 29681,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3301900",
+   "nome": "Itaboraí",
+   "uf": "RJ",
+   "slug": "itaborai",
+   "populacao": {
+    "valor": 240169,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302007",
+   "nome": "Itaguaí",
+   "uf": "RJ",
+   "slug": "itaguai",
+   "populacao": {
+    "valor": 124040,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302056",
+   "nome": "Italva",
+   "uf": "RJ",
+   "slug": "italva",
+   "populacao": {
+    "valor": 14510,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302106",
+   "nome": "Itaocara",
+   "uf": "RJ",
+   "slug": "itaocara",
+   "populacao": {
+    "valor": 23646,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302205",
+   "nome": "Itaperuna",
+   "uf": "RJ",
+   "slug": "itaperuna",
+   "populacao": {
+    "valor": 107322,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302254",
+   "nome": "Itatiaia",
+   "uf": "RJ",
+   "slug": "itatiaia",
+   "populacao": {
+    "valor": 32721,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302270",
+   "nome": "Japeri",
+   "uf": "RJ",
+   "slug": "japeri",
+   "populacao": {
+    "valor": 102182,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302304",
+   "nome": "Laje do Muriaé",
+   "uf": "RJ",
+   "slug": "laje-do-muriae",
+   "populacao": {
+    "valor": 7582,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302403",
+   "nome": "Macaé",
+   "uf": "RJ",
+   "slug": "macae",
+   "populacao": {
+    "valor": 264583,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302452",
+   "nome": "Macuco",
+   "uf": "RJ",
+   "slug": "macuco",
+   "populacao": {
+    "valor": 5603,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302502",
+   "nome": "Magé",
+   "uf": "RJ",
+   "slug": "mage",
+   "populacao": {
+    "valor": 244166,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302601",
+   "nome": "Mangaratiba",
+   "uf": "RJ",
+   "slug": "mangaratiba",
+   "populacao": {
+    "valor": 43677,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302700",
+   "nome": "Maricá",
+   "uf": "RJ",
+   "slug": "marica",
+   "populacao": {
+    "valor": 212703,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302809",
+   "nome": "Mendes",
+   "uf": "RJ",
+   "slug": "mendes",
+   "populacao": {
+    "valor": 18048,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302858",
+   "nome": "Mesquita",
+   "uf": "RJ",
+   "slug": "mesquita",
+   "populacao": {
+    "valor": 178780,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3302908",
+   "nome": "Miguel Pereira",
+   "uf": "RJ",
+   "slug": "miguel-pereira",
+   "populacao": {
+    "valor": 28151,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303005",
+   "nome": "Miracema",
+   "uf": "RJ",
+   "slug": "miracema",
+   "populacao": {
+    "valor": 28418,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303104",
+   "nome": "Natividade",
+   "uf": "RJ",
+   "slug": "natividade",
+   "populacao": {
+    "valor": 15552,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303203",
+   "nome": "Nilópolis",
+   "uf": "RJ",
+   "slug": "nilopolis",
+   "populacao": {
+    "valor": 155478,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303302",
+   "nome": "Niterói",
+   "uf": "RJ",
+   "slug": "niteroi",
+   "populacao": {
+    "valor": 516820,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303401",
+   "nome": "Nova Friburgo",
+   "uf": "RJ",
+   "slug": "nova-friburgo",
+   "populacao": {
+    "valor": 203460,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303500",
+   "nome": "Nova Iguaçu",
+   "uf": "RJ",
+   "slug": "nova-iguacu",
+   "populacao": {
+    "valor": 843367,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303609",
+   "nome": "Paracambi",
+   "uf": "RJ",
+   "slug": "paracambi",
+   "populacao": {
+    "valor": 43451,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303807",
+   "nome": "Paraty",
+   "uf": "RJ",
+   "slug": "paraty",
+   "populacao": {
+    "valor": 47694,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303708",
+   "nome": "Paraíba do Sul",
+   "uf": "RJ",
+   "slug": "paraiba-do-sul",
+   "populacao": {
+    "valor": 44485,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303856",
+   "nome": "Paty do Alferes",
+   "uf": "RJ",
+   "slug": "paty-do-alferes",
+   "populacao": {
+    "valor": 31382,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303906",
+   "nome": "Petrópolis",
+   "uf": "RJ",
+   "slug": "petropolis",
+   "populacao": {
+    "valor": 294954,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3303955",
+   "nome": "Pinheiral",
+   "uf": "RJ",
+   "slug": "pinheiral",
+   "populacao": {
+    "valor": 25102,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304003",
+   "nome": "Piraí",
+   "uf": "RJ",
+   "slug": "pirai",
+   "populacao": {
+    "valor": 29072,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304102",
+   "nome": "Porciúncula",
+   "uf": "RJ",
+   "slug": "porciuncula",
+   "populacao": {
+    "valor": 17833,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304110",
+   "nome": "Porto Real",
+   "uf": "RJ",
+   "slug": "porto-real",
+   "populacao": {
+    "valor": 21101,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304128",
+   "nome": "Quatis",
+   "uf": "RJ",
+   "slug": "quatis",
+   "populacao": {
+    "valor": 14168,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304144",
+   "nome": "Queimados",
+   "uf": "RJ",
+   "slug": "queimados",
+   "populacao": {
+    "valor": 149155,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304151",
+   "nome": "Quissamã",
+   "uf": "RJ",
+   "slug": "quissama",
+   "populacao": {
+    "valor": 23149,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304201",
+   "nome": "Resende",
+   "uf": "RJ",
+   "slug": "resende",
+   "populacao": {
+    "valor": 137739,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304300",
+   "nome": "Rio Bonito",
+   "uf": "RJ",
+   "slug": "rio-bonito",
+   "populacao": {
+    "valor": 59147,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304409",
+   "nome": "Rio Claro",
+   "uf": "RJ",
+   "slug": "rio-claro",
+   "populacao": {
+    "valor": 17951,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304508",
+   "nome": "Rio das Flores",
+   "uf": "RJ",
+   "slug": "rio-das-flores",
+   "populacao": {
+    "valor": 9269,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304524",
+   "nome": "Rio das Ostras",
+   "uf": "RJ",
+   "slug": "rio-das-ostras",
+   "populacao": {
+    "valor": 168626,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304557",
+   "nome": "Rio de Janeiro",
+   "uf": "RJ",
+   "slug": "rio-de-janeiro",
+   "populacao": {
+    "valor": 6731133,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304607",
+   "nome": "Santa Maria Madalena",
+   "uf": "RJ",
+   "slug": "santa-maria-madalena",
+   "populacao": {
+    "valor": 10580,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304706",
+   "nome": "Santo Antônio de Pádua",
+   "uf": "RJ",
+   "slug": "santo-antonio-de-padua",
+   "populacao": {
+    "valor": 43703,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305406",
+   "nome": "Sapucaia",
+   "uf": "RJ",
+   "slug": "sapucaia",
+   "populacao": {
+    "valor": 18292,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305505",
+   "nome": "Saquarema",
+   "uf": "RJ",
+   "slug": "saquarema",
+   "populacao": {
+    "valor": 95355,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305554",
+   "nome": "Seropédica",
+   "uf": "RJ",
+   "slug": "seropedica",
+   "populacao": {
+    "valor": 84821,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305604",
+   "nome": "Silva Jardim",
+   "uf": "RJ",
+   "slug": "silva-jardim",
+   "populacao": {
+    "valor": 22029,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305703",
+   "nome": "Sumidouro",
+   "uf": "RJ",
+   "slug": "sumidouro",
+   "populacao": {
+    "valor": 15695,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304805",
+   "nome": "São Fidélis",
+   "uf": "RJ",
+   "slug": "sao-fidelis",
+   "populacao": {
+    "valor": 41220,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304755",
+   "nome": "São Francisco de Itabapoana",
+   "uf": "RJ",
+   "slug": "sao-francisco-de-itabapoana",
+   "populacao": {
+    "valor": 47411,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3304904",
+   "nome": "São Gonçalo",
+   "uf": "RJ",
+   "slug": "sao-goncalo",
+   "populacao": {
+    "valor": 959977,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305133",
+   "nome": "São José de Ubá",
+   "uf": "RJ",
+   "slug": "sao-jose-de-uba",
+   "populacao": {
+    "valor": 7328,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305158",
+   "nome": "São José do Vale do Rio Preto",
+   "uf": "RJ",
+   "slug": "sao-jose-do-vale-do-rio-preto",
+   "populacao": {
+    "valor": 22775,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305000",
+   "nome": "São João da Barra",
+   "uf": "RJ",
+   "slug": "sao-joao-da-barra",
+   "populacao": {
+    "valor": 38756,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305109",
+   "nome": "São João de Meriti",
+   "uf": "RJ",
+   "slug": "sao-joao-de-meriti",
+   "populacao": {
+    "valor": 466487,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305208",
+   "nome": "São Pedro da Aldeia",
+   "uf": "RJ",
+   "slug": "sao-pedro-da-aldeia",
+   "populacao": {
+    "valor": 110735,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305307",
+   "nome": "São Sebastião do Alto",
+   "uf": "RJ",
+   "slug": "sao-sebastiao-do-alto",
+   "populacao": {
+    "valor": 7990,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305752",
+   "nome": "Tanguá",
+   "uf": "RJ",
+   "slug": "tangua",
+   "populacao": {
+    "valor": 32868,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305802",
+   "nome": "Teresópolis",
+   "uf": "RJ",
+   "slug": "teresopolis",
+   "populacao": {
+    "valor": 176772,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3305901",
+   "nome": "Trajano de Moraes",
+   "uf": "RJ",
+   "slug": "trajano-de-moraes",
+   "populacao": {
+    "valor": 10654,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3306008",
+   "nome": "Três Rios",
+   "uf": "RJ",
+   "slug": "tres-rios",
+   "populacao": {
+    "valor": 82329,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3306107",
+   "nome": "Valença",
+   "uf": "RJ",
+   "slug": "valenca",
+   "populacao": {
+    "valor": 71442,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3306156",
+   "nome": "Varre-Sai",
+   "uf": "RJ",
+   "slug": "varre-sai",
+   "populacao": {
+    "valor": 10565,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3306206",
+   "nome": "Vassouras",
+   "uf": "RJ",
+   "slug": "vassouras",
+   "populacao": {
+    "valor": 35908,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "3306305",
+   "nome": "Volta Redonda",
+   "uf": "RJ",
+   "slug": "volta-redonda",
+   "populacao": {
+    "valor": 280006,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

@@ -1,0 +1,984 @@
+{
+ "uf": "SE",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "2800100",
+   "nome": "Amparo do São Francisco",
+   "uf": "SE",
+   "slug": "amparo-do-sao-francisco",
+   "populacao": {
+    "valor": 2199,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2800209",
+   "nome": "Aquidabã",
+   "uf": "SE",
+   "slug": "aquidaba",
+   "populacao": {
+    "valor": 20570,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2800308",
+   "nome": "Aracaju",
+   "uf": "SE",
+   "slug": "aracaju",
+   "populacao": {
+    "valor": 623328,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2800407",
+   "nome": "Arauá",
+   "uf": "SE",
+   "slug": "araua",
+   "populacao": {
+    "valor": 10445,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2800506",
+   "nome": "Areia Branca",
+   "uf": "SE",
+   "slug": "areia-branca",
+   "populacao": {
+    "valor": 18687,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2800605",
+   "nome": "Barra dos Coqueiros",
+   "uf": "SE",
+   "slug": "barra-dos-coqueiros",
+   "populacao": {
+    "valor": 45916,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2800670",
+   "nome": "Boquim",
+   "uf": "SE",
+   "slug": "boquim",
+   "populacao": {
+    "valor": 24978,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2800704",
+   "nome": "Brejo Grande",
+   "uf": "SE",
+   "slug": "brejo-grande",
+   "populacao": {
+    "valor": 8034,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2801009",
+   "nome": "Campo do Brito",
+   "uf": "SE",
+   "slug": "campo-do-brito",
+   "populacao": {
+    "valor": 18788,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2801108",
+   "nome": "Canhoba",
+   "uf": "SE",
+   "slug": "canhoba",
+   "populacao": {
+    "valor": 3845,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2801207",
+   "nome": "Canindé de São Francisco",
+   "uf": "SE",
+   "slug": "caninde-de-sao-francisco",
+   "populacao": {
+    "valor": 33782,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2801306",
+   "nome": "Capela",
+   "uf": "SE",
+   "slug": "capela",
+   "populacao": {
+    "valor": 32847,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2801405",
+   "nome": "Carira",
+   "uf": "SE",
+   "slug": "carira",
+   "populacao": {
+    "valor": 20314,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2801504",
+   "nome": "Carmópolis",
+   "uf": "SE",
+   "slug": "carmopolis",
+   "populacao": {
+    "valor": 14226,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2801603",
+   "nome": "Cedro de São João",
+   "uf": "SE",
+   "slug": "cedro-de-sao-joao",
+   "populacao": {
+    "valor": 5467,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2801702",
+   "nome": "Cristinápolis",
+   "uf": "SE",
+   "slug": "cristinapolis",
+   "populacao": {
+    "valor": 17646,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2801900",
+   "nome": "Cumbe",
+   "uf": "SE",
+   "slug": "cumbe",
+   "populacao": {
+    "valor": 3875,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2802007",
+   "nome": "Divina Pastora",
+   "uf": "SE",
+   "slug": "divina-pastora",
+   "populacao": {
+    "valor": 4439,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2802106",
+   "nome": "Estância",
+   "uf": "SE",
+   "slug": "estancia",
+   "populacao": {
+    "valor": 67136,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2802205",
+   "nome": "Feira Nova",
+   "uf": "SE",
+   "slug": "feira-nova",
+   "populacao": {
+    "valor": 6389,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2802304",
+   "nome": "Frei Paulo",
+   "uf": "SE",
+   "slug": "frei-paulo",
+   "populacao": {
+    "valor": 14957,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2802403",
+   "nome": "Gararu",
+   "uf": "SE",
+   "slug": "gararu",
+   "populacao": {
+    "valor": 11288,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2802502",
+   "nome": "General Maynard",
+   "uf": "SE",
+   "slug": "general-maynard",
+   "populacao": {
+    "valor": 3124,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2802601",
+   "nome": "Graccho Cardoso",
+   "uf": "SE",
+   "slug": "graccho-cardoso",
+   "populacao": {
+    "valor": 5921,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2802700",
+   "nome": "Ilha das Flores",
+   "uf": "SE",
+   "slug": "ilha-das-flores",
+   "populacao": {
+    "valor": 8502,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2802809",
+   "nome": "Indiaroba",
+   "uf": "SE",
+   "slug": "indiaroba",
+   "populacao": {
+    "valor": 17030,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2802908",
+   "nome": "Itabaiana",
+   "uf": "SE",
+   "slug": "itabaiana",
+   "populacao": {
+    "valor": 110041,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2803005",
+   "nome": "Itabaianinha",
+   "uf": "SE",
+   "slug": "itabaianinha",
+   "populacao": {
+    "valor": 42339,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2803104",
+   "nome": "Itabi",
+   "uf": "SE",
+   "slug": "itabi",
+   "populacao": {
+    "valor": 4809,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2803203",
+   "nome": "Itaporanga d'Ajuda",
+   "uf": "SE",
+   "slug": "itaporanga-d-ajuda",
+   "populacao": {
+    "valor": 36272,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2803302",
+   "nome": "Japaratuba",
+   "uf": "SE",
+   "slug": "japaratuba",
+   "populacao": {
+    "valor": 16432,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2803401",
+   "nome": "Japoatã",
+   "uf": "SE",
+   "slug": "japoata",
+   "populacao": {
+    "valor": 13737,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2803500",
+   "nome": "Lagarto",
+   "uf": "SE",
+   "slug": "lagarto",
+   "populacao": {
+    "valor": 106330,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2803609",
+   "nome": "Laranjeiras",
+   "uf": "SE",
+   "slug": "laranjeiras",
+   "populacao": {
+    "valor": 23932,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2803708",
+   "nome": "Macambira",
+   "uf": "SE",
+   "slug": "macambira",
+   "populacao": {
+    "valor": 7070,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2803807",
+   "nome": "Malhada dos Bois",
+   "uf": "SE",
+   "slug": "malhada-dos-bois",
+   "populacao": {
+    "valor": 3681,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2803906",
+   "nome": "Malhador",
+   "uf": "SE",
+   "slug": "malhador",
+   "populacao": {
+    "valor": 11697,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804003",
+   "nome": "Maruim",
+   "uf": "SE",
+   "slug": "maruim",
+   "populacao": {
+    "valor": 15938,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804102",
+   "nome": "Moita Bonita",
+   "uf": "SE",
+   "slug": "moita-bonita",
+   "populacao": {
+    "valor": 11305,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804201",
+   "nome": "Monte Alegre de Sergipe",
+   "uf": "SE",
+   "slug": "monte-alegre-de-sergipe",
+   "populacao": {
+    "valor": 14829,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804300",
+   "nome": "Muribeca",
+   "uf": "SE",
+   "slug": "muribeca",
+   "populacao": {
+    "valor": 8084,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804409",
+   "nome": "Neópolis",
+   "uf": "SE",
+   "slug": "neopolis",
+   "populacao": {
+    "valor": 16394,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804458",
+   "nome": "Nossa Senhora Aparecida",
+   "uf": "SE",
+   "slug": "nossa-senhora-aparecida",
+   "populacao": {
+    "valor": 9570,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804508",
+   "nome": "Nossa Senhora da Glória",
+   "uf": "SE",
+   "slug": "nossa-senhora-da-gloria",
+   "populacao": {
+    "valor": 44088,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804607",
+   "nome": "Nossa Senhora das Dores",
+   "uf": "SE",
+   "slug": "nossa-senhora-das-dores",
+   "populacao": {
+    "valor": 25600,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804706",
+   "nome": "Nossa Senhora de Lourdes",
+   "uf": "SE",
+   "slug": "nossa-senhora-de-lourdes",
+   "populacao": {
+    "valor": 6413,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804805",
+   "nome": "Nossa Senhora do Socorro",
+   "uf": "SE",
+   "slug": "nossa-senhora-do-socorro",
+   "populacao": {
+    "valor": 205611,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2804904",
+   "nome": "Pacatuba",
+   "uf": "SE",
+   "slug": "pacatuba",
+   "populacao": {
+    "valor": 12671,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2805000",
+   "nome": "Pedra Mole",
+   "uf": "SE",
+   "slug": "pedra-mole",
+   "populacao": {
+    "valor": 2804,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2805109",
+   "nome": "Pedrinhas",
+   "uf": "SE",
+   "slug": "pedrinhas",
+   "populacao": {
+    "valor": 7298,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2805208",
+   "nome": "Pinhão",
+   "uf": "SE",
+   "slug": "pinhao",
+   "populacao": {
+    "valor": 5750,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2805307",
+   "nome": "Pirambu",
+   "uf": "SE",
+   "slug": "pirambu",
+   "populacao": {
+    "valor": 8006,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2805604",
+   "nome": "Porto da Folha",
+   "uf": "SE",
+   "slug": "porto-da-folha",
+   "populacao": {
+    "valor": 27345,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2805406",
+   "nome": "Poço Redondo",
+   "uf": "SE",
+   "slug": "poco-redondo",
+   "populacao": {
+    "valor": 29352,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2805505",
+   "nome": "Poço Verde",
+   "uf": "SE",
+   "slug": "poco-verde",
+   "populacao": {
+    "valor": 22221,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2805703",
+   "nome": "Propriá",
+   "uf": "SE",
+   "slug": "propria",
+   "populacao": {
+    "valor": 27157,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2805901",
+   "nome": "Riachuelo",
+   "uf": "SE",
+   "slug": "riachuelo",
+   "populacao": {
+    "valor": 8832,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2805802",
+   "nome": "Riachão do Dantas",
+   "uf": "SE",
+   "slug": "riachao-do-dantas",
+   "populacao": {
+    "valor": 18505,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2806008",
+   "nome": "Ribeirópolis",
+   "uf": "SE",
+   "slug": "ribeiropolis",
+   "populacao": {
+    "valor": 17368,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2806107",
+   "nome": "Rosário do Catete",
+   "uf": "SE",
+   "slug": "rosario-do-catete",
+   "populacao": {
+    "valor": 9516,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2806206",
+   "nome": "Salgado",
+   "uf": "SE",
+   "slug": "salgado",
+   "populacao": {
+    "valor": 20874,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2806305",
+   "nome": "Santa Luzia do Itanhy",
+   "uf": "SE",
+   "slug": "santa-luzia-do-itanhy",
+   "populacao": {
+    "valor": 14038,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2806503",
+   "nome": "Santa Rosa de Lima",
+   "uf": "SE",
+   "slug": "santa-rosa-de-lima",
+   "populacao": {
+    "valor": 4059,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2806404",
+   "nome": "Santana do São Francisco",
+   "uf": "SE",
+   "slug": "santana-do-sao-francisco",
+   "populacao": {
+    "valor": 7566,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2806602",
+   "nome": "Santo Amaro das Brotas",
+   "uf": "SE",
+   "slug": "santo-amaro-das-brotas",
+   "populacao": {
+    "valor": 11281,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2807105",
+   "nome": "Simão Dias",
+   "uf": "SE",
+   "slug": "simao-dias",
+   "populacao": {
+    "valor": 44708,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2807204",
+   "nome": "Siriri",
+   "uf": "SE",
+   "slug": "siriri",
+   "populacao": {
+    "valor": 7978,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2806701",
+   "nome": "São Cristóvão",
+   "uf": "SE",
+   "slug": "sao-cristovao",
+   "populacao": {
+    "valor": 111567,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2806800",
+   "nome": "São Domingos",
+   "uf": "SE",
+   "slug": "sao-domingos",
+   "populacao": {
+    "valor": 10567,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2806909",
+   "nome": "São Francisco",
+   "uf": "SE",
+   "slug": "sao-francisco",
+   "populacao": {
+    "valor": 3337,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2807006",
+   "nome": "São Miguel do Aleixo",
+   "uf": "SE",
+   "slug": "sao-miguel-do-aleixo",
+   "populacao": {
+    "valor": 3462,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2807303",
+   "nome": "Telha",
+   "uf": "SE",
+   "slug": "telha",
+   "populacao": {
+    "valor": 3405,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2807402",
+   "nome": "Tobias Barreto",
+   "uf": "SE",
+   "slug": "tobias-barreto",
+   "populacao": {
+    "valor": 52943,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2807501",
+   "nome": "Tomar do Geru",
+   "uf": "SE",
+   "slug": "tomar-do-geru",
+   "populacao": {
+    "valor": 12047,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2807600",
+   "nome": "Umbaúba",
+   "uf": "SE",
+   "slug": "umbauba",
+   "populacao": {
+    "valor": 24693,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

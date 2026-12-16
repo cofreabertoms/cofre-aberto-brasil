@@ -39,6 +39,9 @@ ICONES = {
                   '<path d="M5 6 2.5 12a3.5 3.5 0 0 0 5 0L5 6zM19 6l-2.5 6a3.5 3.5 0 0 0 5 0L19 6z"/>'),
     "metodologia": _icone('<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/>'
                           '<path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>'),
+    "municipios": _icone('<path d="M4 21V8l6-4v17M10 21V11l6-3v13M16 21h5M2 21h20"/>'
+                         '<path d="M7 8h.01M7 12h.01M7 16h.01M13 12h.01M13 16h.01"/>'),
+    "alertas": _icone('<path d="M12 3 2.5 20h19z"/><path d="M12 10v4M12 17.5h.01"/>'),
     "cobertura": _icone('<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>'),
 }
 
@@ -58,11 +61,13 @@ MENU = [
     ]),
     ("Estados", "#199e70", [
         ("estados", "Os 27 estados", "index.html#estados"),
+        ("municipios", "Municípios", "municipios/"),
         ("ms", "Mato Grosso do Sul", "uf/ms/"),
         ("cofre-ms", "Cofre Aberto MS ↗", "https://cofreabertoms.com.br"),
     ]),
     ("Fiscalização", "#c98500", [
         ("emendas", "Emendas", "emendas/"),
+        ("alertas", "Alertas PNCP", "alertas/"),
         ("icp", "ICP por base", "icp/"),
         ("dados", "Dados abertos (CSV)", "dados/"),
     ]),

@@ -1,0 +1,95 @@
+{
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "total": 5570,
+ "totalEsperado": 5570,
+ "porUf": {
+  "AC": 22,
+  "AL": 102,
+  "AM": 62,
+  "AP": 16,
+  "BA": 417,
+  "CE": 184,
+  "ES": 78,
+  "GO": 246,
+  "MA": 217,
+  "MG": 853,
+  "MS": 79,
+  "MT": 142,
+  "PA": 144,
+  "PB": 223,
+  "PE": 185,
+  "PI": 224,
+  "PR": 399,
+  "RJ": 92,
+  "RN": 167,
+  "RO": 52,
+  "RR": 15,
+  "RS": 497,
+  "SC": 295,
+  "SE": 75,
+  "SP": 645,
+  "TO": 139
+ },
+ "semPopulacao": [],
+ "divergencias": [
+  "a API de localidades do IBGE devolveu 5571 registros, incluindo Brasília/DF (5300108), que não é município (não tem prefeito nem câmara); excluída da lista de municípios e declarada aqui, nunca ajustada em silêncio",
+  "Fernando de Noronha (PE) consta na lista do IBGE e foi mantido; é distrito estadual, sem prefeito/câmara eleitos — eleitos ficam 'não verificado' com motivo"
+ ],
+ "projecaoColetaSiconfi": {
+  "medidoEm": "2026-12-15T17:53:07-04:00",
+  "amostraMunicipios": 40,
+  "threads": 4,
+  "segundosPorMunicipioMedia": 2.07,
+  "segundosParedePorMunicipio": 0.54,
+  "estimativaBrasilInteiroMinutos": 50,
+  "municipiosPorRodada50MinMedido": 5557,
+  "municipiosPorRodadaRecomendado": 2778,
+  "rodizioRecomendado": [
+   {
+    "ufs": [
+     "MG",
+     "SP",
+     "RS",
+     "BA"
+    ],
+    "municipios": 2412
+   },
+   {
+    "ufs": [
+     "PR",
+     "SC",
+     "GO",
+     "PI",
+     "PB",
+     "MA",
+     "PE",
+     "CE",
+     "RN",
+     "PA",
+     "MT",
+     "TO",
+     "AL",
+     "RJ"
+    ],
+    "municipios": 2759
+   },
+   {
+    "ufs": [
+     "MS",
+     "ES",
+     "SE",
+     "AM",
+     "RO",
+     "AC",
+     "AP",
+     "RR"
+    ],
+    "municipios": 399
+   }
+  ],
+  "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
+ }
+}

@@ -15,7 +15,7 @@ SITE, DADOS = ROOT / "site", ROOT / "dados"
 CPF = re.compile(r"\d{3}\.\d{3}\.\d{3}-\d{2}|\d{3}\.\d{3}\.\d{3}\s*-\s*\*{2}")
 # Nome do responsável pelo projeto: nunca pode aparecer em arquivo do repo.
 # Montado por concatenação para o próprio verificador não conter o nome.
-NOME_PROIBIDO = re.compile("fabri" + "cio|fabrí" + "cio", re.IGNORECASE)
+NOME_PROIBIDO = re.compile(r"\bfabri" + r"cio\b|\bfabrí" + r"cio\b", re.IGNORECASE)
 
 
 class Coletor(HTMLParser):
@@ -37,7 +37,8 @@ def main():
                 "deputados/index.html": 1, "senadores/index.html": 1,
                 "emendas/index.html": 1, "presidencia/index.html": 1,
                 "stf/index.html": 1,
-                "icp/index.html": 1, "dados/index.html": 1}
+                "icp/index.html": 1, "dados/index.html": 1,
+                "municipios/index.html": 1, "alertas/index.html": 1}
     for rel in esperado:
         if not (SITE / rel).exists():
             erros.append(f"faltando: site/{rel}")
@@ -61,6 +62,32 @@ def main():
     ufs = sorted(p.name for p in (SITE / "uf").iterdir() if p.is_dir()) if (SITE / "uf").exists() else []
     if len(ufs) != 27:
         erros.append(f"UFs: {len(ufs)} (esperado 27)")
+    # V1.1: uma página por município da lista oficial + busca leve.
+    municipios = []
+    lista_dir = DADOS / "municipios/lista"
+    if lista_dir.exists():
+        for f in sorted(lista_dir.glob("??.json")):
+            municipios.extend(json.load(open(f, encoding="utf-8"))["municipios"])
+    paginas_mun = [p for p in (SITE / "municipio").iterdir() if p.is_dir()] \
+        if (SITE / "municipio").exists() else []
+    if municipios and len(paginas_mun) != len(municipios):
+        erros.append(f"páginas de municípios: {len(paginas_mun)} "
+                     f"(lista oficial: {len(municipios)})")
+    busca_mun = SITE / "municipios-busca.json"
+    if municipios:
+        if not busca_mun.exists():
+            erros.append("faltando: site/municipios-busca.json")
+        else:
+            texto = busca_mun.read_text(encoding="utf-8")
+            if CPF.search(texto) or NOME_PROIBIDO.search(texto):
+                erros.append("CPF/nome proibido em site/municipios-busca.json")
+            try:
+                itens = json.loads(texto)
+                if len(itens) != len(municipios):
+                    erros.append(f"busca de municípios: {len(itens)} itens "
+                                 f"(lista: {len(municipios)})")
+            except Exception as e:
+                erros.append(f"municipios-busca.json não parseia ({e})")
     fichas_dep = [p for p in (SITE / "deputados").iterdir() if p.is_dir()]
     fichas_sen = [p for p in (SITE / "senadores").iterdir() if p.is_dir()]
     if len(fichas_dep) != len(dep):
@@ -111,13 +138,14 @@ def main():
             erros.append(f"CPF/nome proibido em dados/{arq.name}")
     urls = (SITE / "sitemap.xml").read_text(encoding="utf-8").count("<url>") \
         if (SITE / "sitemap.xml").exists() else 0
-    esperado_urls = 10 + 27 + len(dep) + len(sen)
+    esperado_urls = 12 + 27 + len(dep) + len(sen) + len(municipios)
     if urls != esperado_urls:
         erros.append(f"sitemap: {urls} URLs (esperado {esperado_urls})")
     total_bytes = sum(p.stat().st_size for p in SITE.rglob("*") if p.is_file())
 
     print(f"páginas HTML: {len(htmls)} | UFs: {len(ufs)} | fichas: "
           f"{len(fichas_dep)} deputados + {len(fichas_sen)} senadores | "
+          f"municípios: {len(paginas_mun)} | "
           f"links internos conferidos: {links_internos} ({quebrados} quebrados) | "
           f"sitemap: {urls} URLs | site: {total_bytes / 1e6:.1f} MB")
     if erros:

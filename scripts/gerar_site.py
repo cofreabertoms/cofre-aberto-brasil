@@ -10,6 +10,7 @@ Layout do Cofre Aberto MS, via scripts/layout.py (CSS/menu/pagina únicos).
 """
 import glob
 import json
+import shutil
 import sys
 from collections import defaultdict
 from pathlib import Path
@@ -51,6 +52,46 @@ CSS_EXTRA = """
 .busca input:focus,.busca select:focus{outline:2px solid var(--accent);outline-offset:1px}
 .busca input{flex:1;min-width:220px}
 @media (max-width:640px){.mapa{gap:4px}.bloco{font-size:.72rem}.bloco small{font-size:9px}}
+/* capa de abertura — mesma composição da Home do Cofre Aberto MS:
+   foto do cofre em tela cheia, texto à direita sobre véu escuro */
+.hero{position:relative;margin:-28px -32px 36px;min-height:min(82vh,780px);
+display:flex;align-items:center;overflow:hidden;isolation:isolate;background:#1d1e21}
+.hero-foto{position:absolute;inset:0;z-index:-2;display:block}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:left center;display:block}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+background:linear-gradient(90deg,rgba(7,9,16,0) 38%,rgba(7,9,16,.42) 56%,rgba(7,9,16,.76) 78%,rgba(7,9,16,.86) 100%),
+linear-gradient(180deg,rgba(7,9,16,.3) 0,rgba(7,9,16,0) 18%,rgba(7,9,16,0) 74%,var(--bg) 100%)}
+.hero-conteudo{width:100%;padding:56px 40px;display:flex;justify-content:flex-end}
+.hero-texto{display:grid;gap:20px;width:min(460px,42%)}
+.hero-eyebrow{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.74rem;
+letter-spacing:.14em;text-transform:uppercase;color:#c3c8d2;margin:0}
+.hero h1{font-family:Sora,Inter,sans-serif;font-weight:800;
+font-size:clamp(2.2rem,3.6vw,3.6rem);line-height:.98;text-transform:uppercase;
+margin:0;text-shadow:0 2px 30px rgba(0,0,0,.6)}
+.hero h1 em{display:block;font-style:normal;color:#f5c842;
+text-shadow:0 2px 24px rgba(0,0,0,.45)}
+.hero-lead{font-size:1rem;color:#c3c8d2;margin:0;line-height:1.65;
+text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{background:linear-gradient(135deg,#f5c842,#e8a020);color:#0f1117;
+border-radius:10px;padding:13px 22px;font-weight:700;text-decoration:none}
+.btn-primary:hover{background:linear-gradient(135deg,#ffd75e,#f0ad2c)}
+.btn-secondary{background:rgba(7,9,16,.55);backdrop-filter:blur(8px);color:var(--ink);
+border:1px solid var(--border);border-radius:10px;padding:13px 22px;
+font-weight:600;text-decoration:none}
+.btn-secondary:hover{border-color:#f5c842;color:#f5c842}
+.hero-badge{display:inline-flex;align-items:center;gap:6px;width:fit-content;
+background:rgba(15,17,23,.7);backdrop-filter:blur(8px);border:1px solid var(--border);
+border-radius:20px;padding:5px 14px;font-size:.78rem;color:var(--ink-soft)}
+.hero-badge .ponto{color:var(--positive)}
+@media(max-width:900px){.hero{margin:-20px -16px 28px}}
+@media(max-width:860px){
+.hero{display:block;min-height:0;padding:0 0 40px}
+.hero-foto{position:relative;z-index:0}
+.hero-foto img{height:auto;aspect-ratio:4/3}
+.hero::after{background:linear-gradient(180deg,rgba(7,9,16,0) 28%,var(--bg) 56%);z-index:0}
+.hero-conteudo{position:relative;z-index:1;margin-top:-12vw;padding:0 20px}
+.hero-texto{width:100%}}
 """
 
 MOTIVO_CEAP = ("a coleta nacional da CEAP da Câmara ainda não rodou nesta base. "
@@ -103,9 +144,10 @@ def cor_bloco(media, minimo, maximo):
 
 BUSCA_HTML = """
 <div class="busca">
-<input id="q" type="search" placeholder="Buscar por nome, partido ou estado" aria-label="Buscar parlamentar">
+<input id="q" type="search" placeholder="Buscar parlamentar ou município" aria-label="Buscar parlamentar ou município">
 <select id="casa" aria-label="Casa"><option value="">Câmara e Senado</option>
-<option value="Deputado federal">Câmara</option><option value="Senador">Senado</option></select>
+<option value="Deputado federal">Câmara</option><option value="Senador">Senado</option>
+<option value="Município">Municípios</option></select>
 <select id="uf" aria-label="Estado"><option value="">Todos os estados</option>{opcoes_uf}</select>
 </div><ul class="lista" id="resultados"></ul>
 <script src="{prefixo}busca-indice.js"></script>
@@ -120,9 +162,9 @@ function buscar(){{
   (!termo||norm(p.nome+" "+p.partido+" "+p.uf+" "+p.estado).includes(termo)));
  res.innerHTML=achados.slice(0,60).map(p=>
   `<li><a href="{prefixo}${{p.url}}">${{p.nome}}</a> <span class="meta">${{p.casa}} · ${{p.uf}}`+
-  (p.partido?` · ${{p.partido}}`:"")+` · cota 2026: ${{p.cota}}</span></li>`).join("")+
+  (p.partido?` · ${{p.partido}}`:"")+` · ${{p.detalhe||("cota 2026: "+p.cota)}}</span></li>`).join("")+
   (achados.length>60?`<li class="meta">Mostrando 60 de ${{achados.length}}. Refine a busca.</li>`:"")+
-  (achados.length===0?`<li class="meta">Nenhum parlamentar encontrado com esse termo.</li>`:"");
+  (achados.length===0?`<li class="meta">Nada encontrado com esse termo.</li>`:"");
 }}
 [q,casa,uf].forEach(el=>el.addEventListener("input",buscar));buscar();
 </script>
@@ -160,7 +202,22 @@ def gerar():
     paginas = ["index.html", "busca/index.html", "ranking/index.html",
                "deputados/index.html", "senadores/index.html",
                "emendas/index.html", "presidencia/index.html",
-               "stf/index.html", "icp/index.html", "dados/index.html"]
+               "stf/index.html", "icp/index.html", "dados/index.html",
+               "municipios/index.html", "alertas/index.html"]
+    municipios = []
+    for f in sorted(glob.glob(str(DADOS / "municipios/lista/??.json"))):
+        municipios.extend(json.load(open(f, encoding="utf-8"))["municipios"])
+    cob_mun = {}
+    cob_path = DADOS / "municipios/siconfi/cobertura.json"
+    if cob_path.exists():
+        cob_mun = json.load(open(cob_path, encoding="utf-8"))
+    alertas = {}
+    al_path = DADOS / "pncp/alertas.json"
+    if al_path.exists():
+        alertas = json.load(open(al_path, encoding="utf-8"))
+    cob_pncp = alertas.get("coberturaUfs") or {}
+    ufs_pncp = sorted(u for u, c in cob_pncp.items() if c.get("status") == "coletado")
+    n_alertas = sum((alertas.get("publicadosPorRegra") or {}).values())
 
     # ---------- índice de busca ----------
     indice = []
@@ -175,8 +232,19 @@ def gerar():
                        "estado": UFS[s["uf"]], "casa": "Senador",
                        "url": f"senadores/{slug_sen[s['id']]}/",
                        "cota": brl(s.get("cotaGastaAno"))})
+    for m in municipios:
+        indice.append({"nome": m["nome"], "partido": "", "uf": m["uf"],
+                       "estado": UFS[m["uf"]], "casa": "Município",
+                       "url": f"municipio/{m['uf'].lower()}-{m['slug']}/",
+                       "detalhe": "camada básica: SICONFI, eleitos TSE 2024"})
     indice.sort(key=lambda p: p["nome"])
     SITE.mkdir(parents=True, exist_ok=True)
+    capa_origem = Path(__file__).resolve().parent.parent / "assets" / "capa"
+    if capa_origem.exists():
+        destino_capa = SITE / "capa"; destino_capa.mkdir(exist_ok=True)
+        for img in capa_origem.iterdir():
+            if img.is_file():
+                shutil.copyfile(img, destino_capa / img.name)
     (SITE / "busca-indice.js").write_text(
         "// Índice de busca gerado a partir dos dados coletados (sem servidor).\n"
         "// Troca por Pagefind prevista no workflow de publicação.\n"
@@ -218,8 +286,28 @@ def gerar():
                     f'({", ".join(s["nome"] + "/" + s["uf"] for s in sen_sem)}), '
                     f'como "não verificado" na ficha.' if sen_sem else "")
     capa = f"""
+<section class="hero">
+<picture class="hero-foto">
+<source media="(max-width: 860px)" srcset="capa/cofre-aberto-celular.webp" type="image/webp">
+<source srcset="capa/cofre-aberto-largo-2160.webp 2160w, capa/cofre-aberto-largo.webp 4320w" sizes="100vw" type="image/webp">
+<img src="capa/cofre-aberto-1920.jpg" alt="Porta de cofre de banco aberta; dentro, gavetas de cofre, barras de ouro e maços de dinheiro" width="1920" height="1080" fetchpriority="high">
+</picture>
+<div class="hero-conteudo"><div class="hero-texto">
+<p class="hero-eyebrow">Plataforma independente de transparência pública</p>
+<h1>Fiscalize o dinheiro público do <em>Brasil inteiro</em></h1>
+<p class="hero-lead">Cota de deputados e senadores nota a nota, emendas, os
+{f'{len(municipios):,}'.replace(',', '.')} municípios e alertas de contratação, puxados das fontes
+oficiais e conferidos sem ajuste.</p>
+<div class="hero-btns">
+<a class="btn-primary" href="municipios/">Abrir os municípios →</a>
+<a class="btn-secondary" href="#estados">Ver o que tem dentro</a>
+</div>
+<div class="hero-badge"><span class="ponto">●</span>
+<span>Dados atualizados — {AGORA.strftime("%d/%m/%Y")}</span></div>
+</div></div>
+</section>
 <p class="meta">Dinheiro público do Brasil inteiro, conferido na fonte oficial</p>
-<h1>Quanto custa o Congresso, nota a nota</h1>
+<h2>Quanto custa o Congresso, nota a nota</h2>
 <p class="nota">Cota parlamentar de deputados federais e senadores em 2026, com as notas
 lidas uma a uma, quem recebeu e a média da Casa ao lado. Divergência com a fonte fica
 visível, sem ajuste. O que a base ainda não coletou entra como "não verificado", com o motivo.</p>
@@ -247,6 +335,18 @@ O teto da cota varia por estado, então a comparação é sinal de atenção, n�
 prefeituras, câmaras e cada vereador. Veja em
 <a href="https://cofreabertoms.com.br" target="_blank" rel="noopener">cofreabertoms.com.br</a>.
 Os outros estados entram em profundidade um a um, sem prometer cobertura que ainda não há.</div>
+<h2>Municípios e alertas de contratação</h2>
+<div class="grade">
+<a class="cartao uf" href="municipios/"><div class="num">{f'{len(municipios):,}'.replace(',', '.')}</div><div class="rot">municípios
+com página própria: receita, despesa, pessoal e limites do SICONFI e eleitos de 2024 do TSE.
+Entrega do SICONFI coletada para {cob_mun.get("comEntregaRreo", 0)} até aqui; o restante entra
+em rodízio e fica como "não verificado" com o motivo, nunca zero.</div></a>
+<a class="cartao uf" href="alertas/"><div class="num">{n_alertas}</div><div class="rot">alertas PNCP
+de regra objetiva publicados (dispensa acima do teto, possível fracionamento, sancionada
+contratada, inexigibilidade em série), com cobertura declarada por estado
+({", ".join(ufs_pncp) if ufs_pncp else "nenhum estado coletado ainda"}). Sinal de atenção,
+nunca acusação.</div></a>
+</div>
 <h2>Emendas, Presidência, STF e conferência</h2>
 <div class="grade">
 <a class="cartao uf" href="emendas/"><div class="num">Emendas</div><div class="rot">emendas
@@ -275,8 +375,11 @@ separadas; indicado é "não verificado" porque o arquivo em massa da CGU não p
 dotação por emenda), <a href="presidencia/">Presidência</a> e <a href="stf/">STF</a>
 migrados da base já coletada, e o <a href="icp/">ICP por base</a> com a nota, a cobertura
 e as divergências abertas de cada base — sem nota geral por enquanto.<br>
-<b>Ainda não entrou:</b> municípios e alertas de contratação (V1.1), cada um com a fonte
-e a data da coleta na página quando entrar.
+<b>V1.1 em coleta:</b> <a href="municipios/">municípios</a> (SICONFI coletado para
+{cob_mun.get("comEntregaRreo", 0)} de {len(municipios)}; rodízio diário completa o restante,
+sem entrega = "não verificado" com o bimestre faltante) e
+<a href="alertas/">alertas PNCP</a> (cobertura por estado declarada na página; estado não
+coletado é "não verificado", não zero contratação).
 </div>
 """
     (SITE / "index.html").write_text(
@@ -286,9 +389,9 @@ e a data da coleta na página quando entrar.
     pasta = SITE / "busca"; pasta.mkdir(exist_ok=True)
     (pasta / "index.html").write_text(pagina(
         "Busca nacional",
-        "<h1>Busca nacional</h1><p class='nota'>Deputados federais e senadores por nome, "
-        "partido ou estado. Cota \"não verificado\" significa que a coleta daquela Casa/estado "
-        "não consta na coleta mais recente da fonte — o motivo está na ficha.</p>" + busca_html("../"),
+        "<h1>Busca nacional</h1><p class='nota'>Deputados federais, senadores e municípios por "
+        "nome, partido ou estado. Cota \"não verificado\" significa que a coleta daquela "
+        "Casa/estado não consta na coleta mais recente da fonte — o motivo está na ficha.</p>" + busca_html("../"),
         rod, prefixo="../", ativo="busca").replace("</style>", CSS_EXTRA + "</style>"), encoding="utf-8")
 
     # ---------- painéis por UF ----------
@@ -345,9 +448,12 @@ atenção, não irregularidade.</p>
 <h2>Deputados federais</h2>
 {bloco_dep}
 <table><tr><th>Deputado</th><th class="valor">Cota 2026</th></tr>{linhas_dep}</table>
-<p class="nota">Emendas destinadas ao estado, governo estadual, assembleia, prefeituras e
-câmaras deste estado ainda não entraram nesta base — entram nos próximos blocos, sem número
-inventado até lá.</p>
+<h2>Municípios</h2>
+<p class="nota">{sum(1 for m in municipios if m["uf"] == uf)} municípios deste estado com
+página própria na <a href="../../municipios/">camada básica nacional</a> (SICONFI e eleitos
+de 2024); a cobertura de entrega por estado está declarada lá. Emendas destinadas ao estado,
+governo estadual e assembleia ainda não entraram nesta base — entram nos próximos blocos,
+sem número inventado até lá.</p>
 """
         pasta = SITE / "uf" / uf.lower(); pasta.mkdir(parents=True, exist_ok=True)
         (pasta / "index.html").write_text(pagina(
@@ -409,6 +515,8 @@ média de {brl(media_sen)}.{sem_txt}</p>
         paginas.append(f"deputados/{slug_dep[d['id']]}/index.html")
     for s in senadores:
         paginas.append(f"senadores/{slug_sen[s['id']]}/index.html")
+    for m in municipios:
+        paginas.append(f"municipio/{m['uf'].lower()}-{m['slug']}/index.html")
     urls = "".join(f"<url><loc>{BASE_URL}{p.replace('index.html', '')}</loc>"
                    f"<lastmod>{AGORA.strftime('%Y-%m-%d')}</lastmod></url>\n" for p in paginas)
     (SITE / "sitemap.xml").write_text(

@@ -1,0 +1,5488 @@
+{
+ "uf": "SE",
+ "coletadoEm": "2026-12-15T17:53:57-04:00",
+ "fonte": "https://cdn.tse.jus.br/estatistica/sead/odsele/consulta_cand/consulta_cand_2024.zip",
+ "nota": "resultado da eleição municipal de 2024 (consulta_cand_2024), não quem está no cargo hoje; só nome, nome de urna e partido, sem CPF",
+ "municipios": {
+  "2800100": {
+   "ibge": "2800100",
+   "nome": "Amparo do São Francisco",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Marcos Sandes",
+    "urna": "Marcos Sandes",
+    "partido": "REPUBLICANOS"
+   },
+   "vice": {
+    "nome": "Antonio Messias Vieira",
+    "urna": "Toinho De Vava",
+    "partido": "REPUBLICANOS"
+   },
+   "vereadores": [
+    {
+     "nome": "(nome omitido)",
+     "urna": "Igor Doria",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Alcides Clevison De Oliveira Filho",
+     "urna": "Alcides Oliveira",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Alex Vieira De Souza",
+     "urna": "Alex De Marielze",
+     "partido": "PP"
+    },
+    {
+     "nome": "Allexsandro Souza Santos",
+     "urna": "Leleco",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Diego Vieira Dos Santos",
+     "urna": "Diego De Anuzia",
+     "partido": "PP"
+    },
+    {
+     "nome": "Glaucia Dos Santos",
+     "urna": "Dodô De Zé Augusto",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José De Novaes Ribeiro",
+     "urna": "Novaes",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José Lamarques Santana",
+     "urna": "Lamarques Santana",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Telma Santos Alves",
+     "urna": "Telma Alves",
+     "partido": "REPUBLICANOS"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2800209": {
+   "ibge": "2800209",
+   "nome": "Aquidabã",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Ana Helena Carvalho Fontes",
+    "urna": "Ana Helena De Dr Mário",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Tânia Maria Andrade Aragão Santos",
+    "urna": "Tânia De Valter",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Alberto Luduvice Alves",
+     "urna": "Gago Policial",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Albeton Balbino Dos Santos Junior",
+     "urna": "Junior Da Saude",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Cilene Jesus Dos Anjos Santos",
+     "urna": "Cilene De Adailton Da Firma",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Dayvid Dennis Feitosa De Figueiredo Azevedo",
+     "urna": "Dayvinho De Lando De Bado",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Edilson Dos Santos",
+     "urna": "Edilson Aleijado",
+     "partido": "PT"
+    },
+    {
+     "nome": "Emanuela Bomfim De Oliveira",
+     "urna": "Manu De Nino",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Isabel Cristina Ferreira De Souza Santos",
+     "urna": "Cristina De Jacó",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jaziel Gomes De Figueiredo Junior",
+     "urna": "Saquarema Produções",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Juscélio Jersey De Barros Carvalho",
+     "urna": "Juscélio Carvalho",
+     "partido": "PT"
+    },
+    {
+     "nome": "Luciano Andrade Dos Santos",
+     "urna": "Luciano Do Facão",
+     "partido": "PT"
+    },
+    {
+     "nome": "Maria Edivânia São Mateus",
+     "urna": "Vânia De Mané Baixinho",
+     "partido": "PT"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2800308": {
+   "ibge": "2800308",
+   "nome": "Aracaju",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Emília Corrêa Santos Bezerra",
+    "urna": "Emilia Correa",
+    "partido": "PL"
+   },
+   "vice": {
+    "nome": "José Ricardo Marques Dos Santos",
+    "urna": "Ricardo Marques",
+    "partido": "CIDADANIA"
+   },
+   "vereadores": [
+    {
+     "nome": "Aldeilson Soares Dos Santos",
+     "urna": "Binho",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Alecsandro De Melo",
+     "urna": "Alex Melo",
+     "partido": "PRD"
+    },
+    {
+     "nome": "Alexsandro Da Conceição",
+     "urna": "Soneca",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Anderson Santos Da Silva",
+     "urna": "Anderson De Tuca",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Breno Viana De Mendonça",
+     "urna": "Breno Garibalde",
+     "partido": "REDE"
+    },
+    {
+     "nome": "Byron Virgilio Dos Santos Silva",
+     "urna": "Sargento Byron Estrelas Do Mar",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Camilo Feitosa Daniel",
+     "urna": "Camilo Daniel",
+     "partido": "PT"
+    },
+    {
+     "nome": "Elber Andrade Batalha De Goes",
+     "urna": "Elber Batalha",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Fábio Meireles De Oliveira",
+     "urna": "Fábio Meireles",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Isac De Oliveira Silveira",
+     "urna": "Isac",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jose Iran Barbosa Filho",
+     "urna": "Iran Barbosa",
+     "partido": "PSOL"
+    },
+    {
+     "nome": "Jose Savio Gois Silva",
+     "urna": "Sávio Neto De Vardo",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Josenito Vitale De Jesus",
+     "urna": "Nitinho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Joaquim Santos Nascimento",
+     "urna": "Joaquim Da Janelinha",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Levi Santos De Oliveira Filho",
+     "urna": "Levi Oliveira",
+     "partido": "PP"
+    },
+    {
+     "nome": "Lúcio Flávio  Miranda Da Rocha",
+     "urna": "Lúcio Flávio",
+     "partido": "PL"
+    },
+    {
+     "nome": "Mauricio Santos Costa",
+     "urna": "Maurício Maravilha",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Milton Dantas De Farias Junior",
+     "urna": "Miltinho Dantas",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Moana Rollemberg Marinho Valadares",
+     "urna": "Moana Valadares",
+     "partido": "PL"
+    },
+    {
+     "nome": "Regina Selma França Cruz",
+     "urna": "Selma França",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Ricardo Vasconcelos Silva",
+     "urna": "Ricardo Vasconcelos",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Rodrigo Fontes Almeida",
+     "urna": "Rodrigo Fontes",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Sonia Meire Santos Azevedo De Jesus",
+     "urna": "Professora Sonia Meire",
+     "partido": "PSOL"
+    },
+    {
+     "nome": "Thannata Stefany Aragão Oliveira",
+     "urna": "Thannata Da Equoterapia",
+     "partido": "MOBILIZA"
+    },
+    {
+     "nome": "Vinicius Porto Menezes",
+     "urna": "Vinicius Porto",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Vitor Diego Lima Fortunato",
+     "urna": "Pastor Diego",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "27/10/2024",
+   "vagasVereador": 26
+  },
+  "2800407": {
+   "ibge": "2800407",
+   "nome": "Arauá",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Fabio Manoel Andrade Costa",
+    "urna": "Dr Fabio",
+    "partido": "PT"
+   },
+   "vice": {
+    "nome": "Pedro Oliveira Neto",
+    "urna": "Pedro Da Sucupira",
+    "partido": "REPUBLICANOS"
+   },
+   "vereadores": [
+    {
+     "nome": "Diego Ávila Da Silva",
+     "urna": "Diego De Zé Coqui",
+     "partido": "PT"
+    },
+    {
+     "nome": "Edinaldo Dos Santos",
+     "urna": "Edinaldo Da Saude",
+     "partido": "PT"
+    },
+    {
+     "nome": "Gilvaneide Oliveira Nascimento",
+     "urna": "Neide Da Sucupira",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "José Luis Henrique Santana Santos",
+     "urna": "Luis Henrique",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "José Nascimento Dos Santos",
+     "urna": "Zé De Arlindo",
+     "partido": "PT"
+    },
+    {
+     "nome": "José Odair Dos Santos",
+     "urna": "Odair",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Lúcia Catherinne Oliveira Santos Carvalho",
+     "urna": "Catherinne Oliveira De Aldira",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Maykon Antonio Silva De Jesus",
+     "urna": "Dr Maykon",
+     "partido": "PT"
+    },
+    {
+     "nome": "Rondinelle Oliveira Santos",
+     "urna": "Professor Rondinelle",
+     "partido": "PP"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2800506": {
+   "ibge": "2800506",
+   "nome": "Areia Branca",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Talysson Barbosa Costa",
+    "urna": "Talysson De Valmir",
+    "partido": "PL"
+   },
+   "vice": {
+    "nome": "José Tavares",
+    "urna": "Zé Ailton",
+    "partido": "PSDB"
+   },
+   "vereadores": [
+    {
+     "nome": "Giseldo Dos Passos Oliveira",
+     "urna": "Giseldo",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Givanilson Barboza Dos Santos",
+     "urna": "Nilson Vaqueiro",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Hugo Oliveira Lima",
+     "urna": "Hugo",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Josefa Alcione Dos Santos",
+     "urna": "Sil Da Saúde",
+     "partido": "PT"
+    },
+    {
+     "nome": "José Francisco Das Chagas Filho",
+     "urna": "Francisco Chagas",
+     "partido": "PT"
+    },
+    {
+     "nome": "José Milton Dos Santos De Santana",
+     "urna": "Milton Da Mercedinha",
+     "partido": "PL"
+    },
+    {
+     "nome": "Leonidas José De Oliveira Neto",
+     "urna": "Leonda",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Manoel Dias Junior",
+     "urna": "Júnior Gago",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Manoel Dos Santos",
+     "urna": "Novinho Do Salão",
+     "partido": "PL"
+    },
+    {
+     "nome": "Reginaldo Da Silva Santos",
+     "urna": "Perna",
+     "partido": "PSDB"
+    },
+    {
+     "nome": "William Dos Santos Menezes Freire",
+     "urna": "William De Doutor",
+     "partido": "PODE"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2800605": {
+   "ibge": "2800605",
+   "nome": "Barra dos Coqueiros",
+   "uf": "SE",
+   "prefeito": null,
+   "vice": null,
+   "vereadores": [
+    {
+     "nome": "Carlos Oliveira Meneses",
+     "urna": "Carlinhos Do Jatobá",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Eduardo Borges Da Cruz",
+     "urna": "Eduardo Borges",
+     "partido": "PL"
+    },
+    {
+     "nome": "Frankeline Bispo Dos Santos",
+     "urna": "Vereadora Frankeline",
+     "partido": "PP"
+    },
+    {
+     "nome": "Greissy  Cristina Fagundes Silva De Araujo",
+     "urna": "Guega",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Hebert Carlos Santos Pereira Passos",
+     "urna": "Hebert Pereira",
+     "partido": "PP"
+    },
+    {
+     "nome": "Iracema De Mecenas Silva Albuquerque",
+     "urna": "Iracema Albuquerque",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Joacir Souza Santos",
+     "urna": "Zinho Souza",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Jorge Rabelo De Vasconcelos",
+     "urna": "Jorge Rabelo",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Lucas Anjos Amaral",
+     "urna": "Lucas Dos Anjos",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Rogério Nascimento Bispo",
+     "urna": "Rogério De Seu Lau",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Salete Fernandes Da Silva",
+     "urna": "Pastora Salete",
+     "partido": "PL"
+    },
+    {
+     "nome": "Samuel Tavares Dos Santos",
+     "urna": "Samuel Tucano",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Wilson  Claudino Bernardes Santos",
+     "urna": "Wilson Bernardes",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 13
+  },
+  "2800670": {
+   "ibge": "2800670",
+   "nome": "Boquim",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Jackson Costa Santos",
+    "urna": "Jackson Do Mangue Grande",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Fernando Vitório Dos Santos",
+    "urna": "Fernando De Beca",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Antônio Santos",
+     "urna": "Toinho Do Povo",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Honorina Oliva Da Fonseca Fernandes",
+     "urna": "Nonó Fonseca",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Imara Lima Franca",
+     "urna": "Imara Lima",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jadson Costa Santos",
+     "urna": "Jadinho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jonas Menezes Vidal",
+     "urna": "Jonas Vidal",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Jorge Dos Santos Alves",
+     "urna": "Jorge Alves",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "João Barbosa Silva Sobrinho",
+     "urna": "João Barbosa",
+     "partido": "PL"
+    },
+    {
+     "nome": "Leonardo Trindade Barbosa",
+     "urna": "Leo De Nego",
+     "partido": "PL"
+    },
+    {
+     "nome": "Marcos Alberto Rezende Filho",
+     "urna": "Marquinhos Rezende",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Paulo Henrique Correia De Araujo",
+     "urna": "Paulinho De Cabeça Dantas",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Vitor Maciel Andrade Silva Santos",
+     "urna": "Vitor Maciel",
+     "partido": "PSDB"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2800704": {
+   "ibge": "2800704",
+   "nome": "Brejo Grande",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Luiz Carlos Ferreira",
+    "urna": "Luiz Carlos",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Jose Antonio Leite Serra Junior",
+    "urna": "Junior Do Sirica",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Andre Lemos Ferreira",
+     "urna": "Andre Do Ze Casadinho",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Antonio Davi Rocha Dos Santos",
+     "urna": "Davi Dos Cocos",
+     "partido": "PP"
+    },
+    {
+     "nome": "Barbara Machado Da Silva",
+     "urna": "Barbara De Francisco",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Cristiano Cardoso De Oliveira",
+     "urna": "Cristiano Cardoso",
+     "partido": "PP"
+    },
+    {
+     "nome": "Iasmin Dos Santos Silva",
+     "urna": "Iasmin De Gerson",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Jose Paulo De Lima Filho",
+     "urna": "Ze Paulo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Joselito Ferreira Dos Santos",
+     "urna": "Jota Do Zé Deca      ",
+     "partido": "AGIR"
+    },
+    {
+     "nome": "Marcos Ferreira Dos Santos",
+     "urna": "Marquinhos Do Camarão",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Vanessa Santos Lopes Martins",
+     "urna": "Prof. Vanessa        ",
+     "partido": "AGIR"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2801009": {
+   "ibge": "2801009",
+   "nome": "Campo do Brito",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Manoel Medici De Sousa",
+    "urna": "Medici De Maim",
+    "partido": "PP"
+   },
+   "vice": {
+    "nome": "Maria Marlene Souza Alves",
+    "urna": "Marlene Souza",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Antonio Carlos Góis Almeida",
+     "urna": "Bode Dos Transportes",
+     "partido": "PP"
+    },
+    {
+     "nome": "Edivaldo Leite Fontes",
+     "urna": "Cacareco",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Genilson Da Silva Menezes",
+     "urna": "Genilson De João Dominguinhos",
+     "partido": "PP"
+    },
+    {
+     "nome": "Gilenaldo De Gois",
+     "urna": "Dr Gilenaldo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Adeilson Santos De Jesus",
+     "urna": "Adeilson Da Rifa",
+     "partido": "PP"
+    },
+    {
+     "nome": "José Edinelson Santana",
+     "urna": "Edinelson Santana",
+     "partido": "PL"
+    },
+    {
+     "nome": "João Batista Santos",
+     "urna": "Santos",
+     "partido": "PL"
+    },
+    {
+     "nome": "Jusileide Oliveira Dias",
+     "urna": "Ninha Do Bom Jardim",
+     "partido": "PP"
+    },
+    {
+     "nome": "Medice Santos Andrade",
+     "urna": "Medice Do Garangau",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Reginaldo Andrade Passos",
+     "urna": "Rege",
+     "partido": "PL"
+    },
+    {
+     "nome": "Thompson José Reis Silva",
+     "urna": "Thompson",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2801108": {
+   "ibge": "2801108",
+   "nome": "Canhoba",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Chrystophe Ferreira Divino",
+    "urna": "Chrystophe Divino",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Rejane Divino De Oliveira",
+    "urna": "Rejane De Pinguinha",
+    "partido": "PT"
+   },
+   "vereadores": [
+    {
+     "nome": "Adelson Guimarães De Andrade",
+     "urna": "Adelsinho Andrade",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Alberto Torres Guimaraes",
+     "urna": "Alberto Guimaraes",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Antonio Marcos De Aragao",
+     "urna": "Chaparral",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Claudionora Honorato Dos Santos De Sa",
+     "urna": "Claudia De Ranulfo",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Fatima Tassiane Santos De Carvalho",
+     "urna": "Tassiane De Tassinho",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jose Carlos Dos Santos",
+     "urna": "Titi",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jose Marcos De Oliveira",
+     "urna": "Marcos De Mané",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Roberto Tavares De Souza",
+     "urna": "Roberto Tavares",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Valtrudes Correia Santos",
+     "urna": "Tuca De Ricardo",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2801207": {
+   "ibge": "2801207",
+   "nome": "Canindé de São Francisco",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Jose Machado Feitosa Neto",
+    "urna": "Machadinho",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Joselildo Almeida Pank Do Nascimento",
+    "urna": "Pank",
+    "partido": "PSDB"
+   },
+   "vereadores": [
+    {
+     "nome": "Bianca De Oliveira Carvalho",
+     "urna": "Bianca Carvalho",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Diogo Raimundo Neto",
+     "urna": "Diogo De Manoel Doutor",
+     "partido": "PV"
+    },
+    {
+     "nome": "Hugo Filipe Marques Do Nascimento",
+     "urna": "Hugo De Pank",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Jenilson Feitoza Gomes",
+     "urna": "Jenilson Da Saúde",
+     "partido": "PV"
+    },
+    {
+     "nome": "Jikaelly Teodoro Marinho",
+     "urna": "Jikaelly Da Saúde",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Joelma Alves Dos Santos",
+     "urna": "Joelma De Victor Sorvetão",
+     "partido": "PC do B"
+    },
+    {
+     "nome": "Jose Renato Santos",
+     "urna": "Tutucha",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Kleber Guilherme Alves Dos Santos Feitosa",
+     "urna": "Klebinho Feitosa",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Rildo Joaquim Carvalho Da Silva",
+     "urna": "Rildo Joaquim",
+     "partido": "PT"
+    },
+    {
+     "nome": "Ronildo Beserra Rodrigues",
+     "urna": "Ronildo Beserra",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Valdemir Souza Dos Santos",
+     "urna": "Vavazinho Da Ambulancia",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2801306": {
+   "ibge": "2801306",
+   "nome": "Capela",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Carlos Milton Mendonca Tourinho Junior",
+    "urna": "Junior De Dr Carlos Milton",
+    "partido": "MDB"
+   },
+   "vice": {
+    "nome": "José Alexsandro Nascimento Pinto",
+    "urna": "Alexsandro Nascimento",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Carla Gabrielle Santana Alves",
+     "urna": "Dra Carla Alves",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Gabriel Santana Santos",
+     "urna": "Gabriel Sukita",
+     "partido": "PT"
+    },
+    {
+     "nome": "Iran Oliveira Da Cruz",
+     "urna": "Iran Construtor",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Jorgeane Santos De Santana",
+     "urna": "Preta Irma De Marquinhos",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Carlos Lopes",
+     "urna": "Lopes",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Carlos Santos Andrade",
+     "urna": "Bebe Água",
+     "partido": "MDB"
+    },
+    {
+     "nome": "José Lopes Gama Neto",
+     "urna": "Zezinho De Dr Geraldo",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Joyce Campos Rocha",
+     "urna": "Joyce Rocha",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Luan Santos Lopes",
+     "urna": "Luan Capefolia",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Lucas Ramos Dos Santos",
+     "urna": "Lucas Primo",
+     "partido": "PT"
+    },
+    {
+     "nome": "Maria Da Purificacao Santana Santos",
+     "urna": "Bem Santana",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Ronaldo Cruz Marques Dos Santos",
+     "urna": "Rony Cruz",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Rosimeire Dos Santos",
+     "urna": "Professora Rosi",
+     "partido": "PODE"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 13
+  },
+  "2801405": {
+   "ibge": "2801405",
+   "nome": "Carira",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Diogo Menezes Machado",
+    "urna": "Diogo Machado",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Josefa Joilda Almeida Dutra Leal",
+    "urna": "Joilda Dutra",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Adenildo Francisco Filho",
+     "urna": "Peninha Da Farmacia",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Alequixsandro Barreto Santana",
+     "urna": "Alex Barreto",
+     "partido": "PP"
+    },
+    {
+     "nome": "Edinaldo Da Silva",
+     "urna": "Naldinho Do Sindicato",
+     "partido": "PT"
+    },
+    {
+     "nome": "Geilda De Andrade Nunes",
+     "urna": "Miúda Ex Conselheira Tutelar",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Isael Paulino Porfiro Da Silva",
+     "urna": "Isael Do Gás",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Josinaldo Costa",
+     "urna": "Branco Do Taxi",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Alves De Jesus",
+     "urna": "Zé Alves",
+     "partido": "PT"
+    },
+    {
+     "nome": "José Eraclito Ferreira",
+     "urna": "Ze De Eraclito",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Erivaldo Dos Reis",
+     "urna": "Erivaldo De Valmir",
+     "partido": "PP"
+    },
+    {
+     "nome": "Maria Marcia Gardenia Santos",
+     "urna": "Gardenia Dos Altos Verdes",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Mikael Dos Santos Costa",
+     "urna": "Mikael De Zé Do Pão",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2801504": {
+   "ibge": "2801504",
+   "nome": "Carmópolis",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Welber Andrade Leite",
+    "urna": "Edi Leite",
+    "partido": "PL"
+   },
+   "vice": {
+    "nome": "Thomas Lima Sousa",
+    "urna": "Thomas Lima",
+    "partido": "PL"
+   },
+   "vereadores": [
+    {
+     "nome": "Adryan Pereira Da Silva",
+     "urna": "Boquinha",
+     "partido": "PSDB"
+    },
+    {
+     "nome": "Cleia Dos Santos Dantas",
+     "urna": "Cleia Dantas",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Cleriston Santana Magalhães",
+     "urna": "Kekeu",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Genilda Vieira Do Couto",
+     "urna": "Genilda Couto",
+     "partido": "MDB"
+    },
+    {
+     "nome": "José Augusto Dos Santos Júnior",
+     "urna": "Augusto Júnior",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José Messias Feitosa Lima",
+     "urna": "Messias Do Fogão",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "João Vieira De Jesus Neto",
+     "urna": "João Neto",
+     "partido": "PP"
+    },
+    {
+     "nome": "Luiz Guimarães Silva",
+     "urna": "Luizinho Guimarães",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Luzia Gomes Dos Santos",
+     "urna": "Luzia Da Saúde",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Olivia Helena De Oliveira Silva",
+     "urna": "Olivia",
+     "partido": "PL"
+    },
+    {
+     "nome": "Paulo Da Silva Filho",
+     "urna": "Paulinho Habilidade",
+     "partido": "PL"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2801603": {
+   "ibge": "2801603",
+   "nome": "Cedro de São João",
+   "uf": "SE",
+   "prefeito": null,
+   "vice": null,
+   "vereadores": [
+    {
+     "nome": "Cristiane Melo Santos Leão",
+     "urna": "Professora Cristiane",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Diego De Melo Oliveira",
+     "urna": "Diego Melo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Gilton Melo Rocha",
+     "urna": "Gilton De Adalton",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Juliany Santos Da Rocha",
+     "urna": "July De Binho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Marcos Roberto Alves Santos",
+     "urna": "Marcos De Manoel De Deja",
+     "partido": "PT"
+    },
+    {
+     "nome": "Maria Do Carmo Sá",
+     "urna": "Louce",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Marlison Santos Vieira",
+     "urna": "Marlison De Pade",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Nelson Da Cruz Santana",
+     "urna": "Nelson Santana",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Newton Roberto Alves Ramos Neto",
+     "urna": "Neto De Rogério",
+     "partido": "PT"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2801702": {
+   "ibge": "2801702",
+   "nome": "Cristinápolis",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Sandro De Jesus Dos Santos",
+    "urna": "Sandro De Jesus",
+    "partido": "PT"
+   },
+   "vice": {
+    "nome": "Jose Menezes Lima",
+    "urna": "Zé De Alaíde",
+    "partido": "PV"
+   },
+   "vereadores": [
+    {
+     "nome": "Adelmo Gonçalo Dias Dos Santos",
+     "urna": "Placa",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Ademilson Oliveira",
+     "urna": "Ademilson Segurança",
+     "partido": "PT"
+    },
+    {
+     "nome": "Cristiano Soares De Menezes",
+     "urna": "Cristiano",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Elenilda Dos Santos",
+     "urna": "Professora Ellen",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Erica Santos Da Silva",
+     "urna": "Erica Santos",
+     "partido": "PT"
+    },
+    {
+     "nome": "Jefferson Santos Guimarães",
+     "urna": "Bichinho De Joao Favinha",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Claudio Ferreira De Andrade Paiva",
+     "urna": "Claudio De Dona Gil",
+     "partido": "PT"
+    },
+    {
+     "nome": "Jâmisson Felix Dos Santos",
+     "urna": "Champinha Do Bairro",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Landerrobson Jairon Dos Santos Ribeiro",
+     "urna": "Landinho",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Luciano Oliveira Costa",
+     "urna": "Luciano De Galego Beicinho",
+     "partido": "PT"
+    },
+    {
+     "nome": "Sebastiao Vitor Dos Santos Junior",
+     "urna": "Tião Vitor",
+     "partido": "PDT"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2801900": {
+   "ibge": "2801900",
+   "nome": "Cumbe",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Erivaldo Barroso Lima",
+    "urna": "Eri",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "José Arício Garcia Dos Santos",
+    "urna": "Arício Garcia",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Acacia Maria De Oliveira Santos",
+     "urna": "Acácia Do Sgt Val",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Antonio Francisco De Moura",
+     "urna": "Toninho Moura",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Fagner Santos De Moura",
+     "urna": "Faguinho Moura",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Gladston Feitosa Santos",
+     "urna": "Gladston Da Civil",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Joao Paulo De Andrade Melo",
+     "urna": "Jp Andrade",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Luan Victor Souza Santos",
+     "urna": "Luan De Ninho Do Povo",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Lucas Moura De Oliveira",
+     "urna": "Lucas Moura",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Valmor Gean Andrade",
+     "urna": "Valmor Gean",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Wlisses Santos De Menezes",
+     "urna": "Wlisses Menezes",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2802007": {
+   "ibge": "2802007",
+   "nome": "Divina Pastora",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Izabel Cristina  Gomes Rodrigues Vieira",
+    "urna": "Izabel De Nollet",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Shirley Graciele Lima Santos",
+    "urna": "Graci De Showrica",
+    "partido": "REPUBLICANOS"
+   },
+   "vereadores": [
+    {
+     "nome": "Carlos Augusto Siqueira De Jesus",
+     "urna": "Bacalhau",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Clecio De Oliveira Lima",
+     "urna": "Dhyme Clecio",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Geraldo Anselmo Da Silva Santos",
+     "urna": "Geraldo De Piaba",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Joeliton Santos Lima",
+     "urna": "Juca",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Jose Ladislau Dos Santos Filho",
+     "urna": "Bila",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jusivaldo Dos Santos",
+     "urna": "Vermelho",
+     "partido": "PP"
+    },
+    {
+     "nome": "Maurício Raimundo Santos",
+     "urna": "Maurício",
+     "partido": "PP"
+    },
+    {
+     "nome": "Wenisson Santos",
+     "urna": "Eno",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Yuri Arling Almeida Da Cruz",
+     "urna": "Yuri Do Bomfim",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2802106": {
+   "ibge": "2802106",
+   "nome": "Estância",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "André Graça Santos",
+    "urna": "André Graça",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Cristovão Freire Dos Santos",
+    "urna": "Dr. Cristovão",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Artur Oliveira Nascimento",
+     "urna": "Artur Do Pt",
+     "partido": "PT"
+    },
+    {
+     "nome": "Carlos Alberto Blinofi Cruz",
+     "urna": "Carlos Blinofi",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Elenilton Cardoso",
+     "urna": "Elenilton O Negão Do Povo",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Flávio Emídio Brasil Santos",
+     "urna": "Flávio Brasil",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Isaias De Jesus Santos",
+     "urna": "Isaias Negobia",
+     "partido": "PSOL"
+    },
+    {
+     "nome": "Jorge Paulo Fonseca Santos",
+     "urna": "Jorginho Da Praia",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Paes Dos Santos",
+     "urna": "Zé Da Paz",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Josival Lima Rodrigues",
+     "urna": "Ninho De Bado",
+     "partido": "PP"
+    },
+    {
+     "nome": "Larissa Morais Rodrigues Melo",
+     "urna": "Larissa De Sérgio",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Luci Cleide Santos Paixão",
+     "urna": "Cleide De Júlio Camelô",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Marta Monteiro Dos Santos De Jesus",
+     "urna": "Marta Monteiro",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Pedro Henrique Nogueira Campos Silva",
+     "urna": "Henrique Cds",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Pedro Kaique Freire Menezes",
+     "urna": "Kaique Freire",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Pedro Marcelo De Sousa Morais",
+     "urna": "Pedro Marcelo",
+     "partido": "PP"
+    },
+    {
+     "nome": "Sandro Barreto Gomes",
+     "urna": "Sandro De Bibi",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 15
+  },
+  "2802205": {
+   "ibge": "2802205",
+   "nome": "Feira Nova",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Jean Simon Santos Arcieri",
+    "urna": "Jean De Gerino",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Elenaldo De Menezes Dantas Souza",
+    "urna": "Elenaldo Dantas",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Antonio Joaquim Dos Santos",
+     "urna": "Tonho Neto",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Carlos Roberto Dantas Menezes",
+     "urna": "Roberto De Ariovaldo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Erivan Jose Dos Santos",
+     "urna": "Tita De Dudu",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jadson De Cacio Silva Santos",
+     "urna": "Jadson Da Internet",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Alves Da Mota",
+     "urna": "Ze Dos Queijos",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Joseane Santos De Andrade",
+     "urna": "Nanan De Peba",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Lealdo Jose Dos Santos",
+     "urna": "Dinho De Dernival",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Osni Vieira Santos",
+     "urna": "Osni Da Agua",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Simone Pereira Moura Santos",
+     "urna": "Simone De Nilson",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2802304": {
+   "ibge": "2802304",
+   "nome": "Frei Paulo",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Douglas Rafael Santos Da Costa",
+    "urna": "Rafael Da Vidraçaria",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Benedito Carlos Dantas",
+    "urna": "Benedito",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Antônio Fernandes Andrade Júnior",
+     "urna": "Professor Antônio",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Edson Alves De Andrade",
+     "urna": "Edson Aboiador",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Ivo Lima Dos Santos",
+     "urna": "Ivo Lima",
+     "partido": "PL"
+    },
+    {
+     "nome": "Karla Rafaela De Jesus Lima Menezes",
+     "urna": "Karla De Rodrigo De Edinho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Maria Das Dôres Dantas De Carvalho",
+     "urna": "Dôra De Tonho Correia",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Osmar Reges Da Cruz",
+     "urna": "Mimi Do Alagadiço",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Patrick Ramon Da Conceição Vieira",
+     "urna": "Patrick Do Mocambo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Rivaldo De Santana Pina",
+     "urna": "Rivaldo Da Saúde",
+     "partido": "PL"
+    },
+    {
+     "nome": "Vanaldo Pereira Dos Santos",
+     "urna": "Vanaldo Pereira",
+     "partido": "PL"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2802403": {
+   "ibge": "2802403",
+   "nome": "Gararu",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Gilzete Dioniza De Matos",
+    "urna": "Zete De Janjão",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Rogerio Santos De Jesus Freitas",
+    "urna": "Roque",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Adriano Vieira Dos Santos",
+     "urna": "Irmão Adriano",
+     "partido": "PP"
+    },
+    {
+     "nome": "Elizabeth Freire Santos De Oliveira",
+     "urna": "Elizabeth Freire",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Geovar Melo Da Silva",
+     "urna": "Geovar Do Oiteiro",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Alequison Messias Dos Santos",
+     "urna": "Alex Do Mercadinho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Josivaldo Alves Dos Santos",
+     "urna": "Joao De Bebé",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Josivaldo Silva Melo",
+     "urna": "Valdinho Da Genipatuba",
+     "partido": "PT"
+    },
+    {
+     "nome": "José Rutinaldo Machado",
+     "urna": "Rutinaldo Machado",
+     "partido": "PT"
+    },
+    {
+     "nome": "Maria Cristiane Souza Dos Santos",
+     "urna": "Cristiane Da Varzea Nova",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Valdemir Guilherme Da Silva",
+     "urna": "Valdemir Gato",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2802502": {
+   "ibge": "2802502",
+   "nome": "General Maynard",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Marcones Melo De Souza Santos",
+    "urna": "Marcones Melo",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Jackson Andrade Santos",
+    "urna": "Jackson De Neguinha",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Carlos Alberto Biriba Cruz",
+     "urna": "Cora Biriba",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Claudivan Santos Silva",
+     "urna": "Cal De Tó",
+     "partido": "PP"
+    },
+    {
+     "nome": "Jeferson De Jesus Santos",
+     "urna": "Jé De Gabiru",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Miguel Dos Santos Filho",
+     "urna": "Miguel Filho",
+     "partido": "PT"
+    },
+    {
+     "nome": "Leonardo Castor Teles Barreto",
+     "urna": "Leo Da Bolandeira",
+     "partido": "PP"
+    },
+    {
+     "nome": "Manasses Goes Santos",
+     "urna": "Mano",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Manoel Bernardino Silva",
+     "urna": "Sapato",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Nadson Narciso Santos",
+     "urna": "Nal",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Walberley De Jesus Santos",
+     "urna": "Berley De Wanderley",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2802601": {
+   "ibge": "2802601",
+   "nome": "Graccho Cardoso",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "José Nicarcio De Aragão",
+    "urna": "Cassinho",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Luiz Roberto Dos Santos",
+    "urna": "Beto Do Sertão",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Cristiano Joaquim Dos Santos",
+     "urna": "Cristiano",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Eline Felix De Santana Andrade",
+     "urna": "Line Do Bar",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jailson Pereira De Andrade",
+     "urna": "Jailson Do Sertão",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José Carlos Vieira Dos Santos",
+     "urna": "Preto Da Galinha",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José Ercílio Dos Santos Junior",
+     "urna": "Junior De Neca ",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Francisco Alves Santos",
+     "urna": "Chiquinho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "João Rodrigo Santos",
+     "urna": "João De Mané Bolinha",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Pedro Gomes Dos Santos Neto",
+     "urna": "Pedro De Zé De Pedão",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Veronalda Andrade Goes Lima",
+     "urna": "Vera De Totonho",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2802700": {
+   "ibge": "2802700",
+   "nome": "Ilha das Flores",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Robson Martins De Lima",
+    "urna": "Robson Martins",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Jose Pereira Sales",
+    "urna": "Deda De Gilda",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Antonio Roberto Lisboa Filho",
+     "urna": "Betinho De Nizinha",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Ariana Inocêncio De Brito",
+     "urna": "Ariana De Toinho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Gilvanio Rodrigues Doria",
+     "urna": "Dú Moto Bike",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jose Sebastião Filho",
+     "urna": "Serginho",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Manuela Pereira",
+     "urna": "Manuela Pereira",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Maria Cicera Tenório Da Silva",
+     "urna": "Cicera",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Michell Anderson Oliveira Feitoza",
+     "urna": "Michell Feitoza",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Renyson Tavares Da Silva Alves",
+     "urna": "Renyson De Rozi",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Wesley Inocencio De Brito",
+     "urna": "Wesley De Noca",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2802809": {
+   "ibge": "2802809",
+   "nome": "Indiaroba",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Marcos Henrique Ramos De Lima",
+    "urna": "Marcos Sertanejo",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Marcelo Leite De Souza",
+    "urna": "Marcelo Leite",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Alexandre Dos Santos Rodrigues",
+     "urna": "Professor Sandro",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Ancelmo Santos Dias",
+     "urna": "Celminho Dias",
+     "partido": "PSD"
+    },
+    {
+     "nome": "George Vitor Vilanova Souza",
+     "urna": "George Vilanova",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Ginaldo Custodio Lessa",
+     "urna": "Ginaldo Lessa",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Irene Maria Do Nascimento Neta",
+     "urna": "Irene De Dazinho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Izac Souza De Mendonca",
+     "urna": "Doutor Izac",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Jose Raimundo Vitorio Junior",
+     "urna": "Raimundinho Da Saúde",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Moaci Cesar Gois",
+     "urna": "Vereador Moaci",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Noelia Da Silva Vieira",
+     "urna": "Noelia Vieira",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Renis Cardoso Dos Santos",
+     "urna": "Renis Da Preguiça",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Thacio Martins Do Nascimento",
+     "urna": "Thacio Do Pontal",
+     "partido": "MDB"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2802908": {
+   "ibge": "2802908",
+   "nome": "Itabaiana",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Valmir Dos Santos Costa",
+    "urna": "Valmir De Francisquinho",
+    "partido": "PL"
+   },
+   "vice": {
+    "nome": "José Paes Dos Santos",
+    "urna": "Zequinha Da Cenoura",
+    "partido": "PL"
+   },
+   "vereadores": [
+    {
+     "nome": "Alex Henrique Souza Ferreira",
+     "urna": "Alex Henrique",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Anderson Pereira Santos",
+     "urna": "Anderson De Tonho De Catulino",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Breno Gois De Rezende",
+     "urna": "Breno De Vardo Da Loterica",
+     "partido": "PL"
+    },
+    {
+     "nome": "Carlos Vagner Ferreira De Santana",
+     "urna": "Vaguinho De Vado",
+     "partido": "PL"
+    },
+    {
+     "nome": "Cledson Da Rocha",
+     "urna": "Jabá Da União",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Cristina Maria De Oliveira Santos",
+     "urna": "Cristina Patola",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Edivaldo Oliveira Da Silva",
+     "urna": "Edivaldo Da Big Estampa",
+     "partido": "PT"
+    },
+    {
+     "nome": "Fernando Carvalho Dos Santos",
+     "urna": "Joaozinho Do Lagamar",
+     "partido": "PSDB"
+    },
+    {
+     "nome": "Ivoni Lima De Andrade",
+     "urna": "Vereadora Ivoni",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Jose Amancio De Oliveira Leite Lima",
+     "urna": "Amancio Do Hospital",
+     "partido": "PP"
+    },
+    {
+     "nome": "José Rodrigues Dos Santos Filho",
+     "urna": "Rodrigues Do Bairro Da Torre",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Maria Katiane Gois Cunha",
+     "urna": "Katiane De Verso",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Michael Douglas Cunha Da Mota",
+     "urna": "Douglas De Heleno De Aciole",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Moises Mendonça Mota",
+     "urna": "Moises De Aciole",
+     "partido": "PL"
+    },
+    {
+     "nome": "Pedro Oliveira",
+     "urna": "Pedro Da Agrovila",
+     "partido": "PSDB"
+    },
+    {
+     "nome": "Roosevelt Alves De Santana",
+     "urna": "Roosevelt Santana",
+     "partido": "PSDB"
+    },
+    {
+     "nome": "Wagner Menezes De Andrade",
+     "urna": "Waguinho De Leitoa",
+     "partido": "PL"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 17
+  },
+  "2803005": {
+   "ibge": "2803005",
+   "nome": "Itabaianinha",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Eraldo Moreira Dos Santos",
+    "urna": "Eraldo Do Frigorífico",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Elves Santos",
+    "urna": "Elves De Everaldo",
+    "partido": "PSB"
+   },
+   "vereadores": [
+    {
+     "nome": "Andre De Sousa Silva",
+     "urna": "André De Raimundo Do Peixe",
+     "partido": "PP"
+    },
+    {
+     "nome": "Geobaldo Lima Dos Santos",
+     "urna": "Geobaldo Da Avenida",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Gerson Felix Da Cruz",
+     "urna": "Gerson Da Saúde",
+     "partido": "PSDB"
+    },
+    {
+     "nome": "Glaucia Alves Martins",
+     "urna": "Glaucia Da Ong",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Jose Agnaldo Dos Santos",
+     "urna": "Agnaldo Da Ilha",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Jose Barreto De Jesus",
+     "urna": "Barretinho Dos Carritéis",
+     "partido": "PL"
+    },
+    {
+     "nome": "Josefa Pinheiro De Jesus",
+     "urna": "Zefa Da Patu",
+     "partido": "PSDB"
+    },
+    {
+     "nome": "Josevania Soares Diniz",
+     "urna": "Vania De Tete",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "José Eraldo De Jesus Santana",
+     "urna": "Zé Miudo Anão",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Luiz Fernando Pereira Fontes",
+     "urna": "Nando Do Gil Fontes",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Marcelo Alves Sousa",
+     "urna": "Marcelinho Do Jardim",
+     "partido": "PSDB"
+    },
+    {
+     "nome": "Sandro Severo Dos Santos",
+     "urna": "Sandro Da Poxica",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Tarcisio Gabriel Dos Santos Gois",
+     "urna": "Bruno De Chico De Santo",
+     "partido": "REPUBLICANOS"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 13
+  },
+  "2803104": {
+   "ibge": "2803104",
+   "nome": "Itabi",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Gabriella De Sá Souza Batalha",
+    "urna": "Gabi De Lica",
+    "partido": "PP"
+   },
+   "vice": {
+    "nome": "Christiano Da Cruz Santos",
+    "urna": "Christiano Genro De Dindinho",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Daniel Barbosa Da Silva",
+     "urna": "Daniel Azulão",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jonas Michael Alcantara Santos",
+     "urna": "Michael Dentista",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José Roberto Andrade Silveira",
+     "urna": "Beto Da Mata",
+     "partido": "PP"
+    },
+    {
+     "nome": "José Valtércio Rezende De Sá",
+     "urna": "Ninho De Tecinho",
+     "partido": "PP"
+    },
+    {
+     "nome": "Marcelo Da Silva Santos",
+     "urna": "Marcelo De Cícero",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Marcelo Silva Melo",
+     "urna": "Nego De Esmerina",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Murilo Resende Santana",
+     "urna": "Murilo De Amirton",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Valdir De Santana Mendonça",
+     "urna": "Valdizinho Mendonça",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Victor Leonardo Dos Santos Rosa",
+     "urna": "Léo Rosa",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2803203": {
+   "ibge": "2803203",
+   "nome": "Itaporanga d'Ajuda",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Ivan Apostolo Sobral",
+    "urna": "Ivan Sobral",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Jonatha Santana Santos",
+    "urna": "Pastor Jonatha",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Bruno Santos Batista",
+     "urna": "Bruno Dos Descolados",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Diego Augusto Sobral De Menezes",
+     "urna": "Diego Da Bio Recycle",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Elder Silveira Sobral Junior",
+     "urna": "Junior De Celinha",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Esdras Lisboa Damazio",
+     "urna": "Dr Junior",
+     "partido": "NOVO"
+    },
+    {
+     "nome": "Isaias Siqueira Cruz",
+     "urna": "Isaias Siqueira",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Izaias Michel Rodrigues Melo",
+     "urna": "Michel De Bel",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jessica Gomes Da Paixão Santana",
+     "urna": "Missionaria Jessica",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jonas Silva Santos",
+     "urna": "Jonas Do Camaçari",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Jose Do Carmo Santos",
+     "urna": "Ducarmo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Maikel Dantas Lima",
+     "urna": "Maikel Dantas",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Moraes Tenorio De Almeida",
+     "urna": "Moraes Da Mercedinha",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Roberto Faustino",
+     "urna": "Beto Da Ambulância",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Rúbia Vanessa Gomes",
+     "urna": "Vanessa Do Professor Humberto",
+     "partido": "PP"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 13
+  },
+  "2803302": {
+   "ibge": "2803302",
+   "nome": "Japaratuba",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Decio Garcez Vieira Neto",
+    "urna": "Decio De Lara",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Helio Sobral Leite",
+    "urna": "Hélio Sobral",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Anderson Menezes Bispo",
+     "urna": "Anderson Da Roça",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Antônio Carlos Guimarães",
+     "urna": "Fio Do Buteco",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Frederico Sizino Franco Dantas",
+     "urna": "Dr Fred",
+     "partido": "PSOL"
+    },
+    {
+     "nome": "Geovânia De Jesus Santos",
+     "urna": "Geovânia Do Travessão",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Jose Dos Santos",
+     "urna": "Zé De Lúcia",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Maria Normelia Melo",
+     "urna": "Mel Da Patioba",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Mauricio Alcino Rodrigues De Almeida",
+     "urna": "Dr Mauricio",
+     "partido": "PP"
+    },
+    {
+     "nome": "Nilton Cesar Nascimento Dos Santos",
+     "urna": "Nenem De Dona Cenira",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Roberto Batista Dos Santos",
+     "urna": "Roberto Taxista",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Romildo Da Silva Santos",
+     "urna": "Romildo Do Iraque",
+     "partido": "PT"
+    },
+    {
+     "nome": "Wellington Bispo Santos",
+     "urna": "Manchinha",
+     "partido": "PSB"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2803401": {
+   "ibge": "2803401",
+   "nome": "Japoatã",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Claudio Dinisio Nascimento",
+    "urna": "Careca Da Samam",
+    "partido": "PDT"
+   },
+   "vice": {
+    "nome": "Eugenice Guimarães Carvalho",
+    "urna": "Eugenice A Vovó",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Antonio Fábio Gomes Araujo",
+     "urna": "Fábio De Déda",
+     "partido": "PL"
+    },
+    {
+     "nome": "Arnaldo Pinheiro Da Silva",
+     "urna": "Arnaldinho",
+     "partido": "PP"
+    },
+    {
+     "nome": "Eduardo Andrade",
+     "urna": "Professor Eduardo",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Jorge Ugino Dos Santos",
+     "urna": "Jorge Ugino",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Jose Martins Da Costa",
+     "urna": "Zé Martins",
+     "partido": "PDT"
+    },
+    {
+     "nome": "José Francisco Melo Santos",
+     "urna": "Francisco",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "José Gilberto Ramalho De Souza",
+     "urna": "Gilberto De Branco",
+     "partido": "PT"
+    },
+    {
+     "nome": "Raphael Gonçalves Gomes",
+     "urna": "Raphinha De Marcelo",
+     "partido": "PL"
+    },
+    {
+     "nome": "Robson Dos Santos",
+     "urna": "Robson Do Tatu",
+     "partido": "PL"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2803500": {
+   "ibge": "2803500",
+   "nome": "Lagarto",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Artur Sérgio De Almeida Reis",
+    "urna": "Sérgio",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Suely Silva Nascimento Menezes",
+    "urna": "Suely",
+    "partido": "MDB"
+   },
+   "vereadores": [
+    {
+     "nome": "Amilton Fraga Fontes",
+     "urna": "Amilton Fontes",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Antonio Carlos Santos Correia",
+     "urna": "Carlos De Zezé Avelino",
+     "partido": "PL"
+    },
+    {
+     "nome": "Carlos Eduardo Pereira De Santana",
+     "urna": "Eduardo De João Maratá",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Carlos Jose Santana Santos",
+     "urna": "Gordo Do Quilombo",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Fabiana Da Costa Santos Chagas",
+     "urna": "Fabiana De Sandro Do Boeiro",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Fernando Batista Fontes",
+     "urna": "Fernando Moura  O Mourao",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Genisson Fontes Vieira",
+     "urna": "Genisson De Tonho De Totonho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Gilberto De Santana Moraes",
+     "urna": "Gilberto Da Farinha ",
+     "partido": "PP"
+    },
+    {
+     "nome": "Jose Carlos De Oliveira",
+     "urna": "Carlinhos Da Mariola",
+     "partido": "AVANTE"
+    },
+    {
+     "nome": "Josivaldo Alves Santos",
+     "urna": "Josivaldo Da Equoterapia",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Josivan Rodrigues Santos",
+     "urna": "Gordinho De Jorge Da Laranja",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "José Anderson Da Silva",
+     "urna": "Anderson Silva",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "José Cosme Monteiro Farias",
+     "urna": "Cosme Do Treze",
+     "partido": "PL"
+    },
+    {
+     "nome": "Livia Dos Santos Menezes",
+     "urna": "Livia Menezes",
+     "partido": "AVANTE"
+    },
+    {
+     "nome": "Manoela Cassemira Dias De Souza",
+     "urna": "Manoela Da Lagartense",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Marcelo Do Nascimento Santos",
+     "urna": "Marcelo De Denilson",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Washington Da Cruz Silva",
+     "urna": "Washington Da Mariquita",
+     "partido": "MDB"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 17
+  },
+  "2803609": {
+   "ibge": "2803609",
+   "nome": "Laranjeiras",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Jose De Araujo Leite Neto",
+    "urna": "Juca",
+    "partido": "MDB"
+   },
+   "vice": {
+    "nome": "Luciano Dos Santos",
+    "urna": "Luciano Da Várzea",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Adriano Santos Carvalho",
+     "urna": "Adriano De Pedra Branca",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Edvaldo Xavier Almeida Neto",
+     "urna": "Neguinho De Carmen",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Emerson Batista Rocha",
+     "urna": "Emerson Da Farmácia",
+     "partido": "PL"
+    },
+    {
+     "nome": "José Carlos Sizino Franco",
+     "urna": "José Carlos Jj",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Juliano Soares Menezes",
+     "urna": "Juliano Soares",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Laercio Francisco De Lima",
+     "urna": "Laercio De Pedra Branca",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Mônica Macedo Sobral Maciel Silva",
+     "urna": "Mônica Sobral",
+     "partido": "PP"
+    },
+    {
+     "nome": "Rogério Fonseca Matos",
+     "urna": "Rogerio De Eraldo",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Ruston Luiz Zuzarte Dos Santos",
+     "urna": "Rustinho Do Lambe Sujo",
+     "partido": "PT"
+    },
+    {
+     "nome": "Valdenir Da Silva",
+     "urna": "Valdenir Buiú",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Whorton Leon Cruz De Lima",
+     "urna": "Dr Leo",
+     "partido": "PT"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2803708": {
+   "ibge": "2803708",
+   "nome": "Macambira",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Jose Carivaldo De Souza",
+    "urna": "Carivaldo Souza",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Antônio Carlos Alves De Andrade",
+    "urna": "Toinho Do Trator",
+    "partido": "PL"
+   },
+   "vereadores": [
+    {
+     "nome": "Alessandra Almeida Oliveira",
+     "urna": "Alessandra Da Saude",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Alexsandra De Jesus",
+     "urna": "Alexsandra De Tatá",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Andreia Monteiro Santos Andrade",
+     "urna": "Andreia De Toinho Do Trator",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Antonio Jose De Almeida Filho",
+     "urna": "Antônio José",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Josefina Dos Passos Tavares",
+     "urna": "Niquita",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Adalberto Cerqueira Dos Santos",
+     "urna": "Adalberto Da Lagoa Seca",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Junior Cesar Souza Nascimento",
+     "urna": "Bocao",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Lucival Dos Anjos Santos",
+     "urna": "Val Esportenet",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Luiz Carlos Batista Dos Santos",
+     "urna": "Doidao De Joao Turrão",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2803807": {
+   "ibge": "2803807",
+   "nome": "Malhada dos Bois",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "José Fábio Nunes Lima",
+    "urna": "Fabio De Dona Rosa",
+    "partido": "PP"
+   },
+   "vice": {
+    "nome": "Alisson Arão Aguiar Borges",
+    "urna": "Alisson De Nicinha",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Augusto Cesar Moura Lima",
+     "urna": "Gusto",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Carlos Alberto Santos",
+     "urna": "Betinho",
+     "partido": "PP"
+    },
+    {
+     "nome": "Jose Antonio Dos Santos",
+     "urna": "Zé Antônio",
+     "partido": "PP"
+    },
+    {
+     "nome": "Jose Cicero Cardoso Dos Santos",
+     "urna": "Pipa De Seu Di",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Gomes De Andrade",
+     "urna": "Batoré",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Lenaldo Santana Santos",
+     "urna": "Dada",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Mikael Messias Santana",
+     "urna": "Mikael Santana",
+     "partido": "PP"
+    },
+    {
+     "nome": "Thiago Aguiar Moura",
+     "urna": "Thiago Moura",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Viviane Freire Brasil",
+     "urna": "Viviane Brasil",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2803906": {
+   "ibge": "2803906",
+   "nome": "Malhador",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Francisco De Assis Araujo Junior",
+    "urna": "Assisinho",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Floro Alves De Araujo Junior",
+    "urna": "Floro Jr.",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Alisson De Oliveira Macena",
+     "urna": "Alisson Do Nota Dez",
+     "partido": "PT"
+    },
+    {
+     "nome": "Antonio Luiz Dos Santos",
+     "urna": "Tonho De Dete",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Douglas Santos De Jesus",
+     "urna": "Galego Do Muro",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Ercules Alves Dos Santos",
+     "urna": "Ercules De Nini",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Luis Carlos Dos Santos Junior",
+     "urna": "Junior Ventura",
+     "partido": "PV"
+    },
+    {
+     "nome": "Maria Geane Vieira Mendonça",
+     "urna": "Professora Geane",
+     "partido": "PV"
+    },
+    {
+     "nome": "Renan Oliveira Feitosa Dos Santos",
+     "urna": "Renan De Brasão",
+     "partido": "PSD"
+    },
+    {
+     "nome": "William Claytor De Melo",
+     "urna": "Claytor De Valter Dentista",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Wladimir Souza De Oliveira",
+     "urna": "Wladimir Da Batata",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2804003": {
+   "ibge": "2804003",
+   "nome": "Maruim",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Gilberto Maynart De Oliveira",
+    "urna": "Gilberto Maynart",
+    "partido": "PT"
+   },
+   "vice": {
+    "nome": "Edileuza Da Silva",
+    "urna": "Edileuza De Chile",
+    "partido": "PV"
+   },
+   "vereadores": [
+    {
+     "nome": "Aline Vieira Dos Santos",
+     "urna": "Aline Vieira",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Antônio Carlos Dos Santos",
+     "urna": "Jaburu Do Coelho",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Cecilio Sergio Vieira Gomes",
+     "urna": "Sergio Vieira",
+     "partido": "PP"
+    },
+    {
+     "nome": "Elizandro Costa De Araujo",
+     "urna": "Sandro De Doutor",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Haroldo Tavares Silva",
+     "urna": "Haroldo Tavares",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Linei Christiane Silva Pereira",
+     "urna": "Linei Pereira",
+     "partido": "PT"
+    },
+    {
+     "nome": "Lucivaldo Da Silva Dos Santos",
+     "urna": "Lucivaldo Silva Contador",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Moisés Azevedo Santos",
+     "urna": "Moisés Azevedo",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Paulo Ricardo De Brito Menezes",
+     "urna": "Paulo De Clovis",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Ridago Santos Ferreira",
+     "urna": "Ridago",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Walter Souza De Oliveira Junior",
+     "urna": "Walter Junior",
+     "partido": "PT"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2804102": {
+   "ibge": "2804102",
+   "nome": "Moita Bonita",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Vagner Costa Da Cunha",
+    "urna": "Dr Vagner",
+    "partido": "PP"
+   },
+   "vice": {
+    "nome": "Jogival Costa Dos Santos",
+    "urna": "Jorge Sindô",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Cleiton De Jesus Souza Lima",
+     "urna": "Cleiton Da Rifa",
+     "partido": "PL"
+    },
+    {
+     "nome": "Diego Guedes De Mendonça",
+     "urna": "Diego De Decinho",
+     "partido": "PL"
+    },
+    {
+     "nome": "Elias Santos Barreto",
+     "urna": "Elias De Manoel Vigía",
+     "partido": "PP"
+    },
+    {
+     "nome": "Fabio Costa Dos Santos",
+     "urna": "Fabinho Sindô",
+     "partido": "PP"
+    },
+    {
+     "nome": "Gilvan Da Silva Fonseca",
+     "urna": "Gilvan Fonseca",
+     "partido": "PP"
+    },
+    {
+     "nome": "Jorgenaldo José Barbosa",
+     "urna": "Bolo De Candeias",
+     "partido": "PP"
+    },
+    {
+     "nome": "Joseilton Nunes De Carvalho",
+     "urna": "Joseilton Da Fruta",
+     "partido": "PP"
+    },
+    {
+     "nome": "José Oliveira Barreto",
+     "urna": "Zé De Elício",
+     "partido": "PP"
+    },
+    {
+     "nome": "Regina Lima De Carvalho",
+     "urna": "Regina De Bado",
+     "partido": "PL"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2804201": {
+   "ibge": "2804201",
+   "nome": "Monte Alegre de Sergipe",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Evandro Silva Pereira Costa",
+    "urna": "Evandro Silva",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Luiz Antonio Gomes Santos",
+    "urna": "Bibia Do Couro",
+    "partido": "PT"
+   },
+   "vereadores": [
+    {
+     "nome": "Antonio José Dos Santos",
+     "urna": "Tonho Do Bom Jardim",
+     "partido": "PP"
+    },
+    {
+     "nome": "Ariosvaldo Dantas",
+     "urna": "Tió Da Baixa Verde",
+     "partido": "PL"
+    },
+    {
+     "nome": "Eliana Alves De Freitas",
+     "urna": "Eliana De Marcinho",
+     "partido": "PL"
+    },
+    {
+     "nome": "Evair Silva De Santana",
+     "urna": "Evair Santana",
+     "partido": "PL"
+    },
+    {
+     "nome": "Givaldo Correia Dantas",
+     "urna": "Givaldo De Beijo",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Heverson Dias Dos Santos",
+     "urna": "Tonda Taxista",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José Ricardo Arcanjo Dos Santos",
+     "urna": "Ricardo Arcanjo",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Lidiane De Oliveira",
+     "urna": "Lidiane De Zé Almeida",
+     "partido": "PP"
+    },
+    {
+     "nome": "Odlavineg Feitosa De Lima",
+     "urna": "Dr Odilar",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Roberto Fonseca Lima",
+     "urna": "Betinho De Jocinha",
+     "partido": "PL"
+    },
+    {
+     "nome": "Robson Soares Dos Santos",
+     "urna": "Bicinho Da Society",
+     "partido": "PP"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2804300": {
+   "ibge": "2804300",
+   "nome": "Muribeca",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Mário Cesar Da Silva Conserva",
+    "urna": "Mário De Sandra",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Edicley Vieira Santos",
+    "urna": "Edicley Vieira",
+    "partido": "PSB"
+   },
+   "vereadores": [
+    {
+     "nome": "Edimário Dos Anjos Santos Souza",
+     "urna": "Mário De Tonho De Preta",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Fabiano Dos Santos Silva",
+     "urna": "Fabiano Do Camará",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Heribaldo Oliveira Mota Junior",
+     "urna": "Júnior De Heribaldo",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Jose Adriano Dos Santos Sampaio",
+     "urna": "Adriano Do Saco Das Varas",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Carlos Hora Da Conceição",
+     "urna": "Periquito",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Marcos Pinheiro Barroso Da Silva",
+     "urna": "Marcos Pinheiro ",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Naiarton Henrique Souza",
+     "urna": "Pirroxa",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Remo Figueiredo De Morais",
+     "urna": "Remo",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Weslley Jose Matos Dos Santos",
+     "urna": "Weslley Da Kiboa",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2804409": {
+   "ibge": "2804409",
+   "nome": "Neópolis",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Allysson Tojal Serra Dantas",
+    "urna": "Allysson De Amintas",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Marli De Fátima Costa Vieira",
+    "urna": "Marlizinha",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Cecília Pinheiro Machado Terto",
+     "urna": "Cecília Terto",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Derivaldo Santana Filho",
+     "urna": "Tinho De Derivaldo",
+     "partido": "PL"
+    },
+    {
+     "nome": "Eron Gomes Do Nascimento",
+     "urna": "Eron Gomes",
+     "partido": "PL"
+    },
+    {
+     "nome": "Joao Andrade Dos Santos",
+     "urna": "João Cabeção",
+     "partido": "PP"
+    },
+    {
+     "nome": "José Marcone Do Nascimento Gomes",
+     "urna": "Marcone",
+     "partido": "PODE"
+    },
+    {
+     "nome": "João Macedo Leite",
+     "urna": "Pombinha",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Kleber Bastos Bezerra",
+     "urna": "Kleber De Marcelo De Zequinha",
+     "partido": "PL"
+    },
+    {
+     "nome": "Luis Fernando Lira Amorim",
+     "urna": "Luis Amorim",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Manoel Augusto Vasconcelos Antunes",
+     "urna": "Augustinho",
+     "partido": "PP"
+    },
+    {
+     "nome": "Michel Torquato Almeida",
+     "urna": "Michel Torquato",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Roberto Lincolin Da Silva",
+     "urna": "Lincolin",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2804458": {
+   "ibge": "2804458",
+   "nome": "Nossa Senhora Aparecida",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Jeane De Jesus Barreto",
+    "urna": "Jeane Da Farmácia",
+    "partido": "PL"
+   },
+   "vice": {
+    "nome": "Edson Aparecido Barreto Melo",
+    "urna": "Edson Muniz",
+    "partido": "CIDADANIA"
+   },
+   "vereadores": [
+    {
+     "nome": "Adriana Oliveira",
+     "urna": "Adriana De Zé Cutia",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Alexsandro De Jesus Sousa",
+     "urna": "Totô",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Djenaldo De Oliveira",
+     "urna": "Sibido",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Fernanda Iris Lima Santos",
+     "urna": "Fernanda De Filemon",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Lima",
+     "urna": "Zé Lima",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Lucas Vasconcelos Freitas",
+     "urna": "Lucas De Gilvan",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Luciana Lima Farias Santos",
+     "urna": "Luciana De Breguedé",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Marleide Ferreira Santos",
+     "urna": "Marleide De Nal",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Pricila Dantas Moraes",
+     "urna": "Pricila",
+     "partido": "CIDADANIA"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2804508": {
+   "ibge": "2804508",
+   "nome": "Nossa Senhora da Glória",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Luana Michele De Oliveira Silva Cacho",
+    "urna": "Luana Oliveira",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Jose Etelvan Oliveira Melo Junior",
+    "urna": "Junior Gazeta",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Ana Celma De Lima",
+     "urna": "Celma De Nivaldo Da Feirinha",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Antônio Humberto Dantas",
+     "urna": "Humberto Dantas",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Astrogildo Soares Da Costa",
+     "urna": "Astrogildo Da Saude",
+     "partido": "PT"
+    },
+    {
+     "nome": "Edivaldo Neves Da Silva",
+     "urna": "Dudu",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Flavio Garcia Monteiro",
+     "urna": "Flavio Garcia",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Flavio Vieira Dos Santos",
+     "urna": "Flavio Do Pt",
+     "partido": "PT"
+    },
+    {
+     "nome": "Jorge Pereira Da Silva Filho",
+     "urna": "Jorginho De Ponteira",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Jose Adenilton Ribeiro Aragão",
+     "urna": "Tatiu De Humberto Ribeiro",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Karina Verissimo Santos",
+     "urna": "Karina Verissimo",
+     "partido": "PT"
+    },
+    {
+     "nome": "Marcio Andre Brito Santos",
+     "urna": "Marcio De Zé De Juca",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Maria Ivani Nunes",
+     "urna": "Ivone Das Aningas",
+     "partido": "PT"
+    },
+    {
+     "nome": "Ronivon Francisco Damaceno",
+     "urna": "Ronivon Da Feirinha",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Valdenice Vieira De Santana Mota",
+     "urna": "Tita",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 13
+  },
+  "2804607": {
+   "ibge": "2804607",
+   "nome": "Nossa Senhora das Dores",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Ianna Maria Porto Melo De Oliveira",
+    "urna": "Ianna De Dr Thiago",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "José Hélio Pereira De Jesus",
+    "urna": "Hélio Das Cruz",
+    "partido": "PSB"
+   },
+   "vereadores": [],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 0
+  },
+  "2804706": {
+   "ibge": "2804706",
+   "nome": "Nossa Senhora de Lourdes",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Saulo Makerran Araújo Loureiro",
+    "urna": "Dr Saulo Galeguinho",
+    "partido": "PT"
+   },
+   "vice": {
+    "nome": "Flávia Marques Da Silva Andrade",
+    "urna": "Flávia De Alvaci",
+    "partido": "SOLIDARIEDADE"
+   },
+   "vereadores": [
+    {
+     "nome": "Adalto Da Silva",
+     "urna": "Adalto De Devanice",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Admir Jose Silveira Filho",
+     "urna": "Admir Silveira",
+     "partido": "PT"
+    },
+    {
+     "nome": "Aelço Barros Rocha",
+     "urna": "Aelço Rocha",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Birinato Da Silva",
+     "urna": "Birinato Da Associação",
+     "partido": "PT"
+    },
+    {
+     "nome": "Iris Noemia Santos Moura",
+     "urna": "Iris De Fulô",
+     "partido": "PT"
+    },
+    {
+     "nome": "Ivanilton Vicente Ferreira",
+     "urna": "Niltinho De Caboco",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Henrique Vieira Moura Santos",
+     "urna": "Henrique De Binho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Julivaldo Rodrigues Dos Santos",
+     "urna": "Julio De Rosemiro",
+     "partido": "PT"
+    },
+    {
+     "nome": "Marcelo Vieira De Matos",
+     "urna": "Marcelo Do Bar",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2804805": {
+   "ibge": "2804805",
+   "nome": "Nossa Senhora do Socorro",
+   "uf": "SE",
+   "prefeito": null,
+   "vice": null,
+   "vereadores": [
+    {
+     "nome": "Adriano Cesar Santana Santos",
+     "urna": "Adriano Da Piabeta",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Aldon Silva De Oliveira",
+     "urna": "Aldon Oliveira",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Alysson De Almeida Santos",
+     "urna": "Lalo",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Charlys Jose Da Silva",
+     "urna": "Charlys De Gel",
+     "partido": "AGIR"
+    },
+    {
+     "nome": "Cledson Oliveira Santos",
+     "urna": "Clessinho",
+     "partido": "AGIR"
+    },
+    {
+     "nome": "Cleosmar Barbosa Andrade",
+     "urna": "Leozinho Filho",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Danilo Alves De Andrade",
+     "urna": "Delmando Filho",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Eliel Felipe De Oliveira",
+     "urna": "Eliel Felipe",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Francisco Carlos Filho",
+     "urna": "Chicão",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Geova Franca Dos Santos",
+     "urna": "Geova De Jesus",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Heitor Lucas De Sá Vieira",
+     "urna": "Heitor Lukas",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Jessica Correia Reis",
+     "urna": "Jessica De Wellington",
+     "partido": "MOBILIZA"
+    },
+    {
+     "nome": "Joanan Alves De Menezes",
+     "urna": "Pastor Joanan",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Jose Alan Mota De Oliveira",
+     "urna": "Alan Mota",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Josélio Vieira Lima",
+     "urna": "Jó Do Sobrado",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Juan Pablo Ferreira Guzman",
+     "urna": "Pablo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Luiz Paulo Barbosa Dos Santos",
+     "urna": "Luiz Paulo Panzuá",
+     "partido": "PRTB"
+    },
+    {
+     "nome": "Maria Da Conceição Ferreira Santos",
+     "urna": "Conceição Da Millenium",
+     "partido": "AGIR"
+    },
+    {
+     "nome": "Paulo Cesar Ferreira Silva",
+     "urna": "Teta Do Camarão",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Roberto Wagner Santos De Cruz",
+     "urna": "Betinho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Tiago Gomes De Azevedo",
+     "urna": "Tiago Azevedo",
+     "partido": "REPUBLICANOS"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 21
+  },
+  "2804904": {
+   "ibge": "2804904",
+   "nome": "Pacatuba",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Iara Maria Feitosa De Lima Martins",
+    "urna": "Iara Martins",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Jerônimo  Ramos Izidório",
+    "urna": "Jeronimo",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Aleide Diana Santos Melo Costa",
+     "urna": "Aleide Melo",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Alexandre Pereira Do Nascimento",
+     "urna": "Alexandre Pereira Xan",
+     "partido": "PP"
+    },
+    {
+     "nome": "Arnaldo Ferreira Silva",
+     "urna": "Arnaldo",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Bernadete Dos Santos Ferreira",
+     "urna": "Dé",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Edna Maria Silva Scotti",
+     "urna": "Edna Scotti",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jeanderson Cleyton Da Rocha Martins",
+     "urna": "Jeanderson Martins",
+     "partido": "PP"
+    },
+    {
+     "nome": "Leilane Silva Quitério",
+     "urna": "Leilane Quitério",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Maria Rosana Santos Barreto",
+     "urna": "Rosana Barreto",
+     "partido": "PP"
+    },
+    {
+     "nome": "Vitor Carmo Pereira Dos Santos",
+     "urna": "Vitor Salame",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2805000": {
+   "ibge": "2805000",
+   "nome": "Pedra Mole",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Jose Augusto De Andrade",
+    "urna": "Zé Augusto De Zé De Loló",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Antonio Marcos Dos Santos",
+    "urna": "Tonho De Netinho",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Bruno Souza Almeida",
+     "urna": "Bruno De Edivanilson",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Claudio Monteiro Dos Santos",
+     "urna": "Claudio Monteiro",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jackson Santana Carvalho",
+     "urna": "Jackson Do Bar",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jose Alberto Fonseca",
+     "urna": "Zé De Lave",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Josefa Aline Santos Andrade",
+     "urna": "Aline De Maria De Heribaldo",
+     "partido": "PP"
+    },
+    {
+     "nome": "João Martins Filho",
+     "urna": "João De Dorcas",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Milton Batista Carvalho",
+     "urna": "Milton Batista",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Paulo Jorge Dos Passos",
+     "urna": "Jorge Da Topic",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Paulo Roberto Oliveira Santos",
+     "urna": "Paulo De Naldinho",
+     "partido": "PP"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2805109": {
+   "ibge": "2805109",
+   "nome": "Pedrinhas",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Francecleide Lima Santos Souza",
+    "urna": "France De Domingos",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Jose Claudio De Sa Carvalho",
+    "urna": "Claudio Sá",
+    "partido": "PSB"
+   },
+   "vereadores": [
+    {
+     "nome": "Carlos Rodrigues De Santana",
+     "urna": "Carlão Da Saúde",
+     "partido": "PT"
+    },
+    {
+     "nome": "Edilvan Dos Reis Santos",
+     "urna": "Edilvan De Joliete",
+     "partido": "PP"
+    },
+    {
+     "nome": "Joao Apolinario Dos Santos",
+     "urna": "Apolinario",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Joao Guilherme Costa Soares",
+     "urna": "Guilherme Soares",
+     "partido": "PT"
+    },
+    {
+     "nome": "Joedna Freire Moura",
+     "urna": "Joedna Moura",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Jose Aronadisson Gois Do Nascimento",
+     "urna": "Aron Cruel",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Lourenço Dos Santos",
+     "urna": "Lourenço Abençoado",
+     "partido": "PP"
+    },
+    {
+     "nome": "Jozeano Francisco Dos Santos",
+     "urna": "Janinho De Alfredo",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Marcio Santos Silva",
+     "urna": "Marcio De Cabelhinho",
+     "partido": "PSB"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2805208": {
+   "ibge": "2805208",
+   "nome": "Pinhão",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Charles Wagner Nunes Oliveira",
+    "urna": "Dr Charles",
+    "partido": "PL"
+   },
+   "vice": {
+    "nome": "José Augusto Santos Da Cruz",
+    "urna": "Gusto De Nelson",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Andréia Alves Santiago",
+     "urna": "Barbie Santhiago",
+     "partido": "PL"
+    },
+    {
+     "nome": "Claudêcio Conceição De Oliveira",
+     "urna": "Claudêcio Da Nordeste",
+     "partido": "PP"
+    },
+    {
+     "nome": "Cosme Rochão Da Conceição",
+     "urna": "Cosme Rochão",
+     "partido": "PL"
+    },
+    {
+     "nome": "Edson Gil Dos Santos",
+     "urna": "Edson Gil",
+     "partido": "PL"
+    },
+    {
+     "nome": "Elson Fernande Souza",
+     "urna": "Boi De Barro",
+     "partido": "PL"
+    },
+    {
+     "nome": "Jose Allysson Bispo Dos Santos",
+     "urna": "Allysson Saburica",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Klebson Dos Santos Costa",
+     "urna": "Toquinha",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Luana Gregório De Souza",
+     "urna": "Luana Gregório",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Rogério Santos Da Silva",
+     "urna": "Rogério Da Topic",
+     "partido": "PP"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2805307": {
+   "ibge": "2805307",
+   "nome": "Pirambu",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Guilherme Jullius Zacarias De Melo",
+    "urna": "Guilherme",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Maria Bernadete Do Carmo",
+    "urna": "Detinha",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Antonio Ferreira",
+     "urna": "Toinho De Jurandi",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Carlos André Batista De Jesus",
+     "urna": "Carlos André",
+     "partido": "PP"
+    },
+    {
+     "nome": "Gilvania Rocha Cruz",
+     "urna": "Gil",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Jonatas Dias Santos",
+     "urna": "Jonatas Sardinha",
+     "partido": "PODE"
+    },
+    {
+     "nome": "José Adenilton Alvares Carvalho",
+     "urna": "Adenilton Carvalho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Lucas Cardoso Figueiredo Santos",
+     "urna": "Lucas De Flávio",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Marcos Biriba",
+     "urna": "Marquinhos De Aguilhadas",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Sandy Damares Do Nascimento Moura",
+     "urna": "Sandy De Birinha",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Tatiane Silva Pereira",
+     "urna": "Tati De Dimas",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2805406": {
+   "ibge": "2805406",
+   "nome": "Poço Redondo",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Josivaldo De Souza",
+    "urna": "Vado Gavião",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "João Torres Machado",
+    "urna": "João Grilo",
+    "partido": "PT"
+   },
+   "vereadores": [
+    {
+     "nome": "Arlington Feitosa Gomes",
+     "urna": "Arlington Feitosa",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Calvet Alves Costa",
+     "urna": "Carro Veio De Alcino",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Cleomenes Inácio Do Nascimento",
+     "urna": "Cleones De Vicente",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Elizânia Cardozo Dos Santos Torquato",
+     "urna": "Elizânia Cardozo",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Genivaldo Vieira Da Costa",
+     "urna": "Louro Do Ônibus",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José Rogerio Do Nascimento",
+     "urna": "Professor Rogerio",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "José Sandro Silva Santos",
+     "urna": "Sandro De Zefa Da Guia",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Laura Andrade Laurindo Santos",
+     "urna": "Laura De Luiz Alberto",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Leones De Lima Gomes",
+     "urna": "Léo De Sitios Novos",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Manoel Messias Militão",
+     "urna": "Messias De Maneca",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Romario Batista Do Nascimento",
+     "urna": "Romario Do Óleo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Vagno Alves Batista",
+     "urna": "Kakinha De João Batista",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Weverton Jose Vieira De Oliveira",
+     "urna": "Weverton Filho De Wilson",
+     "partido": "REPUBLICANOS"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 13
+  },
+  "2805505": {
+   "ibge": "2805505",
+   "nome": "Poço Verde",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Roberto Correia Santana",
+    "urna": "Roberto Barracão",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Edna Maria Silva Freitas Dorea",
+    "urna": "Edna De Toinho De Dorinha",
+    "partido": "SOLIDARIEDADE"
+   },
+   "vereadores": [
+    {
+     "nome": "Aldenes Santos Alves",
+     "urna": "Aldenes De Gileno",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Antonio Oliveira França",
+     "urna": "Professor França",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Cristiano Nascimento Rabelo",
+     "urna": "Cristiano Pe De Ferro",
+     "partido": "PP"
+    },
+    {
+     "nome": "Elaine Barbosa Dos Santos Nascimento",
+     "urna": "Elaine Barbosa",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Emilio De Jesus Souza",
+     "urna": "Dii De Nilo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Humberto César Ferreira Do Nascimento",
+     "urna": "César De Aires",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jonatas Batista Oliveira",
+     "urna": "Jonatas Da Financeira",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Plinio Oliveira Santos",
+     "urna": "Plinio De Santana",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jose Raimundo De Jesus Souza",
+     "urna": "Raimundinho Da Kombi",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Lourinaldo Lisboa De Araujo",
+     "urna": "Prof Lourinaldo",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Tarcisio Fontes Dos Santos",
+     "urna": "Tarcisio Fontes",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2805604": {
+   "ibge": "2805604",
+   "nome": "Porto da Folha",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Everton Lima Gois",
+    "urna": "Everton Da Saude",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Franksaine De Souza Freitas",
+    "urna": "Saininho De Manoel De Rosinha",
+    "partido": "PT"
+   },
+   "vereadores": [
+    {
+     "nome": "Eduardo Iran De Souza Farias",
+     "urna": "Eduardo Iran",
+     "partido": "PP"
+    },
+    {
+     "nome": "Eduardo Marcel Pereira De Lima E Lima",
+     "urna": "Marcel Da Lel",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Flávia Luana Feitosa De Melo",
+     "urna": "Flávia De Bruninho",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Frankilane De Goes Azevedo",
+     "urna": "Frankilane De Chico Do Minador",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Joseilson Gomes De Lima",
+     "urna": "Bizurica Do Ponto Caixa",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Josevânia Guedes Da Silva",
+     "urna": "Vânia De Nicinho",
+     "partido": "PT"
+    },
+    {
+     "nome": "Pedro Bonifácio Loureiro Feitosa",
+     "urna": "Pedro Do Pajeú",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Raimundo Rodrigues Filho",
+     "urna": "Raimundinho",
+     "partido": "PP"
+    },
+    {
+     "nome": "Roberto Silveira De Farias",
+     "urna": "Dd Da Academia",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Tamara Da Silva Feitosa Neto",
+     "urna": "Tamara De Cuite",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Tiago Rodrigues Fraga",
+     "urna": "Tiago De Geraldo Bandeira",
+     "partido": "REPUBLICANOS"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2805703": {
+   "ibge": "2805703",
+   "nome": "Propriá",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Jose Luciano Nascimento Lima",
+    "urna": "Luciano De Menininha",
+    "partido": "PP"
+   },
+   "vice": {
+    "nome": "Samuel Da Cunha Menezes",
+    "urna": "Samuel Da Cunha",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Alex Sandro De Melo",
+     "urna": "Alex Do Bairro Brasília",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Eliel Santos Borges",
+     "urna": "Irmão Eliel",
+     "partido": "PP"
+    },
+    {
+     "nome": "Evaldo Rodrigues Da Silva",
+     "urna": "Nêgo De Marli",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Genival Moreira",
+     "urna": "Genival Enfermeiro",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Gustavo Reis Silva Bezerra",
+     "urna": "Gustavo De Marcos Da Feira",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Jabson Santana Dantas",
+     "urna": "Jabinho Do Bairro Matadouro",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Aelson Dos Santos",
+     "urna": "Aelson Publicidade",
+     "partido": "PP"
+    },
+    {
+     "nome": "João Paulo Brandão Feitosa",
+     "urna": "João Paulo De Renatinho",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Maycon Oliveira Azevedo",
+     "urna": "Maycon Azevedo",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Miguel Silva Junior",
+     "urna": "Junior Capacete",
+     "partido": "PP"
+    },
+    {
+     "nome": "Ronnyson Souza Silva",
+     "urna": "Ronnyson",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2805802": {
+   "ibge": "2805802",
+   "nome": "Riachão do Dantas",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Lucivaldo Do Carmo Dantas",
+    "urna": "Galego",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Jamilly Maria Moreira Andrade",
+    "urna": "Jamilly De Simone",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Ana Maria Dos Santos Souza",
+     "urna": "Ana De Forras",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Andre Souza Lopes De Almeida",
+     "urna": "Andre Lopes",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Antonio Rodrigues Da Costa Junior",
+     "urna": "Junior Costa",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Cicero Henrique Santos Viana",
+     "urna": "Cicero Viana",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Eraldo Souza Andrade Filho",
+     "urna": "Eraldinho Andrade",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Joelma Brigida De Souza",
+     "urna": "Joelma De Catita",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Josenilton Araujo Da Conceição",
+     "urna": "Ninito Do Curralinho",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José Danilo Souza Santos",
+     "urna": "Danilo De Bodó",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Marcelo Barbosa Rodrigues",
+     "urna": "Marcelo Da Carnaiba",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Marli Lima Dos Santos Pereira",
+     "urna": "Marly De Tarcisio",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Romário Alves Moreira",
+     "urna": "Romário",
+     "partido": "AVANTE"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2805901": {
+   "ibge": "2805901",
+   "nome": "Riachuelo",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Peterson Dantas Araujo",
+    "urna": "Petinho De Joao Grande",
+    "partido": "MDB"
+   },
+   "vice": {
+    "nome": "Carmem Lucia Alves Sampaio",
+    "urna": "Carmem Lucia Alves Sampaio",
+    "partido": "REPUBLICANOS"
+   },
+   "vereadores": [
+    {
+     "nome": "Clecio Carlos Santos Oliveira",
+     "urna": "Clecio Do Central",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Heldon Daniel De Oliveira Maciel",
+     "urna": "Daniel De Vando",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Isley Oliveira Farias",
+     "urna": "Isley Do Roque Mendes",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Italo Antonio Dias Sousa",
+     "urna": "Italo Dias ",
+     "partido": "PT"
+    },
+    {
+     "nome": "Marcel Vila Nova Cajueiro",
+     "urna": "Marcel Cajueiro",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Marcondes Luis Batista Santos Hipolito",
+     "urna": "Marcondes Hipolito",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Maria Salvelina Moura Filha",
+     "urna": "Salvelina Moura",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Pedro Auerelio Dos Santos",
+     "urna": "Pedrinho De Benedita",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Ricardo Alexandre Dos Santos",
+     "urna": "Ricardo Da Água",
+     "partido": "PT"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2806008": {
+   "ibge": "2806008",
+   "nome": "Ribeirópolis",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Rogério Sobral Costa",
+    "urna": "Rogério Sobral",
+    "partido": "PSB"
+   },
+   "vice": {
+    "nome": "Marcos Carvalho Dos Anjos",
+    "urna": "Marquinhos De Maria De Nelson",
+    "partido": "PSB"
+   },
+   "vereadores": [
+    {
+     "nome": "Alberto Simião Gonçalves",
+     "urna": "Pororoca",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Ane Vitória Nunes De Andrade",
+     "urna": "Vitória De Viçosa",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Cleidivaldo Tavares Da Mota",
+     "urna": "Cebolinha",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Cleiton Oliveira De Jesus",
+     "urna": "Cleiton Motorista",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Evandro Teixeira Pina",
+     "urna": "Evandro Pina",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Fagner Barbosa Nascimento",
+     "urna": "Fagner De Gi De Zeca",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Genivaldo Andrade Santiago",
+     "urna": "Noquinha De Zé De Felipe",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "José Alberto Nascimento",
+     "urna": "Zé Véio",
+     "partido": "PSB"
+    },
+    {
+     "nome": "José Wilson Santos Bomfim",
+     "urna": "Véio Machante",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Ney Max Santana Oliveira",
+     "urna": "Max De Zé De Toinho",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Tiago Santos Teixeira",
+     "urna": "Tiago Diretor",
+     "partido": "CIDADANIA"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2806107": {
+   "ibge": "2806107",
+   "nome": "Rosário do Catete",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Antonio César Correia Diniz De Resende",
+    "urna": "César Resende",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Leonardo Santos Neto",
+    "urna": "Lió De Núbia",
+    "partido": "PSDB"
+   },
+   "vereadores": [
+    {
+     "nome": "Antonio Carlos Santos De Santana",
+     "urna": "Kallu",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Edilson De Oliveira Souza",
+     "urna": "Dicinho",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Eduardo Santos Mendonça",
+     "urna": "Duca",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Ellyson Da Silva Santos",
+     "urna": "Ellyson Santana",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Lilian Rodrigues De Oliveira Santos",
+     "urna": "Lilian Rodrigues",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Maraisa Dantas Sousa",
+     "urna": "Mara Da Farmacia",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Mayara Santos",
+     "urna": "Mayara Renovação",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Rafael Dantas De Souza",
+     "urna": "Rafael Dantas",
+     "partido": "PT"
+    },
+    {
+     "nome": "Rosivaldo Dos Santos",
+     "urna": "Dunga",
+     "partido": "PSDB"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2806206": {
+   "ibge": "2806206",
+   "nome": "Salgado",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Givanildo De Souza Costa",
+    "urna": "Givanildo Costa",
+    "partido": "PT"
+   },
+   "vice": {
+    "nome": "Gilvando Cardoso Barbosa",
+    "urna": "Gilvando Barbosa",
+    "partido": "PV"
+   },
+   "vereadores": [
+    {
+     "nome": "Amaral Valeriano Da Silva",
+     "urna": "Amaral De Abóboras",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Carla Priscila Reis Melo",
+     "urna": "Priscila Da Clínica",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Carlos Alves De Oliveira",
+     "urna": "Cacá Do Tombo",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Jose Claudio Dos Santos",
+     "urna": "Miminho Das Moendas",
+     "partido": "PSDB"
+    },
+    {
+     "nome": "Jose Ribeiro Da Cruz",
+     "urna": "Teo Do Sofá",
+     "partido": "PSDB"
+    },
+    {
+     "nome": "Juarez Andrade Moraes",
+     "urna": "Juarez De Água Fria",
+     "partido": "PP"
+    },
+    {
+     "nome": "Mafilza Silva Gomes",
+     "urna": "Mafy De Ygor Gomes",
+     "partido": "PT"
+    },
+    {
+     "nome": "Raimundo Francisco Dos Santos Junior",
+     "urna": "Raimundinho",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Silvano Dos Santos",
+     "urna": "Silvano",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Tatiana De Oliveira Rodrigues Custodio",
+     "urna": "Taty De Raimundão",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Vandeilson Ribeiro Pereira",
+     "urna": "Vandeilson Da Saúde",
+     "partido": "PT"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  },
+  "2806305": {
+   "ibge": "2806305",
+   "nome": "Santa Luzia do Itanhy",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Adauto Dantas Do Amor Cardoso",
+    "urna": "Adauto Amor",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Josefa Gleide Ramos Dos Santos",
+    "urna": "Gleide Noventa",
+    "partido": "MDB"
+   },
+   "vereadores": [
+    {
+     "nome": "Arthur Silva Vieira",
+     "urna": "Delegado Arthur",
+     "partido": "PT"
+    },
+    {
+     "nome": "Cleidenisson Muniz Dos Santos",
+     "urna": "Cleidenisson Frei",
+     "partido": "PP"
+    },
+    {
+     "nome": "Jadiel Clementino Cruz",
+     "urna": "Diel De Ze Edvaldo",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Jose Cirilo Dos Santos",
+     "urna": "Cirilo Peixe",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Joselha Ramos Dos Santos",
+     "urna": "Jó Da Mercearia",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Josenaldo Dos Santos Lima",
+     "urna": "Jo De Areia Branca",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Magno Santos Nascimento",
+     "urna": "Magno De Ze Boquim",
+     "partido": "PP"
+    },
+    {
+     "nome": "Maria Osania Dos Santos",
+     "urna": "Professora Osania",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Pedro Doria Ribeiro",
+     "urna": "Pedro De Beata",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2806404": {
+   "ibge": "2806404",
+   "nome": "Santana do São Francisco",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Ricardo José Roriz Silva Cruz",
+    "urna": "Ricardo Roriz",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Marcos Antonio Moura Sales",
+    "urna": "Marcos Sales",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Eliomar Gomes Freire",
+     "urna": "Eliomar Do Povo",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Jadson Machado Do Sacramento",
+     "urna": "Jadinho",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Jaldo Camilo",
+     "urna": "Jaldo",
+     "partido": "PT"
+    },
+    {
+     "nome": "Manoel Santos Pereira Júnior",
+     "urna": "Bartô",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Maria Das Dores Santos De França",
+     "urna": "Maria Do Pt",
+     "partido": "PT"
+    },
+    {
+     "nome": "Tama Monteiro Melo Honorato",
+     "urna": "Pastora Tama",
+     "partido": "PP"
+    },
+    {
+     "nome": "Valdeci Muniz De Oliveira Filho",
+     "urna": "Valdeci Muniz",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Valdson Da Silva Costa",
+     "urna": "Valdson",
+     "partido": "PP"
+    },
+    {
+     "nome": "Van Carlos Inocêncio Da Silva",
+     "urna": "Van Carlos Inocêncio",
+     "partido": "PRTB"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2806503": {
+   "ibge": "2806503",
+   "nome": "Santa Rosa de Lima",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Janilson Alves Dos Anjos",
+    "urna": "Janilson Alves",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Maria Rozangela De Lemos Carvalho",
+    "urna": "Bojota",
+    "partido": "CIDADANIA"
+   },
+   "vereadores": [
+    {
+     "nome": "Apolinario Francisco Azevedo Santos",
+     "urna": "Chico",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Claudio Valtesse Da Cunha Andrade",
+     "urna": "Cacau",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Denisson Leandro Gomes Dos Santos",
+     "urna": "Denisson De Aruba",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Geraldo Gonzaga Nascimento Filho",
+     "urna": "Cuica",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Henrickson Arcanjo Souza De Jesus",
+     "urna": "Henrickson Arcanjo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Ikaro Santos Bomfim",
+     "urna": "Ikaro Bomfim",
+     "partido": "PP"
+    },
+    {
+     "nome": "José Andre Vasconcelos De Freitas",
+     "urna": "André",
+     "partido": "PP"
+    },
+    {
+     "nome": "José Igor Dos Santos Carvalho",
+     "urna": "Igor Moto Peças",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Renan Santana Anjos",
+     "urna": "Renan Santana Anjos",
+     "partido": "CIDADANIA"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2806602": {
+   "ibge": "2806602",
+   "nome": "Santo Amaro das Brotas",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Paulo César Oliveira Souza",
+    "urna": "Paulo César",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Lizia Pontes Freitas",
+    "urna": "Dra Lízia",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Cleber Lima De Oliveira",
+     "urna": "Cleber Da Barra Net",
+     "partido": "PL"
+    },
+    {
+     "nome": "Cleverlan Matos Santos",
+     "urna": "Cleverlan",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Davyd Silva Moura",
+     "urna": "Davyd Moura",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Eiarle De Jesus Santos",
+     "urna": "Eiarle",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José Gonçalo Cruz Neto",
+     "urna": "Gonçalo Neto",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Ivaldo Costa Junior",
+     "urna": "Junior Costa",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Márcio Gleibisson Silva Passos",
+     "urna": "Márcio De Zé Doido",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Sandra Da Conceição Ferreira De Andrade",
+     "urna": "Sandra Andrade",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Valdenis Barreto Santos",
+     "urna": "Professora Valdenis",
+     "partido": "PP"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2806701": {
+   "ibge": "2806701",
+   "nome": "São Cristóvão",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Júlio Nascimento Júnior",
+    "urna": "Júlio De Marcos Santana",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Maria Gedalva Sobral Rosa",
+    "urna": "Gedalva Umbaubá",
+    "partido": "PT"
+   },
+   "vereadores": [
+    {
+     "nome": "Felipe Rodrigo De Oliveira Santos",
+     "urna": "Rodrigo Guery",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Fábio Santana Santos",
+     "urna": "Fabio Santana Do Frevorando",
+     "partido": "PP"
+    },
+    {
+     "nome": "Glissan Silveira Aragão",
+     "urna": "Glissan Aragão",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Israel Santos Costa Filho",
+     "urna": "Raelzinho Filho",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Jose Rafael Ferreira Da Silva",
+     "urna": "Rafael Sucatão",
+     "partido": "PV"
+    },
+    {
+     "nome": "Leandro Santos",
+     "urna": "Leandro Da Renovação",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Luciano De Jesus Menezes",
+     "urna": "Luciano Da Colônia",
+     "partido": "PT"
+    },
+    {
+     "nome": "Lyzandro Santos Eustaquio",
+     "urna": "Irmão Lilo Abençoado",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Marcos Antônio Silva Lima",
+     "urna": "Marcão Da Pastoral",
+     "partido": "MOBILIZA"
+    },
+    {
+     "nome": "Marcus Lázaro Da Costa Santos",
+     "urna": "Marcus Lázaro",
+     "partido": "PT"
+    },
+    {
+     "nome": "Rauller Silva De Jesus",
+     "urna": "Rauller Do Timbó",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Reginaldo Nascimento Santos",
+     "urna": "Rege Do Rosa Maria",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Robson Santos Corrêa",
+     "urna": "Robson Da Rr",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Robson Santos Do Nascimento",
+     "urna": "Robson Da Cabrita",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Thiago Freitas Correa",
+     "urna": "Thiago Corrêa",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Vitor Cezar De Azevedo Carvalho",
+     "urna": "Cabo Vitor",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Ítalo Macário De Santana Rocha",
+     "urna": "Ítalo Macário",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 17
+  },
+  "2806800": {
+   "ibge": "2806800",
+   "nome": "São Domingos",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "José Vagner Alves De Oliveira",
+    "urna": "Binho",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Aduilson Temoteo Macedo",
+    "urna": "Aduilson",
+    "partido": "PSD"
+   },
+   "vereadores": [
+    {
+     "nome": "Acacio Temoteo Santiago",
+     "urna": "Acacio De Jj",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Adevanilson Santana Macedo",
+     "urna": "Dedé De Aduilson",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Anderson Souza De Almeida",
+     "urna": "Anderson Buril",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Avanilson Ferreira Dos Santos",
+     "urna": "Avanilson",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Israel Bispo Dos Santos",
+     "urna": "Israel Bispo Elzinho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Josivaldo Barbosa Dos Santos",
+     "urna": "Jo Calunga",
+     "partido": "PP"
+    },
+    {
+     "nome": "José Valdemir Dos Santos",
+     "urna": "Valdemir De Petrino",
+     "partido": "PP"
+    },
+    {
+     "nome": "Julio Renovato Dos Santos",
+     "urna": "Julio Da Associação",
+     "partido": "PP"
+    },
+    {
+     "nome": "Washington Souza Santos",
+     "urna": "Washington Souza",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2806909": {
+   "ibge": "2806909",
+   "nome": "São Francisco",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Eduardo Barbosa Guimarães",
+    "urna": "Dudu",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Auberlan Nascimento Filho",
+    "urna": "Belzinho",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Allison Dennis Araújo Pinto Santos",
+     "urna": "Allison De Calunga",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Carlos Henrique Nascimento Oliveira",
+     "urna": "Bobó Sobrinho De Néu",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Célia Santos De Souza",
+     "urna": "Célia De Márcio",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Daniel Macedo Dos Santos",
+     "urna": "Daniel Da Nascença",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Fábio Araújo Santos",
+     "urna": "Fábio De Zefa",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Iza Mara Dos Santos",
+     "urna": "Iza De Djow",
+     "partido": "MDB"
+    },
+    {
+     "nome": "José Roberto Santana Santos",
+     "urna": "Beto Caceteiro",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Sandro Santos Andrade",
+     "urna": "Sandro Da Piçarreira",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Suelliton Matos Monteiro",
+     "urna": "Suelliton De Elízia",
+     "partido": "MDB"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2807006": {
+   "ibge": "2807006",
+   "nome": "São Miguel do Aleixo",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Cleane Dos Santos Nunes",
+    "urna": "Cleane De Everton",
+    "partido": "UNIÃO"
+   },
+   "vice": {
+    "nome": "Rogerio Fonseca Barbosa",
+    "urna": "Rogerio Barbosa",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Ana Cleide Mendonça Meneses",
+     "urna": "Ana De Tonho",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Anderson De Jesus Alves",
+     "urna": "Professor Anderson",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Beatriz Das Graças Meneses",
+     "urna": "Bia De Doval",
+     "partido": "CIDADANIA"
+    },
+    {
+     "nome": "Danilo Vieira Santos",
+     "urna": "Danilo De Ze Machinho",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Douglas Santos Freitas",
+     "urna": "Douglas De Elizeu",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jose Ademilson Dos Santos",
+     "urna": "Edmilson De Preta",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Jose Mario Oliveira Freitas",
+     "urna": "Mario Dos Patos",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Manoel Marcio Lima Santos",
+     "urna": "Marcos De Liveira",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Marcos De Jesus",
+     "urna": "Gavetinha",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2807105": {
+   "ibge": "2807105",
+   "nome": "Simão Dias",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Cristiano Viana Meneses",
+    "urna": "Cristiano Viana Meneses",
+    "partido": "PT"
+   },
+   "vice": {
+    "nome": "José Renaldo Prata Sobrinho",
+    "urna": "José Renaldo Prata Sobrinho",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Claudiano Soares De Santana",
+     "urna": "Pequeno Soares",
+     "partido": "PT"
+    },
+    {
+     "nome": "Daniela De Jesus Trindade Matos",
+     "urna": "Daniela Trindade",
+     "partido": "PP"
+    },
+    {
+     "nome": "Eduardo Ribeiro De Santana",
+     "urna": "Dudu De Lourenço",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Flavio De Matos Souza",
+     "urna": "Flavio Cabelereiro",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Irailde De Oliveira Souza",
+     "urna": "Irailde",
+     "partido": "MOBILIZA"
+    },
+    {
+     "nome": "Jeferson De Jesus Silva",
+     "urna": "Professor Jeferson",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Jefferson Araujo Carvalho",
+     "urna": "Jefferson Da Salobra",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José De Souza",
+     "urna": "Delson Do Bomfim",
+     "partido": "PT"
+    },
+    {
+     "nome": "José De Souza Silva Filho",
+     "urna": "Zé Caetano",
+     "partido": "PT"
+    },
+    {
+     "nome": "José Nunes Dos Santos",
+     "urna": "Zé Nunes De Dr Toni",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Odilon Bispo Alves",
+     "urna": "Odilon Do Campo Limpo",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Rogerio Almeida Nunes",
+     "urna": "Rogério Nunes",
+     "partido": "PT"
+    },
+    {
+     "nome": "Rômulo Santos Ribeiro",
+     "urna": "Romulo De Zé De Lauzina",
+     "partido": "PODE"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 13
+  },
+  "2807204": {
+   "ibge": "2807204",
+   "nome": "Siriri",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Daiane Santos De Oliveira",
+    "urna": "Daiane Oliveira",
+    "partido": "PODE"
+   },
+   "vice": {
+    "nome": "Flávia Maria Santos",
+    "urna": "Flávia Maria",
+    "partido": "PSB"
+   },
+   "vereadores": [
+    {
+     "nome": "Anberson Dos Santos",
+     "urna": "Bicudo",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Claudemi Santos Nunes",
+     "urna": "Café",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Diogenes Manoel Dos Santos",
+     "urna": "Neguinho Policial",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Jackson Martins Fontes",
+     "urna": "Jackson Sabor De Mel",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Jussikarlos Silva Andrade",
+     "urna": "Jussinho Andrade",
+     "partido": "PSB"
+    },
+    {
+     "nome": "Maria Izaneuza De Moura",
+     "urna": "Iza Moura",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Tiago Santos De Oliveira",
+     "urna": "Tiago Da Academia",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Vanessa Da Silva Barbosa",
+     "urna": "Vanessinha Barbosa",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Wilton Menezes De Oliveira",
+     "urna": "Estrela Da Lagoa Grande",
+     "partido": "PSD"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2807303": {
+   "ibge": "2807303",
+   "nome": "Telha",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Lucas Freire Vasco",
+    "urna": "Lucas De Flávio",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "José Nunes Santos Filho",
+    "urna": "Zé Nunes",
+    "partido": "UNIÃO"
+   },
+   "vereadores": [
+    {
+     "nome": "Alan Santana Santos",
+     "urna": "Alan De Pinto",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Joelma Dos Santos Feitoza",
+     "urna": "Graça De João Goulart",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Josiely Alves Das Graças",
+     "urna": "Elinha De Messias",
+     "partido": "PP"
+    },
+    {
+     "nome": "José Angelo Melo Santos",
+     "urna": "Poca Da Pesca",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "José Fernando Silva Guimarães",
+     "urna": "Fernando Guimarães",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Neudo Alves Da Silva",
+     "urna": "Neudo Do Peixe",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Ramon Dos Santos Silva",
+     "urna": "Ramon Da Saúde",
+     "partido": "PP"
+    },
+    {
+     "nome": "Telma Santos De Carvalho",
+     "urna": "Telma De Marcinho",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Wilson Silva Santos",
+     "urna": "Wilson Cabeleireiro",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2807402": {
+   "ibge": "2807402",
+   "nome": "Tobias Barreto",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Adilson De Jesus Santos",
+    "urna": "Dilson De Agripino",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "João Olegário De Matos Neto",
+    "urna": "Gal De Filó",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Antonio Alves Barreto Filho",
+     "urna": "Toinho Barreto",
+     "partido": "PP"
+    },
+    {
+     "nome": "Carlos Roberto Alves Matos",
+     "urna": "Roberto Do Ibv",
+     "partido": "PP"
+    },
+    {
+     "nome": "Erivaldo Alves Dos Santos",
+     "urna": "Chico Da Taquara",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Filomeno Geraldo Dos Santos Junior",
+     "urna": "Junior Cisneiros",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Alberto De Jesus Góis",
+     "urna": "Bêta",
+     "partido": "PP"
+    },
+    {
+     "nome": "José Valcléssio Rocha",
+     "urna": "Nenê Do Jacaré",
+     "partido": "PP"
+    },
+    {
+     "nome": "João Paulo Monteiro Da Rocha",
+     "urna": "Joao Paulo Da Saúde",
+     "partido": "MDB"
+    },
+    {
+     "nome": "Julio Cesar Ribeiro Prado",
+     "urna": "Cesar Prado",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Luis Ferreira Da Silva Filho",
+     "urna": "Luis Da Água Boa",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Luisete De Souza Neto",
+     "urna": "Luisete Da Samambaia",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Maria Imperatriz De Macedo",
+     "urna": "Perinha De Gal De Filó",
+     "partido": "PP"
+    },
+    {
+     "nome": "Miguel Freitas Batista",
+     "urna": "Miguelao",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Montival Cardoso Dos Santos",
+     "urna": "Montival Da Coalhada",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Valdemi Fiais De Oliveira",
+     "urna": "Isaque Da Roma",
+     "partido": "PDT"
+    },
+    {
+     "nome": "Verano Rodrigues Alves",
+     "urna": "Veranio",
+     "partido": "MDB"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 15
+  },
+  "2807501": {
+   "ibge": "2807501",
+   "nome": "Tomar do Geru",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Jadson De Jesus",
+    "urna": "Jal Construções",
+    "partido": "PSD"
+   },
+   "vice": {
+    "nome": "Marleide De Jesus Diniz",
+    "urna": "Marleide De Augustinho",
+    "partido": "PSB"
+   },
+   "vereadores": [
+    {
+     "nome": "Antonio Jose Avelino De Aguiar",
+     "urna": "Tonho Do Cardoso",
+     "partido": "PP"
+    },
+    {
+     "nome": "Atenilza Alves Dos Santos",
+     "urna": "Nilza De Caquinho",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Dayson Da Silva Lima",
+     "urna": "Dayson Lima",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Edeleide Velames Da Silva Guimaraes",
+     "urna": "Leide De Pedrinho Do Bar",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Jackson Dos Santos Nascimento",
+     "urna": "Dark",
+     "partido": "PSD"
+    },
+    {
+     "nome": "José Velames Da Silva",
+     "urna": "Zé Velames",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Maria Edna Lima Santos",
+     "urna": "Professora Edna",
+     "partido": "PP"
+    },
+    {
+     "nome": "Reinaldo Celso Nascimento Da Silva",
+     "urna": "Reinaldo De Celso",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Thiago Guimarães Silva",
+     "urna": "Thiago De Caroca",
+     "partido": "UNIÃO"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 9
+  },
+  "2807600": {
+   "ibge": "2807600",
+   "nome": "Umbaúba",
+   "uf": "SE",
+   "prefeito": {
+    "nome": "Juliana Cardoso Gomes",
+    "urna": "Juliana Cardoso",
+    "partido": "REPUBLICANOS"
+   },
+   "vice": {
+    "nome": "Raimundo Felix Dos Santos",
+    "urna": "Raimundo Da Arv",
+    "partido": "PP"
+   },
+   "vereadores": [
+    {
+     "nome": "Alison Jorge Guimaraes Dos Santos",
+     "urna": "Jorginho Da Escolinha",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Hebber Ricardo Batista De Carvalho",
+     "urna": "Ricardo Carvalho",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Italo Douglas Guimaraes Gois",
+     "urna": "Bartô",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Joaquim Francisco Soares Guimaraes",
+     "urna": "Professor Joaquim",
+     "partido": "PODE"
+    },
+    {
+     "nome": "Jose Abel Lima Santos Oliveira",
+     "urna": "Abel Lima",
+     "partido": "SOLIDARIEDADE"
+    },
+    {
+     "nome": "Jose Arnaldo Dos Santos",
+     "urna": "Zé Rimueta",
+     "partido": "PP"
+    },
+    {
+     "nome": "Jose Silveira Dos Santos Costa",
+     "urna": "Silveira Da Matinha",
+     "partido": "PSD"
+    },
+    {
+     "nome": "Moises Augustinho Dos Santos",
+     "urna": "Professor Moises",
+     "partido": "PP"
+    },
+    {
+     "nome": "Rubenildo Santana Venancio",
+     "urna": "Fio De Tatá",
+     "partido": "UNIÃO"
+    },
+    {
+     "nome": "Tarcísio De Oliveira Santos",
+     "urna": "Tarcísio Da Emplacadora",
+     "partido": "REPUBLICANOS"
+    },
+    {
+     "nome": "Vilma Luiza Fortunato Soares",
+     "urna": "Vilma Fortunato",
+     "partido": "PODE"
+    }
+   ],
+   "eleicao": "Eleições Municipais 2024",
+   "dataEleicao": "06/10/2024",
+   "vagasVereador": 11
+  }
+ }
+}

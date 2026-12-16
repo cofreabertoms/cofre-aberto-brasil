@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-15T16:12:57-04:00",
+  "geradoEm": "2026-12-15T20:15:18-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -475,6 +475,83 @@
         "dados/stf/stf.json",
         "dados/stf/stf_cache.json"
       ]
+    },
+    {
+      "id": "municipios-siconfi",
+      "nome": "Municípios — camada básica (SICONFI/TSE/IBGE)",
+      "orgao": "Tesouro Nacional / TSE / IBGE",
+      "peso": 3,
+      "status": "so_testes_internos",
+      "statusRotulo": "Só testes internos (sem conferência na fonte)",
+      "nota": 50,
+      "nivel": 1,
+      "nivelRotulo": "Integridade interna",
+      "dataColeta": "2026-12-15T17:53:07-04:00",
+      "dataConferencia": null,
+      "fonte": "SICONFI/Tesouro Nacional (RREO e RGF), TSE (eleitos 2024), IBGE",
+      "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
+      "metodoConferencia": "percentuais de pessoal (DTP/RCL ajustada), do limite máximo de pessoal e da dívida consolidada líquida (DCL/RCL ajustada de endividamento) recomputados dos valores do RGF e confrontados com os percentuais declarados pela fonte, sem tolerância depois do arredondamento a 2 casas (precisão publicada pela fonte). Saúde/educação/FUNDEB não são recomputáveis do Anexo 14, que não publica a base de cálculo.",
+      "cobertura": {
+        "unidadesBase": 5570,
+        "unidadesConferidas": 40,
+        "unidade": "municípios com entrega SICONFI coletada",
+        "percentualUnidades": 0.72,
+        "unidadesSemColeta": 5530
+      },
+      "dimensoes": {
+        "P": null,
+        "A": 100,
+        "I": null,
+        "T": 100,
+        "R": null,
+        "F": null
+      },
+      "tetos": [],
+      "divergencias": [],
+      "limitacoes": [
+        "Cobertura SICONFI parcial e declarada: entrega coletada para 40 de 5570 municípios; o restante entra em rodízio diário e fica como \"não verificado\" com o bimestre faltante — ausência nunca vira zero. A nota não sobe enquanto a cobertura não fechar.",
+        "Conferência registrada: 80 percentuais recomputados, 0 divergências. Saúde/educação/FUNDEB não são recomputáveis do Anexo 14 (a fonte não publica a base) — declarado na página do município. Sem unidades contáveis no formato do ICP e sem total declarado para confrontar, Precisão (P) e Integridade (I) valem 0.",
+        "Eleitos de 2024 (TSE) e lista/população (IBGE) entram na mesma página; município sem prefeito no arquivo do TSE fica \"não verificado\" com motivo, sem nome inventado."
+      ],
+      "arquivos": []
+    },
+    {
+      "id": "pncp-alertas",
+      "nome": "Alertas de contratação (PNCP)",
+      "orgao": "PNCP / CGU (sanções)",
+      "peso": 2,
+      "status": "so_testes_internos",
+      "statusRotulo": "Só testes internos (sem conferência na fonte)",
+      "nota": 50,
+      "nivel": 1,
+      "nivelRotulo": "Integridade interna",
+      "dataColeta": "2026-12-15T20:15:18-04:00",
+      "dataConferencia": null,
+      "fonte": "PNCP (Portal Nacional de Contratações Públicas); sanções CEIS/CNEP (CGU)",
+      "fonteUrl": "https://pncp.gov.br",
+      "metodoConferencia": "Sinal de atenção por regra objetiva, nunca acusação. Cobertura parcial declarada em cobertura.json; ausência de alerta em UF não coletada é 'não verificado'.",
+      "cobertura": {
+        "unidadesBase": 27,
+        "unidadesConferidas": 4,
+        "unidade": "UFs com listagem PNCP coletada",
+        "percentualUnidades": 14.81,
+        "unidadesSemColeta": 23
+      },
+      "dimensoes": {
+        "P": null,
+        "A": 100,
+        "I": null,
+        "T": 100,
+        "R": null,
+        "F": null
+      },
+      "tetos": [],
+      "divergencias": [],
+      "limitacoes": [
+        "Cobertura PNCP parcial e declarada por UF: listagem coletada em 4 de 27 UFs (AC, AL, AP, RR), completa em 0. UF não coletada é \"não verificado\", não zero contratação; PNCP sem registro localizado não prova que não houve contratação. Rodízio diário completa a cobertura.",
+        "8081 compras analisadas e 58 alertas de regra objetiva publicados. Alerta é sinal de atenção por regra declarada, nunca acusação; valor de contrato não é valor pago. Sem conferência independente na fonte no formato do ICP, Precisão (P) e Integridade (I) valem 0."
+      ],
+      "arquivos": []
     }
   ]
 }

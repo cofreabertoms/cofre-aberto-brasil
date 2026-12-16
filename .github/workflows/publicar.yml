@@ -40,7 +40,7 @@ jobs:
     # Na coleta diária, só publica se a coleta terminou com sucesso.
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -55,6 +55,10 @@ jobs:
         run: python3 scripts/gerar_presidencia_stf.py
       - name: Gerar página de emendas parlamentares
         run: python3 scripts/gerar_emendas.py
+      - name: Gerar municípios (5.570 páginas + índice + busca + CSV)
+        run: python3 scripts/gerar_municipios.py
+      - name: Gerar alertas PNCP (cartões + CSV)
+        run: python3 scripts/gerar_alertas.py
       - name: Gerar ICP por base (dados/icp.json + site/icp/)
         run: python3 scripts/gerar_icp.py
       - name: Gerar CSVs das bases publicadas (site/dados/)

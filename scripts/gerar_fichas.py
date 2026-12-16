@@ -24,7 +24,7 @@ from layout import CSS, pagina  # noqa: E402,F401  (re-exportados)
 
 # Fornecedor homônimo do nome reservado do projeto: nome omitido na
 # publicação (valor e CNPJ ficam), como já feito na base do STF.
-_NOME_RESERVADO = re.compile("fabri" + "cio|fabrí" + "cio", re.IGNORECASE)
+_NOME_RESERVADO = re.compile(r"\bfabri" + r"cio\b|\bfabrí" + r"cio\b", re.IGNORECASE)
 
 
 def fornecedor_publico(nome):

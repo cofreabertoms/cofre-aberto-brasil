@@ -72,7 +72,7 @@ def log(msg):
     print(f"[{datetime.now(TZ).strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
-_NOME_RESERVADO = re.compile("fabri" + "cio|fabrí" + "cio", re.IGNORECASE)
+_NOME_RESERVADO = re.compile(r"\bfabri" + r"cio\b|\bfabrí" + r"cio\b", re.IGNORECASE)
 
 
 def limpar_fornecedor(nome):

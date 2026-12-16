@@ -1,0 +1,2830 @@
+{
+ "uf": "MA",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "2100105",
+   "nome": "Afonso Cunha",
+   "uf": "MA",
+   "slug": "afonso-cunha",
+   "populacao": {
+    "valor": 6309,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100204",
+   "nome": "Alcântara",
+   "uf": "MA",
+   "slug": "alcantara",
+   "populacao": {
+    "valor": 18675,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100303",
+   "nome": "Aldeias Altas",
+   "uf": "MA",
+   "slug": "aldeias-altas",
+   "populacao": {
+    "valor": 23772,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100402",
+   "nome": "Altamira do Maranhão",
+   "uf": "MA",
+   "slug": "altamira-do-maranhao",
+   "populacao": {
+    "valor": 6534,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100436",
+   "nome": "Alto Alegre do Maranhão",
+   "uf": "MA",
+   "slug": "alto-alegre-do-maranhao",
+   "populacao": {
+    "valor": 24515,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100477",
+   "nome": "Alto Alegre do Pindaré",
+   "uf": "MA",
+   "slug": "alto-alegre-do-pindare",
+   "populacao": {
+    "valor": 26241,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100501",
+   "nome": "Alto Parnaíba",
+   "uf": "MA",
+   "slug": "alto-parnaiba",
+   "populacao": {
+    "valor": 11401,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100550",
+   "nome": "Amapá do Maranhão",
+   "uf": "MA",
+   "slug": "amapa-do-maranhao",
+   "populacao": {
+    "valor": 7395,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100600",
+   "nome": "Amarante do Maranhão",
+   "uf": "MA",
+   "slug": "amarante-do-maranhao",
+   "populacao": {
+    "valor": 38337,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100709",
+   "nome": "Anajatuba",
+   "uf": "MA",
+   "slug": "anajatuba",
+   "populacao": {
+    "valor": 26275,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100808",
+   "nome": "Anapurus",
+   "uf": "MA",
+   "slug": "anapurus",
+   "populacao": {
+    "valor": 14115,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100832",
+   "nome": "Apicum-Açu",
+   "uf": "MA",
+   "slug": "apicum-acu",
+   "populacao": {
+    "valor": 17693,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100873",
+   "nome": "Araguanã",
+   "uf": "MA",
+   "slug": "araguana",
+   "populacao": {
+    "valor": 11253,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100907",
+   "nome": "Araioses",
+   "uf": "MA",
+   "slug": "araioses",
+   "populacao": {
+    "valor": 40190,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100956",
+   "nome": "Arame",
+   "uf": "MA",
+   "slug": "arame",
+   "populacao": {
+    "valor": 27782,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101004",
+   "nome": "Arari",
+   "uf": "MA",
+   "slug": "arari",
+   "populacao": {
+    "valor": 30585,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101103",
+   "nome": "Axixá",
+   "uf": "MA",
+   "slug": "axixa",
+   "populacao": {
+    "valor": 12101,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100055",
+   "nome": "Açailândia",
+   "uf": "MA",
+   "slug": "acailandia",
+   "populacao": {
+    "valor": 110703,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101202",
+   "nome": "Bacabal",
+   "uf": "MA",
+   "slug": "bacabal",
+   "populacao": {
+    "valor": 107874,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101251",
+   "nome": "Bacabeira",
+   "uf": "MA",
+   "slug": "bacabeira",
+   "populacao": {
+    "valor": 17498,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101301",
+   "nome": "Bacuri",
+   "uf": "MA",
+   "slug": "bacuri",
+   "populacao": {
+    "valor": 16957,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101350",
+   "nome": "Bacurituba",
+   "uf": "MA",
+   "slug": "bacurituba",
+   "populacao": {
+    "valor": 5376,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101400",
+   "nome": "Balsas",
+   "uf": "MA",
+   "slug": "balsas",
+   "populacao": {
+    "valor": 106332,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101608",
+   "nome": "Barra do Corda",
+   "uf": "MA",
+   "slug": "barra-do-corda",
+   "populacao": {
+    "valor": 87830,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101707",
+   "nome": "Barreirinhas",
+   "uf": "MA",
+   "slug": "barreirinhas",
+   "populacao": {
+    "valor": 68439,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101509",
+   "nome": "Barão de Grajaú",
+   "uf": "MA",
+   "slug": "barao-de-grajau",
+   "populacao": {
+    "valor": 19524,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101772",
+   "nome": "Bela Vista do Maranhão",
+   "uf": "MA",
+   "slug": "bela-vista-do-maranhao",
+   "populacao": {
+    "valor": 12132,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101731",
+   "nome": "Belágua",
+   "uf": "MA",
+   "slug": "belagua",
+   "populacao": {
+    "valor": 8782,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101806",
+   "nome": "Benedito Leite",
+   "uf": "MA",
+   "slug": "benedito-leite",
+   "populacao": {
+    "valor": 5601,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101905",
+   "nome": "Bequimão",
+   "uf": "MA",
+   "slug": "bequimao",
+   "populacao": {
+    "valor": 19955,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101939",
+   "nome": "Bernardo do Mearim",
+   "uf": "MA",
+   "slug": "bernardo-do-mearim",
+   "populacao": {
+    "valor": 5994,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2101970",
+   "nome": "Boa Vista do Gurupi",
+   "uf": "MA",
+   "slug": "boa-vista-do-gurupi",
+   "populacao": {
+    "valor": 7792,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102002",
+   "nome": "Bom Jardim",
+   "uf": "MA",
+   "slug": "bom-jardim",
+   "populacao": {
+    "valor": 33850,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102036",
+   "nome": "Bom Jesus das Selvas",
+   "uf": "MA",
+   "slug": "bom-jesus-das-selvas",
+   "populacao": {
+    "valor": 29620,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102077",
+   "nome": "Bom Lugar",
+   "uf": "MA",
+   "slug": "bom-lugar",
+   "populacao": {
+    "valor": 12333,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102101",
+   "nome": "Brejo",
+   "uf": "MA",
+   "slug": "brejo",
+   "populacao": {
+    "valor": 35382,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102150",
+   "nome": "Brejo de Areia",
+   "uf": "MA",
+   "slug": "brejo-de-areia",
+   "populacao": {
+    "valor": 9343,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102200",
+   "nome": "Buriti",
+   "uf": "MA",
+   "slug": "buriti",
+   "populacao": {
+    "valor": 30925,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102309",
+   "nome": "Buriti Bravo",
+   "uf": "MA",
+   "slug": "buriti-bravo",
+   "populacao": {
+    "valor": 22937,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102325",
+   "nome": "Buriticupu",
+   "uf": "MA",
+   "slug": "buriticupu",
+   "populacao": {
+    "valor": 56590,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102358",
+   "nome": "Buritirana",
+   "uf": "MA",
+   "slug": "buritirana",
+   "populacao": {
+    "valor": 13098,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102374",
+   "nome": "Cachoeira Grande",
+   "uf": "MA",
+   "slug": "cachoeira-grande",
+   "populacao": {
+    "valor": 10057,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102408",
+   "nome": "Cajapió",
+   "uf": "MA",
+   "slug": "cajapio",
+   "populacao": {
+    "valor": 10331,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102507",
+   "nome": "Cajari",
+   "uf": "MA",
+   "slug": "cajari",
+   "populacao": {
+    "valor": 16652,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102556",
+   "nome": "Campestre do Maranhão",
+   "uf": "MA",
+   "slug": "campestre-do-maranhao",
+   "populacao": {
+    "valor": 12522,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102705",
+   "nome": "Cantanhede",
+   "uf": "MA",
+   "slug": "cantanhede",
+   "populacao": {
+    "valor": 25131,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102754",
+   "nome": "Capinzal do Norte",
+   "uf": "MA",
+   "slug": "capinzal-do-norte",
+   "populacao": {
+    "valor": 11696,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102804",
+   "nome": "Carolina",
+   "uf": "MA",
+   "slug": "carolina",
+   "populacao": {
+    "valor": 24630,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102903",
+   "nome": "Carutapera",
+   "uf": "MA",
+   "slug": "carutapera",
+   "populacao": {
+    "valor": 24950,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103000",
+   "nome": "Caxias",
+   "uf": "MA",
+   "slug": "caxias",
+   "populacao": {
+    "valor": 163650,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103109",
+   "nome": "Cedral",
+   "uf": "MA",
+   "slug": "cedral",
+   "populacao": {
+    "valor": 10448,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103125",
+   "nome": "Central do Maranhão",
+   "uf": "MA",
+   "slug": "central-do-maranhao",
+   "populacao": {
+    "valor": 7209,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103174",
+   "nome": "Centro Novo do Maranhão",
+   "uf": "MA",
+   "slug": "centro-novo-do-maranhao",
+   "populacao": {
+    "valor": 16432,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103158",
+   "nome": "Centro do Guilherme",
+   "uf": "MA",
+   "slug": "centro-do-guilherme",
+   "populacao": {
+    "valor": 12715,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103208",
+   "nome": "Chapadinha",
+   "uf": "MA",
+   "slug": "chapadinha",
+   "populacao": {
+    "valor": 84564,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103257",
+   "nome": "Cidelândia",
+   "uf": "MA",
+   "slug": "cidelandia",
+   "populacao": {
+    "valor": 13131,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103307",
+   "nome": "Codó",
+   "uf": "MA",
+   "slug": "codo",
+   "populacao": {
+    "valor": 118272,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103406",
+   "nome": "Coelho Neto",
+   "uf": "MA",
+   "slug": "coelho-neto",
+   "populacao": {
+    "valor": 42774,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103505",
+   "nome": "Colinas",
+   "uf": "MA",
+   "slug": "colinas",
+   "populacao": {
+    "valor": 41826,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103554",
+   "nome": "Conceição do Lago-Açu",
+   "uf": "MA",
+   "slug": "conceicao-do-lago-acu",
+   "populacao": {
+    "valor": 15291,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103604",
+   "nome": "Coroatá",
+   "uf": "MA",
+   "slug": "coroata",
+   "populacao": {
+    "valor": 61324,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103703",
+   "nome": "Cururupu",
+   "uf": "MA",
+   "slug": "cururupu",
+   "populacao": {
+    "valor": 32598,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2102606",
+   "nome": "Cândido Mendes",
+   "uf": "MA",
+   "slug": "candido-mendes",
+   "populacao": {
+    "valor": 20464,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103752",
+   "nome": "Davinópolis",
+   "uf": "MA",
+   "slug": "davinopolis",
+   "populacao": {
+    "valor": 14863,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103802",
+   "nome": "Dom Pedro",
+   "uf": "MA",
+   "slug": "dom-pedro",
+   "populacao": {
+    "valor": 23607,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2103901",
+   "nome": "Duque Bacelar",
+   "uf": "MA",
+   "slug": "duque-bacelar",
+   "populacao": {
+    "valor": 10439,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104008",
+   "nome": "Esperantinópolis",
+   "uf": "MA",
+   "slug": "esperantinopolis",
+   "populacao": {
+    "valor": 18743,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104057",
+   "nome": "Estreito",
+   "uf": "MA",
+   "slug": "estreito",
+   "populacao": {
+    "valor": 34293,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104073",
+   "nome": "Feira Nova do Maranhão",
+   "uf": "MA",
+   "slug": "feira-nova-do-maranhao",
+   "populacao": {
+    "valor": 8239,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104081",
+   "nome": "Fernando Falcão",
+   "uf": "MA",
+   "slug": "fernando-falcao",
+   "populacao": {
+    "valor": 11250,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104099",
+   "nome": "Formosa da Serra Negra",
+   "uf": "MA",
+   "slug": "formosa-da-serra-negra",
+   "populacao": {
+    "valor": 18164,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104107",
+   "nome": "Fortaleza dos Nogueiras",
+   "uf": "MA",
+   "slug": "fortaleza-dos-nogueiras",
+   "populacao": {
+    "valor": 12974,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104206",
+   "nome": "Fortuna",
+   "uf": "MA",
+   "slug": "fortuna",
+   "populacao": {
+    "valor": 17348,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104305",
+   "nome": "Godofredo Viana",
+   "uf": "MA",
+   "slug": "godofredo-viana",
+   "populacao": {
+    "valor": 10425,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104404",
+   "nome": "Gonçalves Dias",
+   "uf": "MA",
+   "slug": "goncalves-dias",
+   "populacao": {
+    "valor": 17580,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104503",
+   "nome": "Governador Archer",
+   "uf": "MA",
+   "slug": "governador-archer",
+   "populacao": {
+    "valor": 10480,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104602",
+   "nome": "Governador Eugênio Barros",
+   "uf": "MA",
+   "slug": "governador-eugenio-barros",
+   "populacao": {
+    "valor": 14269,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104628",
+   "nome": "Governador Luiz Rocha",
+   "uf": "MA",
+   "slug": "governador-luiz-rocha",
+   "populacao": {
+    "valor": 7213,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104651",
+   "nome": "Governador Newton Bello",
+   "uf": "MA",
+   "slug": "governador-newton-bello",
+   "populacao": {
+    "valor": 11004,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104677",
+   "nome": "Governador Nunes Freire",
+   "uf": "MA",
+   "slug": "governador-nunes-freire",
+   "populacao": {
+    "valor": 23493,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104800",
+   "nome": "Grajaú",
+   "uf": "MA",
+   "slug": "grajau",
+   "populacao": {
+    "valor": 75281,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104701",
+   "nome": "Graça Aranha",
+   "uf": "MA",
+   "slug": "graca-aranha",
+   "populacao": {
+    "valor": 6160,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104909",
+   "nome": "Guimarães",
+   "uf": "MA",
+   "slug": "guimaraes",
+   "populacao": {
+    "valor": 10412,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105005",
+   "nome": "Humberto de Campos",
+   "uf": "MA",
+   "slug": "humberto-de-campos",
+   "populacao": {
+    "valor": 26552,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105104",
+   "nome": "Icatu",
+   "uf": "MA",
+   "slug": "icatu",
+   "populacao": {
+    "valor": 25332,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105203",
+   "nome": "Igarapé Grande",
+   "uf": "MA",
+   "slug": "igarape-grande",
+   "populacao": {
+    "valor": 10460,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105153",
+   "nome": "Igarapé do Meio",
+   "uf": "MA",
+   "slug": "igarape-do-meio",
+   "populacao": {
+    "valor": 14411,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105302",
+   "nome": "Imperatriz",
+   "uf": "MA",
+   "slug": "imperatriz",
+   "populacao": {
+    "valor": 286383,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105351",
+   "nome": "Itaipava do Grajaú",
+   "uf": "MA",
+   "slug": "itaipava-do-grajau",
+   "populacao": {
+    "valor": 14142,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105401",
+   "nome": "Itapecuru Mirim",
+   "uf": "MA",
+   "slug": "itapecuru-mirim",
+   "populacao": {
+    "valor": 62260,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105427",
+   "nome": "Itinga do Maranhão",
+   "uf": "MA",
+   "slug": "itinga-do-maranhao",
+   "populacao": {
+    "valor": 22863,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105450",
+   "nome": "Jatobá",
+   "uf": "MA",
+   "slug": "jatoba",
+   "populacao": {
+    "valor": 7577,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105476",
+   "nome": "Jenipapo dos Vieiras",
+   "uf": "MA",
+   "slug": "jenipapo-dos-vieiras",
+   "populacao": {
+    "valor": 17555,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105609",
+   "nome": "Joselândia",
+   "uf": "MA",
+   "slug": "joselandia",
+   "populacao": {
+    "valor": 15221,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105500",
+   "nome": "João Lisboa",
+   "uf": "MA",
+   "slug": "joao-lisboa",
+   "populacao": {
+    "valor": 25331,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105658",
+   "nome": "Junco do Maranhão",
+   "uf": "MA",
+   "slug": "junco-do-maranhao",
+   "populacao": {
+    "valor": 5287,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105906",
+   "nome": "Lago Verde",
+   "uf": "MA",
+   "slug": "lago-verde",
+   "populacao": {
+    "valor": 15062,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105708",
+   "nome": "Lago da Pedra",
+   "uf": "MA",
+   "slug": "lago-da-pedra",
+   "populacao": {
+    "valor": 45857,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105807",
+   "nome": "Lago do Junco",
+   "uf": "MA",
+   "slug": "lago-do-junco",
+   "populacao": {
+    "valor": 9676,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105948",
+   "nome": "Lago dos Rodrigues",
+   "uf": "MA",
+   "slug": "lago-dos-rodrigues",
+   "populacao": {
+    "valor": 8963,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105963",
+   "nome": "Lagoa Grande do Maranhão",
+   "uf": "MA",
+   "slug": "lagoa-grande-do-maranhao",
+   "populacao": {
+    "valor": 11749,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105922",
+   "nome": "Lagoa do Mato",
+   "uf": "MA",
+   "slug": "lagoa-do-mato",
+   "populacao": {
+    "valor": 10804,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2105989",
+   "nome": "Lajeado Novo",
+   "uf": "MA",
+   "slug": "lajeado-novo",
+   "populacao": {
+    "valor": 7236,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106003",
+   "nome": "Lima Campos",
+   "uf": "MA",
+   "slug": "lima-campos",
+   "populacao": {
+    "valor": 11560,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106102",
+   "nome": "Loreto",
+   "uf": "MA",
+   "slug": "loreto",
+   "populacao": {
+    "valor": 11891,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106201",
+   "nome": "Luís Domingues",
+   "uf": "MA",
+   "slug": "luis-domingues",
+   "populacao": {
+    "valor": 7379,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106300",
+   "nome": "Magalhães de Almeida",
+   "uf": "MA",
+   "slug": "magalhaes-de-almeida",
+   "populacao": {
+    "valor": 13873,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106326",
+   "nome": "Maracaçumé",
+   "uf": "MA",
+   "slug": "maracacume",
+   "populacao": {
+    "valor": 21768,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106359",
+   "nome": "Marajá do Sena",
+   "uf": "MA",
+   "slug": "maraja-do-sena",
+   "populacao": {
+    "valor": 7142,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106375",
+   "nome": "Maranhãozinho",
+   "uf": "MA",
+   "slug": "maranhaozinho",
+   "populacao": {
+    "valor": 14097,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106409",
+   "nome": "Mata Roma",
+   "uf": "MA",
+   "slug": "mata-roma",
+   "populacao": {
+    "valor": 17618,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106508",
+   "nome": "Matinha",
+   "uf": "MA",
+   "slug": "matinha",
+   "populacao": {
+    "valor": 22549,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106607",
+   "nome": "Matões",
+   "uf": "MA",
+   "slug": "matoes",
+   "populacao": {
+    "valor": 33350,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106631",
+   "nome": "Matões do Norte",
+   "uf": "MA",
+   "slug": "matoes-do-norte",
+   "populacao": {
+    "valor": 18087,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106672",
+   "nome": "Milagres do Maranhão",
+   "uf": "MA",
+   "slug": "milagres-do-maranhao",
+   "populacao": {
+    "valor": 9079,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106706",
+   "nome": "Mirador",
+   "uf": "MA",
+   "slug": "mirador",
+   "populacao": {
+    "valor": 21552,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106755",
+   "nome": "Miranda do Norte",
+   "uf": "MA",
+   "slug": "miranda-do-norte",
+   "populacao": {
+    "valor": 24371,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106805",
+   "nome": "Mirinzal",
+   "uf": "MA",
+   "slug": "mirinzal",
+   "populacao": {
+    "valor": 14298,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107001",
+   "nome": "Montes Altos",
+   "uf": "MA",
+   "slug": "montes-altos",
+   "populacao": {
+    "valor": 9304,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2106904",
+   "nome": "Monção",
+   "uf": "MA",
+   "slug": "moncao",
+   "populacao": {
+    "valor": 28526,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107100",
+   "nome": "Morros",
+   "uf": "MA",
+   "slug": "morros",
+   "populacao": {
+    "valor": 19033,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107209",
+   "nome": "Nina Rodrigues",
+   "uf": "MA",
+   "slug": "nina-rodrigues",
+   "populacao": {
+    "valor": 14621,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107258",
+   "nome": "Nova Colinas",
+   "uf": "MA",
+   "slug": "nova-colinas",
+   "populacao": {
+    "valor": 5152,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107308",
+   "nome": "Nova Iorque",
+   "uf": "MA",
+   "slug": "nova-iorque",
+   "populacao": {
+    "valor": 4405,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107357",
+   "nome": "Nova Olinda do Maranhão",
+   "uf": "MA",
+   "slug": "nova-olinda-do-maranhao",
+   "populacao": {
+    "valor": 14302,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107407",
+   "nome": "Olho d'Água das Cunhãs",
+   "uf": "MA",
+   "slug": "olho-d-agua-das-cunhas",
+   "populacao": {
+    "valor": 18281,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107456",
+   "nome": "Olinda Nova do Maranhão",
+   "uf": "MA",
+   "slug": "olinda-nova-do-maranhao",
+   "populacao": {
+    "valor": 13932,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107605",
+   "nome": "Palmeirândia",
+   "uf": "MA",
+   "slug": "palmeirandia",
+   "populacao": {
+    "valor": 21702,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107704",
+   "nome": "Paraibano",
+   "uf": "MA",
+   "slug": "paraibano",
+   "populacao": {
+    "valor": 18564,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107803",
+   "nome": "Parnarama",
+   "uf": "MA",
+   "slug": "parnarama",
+   "populacao": {
+    "valor": 32212,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107902",
+   "nome": "Passagem Franca",
+   "uf": "MA",
+   "slug": "passagem-franca",
+   "populacao": {
+    "valor": 17590,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108009",
+   "nome": "Pastos Bons",
+   "uf": "MA",
+   "slug": "pastos-bons",
+   "populacao": {
+    "valor": 19284,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108058",
+   "nome": "Paulino Neves",
+   "uf": "MA",
+   "slug": "paulino-neves",
+   "populacao": {
+    "valor": 17625,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108108",
+   "nome": "Paulo Ramos",
+   "uf": "MA",
+   "slug": "paulo-ramos",
+   "populacao": {
+    "valor": 20803,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2107506",
+   "nome": "Paço do Lumiar",
+   "uf": "MA",
+   "slug": "paco-do-lumiar",
+   "populacao": {
+    "valor": 153903,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108207",
+   "nome": "Pedreiras",
+   "uf": "MA",
+   "slug": "pedreiras",
+   "populacao": {
+    "valor": 38239,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108256",
+   "nome": "Pedro do Rosário",
+   "uf": "MA",
+   "slug": "pedro-do-rosario",
+   "populacao": {
+    "valor": 24989,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108306",
+   "nome": "Penalva",
+   "uf": "MA",
+   "slug": "penalva",
+   "populacao": {
+    "valor": 33463,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108405",
+   "nome": "Peri Mirim",
+   "uf": "MA",
+   "slug": "peri-mirim",
+   "populacao": {
+    "valor": 11187,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108454",
+   "nome": "Peritoró",
+   "uf": "MA",
+   "slug": "peritoro",
+   "populacao": {
+    "valor": 20896,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108504",
+   "nome": "Pindaré-Mirim",
+   "uf": "MA",
+   "slug": "pindare-mirim",
+   "populacao": {
+    "valor": 32560,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108603",
+   "nome": "Pinheiro",
+   "uf": "MA",
+   "slug": "pinheiro",
+   "populacao": {
+    "valor": 88241,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108702",
+   "nome": "Pio XII",
+   "uf": "MA",
+   "slug": "pio-xii",
+   "populacao": {
+    "valor": 22378,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108801",
+   "nome": "Pirapemas",
+   "uf": "MA",
+   "slug": "pirapemas",
+   "populacao": {
+    "valor": 18143,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109007",
+   "nome": "Porto Franco",
+   "uf": "MA",
+   "slug": "porto-franco",
+   "populacao": {
+    "valor": 24618,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109056",
+   "nome": "Porto Rico do Maranhão",
+   "uf": "MA",
+   "slug": "porto-rico-do-maranhao",
+   "populacao": {
+    "valor": 6092,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2108900",
+   "nome": "Poção de Pedras",
+   "uf": "MA",
+   "slug": "pocao-de-pedras",
+   "populacao": {
+    "valor": 17351,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109106",
+   "nome": "Presidente Dutra",
+   "uf": "MA",
+   "slug": "presidente-dutra",
+   "populacao": {
+    "valor": 46631,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109205",
+   "nome": "Presidente Juscelino",
+   "uf": "MA",
+   "slug": "presidente-juscelino",
+   "populacao": {
+    "valor": 11616,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109239",
+   "nome": "Presidente Médici",
+   "uf": "MA",
+   "slug": "presidente-medici",
+   "populacao": {
+    "valor": 4690,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109270",
+   "nome": "Presidente Sarney",
+   "uf": "MA",
+   "slug": "presidente-sarney",
+   "populacao": {
+    "valor": 17936,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109304",
+   "nome": "Presidente Vargas",
+   "uf": "MA",
+   "slug": "presidente-vargas",
+   "populacao": {
+    "valor": 10791,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109403",
+   "nome": "Primeira Cruz",
+   "uf": "MA",
+   "slug": "primeira-cruz",
+   "populacao": {
+    "valor": 13918,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109452",
+   "nome": "Raposa",
+   "uf": "MA",
+   "slug": "raposa",
+   "populacao": {
+    "valor": 32246,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109502",
+   "nome": "Riachão",
+   "uf": "MA",
+   "slug": "riachao",
+   "populacao": {
+    "valor": 22776,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109551",
+   "nome": "Ribamar Fiquene",
+   "uf": "MA",
+   "slug": "ribamar-fiquene",
+   "populacao": {
+    "valor": 7605,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2104552",
+   "nome": "Ribeirãozinho do Maranhão",
+   "uf": "MA",
+   "slug": "ribeiraozinho-do-maranhao",
+   "populacao": {
+    "valor": 19010,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109601",
+   "nome": "Rosário",
+   "uf": "MA",
+   "slug": "rosario",
+   "populacao": {
+    "valor": 39759,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109700",
+   "nome": "Sambaíba",
+   "uf": "MA",
+   "slug": "sambaiba",
+   "populacao": {
+    "valor": 6238,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109759",
+   "nome": "Santa Filomena do Maranhão",
+   "uf": "MA",
+   "slug": "santa-filomena-do-maranhao",
+   "populacao": {
+    "valor": 6828,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109809",
+   "nome": "Santa Helena",
+   "uf": "MA",
+   "slug": "santa-helena",
+   "populacao": {
+    "valor": 43278,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2109908",
+   "nome": "Santa Inês",
+   "uf": "MA",
+   "slug": "santa-ines",
+   "populacao": {
+    "valor": 88320,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110005",
+   "nome": "Santa Luzia",
+   "uf": "MA",
+   "slug": "santa-luzia",
+   "populacao": {
+    "valor": 58667,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110039",
+   "nome": "Santa Luzia do Paruá",
+   "uf": "MA",
+   "slug": "santa-luzia-do-parua",
+   "populacao": {
+    "valor": 24907,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110104",
+   "nome": "Santa Quitéria do Maranhão",
+   "uf": "MA",
+   "slug": "santa-quiteria-do-maranhao",
+   "populacao": {
+    "valor": 24501,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110203",
+   "nome": "Santa Rita",
+   "uf": "MA",
+   "slug": "santa-rita",
+   "populacao": {
+    "valor": 38625,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110237",
+   "nome": "Santana do Maranhão",
+   "uf": "MA",
+   "slug": "santana-do-maranhao",
+   "populacao": {
+    "valor": 10744,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110278",
+   "nome": "Santo Amaro do Maranhão",
+   "uf": "MA",
+   "slug": "santo-amaro-do-maranhao",
+   "populacao": {
+    "valor": 14294,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110302",
+   "nome": "Santo Antônio dos Lopes",
+   "uf": "MA",
+   "slug": "santo-antonio-dos-lopes",
+   "populacao": {
+    "valor": 14632,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111722",
+   "nome": "Satubinha",
+   "uf": "MA",
+   "slug": "satubinha",
+   "populacao": {
+    "valor": 8770,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111748",
+   "nome": "Senador Alexandre Costa",
+   "uf": "MA",
+   "slug": "senador-alexandre-costa",
+   "populacao": {
+    "valor": 10449,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111763",
+   "nome": "Senador La Rocque",
+   "uf": "MA",
+   "slug": "senador-la-rocque",
+   "populacao": {
+    "valor": 15052,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111789",
+   "nome": "Serrano do Maranhão",
+   "uf": "MA",
+   "slug": "serrano-do-maranhao",
+   "populacao": {
+    "valor": 10488,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111904",
+   "nome": "Sucupira do Norte",
+   "uf": "MA",
+   "slug": "sucupira-do-norte",
+   "populacao": {
+    "valor": 10470,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111953",
+   "nome": "Sucupira do Riachão",
+   "uf": "MA",
+   "slug": "sucupira-do-riachao",
+   "populacao": {
+    "valor": 5076,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110401",
+   "nome": "São Benedito do Rio Preto",
+   "uf": "MA",
+   "slug": "sao-benedito-do-rio-preto",
+   "populacao": {
+    "valor": 18825,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110500",
+   "nome": "São Bento",
+   "uf": "MA",
+   "slug": "sao-bento",
+   "populacao": {
+    "valor": 48280,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110609",
+   "nome": "São Bernardo",
+   "uf": "MA",
+   "slug": "sao-bernardo",
+   "populacao": {
+    "valor": 27930,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110658",
+   "nome": "São Domingos do Azeitão",
+   "uf": "MA",
+   "slug": "sao-domingos-do-azeitao",
+   "populacao": {
+    "valor": 8255,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110708",
+   "nome": "São Domingos do Maranhão",
+   "uf": "MA",
+   "slug": "sao-domingos-do-maranhao",
+   "populacao": {
+    "valor": 35269,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110856",
+   "nome": "São Francisco do Brejão",
+   "uf": "MA",
+   "slug": "sao-francisco-do-brejao",
+   "populacao": {
+    "valor": 9184,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110906",
+   "nome": "São Francisco do Maranhão",
+   "uf": "MA",
+   "slug": "sao-francisco-do-maranhao",
+   "populacao": {
+    "valor": 12367,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2110807",
+   "nome": "São Félix de Balsas",
+   "uf": "MA",
+   "slug": "sao-felix-de-balsas",
+   "populacao": {
+    "valor": 4487,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111201",
+   "nome": "São José de Ribamar",
+   "uf": "MA",
+   "slug": "sao-jose-de-ribamar",
+   "populacao": {
+    "valor": 260695,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111250",
+   "nome": "São José dos Basílios",
+   "uf": "MA",
+   "slug": "sao-jose-dos-basilios",
+   "populacao": {
+    "valor": 7087,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111003",
+   "nome": "São João Batista",
+   "uf": "MA",
+   "slug": "sao-joao-batista",
+   "populacao": {
+    "valor": 18871,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111029",
+   "nome": "São João do Carú",
+   "uf": "MA",
+   "slug": "sao-joao-do-caru",
+   "populacao": {
+    "valor": 12305,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111052",
+   "nome": "São João do Paraíso",
+   "uf": "MA",
+   "slug": "sao-joao-do-paraiso",
+   "populacao": {
+    "valor": 10078,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111078",
+   "nome": "São João do Soter",
+   "uf": "MA",
+   "slug": "sao-joao-do-soter",
+   "populacao": {
+    "valor": 17252,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111102",
+   "nome": "São João dos Patos",
+   "uf": "MA",
+   "slug": "sao-joao-dos-patos",
+   "populacao": {
+    "valor": 25926,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111300",
+   "nome": "São Luís",
+   "uf": "MA",
+   "slug": "sao-luis",
+   "populacao": {
+    "valor": 1090229,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111409",
+   "nome": "São Luís Gonzaga do Maranhão",
+   "uf": "MA",
+   "slug": "sao-luis-gonzaga-do-maranhao",
+   "populacao": {
+    "valor": 18097,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111508",
+   "nome": "São Mateus do Maranhão",
+   "uf": "MA",
+   "slug": "sao-mateus-do-maranhao",
+   "populacao": {
+    "valor": 40191,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111532",
+   "nome": "São Pedro da Água Branca",
+   "uf": "MA",
+   "slug": "sao-pedro-da-agua-branca",
+   "populacao": {
+    "valor": 14829,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111573",
+   "nome": "São Pedro dos Crentes",
+   "uf": "MA",
+   "slug": "sao-pedro-dos-crentes",
+   "populacao": {
+    "valor": 6018,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111607",
+   "nome": "São Raimundo das Mangabeiras",
+   "uf": "MA",
+   "slug": "sao-raimundo-das-mangabeiras",
+   "populacao": {
+    "valor": 19184,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111631",
+   "nome": "São Raimundo do Doca Bezerra",
+   "uf": "MA",
+   "slug": "sao-raimundo-do-doca-bezerra",
+   "populacao": {
+    "valor": 5755,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111672",
+   "nome": "São Roberto",
+   "uf": "MA",
+   "slug": "sao-roberto",
+   "populacao": {
+    "valor": 4554,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111706",
+   "nome": "São Vicente Ferrer",
+   "uf": "MA",
+   "slug": "sao-vicente-ferrer",
+   "populacao": {
+    "valor": 19848,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2111805",
+   "nome": "Sítio Novo",
+   "uf": "MA",
+   "slug": "sitio-novo",
+   "populacao": {
+    "valor": 17470,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112001",
+   "nome": "Tasso Fragoso",
+   "uf": "MA",
+   "slug": "tasso-fragoso",
+   "populacao": {
+    "valor": 9150,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112100",
+   "nome": "Timbiras",
+   "uf": "MA",
+   "slug": "timbiras",
+   "populacao": {
+    "valor": 27314,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112209",
+   "nome": "Timon",
+   "uf": "MA",
+   "slug": "timon",
+   "populacao": {
+    "valor": 183123,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112233",
+   "nome": "Trizidela do Vale",
+   "uf": "MA",
+   "slug": "trizidela-do-vale",
+   "populacao": {
+    "valor": 23137,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112274",
+   "nome": "Tufilândia",
+   "uf": "MA",
+   "slug": "tufilandia",
+   "populacao": {
+    "valor": 5634,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112308",
+   "nome": "Tuntum",
+   "uf": "MA",
+   "slug": "tuntum",
+   "populacao": {
+    "valor": 37331,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112407",
+   "nome": "Turiaçu",
+   "uf": "MA",
+   "slug": "turiacu",
+   "populacao": {
+    "valor": 39070,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112456",
+   "nome": "Turilândia",
+   "uf": "MA",
+   "slug": "turilandia",
+   "populacao": {
+    "valor": 33383,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112506",
+   "nome": "Tutóia",
+   "uf": "MA",
+   "slug": "tutoia",
+   "populacao": {
+    "valor": 55107,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112605",
+   "nome": "Urbano Santos",
+   "uf": "MA",
+   "slug": "urbano-santos",
+   "populacao": {
+    "valor": 34216,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112704",
+   "nome": "Vargem Grande",
+   "uf": "MA",
+   "slug": "vargem-grande",
+   "populacao": {
+    "valor": 44359,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112803",
+   "nome": "Viana",
+   "uf": "MA",
+   "slug": "viana",
+   "populacao": {
+    "valor": 53229,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112852",
+   "nome": "Vila Nova dos Martírios",
+   "uf": "MA",
+   "slug": "vila-nova-dos-martirios",
+   "populacao": {
+    "valor": 10549,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2113009",
+   "nome": "Vitorino Freire",
+   "uf": "MA",
+   "slug": "vitorino-freire",
+   "populacao": {
+    "valor": 31933,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2112902",
+   "nome": "Vitória do Mearim",
+   "uf": "MA",
+   "slug": "vitoria-do-mearim",
+   "populacao": {
+    "valor": 31866,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2114007",
+   "nome": "Zé Doca",
+   "uf": "MA",
+   "slug": "ze-doca",
+   "populacao": {
+    "valor": 41704,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2100154",
+   "nome": "Água Doce do Maranhão",
+   "uf": "MA",
+   "slug": "agua-doce-do-maranhao",
+   "populacao": {
+    "valor": 12474,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

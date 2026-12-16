@@ -1,0 +1,74 @@
+{
+ "uf": "PI",
+ "coletadoEm": "2026-12-15T17:53:07-04:00",
+ "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
+ "municipios": {
+  "2211001": {
+   "ibge": "2211001",
+   "nome": "Teresina",
+   "uf": "PI",
+   "status": "entregue",
+   "rreo": {
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 905692,
+    "receitaRealizada": 4674356292.73,
+    "despesaEmpenhada": 4800832497.18,
+    "despesaLiquidada": 4365034930.71,
+    "despesaPaga": 4270913548.22,
+    "receitaCorrenteLiquida": 5083814709.24,
+    "saude": {
+     "valorApurado": 807727898.62,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 30.19,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 689455922.48,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 24.76,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 520299871.03,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 92.11,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2211001&no_anexo=RREO-Anexo%2014"
+   },
+   "rgf": {
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 2231942119.55,
+     "percentualRclDeclarado": 45.35,
+     "rclAjustada": 4922095235.72,
+     "limiteMaximoValor": 2657931427.29,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 2525034855.93,
+     "limiteAlertaValor": 2392138284.56
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2211001&no_anexo=RGF-Anexo%2001"
+   },
+   "coletadoEm": "2026-12-15T17:53:03-04:00",
+   "duracaoSegundos": 1.75
+  }
+ }
+}

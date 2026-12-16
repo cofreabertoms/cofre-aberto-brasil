@@ -1,0 +1,5430 @@
+{
+ "uf": "BA",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "2900207",
+   "nome": "Abaré",
+   "uf": "BA",
+   "slug": "abare",
+   "populacao": {
+    "valor": 18303,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2900108",
+   "nome": "Abaíra",
+   "uf": "BA",
+   "slug": "abaira",
+   "populacao": {
+    "valor": 7366,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2900306",
+   "nome": "Acajutiba",
+   "uf": "BA",
+   "slug": "acajutiba",
+   "populacao": {
+    "valor": 14187,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2900355",
+   "nome": "Adustina",
+   "uf": "BA",
+   "slug": "adustina",
+   "populacao": {
+    "valor": 14470,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2900603",
+   "nome": "Aiquara",
+   "uf": "BA",
+   "slug": "aiquara",
+   "populacao": {
+    "valor": 4627,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2900702",
+   "nome": "Alagoinhas",
+   "uf": "BA",
+   "slug": "alagoinhas",
+   "populacao": {
+    "valor": 161682,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2900801",
+   "nome": "Alcobaça",
+   "uf": "BA",
+   "slug": "alcobaca",
+   "populacao": {
+    "valor": 25769,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2900900",
+   "nome": "Almadina",
+   "uf": "BA",
+   "slug": "almadina",
+   "populacao": {
+    "valor": 5267,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901007",
+   "nome": "Amargosa",
+   "uf": "BA",
+   "slug": "amargosa",
+   "populacao": {
+    "valor": 38656,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901106",
+   "nome": "Amélia Rodrigues",
+   "uf": "BA",
+   "slug": "amelia-rodrigues",
+   "populacao": {
+    "valor": 24814,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901155",
+   "nome": "América Dourada",
+   "uf": "BA",
+   "slug": "america-dourada",
+   "populacao": {
+    "valor": 15566,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901205",
+   "nome": "Anagé",
+   "uf": "BA",
+   "slug": "anage",
+   "populacao": {
+    "valor": 26772,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901304",
+   "nome": "Andaraí",
+   "uf": "BA",
+   "slug": "andarai",
+   "populacao": {
+    "valor": 13557,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901353",
+   "nome": "Andorinha",
+   "uf": "BA",
+   "slug": "andorinha",
+   "populacao": {
+    "valor": 15496,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901403",
+   "nome": "Angical",
+   "uf": "BA",
+   "slug": "angical",
+   "populacao": {
+    "valor": 14183,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901502",
+   "nome": "Anguera",
+   "uf": "BA",
+   "slug": "anguera",
+   "populacao": {
+    "valor": 11521,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901601",
+   "nome": "Antas",
+   "uf": "BA",
+   "slug": "antas",
+   "populacao": {
+    "valor": 14915,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901700",
+   "nome": "Antônio Cardoso",
+   "uf": "BA",
+   "slug": "antonio-cardoso",
+   "populacao": {
+    "valor": 11494,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901809",
+   "nome": "Antônio Gonçalves",
+   "uf": "BA",
+   "slug": "antonio-goncalves",
+   "populacao": {
+    "valor": 11258,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901908",
+   "nome": "Aporá",
+   "uf": "BA",
+   "slug": "apora",
+   "populacao": {
+    "valor": 16344,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2901957",
+   "nome": "Apuarema",
+   "uf": "BA",
+   "slug": "apuarema",
+   "populacao": {
+    "valor": 7090,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902005",
+   "nome": "Aracatu",
+   "uf": "BA",
+   "slug": "aracatu",
+   "populacao": {
+    "valor": 14456,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902104",
+   "nome": "Araci",
+   "uf": "BA",
+   "slug": "araci",
+   "populacao": {
+    "valor": 50282,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902203",
+   "nome": "Aramari",
+   "uf": "BA",
+   "slug": "aramari",
+   "populacao": {
+    "valor": 10091,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902252",
+   "nome": "Arataca",
+   "uf": "BA",
+   "slug": "arataca",
+   "populacao": {
+    "valor": 10405,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902302",
+   "nome": "Aratuípe",
+   "uf": "BA",
+   "slug": "aratuipe",
+   "populacao": {
+    "valor": 9003,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902054",
+   "nome": "Araçás",
+   "uf": "BA",
+   "slug": "aracas",
+   "populacao": {
+    "valor": 11960,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902401",
+   "nome": "Aurelino Leal",
+   "uf": "BA",
+   "slug": "aurelino-leal",
+   "populacao": {
+    "valor": 11276,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902500",
+   "nome": "Baianópolis",
+   "uf": "BA",
+   "slug": "baianopolis",
+   "populacao": {
+    "valor": 14163,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902609",
+   "nome": "Baixa Grande",
+   "uf": "BA",
+   "slug": "baixa-grande",
+   "populacao": {
+    "valor": 18579,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902658",
+   "nome": "Banzaê",
+   "uf": "BA",
+   "slug": "banzae",
+   "populacao": {
+    "valor": 12270,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902708",
+   "nome": "Barra",
+   "uf": "BA",
+   "slug": "barra",
+   "populacao": {
+    "valor": 53745,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902807",
+   "nome": "Barra da Estiva",
+   "uf": "BA",
+   "slug": "barra-da-estiva",
+   "populacao": {
+    "valor": 27890,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2902906",
+   "nome": "Barra do Choça",
+   "uf": "BA",
+   "slug": "barra-do-choca",
+   "populacao": {
+    "valor": 38671,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903003",
+   "nome": "Barra do Mendes",
+   "uf": "BA",
+   "slug": "barra-do-mendes",
+   "populacao": {
+    "valor": 14404,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903102",
+   "nome": "Barra do Rocha",
+   "uf": "BA",
+   "slug": "barra-do-rocha",
+   "populacao": {
+    "valor": 5878,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903201",
+   "nome": "Barreiras",
+   "uf": "BA",
+   "slug": "barreiras",
+   "populacao": {
+    "valor": 172521,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903235",
+   "nome": "Barro Alto",
+   "uf": "BA",
+   "slug": "barro-alto",
+   "populacao": {
+    "valor": 13932,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903300",
+   "nome": "Barro Preto",
+   "uf": "BA",
+   "slug": "barro-preto",
+   "populacao": {
+    "valor": 5909,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903276",
+   "nome": "Barrocas",
+   "uf": "BA",
+   "slug": "barrocas",
+   "populacao": {
+    "valor": 15814,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903409",
+   "nome": "Belmonte",
+   "uf": "BA",
+   "slug": "belmonte",
+   "populacao": {
+    "valor": 20490,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903508",
+   "nome": "Belo Campo",
+   "uf": "BA",
+   "slug": "belo-campo",
+   "populacao": {
+    "valor": 19104,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903607",
+   "nome": "Biritinga",
+   "uf": "BA",
+   "slug": "biritinga",
+   "populacao": {
+    "valor": 15599,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903706",
+   "nome": "Boa Nova",
+   "uf": "BA",
+   "slug": "boa-nova",
+   "populacao": {
+    "valor": 13587,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903805",
+   "nome": "Boa Vista do Tupim",
+   "uf": "BA",
+   "slug": "boa-vista-do-tupim",
+   "populacao": {
+    "valor": 17221,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903904",
+   "nome": "Bom Jesus da Lapa",
+   "uf": "BA",
+   "slug": "bom-jesus-da-lapa",
+   "populacao": {
+    "valor": 68869,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2903953",
+   "nome": "Bom Jesus da Serra",
+   "uf": "BA",
+   "slug": "bom-jesus-da-serra",
+   "populacao": {
+    "valor": 10010,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904001",
+   "nome": "Boninal",
+   "uf": "BA",
+   "slug": "boninal",
+   "populacao": {
+    "valor": 14143,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904050",
+   "nome": "Bonito",
+   "uf": "BA",
+   "slug": "bonito",
+   "populacao": {
+    "valor": 16453,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904100",
+   "nome": "Boquira",
+   "uf": "BA",
+   "slug": "boquira",
+   "populacao": {
+    "valor": 19723,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904209",
+   "nome": "Botuporã",
+   "uf": "BA",
+   "slug": "botupora",
+   "populacao": {
+    "valor": 11443,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904407",
+   "nome": "Brejolândia",
+   "uf": "BA",
+   "slug": "brejolandia",
+   "populacao": {
+    "valor": 9344,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904308",
+   "nome": "Brejões",
+   "uf": "BA",
+   "slug": "brejoes",
+   "populacao": {
+    "valor": 13195,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904506",
+   "nome": "Brotas de Macaúbas",
+   "uf": "BA",
+   "slug": "brotas-de-macaubas",
+   "populacao": {
+    "valor": 12190,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904605",
+   "nome": "Brumado",
+   "uf": "BA",
+   "slug": "brumado",
+   "populacao": {
+    "valor": 74617,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904704",
+   "nome": "Buerarema",
+   "uf": "BA",
+   "slug": "buerarema",
+   "populacao": {
+    "valor": 14853,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904753",
+   "nome": "Buritirama",
+   "uf": "BA",
+   "slug": "buritirama",
+   "populacao": {
+    "valor": 20230,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904803",
+   "nome": "Caatiba",
+   "uf": "BA",
+   "slug": "caatiba",
+   "populacao": {
+    "valor": 6041,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904852",
+   "nome": "Cabaceiras do Paraguaçu",
+   "uf": "BA",
+   "slug": "cabaceiras-do-paraguacu",
+   "populacao": {
+    "valor": 17009,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2904902",
+   "nome": "Cachoeira",
+   "uf": "BA",
+   "slug": "cachoeira",
+   "populacao": {
+    "valor": 30450,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905008",
+   "nome": "Caculé",
+   "uf": "BA",
+   "slug": "cacule",
+   "populacao": {
+    "valor": 23336,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905156",
+   "nome": "Caetanos",
+   "uf": "BA",
+   "slug": "caetanos",
+   "populacao": {
+    "valor": 11370,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905206",
+   "nome": "Caetité",
+   "uf": "BA",
+   "slug": "caetite",
+   "populacao": {
+    "valor": 54852,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905305",
+   "nome": "Cafarnaum",
+   "uf": "BA",
+   "slug": "cafarnaum",
+   "populacao": {
+    "valor": 18073,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905404",
+   "nome": "Cairu",
+   "uf": "BA",
+   "slug": "cairu",
+   "populacao": {
+    "valor": 18662,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905503",
+   "nome": "Caldeirão Grande",
+   "uf": "BA",
+   "slug": "caldeirao-grande",
+   "populacao": {
+    "valor": 13626,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905602",
+   "nome": "Camacan",
+   "uf": "BA",
+   "slug": "camacan",
+   "populacao": {
+    "valor": 22239,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905800",
+   "nome": "Camamu",
+   "uf": "BA",
+   "slug": "camamu",
+   "populacao": {
+    "valor": 31621,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905701",
+   "nome": "Camaçari",
+   "uf": "BA",
+   "slug": "camacari",
+   "populacao": {
+    "valor": 323676,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905909",
+   "nome": "Campo Alegre de Lourdes",
+   "uf": "BA",
+   "slug": "campo-alegre-de-lourdes",
+   "populacao": {
+    "valor": 32613,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906006",
+   "nome": "Campo Formoso",
+   "uf": "BA",
+   "slug": "campo-formoso",
+   "populacao": {
+    "valor": 75311,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906204",
+   "nome": "Canarana",
+   "uf": "BA",
+   "slug": "canarana",
+   "populacao": {
+    "valor": 25024,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906303",
+   "nome": "Canavieiras",
+   "uf": "BA",
+   "slug": "canavieiras",
+   "populacao": {
+    "valor": 34437,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906402",
+   "nome": "Candeal",
+   "uf": "BA",
+   "slug": "candeal",
+   "populacao": {
+    "valor": 7914,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906501",
+   "nome": "Candeias",
+   "uf": "BA",
+   "slug": "candeias",
+   "populacao": {
+    "valor": 74645,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906600",
+   "nome": "Candiba",
+   "uf": "BA",
+   "slug": "candiba",
+   "populacao": {
+    "valor": 13410,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906808",
+   "nome": "Cansanção",
+   "uf": "BA",
+   "slug": "cansancao",
+   "populacao": {
+    "valor": 39878,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906824",
+   "nome": "Canudos",
+   "uf": "BA",
+   "slug": "canudos",
+   "populacao": {
+    "valor": 16722,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906105",
+   "nome": "Canápolis",
+   "uf": "BA",
+   "slug": "canapolis",
+   "populacao": {
+    "valor": 10668,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906857",
+   "nome": "Capela do Alto Alegre",
+   "uf": "BA",
+   "slug": "capela-do-alto-alegre",
+   "populacao": {
+    "valor": 11016,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906873",
+   "nome": "Capim Grosso",
+   "uf": "BA",
+   "slug": "capim-grosso",
+   "populacao": {
+    "valor": 35627,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906907",
+   "nome": "Caravelas",
+   "uf": "BA",
+   "slug": "caravelas",
+   "populacao": {
+    "valor": 21719,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906899",
+   "nome": "Caraíbas",
+   "uf": "BA",
+   "slug": "caraibas",
+   "populacao": {
+    "valor": 10258,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907004",
+   "nome": "Cardeal da Silva",
+   "uf": "BA",
+   "slug": "cardeal-da-silva",
+   "populacao": {
+    "valor": 8632,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907103",
+   "nome": "Carinhanha",
+   "uf": "BA",
+   "slug": "carinhanha",
+   "populacao": {
+    "valor": 30498,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907202",
+   "nome": "Casa Nova",
+   "uf": "BA",
+   "slug": "casa-nova",
+   "populacao": {
+    "valor": 76416,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907301",
+   "nome": "Castro Alves",
+   "uf": "BA",
+   "slug": "castro-alves",
+   "populacao": {
+    "valor": 25468,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907400",
+   "nome": "Catolândia",
+   "uf": "BA",
+   "slug": "catolandia",
+   "populacao": {
+    "valor": 3566,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907509",
+   "nome": "Catu",
+   "uf": "BA",
+   "slug": "catu",
+   "populacao": {
+    "valor": 50068,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907558",
+   "nome": "Caturama",
+   "uf": "BA",
+   "slug": "caturama",
+   "populacao": {
+    "valor": 9127,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2905107",
+   "nome": "Caém",
+   "uf": "BA",
+   "slug": "caem",
+   "populacao": {
+    "valor": 10736,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907608",
+   "nome": "Central",
+   "uf": "BA",
+   "slug": "central",
+   "populacao": {
+    "valor": 16844,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907707",
+   "nome": "Chorrochó",
+   "uf": "BA",
+   "slug": "chorrocho",
+   "populacao": {
+    "valor": 10932,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907905",
+   "nome": "Cipó",
+   "uf": "BA",
+   "slug": "cipo",
+   "populacao": {
+    "valor": 17910,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2908002",
+   "nome": "Coaraci",
+   "uf": "BA",
+   "slug": "coaraci",
+   "populacao": {
+    "valor": 17460,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2908101",
+   "nome": "Cocos",
+   "uf": "BA",
+   "slug": "cocos",
+   "populacao": {
+    "valor": 19926,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2908200",
+   "nome": "Conceição da Feira",
+   "uf": "BA",
+   "slug": "conceicao-da-feira",
+   "populacao": {
+    "valor": 21556,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2908309",
+   "nome": "Conceição do Almeida",
+   "uf": "BA",
+   "slug": "conceicao-do-almeida",
+   "populacao": {
+    "valor": 16087,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2908408",
+   "nome": "Conceição do Coité",
+   "uf": "BA",
+   "slug": "conceicao-do-coite",
+   "populacao": {
+    "valor": 71860,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2908507",
+   "nome": "Conceição do Jacuípe",
+   "uf": "BA",
+   "slug": "conceicao-do-jacuipe",
+   "populacao": {
+    "valor": 37816,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2908606",
+   "nome": "Conde",
+   "uf": "BA",
+   "slug": "conde",
+   "populacao": {
+    "valor": 24484,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2908705",
+   "nome": "Condeúba",
+   "uf": "BA",
+   "slug": "condeuba",
+   "populacao": {
+    "valor": 17563,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2908804",
+   "nome": "Contendas do Sincorá",
+   "uf": "BA",
+   "slug": "contendas-do-sincora",
+   "populacao": {
+    "valor": 4506,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2908903",
+   "nome": "Coração de Maria",
+   "uf": "BA",
+   "slug": "coracao-de-maria",
+   "populacao": {
+    "valor": 28544,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2909000",
+   "nome": "Cordeiros",
+   "uf": "BA",
+   "slug": "cordeiros",
+   "populacao": {
+    "valor": 7735,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2909109",
+   "nome": "Coribe",
+   "uf": "BA",
+   "slug": "coribe",
+   "populacao": {
+    "valor": 14444,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2909208",
+   "nome": "Coronel João Sá",
+   "uf": "BA",
+   "slug": "coronel-joao-sa",
+   "populacao": {
+    "valor": 17602,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2909307",
+   "nome": "Correntina",
+   "uf": "BA",
+   "slug": "correntina",
+   "populacao": {
+    "valor": 34347,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2909406",
+   "nome": "Cotegipe",
+   "uf": "BA",
+   "slug": "cotegipe",
+   "populacao": {
+    "valor": 13451,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2909505",
+   "nome": "Cravolândia",
+   "uf": "BA",
+   "slug": "cravolandia",
+   "populacao": {
+    "valor": 4463,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2909703",
+   "nome": "Cristópolis",
+   "uf": "BA",
+   "slug": "cristopolis",
+   "populacao": {
+    "valor": 14585,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2909604",
+   "nome": "Crisópolis",
+   "uf": "BA",
+   "slug": "crisopolis",
+   "populacao": {
+    "valor": 20348,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2909802",
+   "nome": "Cruz das Almas",
+   "uf": "BA",
+   "slug": "cruz-das-almas",
+   "populacao": {
+    "valor": 63437,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2909901",
+   "nome": "Curaçá",
+   "uf": "BA",
+   "slug": "curaca",
+   "populacao": {
+    "valor": 36220,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2906709",
+   "nome": "Cândido Sales",
+   "uf": "BA",
+   "slug": "candido-sales",
+   "populacao": {
+    "valor": 26472,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2907806",
+   "nome": "Cícero Dantas",
+   "uf": "BA",
+   "slug": "cicero-dantas",
+   "populacao": {
+    "valor": 32314,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910057",
+   "nome": "Dias d'Ávila",
+   "uf": "BA",
+   "slug": "dias-d-avila",
+   "populacao": {
+    "valor": 75516,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910107",
+   "nome": "Dom Basílio",
+   "uf": "BA",
+   "slug": "dom-basilio",
+   "populacao": {
+    "valor": 12348,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910206",
+   "nome": "Dom Macedo Costa",
+   "uf": "BA",
+   "slug": "dom-macedo-costa",
+   "populacao": {
+    "valor": 4627,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910008",
+   "nome": "Dário Meira",
+   "uf": "BA",
+   "slug": "dario-meira",
+   "populacao": {
+    "valor": 11316,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910305",
+   "nome": "Elísio Medrado",
+   "uf": "BA",
+   "slug": "elisio-medrado",
+   "populacao": {
+    "valor": 8071,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910404",
+   "nome": "Encruzilhada",
+   "uf": "BA",
+   "slug": "encruzilhada",
+   "populacao": {
+    "valor": 19373,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910503",
+   "nome": "Entre Rios",
+   "uf": "BA",
+   "slug": "entre-rios",
+   "populacao": {
+    "valor": 39880,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910602",
+   "nome": "Esplanada",
+   "uf": "BA",
+   "slug": "esplanada",
+   "populacao": {
+    "valor": 34179,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910701",
+   "nome": "Euclides da Cunha",
+   "uf": "BA",
+   "slug": "euclides-da-cunha",
+   "populacao": {
+    "valor": 64969,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910727",
+   "nome": "Eunápolis",
+   "uf": "BA",
+   "slug": "eunapolis",
+   "populacao": {
+    "valor": 121577,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910776",
+   "nome": "Feira da Mata",
+   "uf": "BA",
+   "slug": "feira-da-mata",
+   "populacao": {
+    "valor": 5838,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910800",
+   "nome": "Feira de Santana",
+   "uf": "BA",
+   "slug": "feira-de-santana",
+   "populacao": {
+    "valor": 663408,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910859",
+   "nome": "Filadélfia",
+   "uf": "BA",
+   "slug": "filadelfia",
+   "populacao": {
+    "valor": 18694,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910909",
+   "nome": "Firmino Alves",
+   "uf": "BA",
+   "slug": "firmino-alves",
+   "populacao": {
+    "valor": 4981,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911006",
+   "nome": "Floresta Azul",
+   "uf": "BA",
+   "slug": "floresta-azul",
+   "populacao": {
+    "valor": 11466,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911105",
+   "nome": "Formosa do Rio Preto",
+   "uf": "BA",
+   "slug": "formosa-do-rio-preto",
+   "populacao": {
+    "valor": 27700,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2910750",
+   "nome": "Fátima",
+   "uf": "BA",
+   "slug": "fatima",
+   "populacao": {
+    "valor": 18489,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911204",
+   "nome": "Gandu",
+   "uf": "BA",
+   "slug": "gandu",
+   "populacao": {
+    "valor": 34154,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911253",
+   "nome": "Gavião",
+   "uf": "BA",
+   "slug": "gaviao",
+   "populacao": {
+    "valor": 4485,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911303",
+   "nome": "Gentio do Ouro",
+   "uf": "BA",
+   "slug": "gentio-do-ouro",
+   "populacao": {
+    "valor": 11287,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911402",
+   "nome": "Glória",
+   "uf": "BA",
+   "slug": "gloria",
+   "populacao": {
+    "valor": 16139,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911501",
+   "nome": "Gongogi",
+   "uf": "BA",
+   "slug": "gongogi",
+   "populacao": {
+    "valor": 5399,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911600",
+   "nome": "Governador Mangabeira",
+   "uf": "BA",
+   "slug": "governador-mangabeira",
+   "populacao": {
+    "valor": 21387,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911659",
+   "nome": "Guajeru",
+   "uf": "BA",
+   "slug": "guajeru",
+   "populacao": {
+    "valor": 8136,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911709",
+   "nome": "Guanambi",
+   "uf": "BA",
+   "slug": "guanambi",
+   "populacao": {
+    "valor": 93873,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911808",
+   "nome": "Guaratinga",
+   "uf": "BA",
+   "slug": "guaratinga",
+   "populacao": {
+    "valor": 19360,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911857",
+   "nome": "Heliópolis",
+   "uf": "BA",
+   "slug": "heliopolis",
+   "populacao": {
+    "valor": 13040,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2911907",
+   "nome": "Iaçu",
+   "uf": "BA",
+   "slug": "iacu",
+   "populacao": {
+    "valor": 25299,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2912004",
+   "nome": "Ibiassucê",
+   "uf": "BA",
+   "slug": "ibiassuce",
+   "populacao": {
+    "valor": 10739,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2912103",
+   "nome": "Ibicaraí",
+   "uf": "BA",
+   "slug": "ibicarai",
+   "populacao": {
+    "valor": 22067,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2912202",
+   "nome": "Ibicoara",
+   "uf": "BA",
+   "slug": "ibicoara",
+   "populacao": {
+    "valor": 21952,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2912301",
+   "nome": "Ibicuí",
+   "uf": "BA",
+   "slug": "ibicui",
+   "populacao": {
+    "valor": 14236,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2912400",
+   "nome": "Ibipeba",
+   "uf": "BA",
+   "slug": "ibipeba",
+   "populacao": {
+    "valor": 17139,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2912509",
+   "nome": "Ibipitanga",
+   "uf": "BA",
+   "slug": "ibipitanga",
+   "populacao": {
+    "valor": 14318,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2912608",
+   "nome": "Ibiquera",
+   "uf": "BA",
+   "slug": "ibiquera",
+   "populacao": {
+    "valor": 3829,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2912707",
+   "nome": "Ibirapitanga",
+   "uf": "BA",
+   "slug": "ibirapitanga",
+   "populacao": {
+    "valor": 27029,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2912806",
+   "nome": "Ibirapuã",
+   "uf": "BA",
+   "slug": "ibirapua",
+   "populacao": {
+    "valor": 9332,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2912905",
+   "nome": "Ibirataia",
+   "uf": "BA",
+   "slug": "ibirataia",
+   "populacao": {
+    "valor": 19379,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913002",
+   "nome": "Ibitiara",
+   "uf": "BA",
+   "slug": "ibitiara",
+   "populacao": {
+    "valor": 15036,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913101",
+   "nome": "Ibititá",
+   "uf": "BA",
+   "slug": "ibitita",
+   "populacao": {
+    "valor": 17525,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913200",
+   "nome": "Ibotirama",
+   "uf": "BA",
+   "slug": "ibotirama",
+   "populacao": {
+    "valor": 27771,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913309",
+   "nome": "Ichu",
+   "uf": "BA",
+   "slug": "ichu",
+   "populacao": {
+    "valor": 6439,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913408",
+   "nome": "Igaporã",
+   "uf": "BA",
+   "slug": "igapora",
+   "populacao": {
+    "valor": 16088,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913457",
+   "nome": "Igrapiúna",
+   "uf": "BA",
+   "slug": "igrapiuna",
+   "populacao": {
+    "valor": 13477,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913507",
+   "nome": "Iguaí",
+   "uf": "BA",
+   "slug": "iguai",
+   "populacao": {
+    "valor": 21677,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913606",
+   "nome": "Ilhéus",
+   "uf": "BA",
+   "slug": "ilheus",
+   "populacao": {
+    "valor": 189259,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913705",
+   "nome": "Inhambupe",
+   "uf": "BA",
+   "slug": "inhambupe",
+   "populacao": {
+    "valor": 35384,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913804",
+   "nome": "Ipecaetá",
+   "uf": "BA",
+   "slug": "ipecaeta",
+   "populacao": {
+    "valor": 13973,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2913903",
+   "nome": "Ipiaú",
+   "uf": "BA",
+   "slug": "ipiau",
+   "populacao": {
+    "valor": 42359,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914000",
+   "nome": "Ipirá",
+   "uf": "BA",
+   "slug": "ipira",
+   "populacao": {
+    "valor": 59183,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914109",
+   "nome": "Ipupiara",
+   "uf": "BA",
+   "slug": "ipupiara",
+   "populacao": {
+    "valor": 10377,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914208",
+   "nome": "Irajuba",
+   "uf": "BA",
+   "slug": "irajuba",
+   "populacao": {
+    "valor": 6211,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914307",
+   "nome": "Iramaia",
+   "uf": "BA",
+   "slug": "iramaia",
+   "populacao": {
+    "valor": 11018,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914406",
+   "nome": "Iraquara",
+   "uf": "BA",
+   "slug": "iraquara",
+   "populacao": {
+    "valor": 24901,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914505",
+   "nome": "Irará",
+   "uf": "BA",
+   "slug": "irara",
+   "populacao": {
+    "valor": 29630,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914604",
+   "nome": "Irecê",
+   "uf": "BA",
+   "slug": "irece",
+   "populacao": {
+    "valor": 79105,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914653",
+   "nome": "Itabela",
+   "uf": "BA",
+   "slug": "itabela",
+   "populacao": {
+    "valor": 29589,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914703",
+   "nome": "Itaberaba",
+   "uf": "BA",
+   "slug": "itaberaba",
+   "populacao": {
+    "valor": 68590,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914802",
+   "nome": "Itabuna",
+   "uf": "BA",
+   "slug": "itabuna",
+   "populacao": {
+    "valor": 196041,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2914901",
+   "nome": "Itacaré",
+   "uf": "BA",
+   "slug": "itacare",
+   "populacao": {
+    "valor": 29641,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915007",
+   "nome": "Itaeté",
+   "uf": "BA",
+   "slug": "itaete",
+   "populacao": {
+    "valor": 13734,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915106",
+   "nome": "Itagi",
+   "uf": "BA",
+   "slug": "itagi",
+   "populacao": {
+    "valor": 14737,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915205",
+   "nome": "Itagibá",
+   "uf": "BA",
+   "slug": "itagiba",
+   "populacao": {
+    "valor": 15692,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915304",
+   "nome": "Itagimirim",
+   "uf": "BA",
+   "slug": "itagimirim",
+   "populacao": {
+    "valor": 6464,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915353",
+   "nome": "Itaguaçu da Bahia",
+   "uf": "BA",
+   "slug": "itaguacu-da-bahia",
+   "populacao": {
+    "valor": 12656,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915403",
+   "nome": "Itaju do Colônia",
+   "uf": "BA",
+   "slug": "itaju-do-colonia",
+   "populacao": {
+    "valor": 5742,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915502",
+   "nome": "Itajuípe",
+   "uf": "BA",
+   "slug": "itajuipe",
+   "populacao": {
+    "valor": 19138,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915601",
+   "nome": "Itamaraju",
+   "uf": "BA",
+   "slug": "itamaraju",
+   "populacao": {
+    "valor": 61947,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915700",
+   "nome": "Itamari",
+   "uf": "BA",
+   "slug": "itamari",
+   "populacao": {
+    "valor": 7158,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915809",
+   "nome": "Itambé",
+   "uf": "BA",
+   "slug": "itambe",
+   "populacao": {
+    "valor": 24912,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2915908",
+   "nome": "Itanagra",
+   "uf": "BA",
+   "slug": "itanagra",
+   "populacao": {
+    "valor": 6069,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916005",
+   "nome": "Itanhém",
+   "uf": "BA",
+   "slug": "itanhem",
+   "populacao": {
+    "valor": 18172,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916104",
+   "nome": "Itaparica",
+   "uf": "BA",
+   "slug": "itaparica",
+   "populacao": {
+    "valor": 20339,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916302",
+   "nome": "Itapebi",
+   "uf": "BA",
+   "slug": "itapebi",
+   "populacao": {
+    "valor": 9437,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916401",
+   "nome": "Itapetinga",
+   "uf": "BA",
+   "slug": "itapetinga",
+   "populacao": {
+    "valor": 68714,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916500",
+   "nome": "Itapicuru",
+   "uf": "BA",
+   "slug": "itapicuru",
+   "populacao": {
+    "valor": 33311,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916609",
+   "nome": "Itapitanga",
+   "uf": "BA",
+   "slug": "itapitanga",
+   "populacao": {
+    "valor": 10648,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916203",
+   "nome": "Itapé",
+   "uf": "BA",
+   "slug": "itape",
+   "populacao": {
+    "valor": 10640,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916708",
+   "nome": "Itaquara",
+   "uf": "BA",
+   "slug": "itaquara",
+   "populacao": {
+    "valor": 8478,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916807",
+   "nome": "Itarantim",
+   "uf": "BA",
+   "slug": "itarantim",
+   "populacao": {
+    "valor": 17456,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916856",
+   "nome": "Itatim",
+   "uf": "BA",
+   "slug": "itatim",
+   "populacao": {
+    "valor": 16526,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2916906",
+   "nome": "Itiruçu",
+   "uf": "BA",
+   "slug": "itirucu",
+   "populacao": {
+    "valor": 11165,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917003",
+   "nome": "Itiúba",
+   "uf": "BA",
+   "slug": "itiuba",
+   "populacao": {
+    "valor": 35489,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917102",
+   "nome": "Itororó",
+   "uf": "BA",
+   "slug": "itororo",
+   "populacao": {
+    "valor": 16920,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917201",
+   "nome": "Ituaçu",
+   "uf": "BA",
+   "slug": "ituacu",
+   "populacao": {
+    "valor": 18519,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917300",
+   "nome": "Ituberá",
+   "uf": "BA",
+   "slug": "itubera",
+   "populacao": {
+    "valor": 22022,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917334",
+   "nome": "Iuiu",
+   "uf": "BA",
+   "slug": "iuiu",
+   "populacao": {
+    "valor": 11584,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917359",
+   "nome": "Jaborandi",
+   "uf": "BA",
+   "slug": "jaborandi",
+   "populacao": {
+    "valor": 9598,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917409",
+   "nome": "Jacaraci",
+   "uf": "BA",
+   "slug": "jacaraci",
+   "populacao": {
+    "valor": 14919,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917508",
+   "nome": "Jacobina",
+   "uf": "BA",
+   "slug": "jacobina",
+   "populacao": {
+    "valor": 87121,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917607",
+   "nome": "Jaguaquara",
+   "uf": "BA",
+   "slug": "jaguaquara",
+   "populacao": {
+    "valor": 47519,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917706",
+   "nome": "Jaguarari",
+   "uf": "BA",
+   "slug": "jaguarari",
+   "populacao": {
+    "valor": 34609,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917805",
+   "nome": "Jaguaripe",
+   "uf": "BA",
+   "slug": "jaguaripe",
+   "populacao": {
+    "valor": 18395,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2917904",
+   "nome": "Jandaíra",
+   "uf": "BA",
+   "slug": "jandaira",
+   "populacao": {
+    "valor": 9483,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918001",
+   "nome": "Jequié",
+   "uf": "BA",
+   "slug": "jequie",
+   "populacao": {
+    "valor": 169623,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918100",
+   "nome": "Jeremoabo",
+   "uf": "BA",
+   "slug": "jeremoabo",
+   "populacao": {
+    "valor": 39573,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918209",
+   "nome": "Jiquiriçá",
+   "uf": "BA",
+   "slug": "jiquirica",
+   "populacao": {
+    "valor": 14076,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918308",
+   "nome": "Jitaúna",
+   "uf": "BA",
+   "slug": "jitauna",
+   "populacao": {
+    "valor": 14571,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918357",
+   "nome": "João Dourado",
+   "uf": "BA",
+   "slug": "joao-dourado",
+   "populacao": {
+    "valor": 25976,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918407",
+   "nome": "Juazeiro",
+   "uf": "BA",
+   "slug": "juazeiro",
+   "populacao": {
+    "valor": 257616,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918456",
+   "nome": "Jucuruçu",
+   "uf": "BA",
+   "slug": "jucurucu",
+   "populacao": {
+    "valor": 9934,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918506",
+   "nome": "Jussara",
+   "uf": "BA",
+   "slug": "jussara",
+   "populacao": {
+    "valor": 17053,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918555",
+   "nome": "Jussari",
+   "uf": "BA",
+   "slug": "jussari",
+   "populacao": {
+    "valor": 6378,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918605",
+   "nome": "Jussiape",
+   "uf": "BA",
+   "slug": "jussiape",
+   "populacao": {
+    "valor": 7550,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918704",
+   "nome": "Lafaiete Coutinho",
+   "uf": "BA",
+   "slug": "lafaiete-coutinho",
+   "populacao": {
+    "valor": 4235,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918753",
+   "nome": "Lagoa Real",
+   "uf": "BA",
+   "slug": "lagoa-real",
+   "populacao": {
+    "valor": 14553,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918803",
+   "nome": "Laje",
+   "uf": "BA",
+   "slug": "laje",
+   "populacao": {
+    "valor": 21706,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919009",
+   "nome": "Lajedinho",
+   "uf": "BA",
+   "slug": "lajedinho",
+   "populacao": {
+    "valor": 3600,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919058",
+   "nome": "Lajedo do Tabocal",
+   "uf": "BA",
+   "slug": "lajedo-do-tabocal",
+   "populacao": {
+    "valor": 7666,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2918902",
+   "nome": "Lajedão",
+   "uf": "BA",
+   "slug": "lajedao",
+   "populacao": {
+    "valor": 4002,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919108",
+   "nome": "Lamarão",
+   "uf": "BA",
+   "slug": "lamarao",
+   "populacao": {
+    "valor": 9302,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919157",
+   "nome": "Lapão",
+   "uf": "BA",
+   "slug": "lapao",
+   "populacao": {
+    "valor": 27025,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919207",
+   "nome": "Lauro de Freitas",
+   "uf": "BA",
+   "slug": "lauro-de-freitas",
+   "populacao": {
+    "valor": 221023,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919306",
+   "nome": "Lençóis",
+   "uf": "BA",
+   "slug": "lencois",
+   "populacao": {
+    "valor": 11216,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919405",
+   "nome": "Licínio de Almeida",
+   "uf": "BA",
+   "slug": "licinio-de-almeida",
+   "populacao": {
+    "valor": 12196,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919504",
+   "nome": "Livramento de Nossa Senhora",
+   "uf": "BA",
+   "slug": "livramento-de-nossa-senhora",
+   "populacao": {
+    "valor": 46476,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919553",
+   "nome": "Luís Eduardo Magalhães",
+   "uf": "BA",
+   "slug": "luis-eduardo-magalhaes",
+   "populacao": {
+    "valor": 119947,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919603",
+   "nome": "Macajuba",
+   "uf": "BA",
+   "slug": "macajuba",
+   "populacao": {
+    "valor": 10723,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919702",
+   "nome": "Macarani",
+   "uf": "BA",
+   "slug": "macarani",
+   "populacao": {
+    "valor": 22924,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919801",
+   "nome": "Macaúbas",
+   "uf": "BA",
+   "slug": "macaubas",
+   "populacao": {
+    "valor": 43587,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919900",
+   "nome": "Macururé",
+   "uf": "BA",
+   "slug": "macurure",
+   "populacao": {
+    "valor": 7417,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919926",
+   "nome": "Madre de Deus",
+   "uf": "BA",
+   "slug": "madre-de-deus",
+   "populacao": {
+    "valor": 19271,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2919959",
+   "nome": "Maetinga",
+   "uf": "BA",
+   "slug": "maetinga",
+   "populacao": {
+    "valor": 7224,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920007",
+   "nome": "Maiquinique",
+   "uf": "BA",
+   "slug": "maiquinique",
+   "populacao": {
+    "valor": 9007,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920106",
+   "nome": "Mairi",
+   "uf": "BA",
+   "slug": "mairi",
+   "populacao": {
+    "valor": 18102,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920205",
+   "nome": "Malhada",
+   "uf": "BA",
+   "slug": "malhada",
+   "populacao": {
+    "valor": 15796,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920304",
+   "nome": "Malhada de Pedras",
+   "uf": "BA",
+   "slug": "malhada-de-pedras",
+   "populacao": {
+    "valor": 8992,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920403",
+   "nome": "Manoel Vitorino",
+   "uf": "BA",
+   "slug": "manoel-vitorino",
+   "populacao": {
+    "valor": 14280,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920452",
+   "nome": "Mansidão",
+   "uf": "BA",
+   "slug": "mansidao",
+   "populacao": {
+    "valor": 14595,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920502",
+   "nome": "Maracás",
+   "uf": "BA",
+   "slug": "maracas",
+   "populacao": {
+    "valor": 29450,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920601",
+   "nome": "Maragogipe",
+   "uf": "BA",
+   "slug": "maragogipe",
+   "populacao": {
+    "valor": 36875,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920700",
+   "nome": "Maraú",
+   "uf": "BA",
+   "slug": "marau",
+   "populacao": {
+    "valor": 25965,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920809",
+   "nome": "Marcionílio Souza",
+   "uf": "BA",
+   "slug": "marcionilio-souza",
+   "populacao": {
+    "valor": 9447,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2920908",
+   "nome": "Mascote",
+   "uf": "BA",
+   "slug": "mascote",
+   "populacao": {
+    "valor": 13897,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921005",
+   "nome": "Mata de São João",
+   "uf": "BA",
+   "slug": "mata-de-sao-joao",
+   "populacao": {
+    "valor": 45073,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921054",
+   "nome": "Matina",
+   "uf": "BA",
+   "slug": "matina",
+   "populacao": {
+    "valor": 10593,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921104",
+   "nome": "Medeiros Neto",
+   "uf": "BA",
+   "slug": "medeiros-neto",
+   "populacao": {
+    "valor": 22524,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921203",
+   "nome": "Miguel Calmon",
+   "uf": "BA",
+   "slug": "miguel-calmon",
+   "populacao": {
+    "valor": 25213,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921302",
+   "nome": "Milagres",
+   "uf": "BA",
+   "slug": "milagres",
+   "populacao": {
+    "valor": 11438,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921401",
+   "nome": "Mirangaba",
+   "uf": "BA",
+   "slug": "mirangaba",
+   "populacao": {
+    "valor": 16150,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921450",
+   "nome": "Mirante",
+   "uf": "BA",
+   "slug": "mirante",
+   "populacao": {
+    "valor": 10529,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921500",
+   "nome": "Monte Santo",
+   "uf": "BA",
+   "slug": "monte-santo",
+   "populacao": {
+    "valor": 49793,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921609",
+   "nome": "Morpará",
+   "uf": "BA",
+   "slug": "morpara",
+   "populacao": {
+    "valor": 8209,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921708",
+   "nome": "Morro do Chapéu",
+   "uf": "BA",
+   "slug": "morro-do-chapeu",
+   "populacao": {
+    "valor": 35245,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921807",
+   "nome": "Mortugaba",
+   "uf": "BA",
+   "slug": "mortugaba",
+   "populacao": {
+    "valor": 11469,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2921906",
+   "nome": "Mucugê",
+   "uf": "BA",
+   "slug": "mucuge",
+   "populacao": {
+    "valor": 12768,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922003",
+   "nome": "Mucuri",
+   "uf": "BA",
+   "slug": "mucuri",
+   "populacao": {
+    "valor": 40213,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922052",
+   "nome": "Mulungu do Morro",
+   "uf": "BA",
+   "slug": "mulungu-do-morro",
+   "populacao": {
+    "valor": 13660,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922102",
+   "nome": "Mundo Novo",
+   "uf": "BA",
+   "slug": "mundo-novo",
+   "populacao": {
+    "valor": 16997,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922201",
+   "nome": "Muniz Ferreira",
+   "uf": "BA",
+   "slug": "muniz-ferreira",
+   "populacao": {
+    "valor": 7462,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922250",
+   "nome": "Muquém do São Francisco",
+   "uf": "BA",
+   "slug": "muquem-do-sao-francisco",
+   "populacao": {
+    "valor": 10810,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922300",
+   "nome": "Muritiba",
+   "uf": "BA",
+   "slug": "muritiba",
+   "populacao": {
+    "valor": 30210,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922409",
+   "nome": "Mutuípe",
+   "uf": "BA",
+   "slug": "mutuipe",
+   "populacao": {
+    "valor": 20569,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922508",
+   "nome": "Nazaré",
+   "uf": "BA",
+   "slug": "nazare",
+   "populacao": {
+    "valor": 28450,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922607",
+   "nome": "Nilo Peçanha",
+   "uf": "BA",
+   "slug": "nilo-pecanha",
+   "populacao": {
+    "valor": 12381,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922656",
+   "nome": "Nordestina",
+   "uf": "BA",
+   "slug": "nordestina",
+   "populacao": {
+    "valor": 19903,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922706",
+   "nome": "Nova Canaã",
+   "uf": "BA",
+   "slug": "nova-canaa",
+   "populacao": {
+    "valor": 13910,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922730",
+   "nome": "Nova Fátima",
+   "uf": "BA",
+   "slug": "nova-fatima",
+   "populacao": {
+    "valor": 8301,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922755",
+   "nome": "Nova Ibiá",
+   "uf": "BA",
+   "slug": "nova-ibia",
+   "populacao": {
+    "valor": 6691,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922805",
+   "nome": "Nova Itarana",
+   "uf": "BA",
+   "slug": "nova-itarana",
+   "populacao": {
+    "valor": 8085,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922854",
+   "nome": "Nova Redenção",
+   "uf": "BA",
+   "slug": "nova-redencao",
+   "populacao": {
+    "valor": 7634,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2922904",
+   "nome": "Nova Soure",
+   "uf": "BA",
+   "slug": "nova-soure",
+   "populacao": {
+    "valor": 24828,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923001",
+   "nome": "Nova Viçosa",
+   "uf": "BA",
+   "slug": "nova-vicosa",
+   "populacao": {
+    "valor": 41699,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923035",
+   "nome": "Novo Horizonte",
+   "uf": "BA",
+   "slug": "novo-horizonte",
+   "populacao": {
+    "valor": 11605,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923050",
+   "nome": "Novo Triunfo",
+   "uf": "BA",
+   "slug": "novo-triunfo",
+   "populacao": {
+    "valor": 10935,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923100",
+   "nome": "Olindina",
+   "uf": "BA",
+   "slug": "olindina",
+   "populacao": {
+    "valor": 22838,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923209",
+   "nome": "Oliveira dos Brejinhos",
+   "uf": "BA",
+   "slug": "oliveira-dos-brejinhos",
+   "populacao": {
+    "valor": 21315,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923308",
+   "nome": "Ouriçangas",
+   "uf": "BA",
+   "slug": "ouricangas",
+   "populacao": {
+    "valor": 7912,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923357",
+   "nome": "Ourolândia",
+   "uf": "BA",
+   "slug": "ourolandia",
+   "populacao": {
+    "valor": 20236,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923407",
+   "nome": "Palmas de Monte Alto",
+   "uf": "BA",
+   "slug": "palmas-de-monte-alto",
+   "populacao": {
+    "valor": 20656,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923506",
+   "nome": "Palmeiras",
+   "uf": "BA",
+   "slug": "palmeiras",
+   "populacao": {
+    "valor": 10962,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923605",
+   "nome": "Paramirim",
+   "uf": "BA",
+   "slug": "paramirim",
+   "populacao": {
+    "valor": 21104,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923704",
+   "nome": "Paratinga",
+   "uf": "BA",
+   "slug": "paratinga",
+   "populacao": {
+    "valor": 30689,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923803",
+   "nome": "Paripiranga",
+   "uf": "BA",
+   "slug": "paripiranga",
+   "populacao": {
+    "valor": 27854,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2923902",
+   "nome": "Pau Brasil",
+   "uf": "BA",
+   "slug": "pau-brasil",
+   "populacao": {
+    "valor": 9494,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924009",
+   "nome": "Paulo Afonso",
+   "uf": "BA",
+   "slug": "paulo-afonso",
+   "populacao": {
+    "valor": 119686,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924207",
+   "nome": "Pedro Alexandre",
+   "uf": "BA",
+   "slug": "pedro-alexandre",
+   "populacao": {
+    "valor": 14169,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924108",
+   "nome": "Pedrão",
+   "uf": "BA",
+   "slug": "pedrao",
+   "populacao": {
+    "valor": 6392,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924306",
+   "nome": "Piatã",
+   "uf": "BA",
+   "slug": "piata",
+   "populacao": {
+    "valor": 21010,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924405",
+   "nome": "Pilão Arcado",
+   "uf": "BA",
+   "slug": "pilao-arcado",
+   "populacao": {
+    "valor": 37493,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924504",
+   "nome": "Pindaí",
+   "uf": "BA",
+   "slug": "pindai",
+   "populacao": {
+    "valor": 15106,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924603",
+   "nome": "Pindobaçu",
+   "uf": "BA",
+   "slug": "pindobacu",
+   "populacao": {
+    "valor": 19579,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924652",
+   "nome": "Pintadas",
+   "uf": "BA",
+   "slug": "pintadas",
+   "populacao": {
+    "valor": 10651,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924678",
+   "nome": "Piraí do Norte",
+   "uf": "BA",
+   "slug": "pirai-do-norte",
+   "populacao": {
+    "valor": 11527,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924702",
+   "nome": "Piripá",
+   "uf": "BA",
+   "slug": "piripa",
+   "populacao": {
+    "valor": 9042,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924801",
+   "nome": "Piritiba",
+   "uf": "BA",
+   "slug": "piritiba",
+   "populacao": {
+    "valor": 17569,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924900",
+   "nome": "Planaltino",
+   "uf": "BA",
+   "slug": "planaltino",
+   "populacao": {
+    "valor": 8226,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925006",
+   "nome": "Planalto",
+   "uf": "BA",
+   "slug": "planalto",
+   "populacao": {
+    "valor": 24018,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925204",
+   "nome": "Pojuca",
+   "uf": "BA",
+   "slug": "pojuca",
+   "populacao": {
+    "valor": 33541,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925253",
+   "nome": "Ponto Novo",
+   "uf": "BA",
+   "slug": "ponto-novo",
+   "populacao": {
+    "valor": 18848,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925303",
+   "nome": "Porto Seguro",
+   "uf": "BA",
+   "slug": "porto-seguro",
+   "populacao": {
+    "valor": 184087,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925402",
+   "nome": "Potiraguá",
+   "uf": "BA",
+   "slug": "potiragua",
+   "populacao": {
+    "valor": 10659,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925105",
+   "nome": "Poções",
+   "uf": "BA",
+   "slug": "pocoes",
+   "populacao": {
+    "valor": 50893,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925501",
+   "nome": "Prado",
+   "uf": "BA",
+   "slug": "prado",
+   "populacao": {
+    "valor": 37733,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925600",
+   "nome": "Presidente Dutra",
+   "uf": "BA",
+   "slug": "presidente-dutra",
+   "populacao": {
+    "valor": 15702,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925709",
+   "nome": "Presidente Jânio Quadros",
+   "uf": "BA",
+   "slug": "presidente-janio-quadros",
+   "populacao": {
+    "valor": 12941,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925758",
+   "nome": "Presidente Tancredo Neves",
+   "uf": "BA",
+   "slug": "presidente-tancredo-neves",
+   "populacao": {
+    "valor": 29622,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2924058",
+   "nome": "Pé de Serra",
+   "uf": "BA",
+   "slug": "pe-de-serra",
+   "populacao": {
+    "valor": 13678,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925808",
+   "nome": "Queimadas",
+   "uf": "BA",
+   "slug": "queimadas",
+   "populacao": {
+    "valor": 27490,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925907",
+   "nome": "Quijingue",
+   "uf": "BA",
+   "slug": "quijingue",
+   "populacao": {
+    "valor": 26431,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925931",
+   "nome": "Quixabeira",
+   "uf": "BA",
+   "slug": "quixabeira",
+   "populacao": {
+    "valor": 9861,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2925956",
+   "nome": "Rafael Jambeiro",
+   "uf": "BA",
+   "slug": "rafael-jambeiro",
+   "populacao": {
+    "valor": 20023,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926004",
+   "nome": "Remanso",
+   "uf": "BA",
+   "slug": "remanso",
+   "populacao": {
+    "valor": 42957,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926103",
+   "nome": "Retirolândia",
+   "uf": "BA",
+   "slug": "retirolandia",
+   "populacao": {
+    "valor": 14199,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926400",
+   "nome": "Riacho de Santana",
+   "uf": "BA",
+   "slug": "riacho-de-santana",
+   "populacao": {
+    "valor": 32032,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926202",
+   "nome": "Riachão das Neves",
+   "uf": "BA",
+   "slug": "riachao-das-neves",
+   "populacao": {
+    "valor": 22352,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926301",
+   "nome": "Riachão do Jacuípe",
+   "uf": "BA",
+   "slug": "riachao-do-jacuipe",
+   "populacao": {
+    "valor": 35251,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926509",
+   "nome": "Ribeira do Amparo",
+   "uf": "BA",
+   "slug": "ribeira-do-amparo",
+   "populacao": {
+    "valor": 14529,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926608",
+   "nome": "Ribeira do Pombal",
+   "uf": "BA",
+   "slug": "ribeira-do-pombal",
+   "populacao": {
+    "valor": 56449,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926657",
+   "nome": "Ribeirão do Largo",
+   "uf": "BA",
+   "slug": "ribeirao-do-largo",
+   "populacao": {
+    "valor": 10021,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2927002",
+   "nome": "Rio Real",
+   "uf": "BA",
+   "slug": "rio-real",
+   "populacao": {
+    "valor": 36938,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926707",
+   "nome": "Rio de Contas",
+   "uf": "BA",
+   "slug": "rio-de-contas",
+   "populacao": {
+    "valor": 13641,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926806",
+   "nome": "Rio do Antônio",
+   "uf": "BA",
+   "slug": "rio-do-antonio",
+   "populacao": {
+    "valor": 13469,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2926905",
+   "nome": "Rio do Pires",
+   "uf": "BA",
+   "slug": "rio-do-pires",
+   "populacao": {
+    "valor": 10764,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2927101",
+   "nome": "Rodelas",
+   "uf": "BA",
+   "slug": "rodelas",
+   "populacao": {
+    "valor": 10959,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2927200",
+   "nome": "Ruy Barbosa",
+   "uf": "BA",
+   "slug": "ruy-barbosa",
+   "populacao": {
+    "valor": 29575,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2927309",
+   "nome": "Salinas da Margarida",
+   "uf": "BA",
+   "slug": "salinas-da-margarida",
+   "populacao": {
+    "valor": 15685,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2927408",
+   "nome": "Salvador",
+   "uf": "BA",
+   "slug": "salvador",
+   "populacao": {
+    "valor": 2559945,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2927606",
+   "nome": "Santa Brígida",
+   "uf": "BA",
+   "slug": "santa-brigida",
+   "populacao": {
+    "valor": 15411,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2927507",
+   "nome": "Santa Bárbara",
+   "uf": "BA",
+   "slug": "santa-barbara",
+   "populacao": {
+    "valor": 21845,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2927705",
+   "nome": "Santa Cruz Cabrália",
+   "uf": "BA",
+   "slug": "santa-cruz-cabralia",
+   "populacao": {
+    "valor": 31148,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2927804",
+   "nome": "Santa Cruz da Vitória",
+   "uf": "BA",
+   "slug": "santa-cruz-da-vitoria",
+   "populacao": {
+    "valor": 4612,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2927903",
+   "nome": "Santa Inês",
+   "uf": "BA",
+   "slug": "santa-ines",
+   "populacao": {
+    "valor": 10621,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928059",
+   "nome": "Santa Luzia",
+   "uf": "BA",
+   "slug": "santa-luzia",
+   "populacao": {
+    "valor": 14405,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928109",
+   "nome": "Santa Maria da Vitória",
+   "uf": "BA",
+   "slug": "santa-maria-da-vitoria",
+   "populacao": {
+    "valor": 40486,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928406",
+   "nome": "Santa Rita de Cássia",
+   "uf": "BA",
+   "slug": "santa-rita-de-cassia",
+   "populacao": {
+    "valor": 28932,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928505",
+   "nome": "Santa Terezinha",
+   "uf": "BA",
+   "slug": "santa-terezinha",
+   "populacao": {
+    "valor": 10914,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928000",
+   "nome": "Santaluz",
+   "uf": "BA",
+   "slug": "santaluz",
+   "populacao": {
+    "valor": 40196,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928208",
+   "nome": "Santana",
+   "uf": "BA",
+   "slug": "santana",
+   "populacao": {
+    "valor": 25531,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928307",
+   "nome": "Santanópolis",
+   "uf": "BA",
+   "slug": "santanopolis",
+   "populacao": {
+    "valor": 9046,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928604",
+   "nome": "Santo Amaro",
+   "uf": "BA",
+   "slug": "santo-amaro",
+   "populacao": {
+    "valor": 58384,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928703",
+   "nome": "Santo Antônio de Jesus",
+   "uf": "BA",
+   "slug": "santo-antonio-de-jesus",
+   "populacao": {
+    "valor": 110268,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928802",
+   "nome": "Santo Estêvão",
+   "uf": "BA",
+   "slug": "santo-estevao",
+   "populacao": {
+    "valor": 55333,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929602",
+   "nome": "Sapeaçu",
+   "uf": "BA",
+   "slug": "sapeacu",
+   "populacao": {
+    "valor": 18699,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929750",
+   "nome": "Saubara",
+   "uf": "BA",
+   "slug": "saubara",
+   "populacao": {
+    "valor": 11875,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929800",
+   "nome": "Saúde",
+   "uf": "BA",
+   "slug": "saude",
+   "populacao": {
+    "valor": 10612,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929909",
+   "nome": "Seabra",
+   "uf": "BA",
+   "slug": "seabra",
+   "populacao": {
+    "valor": 48894,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930006",
+   "nome": "Sebastião Laranjeiras",
+   "uf": "BA",
+   "slug": "sebastiao-laranjeiras",
+   "populacao": {
+    "valor": 9556,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930105",
+   "nome": "Senhor do Bonfim",
+   "uf": "BA",
+   "slug": "senhor-do-bonfim",
+   "populacao": {
+    "valor": 78193,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930204",
+   "nome": "Sento Sé",
+   "uf": "BA",
+   "slug": "sento-se",
+   "populacao": {
+    "valor": 40310,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930303",
+   "nome": "Serra Dourada",
+   "uf": "BA",
+   "slug": "serra-dourada",
+   "populacao": {
+    "valor": 17558,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930402",
+   "nome": "Serra Preta",
+   "uf": "BA",
+   "slug": "serra-preta",
+   "populacao": {
+    "valor": 18818,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930154",
+   "nome": "Serra do Ramalho",
+   "uf": "BA",
+   "slug": "serra-do-ramalho",
+   "populacao": {
+    "valor": 36517,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930501",
+   "nome": "Serrinha",
+   "uf": "BA",
+   "slug": "serrinha",
+   "populacao": {
+    "valor": 84928,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930600",
+   "nome": "Serrolândia",
+   "uf": "BA",
+   "slug": "serrolandia",
+   "populacao": {
+    "valor": 13893,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930709",
+   "nome": "Simões Filho",
+   "uf": "BA",
+   "slug": "simoes-filho",
+   "populacao": {
+    "valor": 120429,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930774",
+   "nome": "Sobradinho",
+   "uf": "BA",
+   "slug": "sobradinho",
+   "populacao": {
+    "valor": 27222,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930808",
+   "nome": "Souto Soares",
+   "uf": "BA",
+   "slug": "souto-soares",
+   "populacao": {
+    "valor": 17777,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929701",
+   "nome": "Sátiro Dias",
+   "uf": "BA",
+   "slug": "satiro-dias",
+   "populacao": {
+    "valor": 16468,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928901",
+   "nome": "São Desidério",
+   "uf": "BA",
+   "slug": "sao-desiderio",
+   "populacao": {
+    "valor": 35161,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2928950",
+   "nome": "São Domingos",
+   "uf": "BA",
+   "slug": "sao-domingos",
+   "populacao": {
+    "valor": 8687,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929107",
+   "nome": "São Felipe",
+   "uf": "BA",
+   "slug": "sao-felipe",
+   "populacao": {
+    "valor": 20927,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929206",
+   "nome": "São Francisco do Conde",
+   "uf": "BA",
+   "slug": "sao-francisco-do-conde",
+   "populacao": {
+    "valor": 41272,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929008",
+   "nome": "São Félix",
+   "uf": "BA",
+   "slug": "sao-felix",
+   "populacao": {
+    "valor": 11014,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929057",
+   "nome": "São Félix do Coribe",
+   "uf": "BA",
+   "slug": "sao-felix-do-coribe",
+   "populacao": {
+    "valor": 15816,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929255",
+   "nome": "São Gabriel",
+   "uf": "BA",
+   "slug": "sao-gabriel",
+   "populacao": {
+    "valor": 19246,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929305",
+   "nome": "São Gonçalo dos Campos",
+   "uf": "BA",
+   "slug": "sao-goncalo-dos-campos",
+   "populacao": {
+    "valor": 42409,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929354",
+   "nome": "São José da Vitória",
+   "uf": "BA",
+   "slug": "sao-jose-da-vitoria",
+   "populacao": {
+    "valor": 5415,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929370",
+   "nome": "São José do Jacuípe",
+   "uf": "BA",
+   "slug": "sao-jose-do-jacuipe",
+   "populacao": {
+    "valor": 10594,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929404",
+   "nome": "São Miguel das Matas",
+   "uf": "BA",
+   "slug": "sao-miguel-das-matas",
+   "populacao": {
+    "valor": 10625,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2929503",
+   "nome": "São Sebastião do Passé",
+   "uf": "BA",
+   "slug": "sao-sebastiao-do-passe",
+   "populacao": {
+    "valor": 42951,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930758",
+   "nome": "Sítio do Mato",
+   "uf": "BA",
+   "slug": "sitio-do-mato",
+   "populacao": {
+    "valor": 14030,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930766",
+   "nome": "Sítio do Quinto",
+   "uf": "BA",
+   "slug": "sitio-do-quinto",
+   "populacao": {
+    "valor": 14504,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2930907",
+   "nome": "Tabocas do Brejo Velho",
+   "uf": "BA",
+   "slug": "tabocas-do-brejo-velho",
+   "populacao": {
+    "valor": 12367,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931004",
+   "nome": "Tanhaçu",
+   "uf": "BA",
+   "slug": "tanhacu",
+   "populacao": {
+    "valor": 21828,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931053",
+   "nome": "Tanque Novo",
+   "uf": "BA",
+   "slug": "tanque-novo",
+   "populacao": {
+    "valor": 17815,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931103",
+   "nome": "Tanquinho",
+   "uf": "BA",
+   "slug": "tanquinho",
+   "populacao": {
+    "valor": 7998,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931202",
+   "nome": "Taperoá",
+   "uf": "BA",
+   "slug": "taperoa",
+   "populacao": {
+    "valor": 18542,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931301",
+   "nome": "Tapiramutá",
+   "uf": "BA",
+   "slug": "tapiramuta",
+   "populacao": {
+    "valor": 16200,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931350",
+   "nome": "Teixeira de Freitas",
+   "uf": "BA",
+   "slug": "teixeira-de-freitas",
+   "populacao": {
+    "valor": 154114,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931400",
+   "nome": "Teodoro Sampaio",
+   "uf": "BA",
+   "slug": "teodoro-sampaio",
+   "populacao": {
+    "valor": 7261,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931509",
+   "nome": "Teofilândia",
+   "uf": "BA",
+   "slug": "teofilandia",
+   "populacao": {
+    "valor": 21824,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931608",
+   "nome": "Teolândia",
+   "uf": "BA",
+   "slug": "teolandia",
+   "populacao": {
+    "valor": 15809,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931707",
+   "nome": "Terra Nova",
+   "uf": "BA",
+   "slug": "terra-nova",
+   "populacao": {
+    "valor": 10923,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931806",
+   "nome": "Tremedal",
+   "uf": "BA",
+   "slug": "tremedal",
+   "populacao": {
+    "valor": 16604,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2931905",
+   "nome": "Tucano",
+   "uf": "BA",
+   "slug": "tucano",
+   "populacao": {
+    "valor": 51067,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932002",
+   "nome": "Uauá",
+   "uf": "BA",
+   "slug": "uaua",
+   "populacao": {
+    "valor": 25457,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932200",
+   "nome": "Ubaitaba",
+   "uf": "BA",
+   "slug": "ubaitaba",
+   "populacao": {
+    "valor": 17797,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932309",
+   "nome": "Ubatã",
+   "uf": "BA",
+   "slug": "ubata",
+   "populacao": {
+    "valor": 15605,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932101",
+   "nome": "Ubaíra",
+   "uf": "BA",
+   "slug": "ubaira",
+   "populacao": {
+    "valor": 19118,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932408",
+   "nome": "Uibaí",
+   "uf": "BA",
+   "slug": "uibai",
+   "populacao": {
+    "valor": 13891,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932457",
+   "nome": "Umburanas",
+   "uf": "BA",
+   "slug": "umburanas",
+   "populacao": {
+    "valor": 13692,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932507",
+   "nome": "Una",
+   "uf": "BA",
+   "slug": "una",
+   "populacao": {
+    "valor": 18117,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932606",
+   "nome": "Urandi",
+   "uf": "BA",
+   "slug": "urandi",
+   "populacao": {
+    "valor": 15759,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932705",
+   "nome": "Uruçuca",
+   "uf": "BA",
+   "slug": "urucuca",
+   "populacao": {
+    "valor": 22178,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932804",
+   "nome": "Utinga",
+   "uf": "BA",
+   "slug": "utinga",
+   "populacao": {
+    "valor": 16603,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933000",
+   "nome": "Valente",
+   "uf": "BA",
+   "slug": "valente",
+   "populacao": {
+    "valor": 25138,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2932903",
+   "nome": "Valença",
+   "uf": "BA",
+   "slug": "valenca",
+   "populacao": {
+    "valor": 90075,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933174",
+   "nome": "Varzedo",
+   "uf": "BA",
+   "slug": "varzedo",
+   "populacao": {
+    "valor": 10357,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933208",
+   "nome": "Vera Cruz",
+   "uf": "BA",
+   "slug": "vera-cruz",
+   "populacao": {
+    "valor": 45386,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933257",
+   "nome": "Vereda",
+   "uf": "BA",
+   "slug": "vereda",
+   "populacao": {
+    "valor": 6076,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933307",
+   "nome": "Vitória da Conquista",
+   "uf": "BA",
+   "slug": "vitoria-da-conquista",
+   "populacao": {
+    "valor": 398970,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933158",
+   "nome": "Várzea Nova",
+   "uf": "BA",
+   "slug": "varzea-nova",
+   "populacao": {
+    "valor": 13883,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933059",
+   "nome": "Várzea da Roça",
+   "uf": "BA",
+   "slug": "varzea-da-roca",
+   "populacao": {
+    "valor": 14308,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933109",
+   "nome": "Várzea do Poço",
+   "uf": "BA",
+   "slug": "varzea-do-poco",
+   "populacao": {
+    "valor": 8325,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933406",
+   "nome": "Wagner",
+   "uf": "BA",
+   "slug": "wagner",
+   "populacao": {
+    "valor": 9883,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933455",
+   "nome": "Wanderley",
+   "uf": "BA",
+   "slug": "wanderley",
+   "populacao": {
+    "valor": 13481,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933505",
+   "nome": "Wenceslau Guimarães",
+   "uf": "BA",
+   "slug": "wenceslau-guimaraes",
+   "populacao": {
+    "valor": 25835,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2933604",
+   "nome": "Xique-Xique",
+   "uf": "BA",
+   "slug": "xique-xique",
+   "populacao": {
+    "valor": 47056,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2900405",
+   "nome": "Água Fria",
+   "uf": "BA",
+   "slug": "agua-fria",
+   "populacao": {
+    "valor": 14798,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2900504",
+   "nome": "Érico Cardoso",
+   "uf": "BA",
+   "slug": "erico-cardoso",
+   "populacao": {
+    "valor": 10932,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

@@ -1,0 +1,3844 @@
+{
+ "uf": "SC",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "4200051",
+   "nome": "Abdon Batista",
+   "uf": "SC",
+   "slug": "abdon-batista",
+   "populacao": {
+    "valor": 2628,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200101",
+   "nome": "Abelardo Luz",
+   "uf": "SC",
+   "slug": "abelardo-luz",
+   "populacao": {
+    "valor": 17797,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200200",
+   "nome": "Agrolândia",
+   "uf": "SC",
+   "slug": "agrolandia",
+   "populacao": {
+    "valor": 11798,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200309",
+   "nome": "Agronômica",
+   "uf": "SC",
+   "slug": "agronomica",
+   "populacao": {
+    "valor": 6453,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200705",
+   "nome": "Alfredo Wagner",
+   "uf": "SC",
+   "slug": "alfredo-wagner",
+   "populacao": {
+    "valor": 11061,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200754",
+   "nome": "Alto Bela Vista",
+   "uf": "SC",
+   "slug": "alto-bela-vista",
+   "populacao": {
+    "valor": 1834,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200804",
+   "nome": "Anchieta",
+   "uf": "SC",
+   "slug": "anchieta",
+   "populacao": {
+    "valor": 5922,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200903",
+   "nome": "Angelina",
+   "uf": "SC",
+   "slug": "angelina",
+   "populacao": {
+    "valor": 5489,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201000",
+   "nome": "Anita Garibaldi",
+   "uf": "SC",
+   "slug": "anita-garibaldi",
+   "populacao": {
+    "valor": 8311,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201109",
+   "nome": "Anitápolis",
+   "uf": "SC",
+   "slug": "anitapolis",
+   "populacao": {
+    "valor": 3792,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201208",
+   "nome": "Antônio Carlos",
+   "uf": "SC",
+   "slug": "antonio-carlos",
+   "populacao": {
+    "valor": 12803,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201257",
+   "nome": "Apiúna",
+   "uf": "SC",
+   "slug": "apiuna",
+   "populacao": {
+    "valor": 10061,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201273",
+   "nome": "Arabutã",
+   "uf": "SC",
+   "slug": "arabuta",
+   "populacao": {
+    "valor": 4522,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201307",
+   "nome": "Araquari",
+   "uf": "SC",
+   "slug": "araquari",
+   "populacao": {
+    "valor": 53939,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201406",
+   "nome": "Araranguá",
+   "uf": "SC",
+   "slug": "ararangua",
+   "populacao": {
+    "valor": 77625,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201505",
+   "nome": "Armazém",
+   "uf": "SC",
+   "slug": "armazem",
+   "populacao": {
+    "valor": 9388,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201604",
+   "nome": "Arroio Trinta",
+   "uf": "SC",
+   "slug": "arroio-trinta",
+   "populacao": {
+    "valor": 3640,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201653",
+   "nome": "Arvoredo",
+   "uf": "SC",
+   "slug": "arvoredo",
+   "populacao": {
+    "valor": 2646,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201703",
+   "nome": "Ascurra",
+   "uf": "SC",
+   "slug": "ascurra",
+   "populacao": {
+    "valor": 8804,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201802",
+   "nome": "Atalanta",
+   "uf": "SC",
+   "slug": "atalanta",
+   "populacao": {
+    "valor": 3263,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201901",
+   "nome": "Aurora",
+   "uf": "SC",
+   "slug": "aurora",
+   "populacao": {
+    "valor": 7352,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4201950",
+   "nome": "Balneário Arroio do Silva",
+   "uf": "SC",
+   "slug": "balneario-arroio-do-silva",
+   "populacao": {
+    "valor": 18343,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202057",
+   "nome": "Balneário Barra do Sul",
+   "uf": "SC",
+   "slug": "balneario-barra-do-sul",
+   "populacao": {
+    "valor": 17533,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202008",
+   "nome": "Balneário Camboriú",
+   "uf": "SC",
+   "slug": "balneario-camboriu",
+   "populacao": {
+    "valor": 154525,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202073",
+   "nome": "Balneário Gaivota",
+   "uf": "SC",
+   "slug": "balneario-gaivota",
+   "populacao": {
+    "valor": 18651,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212809",
+   "nome": "Balneário Piçarras",
+   "uf": "SC",
+   "slug": "balneario-picarras",
+   "populacao": {
+    "valor": 31604,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4220000",
+   "nome": "Balneário Rincão",
+   "uf": "SC",
+   "slug": "balneario-rincao",
+   "populacao": {
+    "valor": 18155,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202081",
+   "nome": "Bandeirante",
+   "uf": "SC",
+   "slug": "bandeirante",
+   "populacao": {
+    "valor": 3287,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202099",
+   "nome": "Barra Bonita",
+   "uf": "SC",
+   "slug": "barra-bonita",
+   "populacao": {
+    "valor": 1628,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202107",
+   "nome": "Barra Velha",
+   "uf": "SC",
+   "slug": "barra-velha",
+   "populacao": {
+    "valor": 54854,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202131",
+   "nome": "Bela Vista do Toldo",
+   "uf": "SC",
+   "slug": "bela-vista-do-toldo",
+   "populacao": {
+    "valor": 5929,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202156",
+   "nome": "Belmonte",
+   "uf": "SC",
+   "slug": "belmonte",
+   "populacao": {
+    "valor": 2715,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202206",
+   "nome": "Benedito Novo",
+   "uf": "SC",
+   "slug": "benedito-novo",
+   "populacao": {
+    "valor": 10755,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202305",
+   "nome": "Biguaçu",
+   "uf": "SC",
+   "slug": "biguacu",
+   "populacao": {
+    "valor": 85472,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202404",
+   "nome": "Blumenau",
+   "uf": "SC",
+   "slug": "blumenau",
+   "populacao": {
+    "valor": 390371,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202438",
+   "nome": "Bocaina do Sul",
+   "uf": "SC",
+   "slug": "bocaina-do-sul",
+   "populacao": {
+    "valor": 3660,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202503",
+   "nome": "Bom Jardim da Serra",
+   "uf": "SC",
+   "slug": "bom-jardim-da-serra",
+   "populacao": {
+    "valor": 3964,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202537",
+   "nome": "Bom Jesus",
+   "uf": "SC",
+   "slug": "bom-jesus",
+   "populacao": {
+    "valor": 2919,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202578",
+   "nome": "Bom Jesus do Oeste",
+   "uf": "SC",
+   "slug": "bom-jesus-do-oeste",
+   "populacao": {
+    "valor": 2245,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202602",
+   "nome": "Bom Retiro",
+   "uf": "SC",
+   "slug": "bom-retiro",
+   "populacao": {
+    "valor": 8378,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202453",
+   "nome": "Bombinhas",
+   "uf": "SC",
+   "slug": "bombinhas",
+   "populacao": {
+    "valor": 29722,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202701",
+   "nome": "Botuverá",
+   "uf": "SC",
+   "slug": "botuvera",
+   "populacao": {
+    "valor": 5786,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202800",
+   "nome": "Braço do Norte",
+   "uf": "SC",
+   "slug": "braco-do-norte",
+   "populacao": {
+    "valor": 36426,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202859",
+   "nome": "Braço do Trombudo",
+   "uf": "SC",
+   "slug": "braco-do-trombudo",
+   "populacao": {
+    "valor": 4308,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202875",
+   "nome": "Brunópolis",
+   "uf": "SC",
+   "slug": "brunopolis",
+   "populacao": {
+    "valor": 2402,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4202909",
+   "nome": "Brusque",
+   "uf": "SC",
+   "slug": "brusque",
+   "populacao": {
+    "valor": 158593,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203105",
+   "nome": "Caibi",
+   "uf": "SC",
+   "slug": "caibi",
+   "populacao": {
+    "valor": 6451,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203154",
+   "nome": "Calmon",
+   "uf": "SC",
+   "slug": "calmon",
+   "populacao": {
+    "valor": 3525,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203204",
+   "nome": "Camboriú",
+   "uf": "SC",
+   "slug": "camboriu",
+   "populacao": {
+    "valor": 121040,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203303",
+   "nome": "Campo Alegre",
+   "uf": "SC",
+   "slug": "campo-alegre",
+   "populacao": {
+    "valor": 13007,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203402",
+   "nome": "Campo Belo do Sul",
+   "uf": "SC",
+   "slug": "campo-belo-do-sul",
+   "populacao": {
+    "valor": 7306,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203501",
+   "nome": "Campo Erê",
+   "uf": "SC",
+   "slug": "campo-ere",
+   "populacao": {
+    "valor": 9884,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203600",
+   "nome": "Campos Novos",
+   "uf": "SC",
+   "slug": "campos-novos",
+   "populacao": {
+    "valor": 39429,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203709",
+   "nome": "Canelinha",
+   "uf": "SC",
+   "slug": "canelinha",
+   "populacao": {
+    "valor": 13819,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203808",
+   "nome": "Canoinhas",
+   "uf": "SC",
+   "slug": "canoinhas",
+   "populacao": {
+    "valor": 57169,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203907",
+   "nome": "Capinzal",
+   "uf": "SC",
+   "slug": "capinzal",
+   "populacao": {
+    "valor": 24647,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203956",
+   "nome": "Capivari de Baixo",
+   "uf": "SC",
+   "slug": "capivari-de-baixo",
+   "populacao": {
+    "valor": 25226,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203253",
+   "nome": "Capão Alto",
+   "uf": "SC",
+   "slug": "capao-alto",
+   "populacao": {
+    "valor": 2636,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204004",
+   "nome": "Catanduvas",
+   "uf": "SC",
+   "slug": "catanduvas",
+   "populacao": {
+    "valor": 11126,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204103",
+   "nome": "Caxambu do Sul",
+   "uf": "SC",
+   "slug": "caxambu-do-sul",
+   "populacao": {
+    "valor": 4794,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4203006",
+   "nome": "Caçador",
+   "uf": "SC",
+   "slug": "cacador",
+   "populacao": {
+    "valor": 76591,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204152",
+   "nome": "Celso Ramos",
+   "uf": "SC",
+   "slug": "celso-ramos",
+   "populacao": {
+    "valor": 2868,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204178",
+   "nome": "Cerro Negro",
+   "uf": "SC",
+   "slug": "cerro-negro",
+   "populacao": {
+    "valor": 3280,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204194",
+   "nome": "Chapadão do Lageado",
+   "uf": "SC",
+   "slug": "chapadao-do-lageado",
+   "populacao": {
+    "valor": 3070,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204202",
+   "nome": "Chapecó",
+   "uf": "SC",
+   "slug": "chapeco",
+   "populacao": {
+    "valor": 289170,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204251",
+   "nome": "Cocal do Sul",
+   "uf": "SC",
+   "slug": "cocal-do-sul",
+   "populacao": {
+    "valor": 18295,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204301",
+   "nome": "Concórdia",
+   "uf": "SC",
+   "slug": "concordia",
+   "populacao": {
+    "valor": 88402,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204350",
+   "nome": "Cordilheira Alta",
+   "uf": "SC",
+   "slug": "cordilheira-alta",
+   "populacao": {
+    "valor": 5305,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204400",
+   "nome": "Coronel Freitas",
+   "uf": "SC",
+   "slug": "coronel-freitas",
+   "populacao": {
+    "valor": 10626,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204459",
+   "nome": "Coronel Martins",
+   "uf": "SC",
+   "slug": "coronel-martins",
+   "populacao": {
+    "valor": 1959,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204558",
+   "nome": "Correia Pinto",
+   "uf": "SC",
+   "slug": "correia-pinto",
+   "populacao": {
+    "valor": 16341,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204509",
+   "nome": "Corupá",
+   "uf": "SC",
+   "slug": "corupa",
+   "populacao": {
+    "valor": 16042,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204608",
+   "nome": "Criciúma",
+   "uf": "SC",
+   "slug": "criciuma",
+   "populacao": {
+    "valor": 229333,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204707",
+   "nome": "Cunha Porã",
+   "uf": "SC",
+   "slug": "cunha-pora",
+   "populacao": {
+    "valor": 11276,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204756",
+   "nome": "Cunhataí",
+   "uf": "SC",
+   "slug": "cunhatai",
+   "populacao": {
+    "valor": 2078,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204806",
+   "nome": "Curitibanos",
+   "uf": "SC",
+   "slug": "curitibanos",
+   "populacao": {
+    "valor": 41964,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4204905",
+   "nome": "Descanso",
+   "uf": "SC",
+   "slug": "descanso",
+   "populacao": {
+    "valor": 8610,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205001",
+   "nome": "Dionísio Cerqueira",
+   "uf": "SC",
+   "slug": "dionisio-cerqueira",
+   "populacao": {
+    "valor": 15337,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205100",
+   "nome": "Dona Emma",
+   "uf": "SC",
+   "slug": "dona-emma",
+   "populacao": {
+    "valor": 4482,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205159",
+   "nome": "Doutor Pedrinho",
+   "uf": "SC",
+   "slug": "doutor-pedrinho",
+   "populacao": {
+    "valor": 3721,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205175",
+   "nome": "Entre Rios",
+   "uf": "SC",
+   "slug": "entre-rios",
+   "populacao": {
+    "valor": 3596,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205191",
+   "nome": "Ermo",
+   "uf": "SC",
+   "slug": "ermo",
+   "populacao": {
+    "valor": 2342,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205209",
+   "nome": "Erval Velho",
+   "uf": "SC",
+   "slug": "erval-velho",
+   "populacao": {
+    "valor": 5193,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205308",
+   "nome": "Faxinal dos Guedes",
+   "uf": "SC",
+   "slug": "faxinal-dos-guedes",
+   "populacao": {
+    "valor": 11588,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205357",
+   "nome": "Flor do Sertão",
+   "uf": "SC",
+   "slug": "flor-do-sertao",
+   "populacao": {
+    "valor": 1886,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205407",
+   "nome": "Florianópolis",
+   "uf": "SC",
+   "slug": "florianopolis",
+   "populacao": {
+    "valor": 598370,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205431",
+   "nome": "Formosa do Sul",
+   "uf": "SC",
+   "slug": "formosa-do-sul",
+   "populacao": {
+    "valor": 2759,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205456",
+   "nome": "Forquilhinha",
+   "uf": "SC",
+   "slug": "forquilhinha",
+   "populacao": {
+    "valor": 35582,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205506",
+   "nome": "Fraiburgo",
+   "uf": "SC",
+   "slug": "fraiburgo",
+   "populacao": {
+    "valor": 33969,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205555",
+   "nome": "Frei Rogério",
+   "uf": "SC",
+   "slug": "frei-rogerio",
+   "populacao": {
+    "valor": 2446,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205605",
+   "nome": "Galvão",
+   "uf": "SC",
+   "slug": "galvao",
+   "populacao": {
+    "valor": 3137,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205704",
+   "nome": "Garopaba",
+   "uf": "SC",
+   "slug": "garopaba",
+   "populacao": {
+    "valor": 35153,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205803",
+   "nome": "Garuva",
+   "uf": "SC",
+   "slug": "garuva",
+   "populacao": {
+    "valor": 20313,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4205902",
+   "nome": "Gaspar",
+   "uf": "SC",
+   "slug": "gaspar",
+   "populacao": {
+    "valor": 79645,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206009",
+   "nome": "Governador Celso Ramos",
+   "uf": "SC",
+   "slug": "governador-celso-ramos",
+   "populacao": {
+    "valor": 18632,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206207",
+   "nome": "Gravatal",
+   "uf": "SC",
+   "slug": "gravatal",
+   "populacao": {
+    "valor": 13323,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206108",
+   "nome": "Grão-Pará",
+   "uf": "SC",
+   "slug": "grao-para",
+   "populacao": {
+    "valor": 6407,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206306",
+   "nome": "Guabiruba",
+   "uf": "SC",
+   "slug": "guabiruba",
+   "populacao": {
+    "valor": 27195,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206405",
+   "nome": "Guaraciaba",
+   "uf": "SC",
+   "slug": "guaraciaba",
+   "populacao": {
+    "valor": 11100,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206504",
+   "nome": "Guaramirim",
+   "uf": "SC",
+   "slug": "guaramirim",
+   "populacao": {
+    "valor": 52093,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206603",
+   "nome": "Guarujá do Sul",
+   "uf": "SC",
+   "slug": "guaruja-do-sul",
+   "populacao": {
+    "valor": 4888,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206652",
+   "nome": "Guatambú",
+   "uf": "SC",
+   "slug": "guatambu",
+   "populacao": {
+    "valor": 9947,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206702",
+   "nome": "Herval d'Oeste",
+   "uf": "SC",
+   "slug": "herval-d-oeste",
+   "populacao": {
+    "valor": 22271,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206751",
+   "nome": "Ibiam",
+   "uf": "SC",
+   "slug": "ibiam",
+   "populacao": {
+    "valor": 2067,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206801",
+   "nome": "Ibicaré",
+   "uf": "SC",
+   "slug": "ibicare",
+   "populacao": {
+    "valor": 3287,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4206900",
+   "nome": "Ibirama",
+   "uf": "SC",
+   "slug": "ibirama",
+   "populacao": {
+    "valor": 21132,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207106",
+   "nome": "Ilhota",
+   "uf": "SC",
+   "slug": "ilhota",
+   "populacao": {
+    "valor": 19048,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207205",
+   "nome": "Imaruí",
+   "uf": "SC",
+   "slug": "imarui",
+   "populacao": {
+    "valor": 12171,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207304",
+   "nome": "Imbituba",
+   "uf": "SC",
+   "slug": "imbituba",
+   "populacao": {
+    "valor": 58381,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207403",
+   "nome": "Imbuia",
+   "uf": "SC",
+   "slug": "imbuia",
+   "populacao": {
+    "valor": 6166,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207502",
+   "nome": "Indaial",
+   "uf": "SC",
+   "slug": "indaial",
+   "populacao": {
+    "valor": 79523,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207577",
+   "nome": "Iomerê",
+   "uf": "SC",
+   "slug": "iomere",
+   "populacao": {
+    "valor": 2981,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207601",
+   "nome": "Ipira",
+   "uf": "SC",
+   "slug": "ipira",
+   "populacao": {
+    "valor": 4614,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207650",
+   "nome": "Iporã do Oeste",
+   "uf": "SC",
+   "slug": "ipora-do-oeste",
+   "populacao": {
+    "valor": 9846,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207684",
+   "nome": "Ipuaçu",
+   "uf": "SC",
+   "slug": "ipuacu",
+   "populacao": {
+    "valor": 8218,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207700",
+   "nome": "Ipumirim",
+   "uf": "SC",
+   "slug": "ipumirim",
+   "populacao": {
+    "valor": 8177,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207759",
+   "nome": "Iraceminha",
+   "uf": "SC",
+   "slug": "iraceminha",
+   "populacao": {
+    "valor": 3958,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207809",
+   "nome": "Irani",
+   "uf": "SC",
+   "slug": "irani",
+   "populacao": {
+    "valor": 10622,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207858",
+   "nome": "Irati",
+   "uf": "SC",
+   "slug": "irati",
+   "populacao": {
+    "valor": 2096,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207908",
+   "nome": "Irineópolis",
+   "uf": "SC",
+   "slug": "irineopolis",
+   "populacao": {
+    "valor": 10416,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208104",
+   "nome": "Itaiópolis",
+   "uf": "SC",
+   "slug": "itaiopolis",
+   "populacao": {
+    "valor": 23063,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208203",
+   "nome": "Itajaí",
+   "uf": "SC",
+   "slug": "itajai",
+   "populacao": {
+    "valor": 302247,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208302",
+   "nome": "Itapema",
+   "uf": "SC",
+   "slug": "itapema",
+   "populacao": {
+    "valor": 88842,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208401",
+   "nome": "Itapiranga",
+   "uf": "SC",
+   "slug": "itapiranga",
+   "populacao": {
+    "valor": 17388,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208450",
+   "nome": "Itapoá",
+   "uf": "SC",
+   "slug": "itapoa",
+   "populacao": {
+    "valor": 37488,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208500",
+   "nome": "Ituporanga",
+   "uf": "SC",
+   "slug": "ituporanga",
+   "populacao": {
+    "valor": 28897,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208005",
+   "nome": "Itá",
+   "uf": "SC",
+   "slug": "ita",
+   "populacao": {
+    "valor": 7430,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4207007",
+   "nome": "Içara",
+   "uf": "SC",
+   "slug": "icara",
+   "populacao": {
+    "valor": 64717,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208609",
+   "nome": "Jaborá",
+   "uf": "SC",
+   "slug": "jabora",
+   "populacao": {
+    "valor": 4486,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208708",
+   "nome": "Jacinto Machado",
+   "uf": "SC",
+   "slug": "jacinto-machado",
+   "populacao": {
+    "valor": 10833,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208807",
+   "nome": "Jaguaruna",
+   "uf": "SC",
+   "slug": "jaguaruna",
+   "populacao": {
+    "valor": 21850,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208906",
+   "nome": "Jaraguá do Sul",
+   "uf": "SC",
+   "slug": "jaragua-do-sul",
+   "populacao": {
+    "valor": 203204,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4208955",
+   "nome": "Jardinópolis",
+   "uf": "SC",
+   "slug": "jardinopolis",
+   "populacao": {
+    "valor": 1811,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209003",
+   "nome": "Joaçaba",
+   "uf": "SC",
+   "slug": "joacaba",
+   "populacao": {
+    "valor": 32103,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209102",
+   "nome": "Joinville",
+   "uf": "SC",
+   "slug": "joinville",
+   "populacao": {
+    "valor": 673980,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209151",
+   "nome": "José Boiteux",
+   "uf": "SC",
+   "slug": "jose-boiteux",
+   "populacao": {
+    "valor": 6539,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209177",
+   "nome": "Jupiá",
+   "uf": "SC",
+   "slug": "jupia",
+   "populacao": {
+    "valor": 2744,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209201",
+   "nome": "Lacerdópolis",
+   "uf": "SC",
+   "slug": "lacerdopolis",
+   "populacao": {
+    "valor": 2307,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209300",
+   "nome": "Lages",
+   "uf": "SC",
+   "slug": "lages",
+   "populacao": {
+    "valor": 173278,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209409",
+   "nome": "Laguna",
+   "uf": "SC",
+   "slug": "laguna",
+   "populacao": {
+    "valor": 44126,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209458",
+   "nome": "Lajeado Grande",
+   "uf": "SC",
+   "slug": "lajeado-grande",
+   "populacao": {
+    "valor": 1804,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209508",
+   "nome": "Laurentino",
+   "uf": "SC",
+   "slug": "laurentino",
+   "populacao": {
+    "valor": 8764,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209607",
+   "nome": "Lauro Müller",
+   "uf": "SC",
+   "slug": "lauro-muller",
+   "populacao": {
+    "valor": 14633,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209706",
+   "nome": "Lebon Régis",
+   "uf": "SC",
+   "slug": "lebon-regis",
+   "populacao": {
+    "valor": 11547,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209805",
+   "nome": "Leoberto Leal",
+   "uf": "SC",
+   "slug": "leoberto-leal",
+   "populacao": {
+    "valor": 3383,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209854",
+   "nome": "Lindóia do Sul",
+   "uf": "SC",
+   "slug": "lindoia-do-sul",
+   "populacao": {
+    "valor": 4597,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4209904",
+   "nome": "Lontras",
+   "uf": "SC",
+   "slug": "lontras",
+   "populacao": {
+    "valor": 14066,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210001",
+   "nome": "Luiz Alves",
+   "uf": "SC",
+   "slug": "luiz-alves",
+   "populacao": {
+    "valor": 12363,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210035",
+   "nome": "Luzerna",
+   "uf": "SC",
+   "slug": "luzerna",
+   "populacao": {
+    "valor": 5970,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210050",
+   "nome": "Macieira",
+   "uf": "SC",
+   "slug": "macieira",
+   "populacao": {
+    "valor": 1792,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210100",
+   "nome": "Mafra",
+   "uf": "SC",
+   "slug": "mafra",
+   "populacao": {
+    "valor": 57501,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210209",
+   "nome": "Major Gercino",
+   "uf": "SC",
+   "slug": "major-gercino",
+   "populacao": {
+    "valor": 3248,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210308",
+   "nome": "Major Vieira",
+   "uf": "SC",
+   "slug": "major-vieira",
+   "populacao": {
+    "valor": 7540,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210407",
+   "nome": "Maracajá",
+   "uf": "SC",
+   "slug": "maracaja",
+   "populacao": {
+    "valor": 8478,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210506",
+   "nome": "Maravilha",
+   "uf": "SC",
+   "slug": "maravilha",
+   "populacao": {
+    "valor": 31318,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210555",
+   "nome": "Marema",
+   "uf": "SC",
+   "slug": "marema",
+   "populacao": {
+    "valor": 2220,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210605",
+   "nome": "Massaranduba",
+   "uf": "SC",
+   "slug": "massaranduba",
+   "populacao": {
+    "valor": 18344,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210704",
+   "nome": "Matos Costa",
+   "uf": "SC",
+   "slug": "matos-costa",
+   "populacao": {
+    "valor": 2787,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210803",
+   "nome": "Meleiro",
+   "uf": "SC",
+   "slug": "meleiro",
+   "populacao": {
+    "valor": 7129,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210852",
+   "nome": "Mirim Doce",
+   "uf": "SC",
+   "slug": "mirim-doce",
+   "populacao": {
+    "valor": 2546,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4210902",
+   "nome": "Modelo",
+   "uf": "SC",
+   "slug": "modelo",
+   "populacao": {
+    "valor": 4162,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211009",
+   "nome": "Mondaí",
+   "uf": "SC",
+   "slug": "mondai",
+   "populacao": {
+    "valor": 10196,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211058",
+   "nome": "Monte Carlo",
+   "uf": "SC",
+   "slug": "monte-carlo",
+   "populacao": {
+    "valor": 9201,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211108",
+   "nome": "Monte Castelo",
+   "uf": "SC",
+   "slug": "monte-castelo",
+   "populacao": {
+    "valor": 7708,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211256",
+   "nome": "Morro Grande",
+   "uf": "SC",
+   "slug": "morro-grande",
+   "populacao": {
+    "valor": 3108,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211207",
+   "nome": "Morro da Fumaça",
+   "uf": "SC",
+   "slug": "morro-da-fumaca",
+   "populacao": {
+    "valor": 19708,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211306",
+   "nome": "Navegantes",
+   "uf": "SC",
+   "slug": "navegantes",
+   "populacao": {
+    "valor": 98421,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211405",
+   "nome": "Nova Erechim",
+   "uf": "SC",
+   "slug": "nova-erechim",
+   "populacao": {
+    "valor": 5553,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211454",
+   "nome": "Nova Itaberaba",
+   "uf": "SC",
+   "slug": "nova-itaberaba",
+   "populacao": {
+    "valor": 4696,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211504",
+   "nome": "Nova Trento",
+   "uf": "SC",
+   "slug": "nova-trento",
+   "populacao": {
+    "valor": 14536,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211603",
+   "nome": "Nova Veneza",
+   "uf": "SC",
+   "slug": "nova-veneza",
+   "populacao": {
+    "valor": 14042,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211652",
+   "nome": "Novo Horizonte",
+   "uf": "SC",
+   "slug": "novo-horizonte",
+   "populacao": {
+    "valor": 2652,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211702",
+   "nome": "Orleans",
+   "uf": "SC",
+   "slug": "orleans",
+   "populacao": {
+    "valor": 24901,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211751",
+   "nome": "Otacílio Costa",
+   "uf": "SC",
+   "slug": "otacilio-costa",
+   "populacao": {
+    "valor": 17965,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211801",
+   "nome": "Ouro",
+   "uf": "SC",
+   "slug": "ouro",
+   "populacao": {
+    "valor": 7033,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211850",
+   "nome": "Ouro Verde",
+   "uf": "SC",
+   "slug": "ouro-verde",
+   "populacao": {
+    "valor": 2188,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211876",
+   "nome": "Paial",
+   "uf": "SC",
+   "slug": "paial",
+   "populacao": {
+    "valor": 2022,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211892",
+   "nome": "Painel",
+   "uf": "SC",
+   "slug": "painel",
+   "populacao": {
+    "valor": 2201,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4211900",
+   "nome": "Palhoça",
+   "uf": "SC",
+   "slug": "palhoca",
+   "populacao": {
+    "valor": 261287,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212007",
+   "nome": "Palma Sola",
+   "uf": "SC",
+   "slug": "palma-sola",
+   "populacao": {
+    "valor": 7684,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212056",
+   "nome": "Palmeira",
+   "uf": "SC",
+   "slug": "palmeira",
+   "populacao": {
+    "valor": 2675,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212106",
+   "nome": "Palmitos",
+   "uf": "SC",
+   "slug": "palmitos",
+   "populacao": {
+    "valor": 15750,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212205",
+   "nome": "Papanduva",
+   "uf": "SC",
+   "slug": "papanduva",
+   "populacao": {
+    "valor": 19869,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212239",
+   "nome": "Paraíso",
+   "uf": "SC",
+   "slug": "paraiso",
+   "populacao": {
+    "valor": 4412,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212254",
+   "nome": "Passo de Torres",
+   "uf": "SC",
+   "slug": "passo-de-torres",
+   "populacao": {
+    "valor": 15421,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212270",
+   "nome": "Passos Maia",
+   "uf": "SC",
+   "slug": "passos-maia",
+   "populacao": {
+    "valor": 3964,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212304",
+   "nome": "Paulo Lopes",
+   "uf": "SC",
+   "slug": "paulo-lopes",
+   "populacao": {
+    "valor": 10093,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212403",
+   "nome": "Pedras Grandes",
+   "uf": "SC",
+   "slug": "pedras-grandes",
+   "populacao": {
+    "valor": 4371,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212502",
+   "nome": "Penha",
+   "uf": "SC",
+   "slug": "penha",
+   "populacao": {
+    "valor": 37775,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212601",
+   "nome": "Peritiba",
+   "uf": "SC",
+   "slug": "peritiba",
+   "populacao": {
+    "valor": 3041,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212650",
+   "nome": "Pescaria Brava",
+   "uf": "SC",
+   "slug": "pescaria-brava",
+   "populacao": {
+    "valor": 10696,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212700",
+   "nome": "Petrolândia",
+   "uf": "SC",
+   "slug": "petrolandia",
+   "populacao": {
+    "valor": 7041,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4212908",
+   "nome": "Pinhalzinho",
+   "uf": "SC",
+   "slug": "pinhalzinho",
+   "populacao": {
+    "valor": 24419,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213005",
+   "nome": "Pinheiro Preto",
+   "uf": "SC",
+   "slug": "pinheiro-preto",
+   "populacao": {
+    "valor": 3662,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213104",
+   "nome": "Piratuba",
+   "uf": "SC",
+   "slug": "piratuba",
+   "populacao": {
+    "valor": 6233,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213153",
+   "nome": "Planalto Alegre",
+   "uf": "SC",
+   "slug": "planalto-alegre",
+   "populacao": {
+    "valor": 3085,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213203",
+   "nome": "Pomerode",
+   "uf": "SC",
+   "slug": "pomerode",
+   "populacao": {
+    "valor": 37602,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213302",
+   "nome": "Ponte Alta",
+   "uf": "SC",
+   "slug": "ponte-alta",
+   "populacao": {
+    "valor": 4350,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213351",
+   "nome": "Ponte Alta do Norte",
+   "uf": "SC",
+   "slug": "ponte-alta-do-norte",
+   "populacao": {
+    "valor": 3234,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213401",
+   "nome": "Ponte Serrada",
+   "uf": "SC",
+   "slug": "ponte-serrada",
+   "populacao": {
+    "valor": 10708,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213500",
+   "nome": "Porto Belo",
+   "uf": "SC",
+   "slug": "porto-belo",
+   "populacao": {
+    "valor": 32615,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213609",
+   "nome": "Porto União",
+   "uf": "SC",
+   "slug": "porto-uniao",
+   "populacao": {
+    "valor": 33657,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213708",
+   "nome": "Pouso Redondo",
+   "uf": "SC",
+   "slug": "pouso-redondo",
+   "populacao": {
+    "valor": 18270,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213807",
+   "nome": "Praia Grande",
+   "uf": "SC",
+   "slug": "praia-grande",
+   "populacao": {
+    "valor": 8788,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4213906",
+   "nome": "Presidente Castello Branco",
+   "uf": "SC",
+   "slug": "presidente-castello-branco",
+   "populacao": {
+    "valor": 1700,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214003",
+   "nome": "Presidente Getúlio",
+   "uf": "SC",
+   "slug": "presidente-getulio",
+   "populacao": {
+    "valor": 22226,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214102",
+   "nome": "Presidente Nereu",
+   "uf": "SC",
+   "slug": "presidente-nereu",
+   "populacao": {
+    "valor": 2349,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214151",
+   "nome": "Princesa",
+   "uf": "SC",
+   "slug": "princesa",
+   "populacao": {
+    "valor": 3080,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214201",
+   "nome": "Quilombo",
+   "uf": "SC",
+   "slug": "quilombo",
+   "populacao": {
+    "valor": 11502,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214300",
+   "nome": "Rancho Queimado",
+   "uf": "SC",
+   "slug": "rancho-queimado",
+   "populacao": {
+    "valor": 3533,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214904",
+   "nome": "Rio Fortuna",
+   "uf": "SC",
+   "slug": "rio-fortuna",
+   "populacao": {
+    "valor": 5081,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215000",
+   "nome": "Rio Negrinho",
+   "uf": "SC",
+   "slug": "rio-negrinho",
+   "populacao": {
+    "valor": 40096,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215059",
+   "nome": "Rio Rufino",
+   "uf": "SC",
+   "slug": "rio-rufino",
+   "populacao": {
+    "valor": 2426,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214409",
+   "nome": "Rio das Antas",
+   "uf": "SC",
+   "slug": "rio-das-antas",
+   "populacao": {
+    "valor": 6405,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214508",
+   "nome": "Rio do Campo",
+   "uf": "SC",
+   "slug": "rio-do-campo",
+   "populacao": {
+    "valor": 6663,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214607",
+   "nome": "Rio do Oeste",
+   "uf": "SC",
+   "slug": "rio-do-oeste",
+   "populacao": {
+    "valor": 8160,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214805",
+   "nome": "Rio do Sul",
+   "uf": "SC",
+   "slug": "rio-do-sul",
+   "populacao": {
+    "valor": 78666,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4214706",
+   "nome": "Rio dos Cedros",
+   "uf": "SC",
+   "slug": "rio-dos-cedros",
+   "populacao": {
+    "valor": 11247,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215075",
+   "nome": "Riqueza",
+   "uf": "SC",
+   "slug": "riqueza",
+   "populacao": {
+    "valor": 4821,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215109",
+   "nome": "Rodeio",
+   "uf": "SC",
+   "slug": "rodeio",
+   "populacao": {
+    "valor": 13665,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215208",
+   "nome": "Romelândia",
+   "uf": "SC",
+   "slug": "romelandia",
+   "populacao": {
+    "valor": 4613,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215307",
+   "nome": "Salete",
+   "uf": "SC",
+   "slug": "salete",
+   "populacao": {
+    "valor": 7659,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215356",
+   "nome": "Saltinho",
+   "uf": "SC",
+   "slug": "saltinho",
+   "populacao": {
+    "valor": 3575,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215406",
+   "nome": "Salto Veloso",
+   "uf": "SC",
+   "slug": "salto-veloso",
+   "populacao": {
+    "valor": 4508,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215455",
+   "nome": "Sangão",
+   "uf": "SC",
+   "slug": "sangao",
+   "populacao": {
+    "valor": 14022,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215505",
+   "nome": "Santa Cecília",
+   "uf": "SC",
+   "slug": "santa-cecilia",
+   "populacao": {
+    "valor": 15734,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215554",
+   "nome": "Santa Helena",
+   "uf": "SC",
+   "slug": "santa-helena",
+   "populacao": {
+    "valor": 2480,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215604",
+   "nome": "Santa Rosa de Lima",
+   "uf": "SC",
+   "slug": "santa-rosa-de-lima",
+   "populacao": {
+    "valor": 2137,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215653",
+   "nome": "Santa Rosa do Sul",
+   "uf": "SC",
+   "slug": "santa-rosa-do-sul",
+   "populacao": {
+    "valor": 10595,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215679",
+   "nome": "Santa Terezinha",
+   "uf": "SC",
+   "slug": "santa-terezinha",
+   "populacao": {
+    "valor": 7955,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215687",
+   "nome": "Santa Terezinha do Progresso",
+   "uf": "SC",
+   "slug": "santa-terezinha-do-progresso",
+   "populacao": {
+    "valor": 2506,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215695",
+   "nome": "Santiago do Sul",
+   "uf": "SC",
+   "slug": "santiago-do-sul",
+   "populacao": {
+    "valor": 1749,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215703",
+   "nome": "Santo Amaro da Imperatriz",
+   "uf": "SC",
+   "slug": "santo-amaro-da-imperatriz",
+   "populacao": {
+    "valor": 30790,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217303",
+   "nome": "Saudades",
+   "uf": "SC",
+   "slug": "saudades",
+   "populacao": {
+    "valor": 10922,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217402",
+   "nome": "Schroeder",
+   "uf": "SC",
+   "slug": "schroeder",
+   "populacao": {
+    "valor": 22098,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217501",
+   "nome": "Seara",
+   "uf": "SC",
+   "slug": "seara",
+   "populacao": {
+    "valor": 19633,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217550",
+   "nome": "Serra Alta",
+   "uf": "SC",
+   "slug": "serra-alta",
+   "populacao": {
+    "valor": 3374,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217600",
+   "nome": "Siderópolis",
+   "uf": "SC",
+   "slug": "sideropolis",
+   "populacao": {
+    "valor": 14223,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217709",
+   "nome": "Sombrio",
+   "uf": "SC",
+   "slug": "sombrio",
+   "populacao": {
+    "valor": 32040,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217758",
+   "nome": "Sul Brasil",
+   "uf": "SC",
+   "slug": "sul-brasil",
+   "populacao": {
+    "valor": 2907,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215802",
+   "nome": "São Bento do Sul",
+   "uf": "SC",
+   "slug": "sao-bento-do-sul",
+   "populacao": {
+    "valor": 88401,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215752",
+   "nome": "São Bernardino",
+   "uf": "SC",
+   "slug": "sao-bernardino",
+   "populacao": {
+    "valor": 2715,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4215901",
+   "nome": "São Bonifácio",
+   "uf": "SC",
+   "slug": "sao-bonifacio",
+   "populacao": {
+    "valor": 2977,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216008",
+   "nome": "São Carlos",
+   "uf": "SC",
+   "slug": "sao-carlos",
+   "populacao": {
+    "valor": 10413,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216057",
+   "nome": "São Cristóvão do Sul",
+   "uf": "SC",
+   "slug": "sao-cristovao-do-sul",
+   "populacao": {
+    "valor": 6586,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216107",
+   "nome": "São Domingos",
+   "uf": "SC",
+   "slug": "sao-domingos",
+   "populacao": {
+    "valor": 9330,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216206",
+   "nome": "São Francisco do Sul",
+   "uf": "SC",
+   "slug": "sao-francisco-do-sul",
+   "populacao": {
+    "valor": 57649,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216503",
+   "nome": "São Joaquim",
+   "uf": "SC",
+   "slug": "sao-joaquim",
+   "populacao": {
+    "valor": 27109,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216602",
+   "nome": "São José",
+   "uf": "SC",
+   "slug": "sao-jose",
+   "populacao": {
+    "valor": 301218,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216701",
+   "nome": "São José do Cedro",
+   "uf": "SC",
+   "slug": "sao-jose-do-cedro",
+   "populacao": {
+    "valor": 14597,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216800",
+   "nome": "São José do Cerrito",
+   "uf": "SC",
+   "slug": "sao-jose-do-cerrito",
+   "populacao": {
+    "valor": 8658,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216305",
+   "nome": "São João Batista",
+   "uf": "SC",
+   "slug": "sao-joao-batista",
+   "populacao": {
+    "valor": 35926,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216354",
+   "nome": "São João do Itaperiú",
+   "uf": "SC",
+   "slug": "sao-joao-do-itaperiu",
+   "populacao": {
+    "valor": 4920,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216255",
+   "nome": "São João do Oeste",
+   "uf": "SC",
+   "slug": "sao-joao-do-oeste",
+   "populacao": {
+    "valor": 6492,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216404",
+   "nome": "São João do Sul",
+   "uf": "SC",
+   "slug": "sao-joao-do-sul",
+   "populacao": {
+    "valor": 9428,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4216909",
+   "nome": "São Lourenço do Oeste",
+   "uf": "SC",
+   "slug": "sao-lourenco-do-oeste",
+   "populacao": {
+    "valor": 26340,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217006",
+   "nome": "São Ludgero",
+   "uf": "SC",
+   "slug": "sao-ludgero",
+   "populacao": {
+    "valor": 14667,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217105",
+   "nome": "São Martinho",
+   "uf": "SC",
+   "slug": "sao-martinho",
+   "populacao": {
+    "valor": 3539,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217154",
+   "nome": "São Miguel da Boa Vista",
+   "uf": "SC",
+   "slug": "sao-miguel-da-boa-vista",
+   "populacao": {
+    "valor": 1766,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217204",
+   "nome": "São Miguel do Oeste",
+   "uf": "SC",
+   "slug": "sao-miguel-do-oeste",
+   "populacao": {
+    "valor": 48490,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217253",
+   "nome": "São Pedro de Alcântara",
+   "uf": "SC",
+   "slug": "sao-pedro-de-alcantara",
+   "populacao": {
+    "valor": 6272,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217808",
+   "nome": "Taió",
+   "uf": "SC",
+   "slug": "taio",
+   "populacao": {
+    "valor": 19003,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217907",
+   "nome": "Tangará",
+   "uf": "SC",
+   "slug": "tangara",
+   "populacao": {
+    "valor": 8100,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4217956",
+   "nome": "Tigrinhos",
+   "uf": "SC",
+   "slug": "tigrinhos",
+   "populacao": {
+    "valor": 2589,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218004",
+   "nome": "Tijucas",
+   "uf": "SC",
+   "slug": "tijucas",
+   "populacao": {
+    "valor": 60560,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218103",
+   "nome": "Timbé do Sul",
+   "uf": "SC",
+   "slug": "timbe-do-sul",
+   "populacao": {
+    "valor": 5512,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218202",
+   "nome": "Timbó",
+   "uf": "SC",
+   "slug": "timbo",
+   "populacao": {
+    "valor": 50613,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218251",
+   "nome": "Timbó Grande",
+   "uf": "SC",
+   "slug": "timbo-grande",
+   "populacao": {
+    "valor": 7536,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218350",
+   "nome": "Treviso",
+   "uf": "SC",
+   "slug": "treviso",
+   "populacao": {
+    "valor": 3939,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218509",
+   "nome": "Treze Tílias",
+   "uf": "SC",
+   "slug": "treze-tilias",
+   "populacao": {
+    "valor": 9749,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218400",
+   "nome": "Treze de Maio",
+   "uf": "SC",
+   "slug": "treze-de-maio",
+   "populacao": {
+    "valor": 7679,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218608",
+   "nome": "Trombudo Central",
+   "uf": "SC",
+   "slug": "trombudo-central",
+   "populacao": {
+    "valor": 7661,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218301",
+   "nome": "Três Barras",
+   "uf": "SC",
+   "slug": "tres-barras",
+   "populacao": {
+    "valor": 20674,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218707",
+   "nome": "Tubarão",
+   "uf": "SC",
+   "slug": "tubarao",
+   "populacao": {
+    "valor": 117924,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218756",
+   "nome": "Tunápolis",
+   "uf": "SC",
+   "slug": "tunapolis",
+   "populacao": {
+    "valor": 5108,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218806",
+   "nome": "Turvo",
+   "uf": "SC",
+   "slug": "turvo",
+   "populacao": {
+    "valor": 13713,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218855",
+   "nome": "União do Oeste",
+   "uf": "SC",
+   "slug": "uniao-do-oeste",
+   "populacao": {
+    "valor": 2784,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218905",
+   "nome": "Urubici",
+   "uf": "SC",
+   "slug": "urubici",
+   "populacao": {
+    "valor": 11079,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4218954",
+   "nome": "Urupema",
+   "uf": "SC",
+   "slug": "urupema",
+   "populacao": {
+    "valor": 2771,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219002",
+   "nome": "Urussanga",
+   "uf": "SC",
+   "slug": "urussanga",
+   "populacao": {
+    "valor": 21539,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219150",
+   "nome": "Vargem",
+   "uf": "SC",
+   "slug": "vargem",
+   "populacao": {
+    "valor": 2595,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219176",
+   "nome": "Vargem Bonita",
+   "uf": "SC",
+   "slug": "vargem-bonita",
+   "populacao": {
+    "valor": 4579,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219101",
+   "nome": "Vargeão",
+   "uf": "SC",
+   "slug": "vargeao",
+   "populacao": {
+    "valor": 3729,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219200",
+   "nome": "Vidal Ramos",
+   "uf": "SC",
+   "slug": "vidal-ramos",
+   "populacao": {
+    "valor": 6263,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219309",
+   "nome": "Videira",
+   "uf": "SC",
+   "slug": "videira",
+   "populacao": {
+    "valor": 59839,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219358",
+   "nome": "Vitor Meireles",
+   "uf": "SC",
+   "slug": "vitor-meireles",
+   "populacao": {
+    "valor": 5524,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219408",
+   "nome": "Witmarsum",
+   "uf": "SC",
+   "slug": "witmarsum",
+   "populacao": {
+    "valor": 4569,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219507",
+   "nome": "Xanxerê",
+   "uf": "SC",
+   "slug": "xanxere",
+   "populacao": {
+    "valor": 55573,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219606",
+   "nome": "Xavantina",
+   "uf": "SC",
+   "slug": "xavantina",
+   "populacao": {
+    "valor": 3462,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219705",
+   "nome": "Xaxim",
+   "uf": "SC",
+   "slug": "xaxim",
+   "populacao": {
+    "valor": 35058,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4219853",
+   "nome": "Zortéa",
+   "uf": "SC",
+   "slug": "zortea",
+   "populacao": {
+    "valor": 4342,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200408",
+   "nome": "Água Doce",
+   "uf": "SC",
+   "slug": "agua-doce",
+   "populacao": {
+    "valor": 6547,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200556",
+   "nome": "Águas Frias",
+   "uf": "SC",
+   "slug": "aguas-frias",
+   "populacao": {
+    "valor": 3036,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200606",
+   "nome": "Águas Mornas",
+   "uf": "SC",
+   "slug": "aguas-mornas",
+   "populacao": {
+    "valor": 7301,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "4200507",
+   "nome": "Águas de Chapecó",
+   "uf": "SC",
+   "slug": "aguas-de-chapeco",
+   "populacao": {
+    "valor": 6118,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

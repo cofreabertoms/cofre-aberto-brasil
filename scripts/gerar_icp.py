@@ -72,6 +72,12 @@ BASES = [
      "peso": 1, "dir": "presidencia"},
     {"id": "stf", "nome": "Supremo Tribunal Federal", "orgao": "STF",
      "peso": 1, "dir": "stf"},
+    # V1.1: municípios é gasto principal (3); alertas PNCP é recorte de
+    # fiscalização sobre contratações (2). Peso = relevância, nunca facilidade.
+    {"id": "municipios-siconfi", "nome": "Municípios — camada básica (SICONFI/TSE/IBGE)",
+     "orgao": "Tesouro Nacional / TSE / IBGE", "peso": 3},
+    {"id": "pncp-alertas", "nome": "Alertas de contratação (PNCP)",
+     "orgao": "PNCP / CGU (sanções)", "peso": 2},
 ]
 ATRASO_NORMAL_DIAS = 2  # coleta diária: dado de até 2 dias está no ritmo da fonte
 
@@ -682,6 +688,99 @@ def base_generica(meta):
             "arquivos": arquivos}
 
 
+def _base_v11(meta, coleta, fonte, fonte_url, metodo, cobertura, limitacoes,
+              divergencias=None):
+    """Base V1.1: nível 1, P e I valem 0 sem conferência contável na fonte
+    no formato do ICP — a nota não sobe por recomputação interna nem por
+    cobertura parcial. Cobertura real vai declarada, nunca escondida."""
+    idade = idade_dias(coleta)
+    dims = {"P": None, "A": dim_a(idade), "I": None,
+            "T": dim_t({"fonte": bool(fonte), "link": bool(fonte_url),
+                        "periodo": True, "metodo": bool(metodo),
+                        "arquivo": True}),
+            "R": None, "F": None}
+    nota, tetos = calcular_nota(dims, None, 1, 0.0)
+    return {**meta, "status": "so_testes_internos",
+            "statusRotulo": "Só testes internos (sem conferência na fonte)",
+            "nota": nota, "nivel": 1, "nivelRotulo": NOME_NIVEL[1],
+            "dataColeta": coleta, "dataConferencia": None,
+            "fonte": fonte, "fonteUrl": fonte_url,
+            "metodoConferencia": metodo, "cobertura": cobertura,
+            "dimensoes": dims, "tetos": tetos,
+            "divergencias": divergencias or [],
+            "limitacoes": limitacoes, "arquivos": []}
+
+
+def base_municipios(meta):
+    cob = ler_json(DADOS / "municipios/siconfi/cobertura.json")
+    conf = ler_json(DADOS / "municipios/siconfi/conferencia.json")
+    if not cob:
+        return base_vazia(meta, "camada básica dos municípios ainda sem "
+                                "cobertura SICONFI gravada neste repositório: "
+                                "não verificado, sem nota.")
+    total = cob.get("totalMunicipios") or 5570
+    entrega = cob.get("comEntregaRreo") or 0
+    metodo = (conf or {}).get("metodo") or "recomputação de percentuais do RGF"
+    limitacoes = [
+        f"Cobertura SICONFI parcial e declarada: entrega coletada para "
+        f"{entrega} de {total} municípios; o restante entra em rodízio "
+        f"diário e fica como \"não verificado\" com o bimestre faltante — "
+        f"ausência nunca vira zero. A nota não sobe enquanto a cobertura "
+        f"não fechar.",
+        f"Conferência registrada: {(conf or {}).get('percentuaisConferidos', 0)} "
+        f"percentuais recomputados, {len((conf or {}).get('divergencias') or [])} "
+        f"divergências. Saúde/educação/FUNDEB não são recomputáveis do "
+        f"Anexo 14 (a fonte não publica a base) — declarado na página do "
+        f"município. Sem unidades contáveis no formato do ICP e sem total "
+        f"declarado para confrontar, Precisão (P) e Integridade (I) valem 0.",
+        "Eleitos de 2024 (TSE) e lista/população (IBGE) entram na mesma "
+        "página; município sem prefeito no arquivo do TSE fica "
+        "\"não verificado\" com motivo, sem nome inventado.",
+    ]
+    return _base_v11(
+        meta, cob.get("geradoEm"),
+        "SICONFI/Tesouro Nacional (RREO e RGF), TSE (eleitos 2024), IBGE",
+        "https://apidatalake.tesouro.gov.br/ords/siconfi/tt", metodo,
+        {"unidadesBase": total, "unidadesConferidas": entrega,
+         "unidade": "municípios com entrega SICONFI coletada",
+         "percentualUnidades": round(100 * entrega / total, 2) if total else 0,
+         "unidadesSemColeta": total - entrega},
+        limitacoes, (conf or {}).get("divergencias") or [])
+
+
+def base_pncp(meta):
+    alertas = ler_json(DADOS / "pncp/alertas.json")
+    cob = ler_json(DADOS / "pncp/cobertura.json")
+    if not alertas or not cob:
+        return base_vazia(meta, "alertas PNCP ainda sem coleta gravada neste "
+                                "repositório: não verificado, sem nota.")
+    ufs = cob.get("ufs") or {}
+    coletadas = sorted(u for u, c in ufs.items() if c.get("status") == "coletado")
+    completas = sorted(u for u, c in ufs.items() if c.get("completo"))
+    publicados = sum((alertas.get("publicadosPorRegra") or {}).values())
+    limitacoes = [
+        f"Cobertura PNCP parcial e declarada por UF: listagem coletada em "
+        f"{len(coletadas)} de 27 UFs ({', '.join(coletadas) or 'nenhuma'}), "
+        f"completa em {len(completas)}. UF não coletada é \"não verificado\", "
+        f"não zero contratação; PNCP sem registro localizado não prova que "
+        f"não houve contratação. Rodízio diário completa a cobertura.",
+        f"{alertas.get('comprasAnalisadas', 0)} compras analisadas e "
+        f"{publicados} alertas de regra objetiva publicados. Alerta é sinal "
+        f"de atenção por regra declarada, nunca acusação; valor de contrato "
+        f"não é valor pago. Sem conferência independente na fonte no "
+        f"formato do ICP, Precisão (P) e Integridade (I) valem 0.",
+    ]
+    return _base_v11(
+        meta, alertas.get("geradoEm") or cob.get("geradoEm"),
+        "PNCP (Portal Nacional de Contratações Públicas); sanções CEIS/CNEP (CGU)",
+        "https://pncp.gov.br", (alertas.get("metodo") or {}).get("nota"),
+        {"unidadesBase": 27, "unidadesConferidas": len(coletadas),
+         "unidade": "UFs com listagem PNCP coletada",
+         "percentualUnidades": round(100 * len(coletadas) / 27, 2),
+         "unidadesSemColeta": 27 - len(coletadas)},
+        limitacoes)
+
+
 # ───────────────────────── página ─────────────────────────
 CSS_EXTRA = """
 .nota-grande{font-family:Sora,Inter,sans-serif;font-size:30px;font-weight:800;color:var(--accent);white-space:nowrap}
@@ -929,7 +1028,9 @@ publicadas em <a href="../dados/">dados abertos</a>.</p>
 
 
 def main():
-    construtores = {"senado-ceaps": base_senado, "camara-ceap": base_camara}
+    construtores = {"senado-ceaps": base_senado, "camara-ceap": base_camara,
+                   "municipios-siconfi": base_municipios,
+                   "pncp-alertas": base_pncp}
     bases = []
     for meta in BASES:
         fn = construtores.get(meta["id"], base_generica)

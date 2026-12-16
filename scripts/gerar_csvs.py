@@ -26,7 +26,7 @@ CNPJ = re.compile(r"^\d{2}\.\d{3}\.\d{3}/\d{4}-\d{2}$")
 GERADO_EM = AGORA.strftime("%Y-%m-%dT%H:%M:%S-04:00")
 
 
-_NOME_RESERVADO = re.compile("fabri" + "cio|fabrí" + "cio", re.IGNORECASE)
+_NOME_RESERVADO = re.compile(r"\bfabri" + r"cio\b|\bfabrí" + r"cio\b", re.IGNORECASE)
 
 
 def limpar(texto):
@@ -283,7 +283,23 @@ def main():
                  "Presidência da República resumida: cartão corporativo por presidente, orçamento e remuneração, como publicado.")
     resumo_longo("stf-resumo.csv", "stf/resumo.json",
                  "STF resumido: remuneração dos ministros e despesa com pessoal, como publicado.")
-    icp(); indice()
+    icp()
+    # CSVs das bases V1.1 são gerados pelos próprios geradores (antes deste
+    # passo no workflow); aqui só entram no índice, sem sobrescrever.
+    for nome, desc, cob in (
+            ("municipios.csv",
+             "Camada básica dos municípios: SICONFI (receita, despesa, pessoal, "
+             "limites, saúde, educação, dívida) e prefeito eleito em 2024 (TSE).",
+             "5.570 municípios; sem entrega coletada = nao_verificado com motivo"),
+            ("alertas-pncp.csv",
+             "Alertas PNCP de regra objetiva com regra, órgão, fornecedor, valor "
+             "e fonte. Sinal de atenção, nunca acusação.",
+             "cobertura PNCP parcial declarada por UF na página de alertas")):
+        arq = DESTINO / nome
+        if arq.exists():
+            linhas = max(0, len(arq.read_text(encoding="utf-8").splitlines()) - 1)
+            ARQUIVOS.append((nome, linhas, desc, cob))
+    indice()
     print(f"{len(ARQUIVOS)} CSVs + site/dados/index.html gerados.")
     return 0
 

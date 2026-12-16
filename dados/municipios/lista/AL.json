@@ -1,0 +1,1335 @@
+{
+ "uf": "AL",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "2700201",
+   "nome": "Anadia",
+   "uf": "AL",
+   "slug": "anadia",
+   "populacao": {
+    "valor": 14157,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2700300",
+   "nome": "Arapiraca",
+   "uf": "AL",
+   "slug": "arapiraca",
+   "populacao": {
+    "valor": 243998,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2700409",
+   "nome": "Atalaia",
+   "uf": "AL",
+   "slug": "atalaia",
+   "populacao": {
+    "valor": 38461,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2700508",
+   "nome": "Barra de Santo Antônio",
+   "uf": "AL",
+   "slug": "barra-de-santo-antonio",
+   "populacao": {
+    "valor": 16764,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2700607",
+   "nome": "Barra de São Miguel",
+   "uf": "AL",
+   "slug": "barra-de-sao-miguel",
+   "populacao": {
+    "valor": 8124,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2700706",
+   "nome": "Batalha",
+   "uf": "AL",
+   "slug": "batalha",
+   "populacao": {
+    "valor": 17103,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2700904",
+   "nome": "Belo Monte",
+   "uf": "AL",
+   "slug": "belo-monte",
+   "populacao": {
+    "valor": 5893,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2700805",
+   "nome": "Belém",
+   "uf": "AL",
+   "slug": "belem",
+   "populacao": {
+    "valor": 4819,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701001",
+   "nome": "Boca da Mata",
+   "uf": "AL",
+   "slug": "boca-da-mata",
+   "populacao": {
+    "valor": 21465,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701100",
+   "nome": "Branquinha",
+   "uf": "AL",
+   "slug": "branquinha",
+   "populacao": {
+    "valor": 9776,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701209",
+   "nome": "Cacimbinhas",
+   "uf": "AL",
+   "slug": "cacimbinhas",
+   "populacao": {
+    "valor": 10706,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701308",
+   "nome": "Cajueiro",
+   "uf": "AL",
+   "slug": "cajueiro",
+   "populacao": {
+    "valor": 16559,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701357",
+   "nome": "Campestre",
+   "uf": "AL",
+   "slug": "campestre",
+   "populacao": {
+    "valor": 6809,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701407",
+   "nome": "Campo Alegre",
+   "uf": "AL",
+   "slug": "campo-alegre",
+   "populacao": {
+    "valor": 32499,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701506",
+   "nome": "Campo Grande",
+   "uf": "AL",
+   "slug": "campo-grande",
+   "populacao": {
+    "valor": 8282,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701605",
+   "nome": "Canapi",
+   "uf": "AL",
+   "slug": "canapi",
+   "populacao": {
+    "valor": 15724,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701704",
+   "nome": "Capela",
+   "uf": "AL",
+   "slug": "capela",
+   "populacao": {
+    "valor": 15044,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701803",
+   "nome": "Carneiros",
+   "uf": "AL",
+   "slug": "carneiros",
+   "populacao": {
+    "valor": 9209,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2701902",
+   "nome": "Chã Preta",
+   "uf": "AL",
+   "slug": "cha-preta",
+   "populacao": {
+    "valor": 5996,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702009",
+   "nome": "Coité do Nóia",
+   "uf": "AL",
+   "slug": "coite-do-noia",
+   "populacao": {
+    "valor": 11037,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702108",
+   "nome": "Colônia Leopoldina",
+   "uf": "AL",
+   "slug": "colonia-leopoldina",
+   "populacao": {
+    "valor": 15902,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702207",
+   "nome": "Coqueiro Seco",
+   "uf": "AL",
+   "slug": "coqueiro-seco",
+   "populacao": {
+    "valor": 5702,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702306",
+   "nome": "Coruripe",
+   "uf": "AL",
+   "slug": "coruripe",
+   "populacao": {
+    "valor": 51783,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702355",
+   "nome": "Craíbas",
+   "uf": "AL",
+   "slug": "craibas",
+   "populacao": {
+    "valor": 26154,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702405",
+   "nome": "Delmiro Gouveia",
+   "uf": "AL",
+   "slug": "delmiro-gouveia",
+   "populacao": {
+    "valor": 52858,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702504",
+   "nome": "Dois Riachos",
+   "uf": "AL",
+   "slug": "dois-riachos",
+   "populacao": {
+    "valor": 9895,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702553",
+   "nome": "Estrela de Alagoas",
+   "uf": "AL",
+   "slug": "estrela-de-alagoas",
+   "populacao": {
+    "valor": 15683,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702603",
+   "nome": "Feira Grande",
+   "uf": "AL",
+   "slug": "feira-grande",
+   "populacao": {
+    "valor": 23210,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702702",
+   "nome": "Feliz Deserto",
+   "uf": "AL",
+   "slug": "feliz-deserto",
+   "populacao": {
+    "valor": 4033,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702801",
+   "nome": "Flexeiras",
+   "uf": "AL",
+   "slug": "flexeiras",
+   "populacao": {
+    "valor": 9737,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2702900",
+   "nome": "Girau do Ponciano",
+   "uf": "AL",
+   "slug": "girau-do-ponciano",
+   "populacao": {
+    "valor": 37338,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703007",
+   "nome": "Ibateguara",
+   "uf": "AL",
+   "slug": "ibateguara",
+   "populacao": {
+    "valor": 13978,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703106",
+   "nome": "Igaci",
+   "uf": "AL",
+   "slug": "igaci",
+   "populacao": {
+    "valor": 24442,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703205",
+   "nome": "Igreja Nova",
+   "uf": "AL",
+   "slug": "igreja-nova",
+   "populacao": {
+    "valor": 22109,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703304",
+   "nome": "Inhapi",
+   "uf": "AL",
+   "slug": "inhapi",
+   "populacao": {
+    "valor": 15388,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703403",
+   "nome": "Jacaré dos Homens",
+   "uf": "AL",
+   "slug": "jacare-dos-homens",
+   "populacao": {
+    "valor": 5179,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703502",
+   "nome": "Jacuípe",
+   "uf": "AL",
+   "slug": "jacuipe",
+   "populacao": {
+    "valor": 5414,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703601",
+   "nome": "Japaratinga",
+   "uf": "AL",
+   "slug": "japaratinga",
+   "populacao": {
+    "valor": 9462,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703700",
+   "nome": "Jaramataia",
+   "uf": "AL",
+   "slug": "jaramataia",
+   "populacao": {
+    "valor": 5067,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703759",
+   "nome": "Jequiá da Praia",
+   "uf": "AL",
+   "slug": "jequia-da-praia",
+   "populacao": {
+    "valor": 9600,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703809",
+   "nome": "Joaquim Gomes",
+   "uf": "AL",
+   "slug": "joaquim-gomes",
+   "populacao": {
+    "valor": 17325,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2703908",
+   "nome": "Jundiá",
+   "uf": "AL",
+   "slug": "jundia",
+   "populacao": {
+    "valor": 4175,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2704005",
+   "nome": "Junqueiro",
+   "uf": "AL",
+   "slug": "junqueiro",
+   "populacao": {
+    "valor": 24382,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2704104",
+   "nome": "Lagoa da Canoa",
+   "uf": "AL",
+   "slug": "lagoa-da-canoa",
+   "populacao": {
+    "valor": 18838,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2704203",
+   "nome": "Limoeiro de Anadia",
+   "uf": "AL",
+   "slug": "limoeiro-de-anadia",
+   "populacao": {
+    "valor": 25179,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2704302",
+   "nome": "Maceió",
+   "uf": "AL",
+   "slug": "maceio",
+   "populacao": {
+    "valor": 995134,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2704401",
+   "nome": "Major Isidoro",
+   "uf": "AL",
+   "slug": "major-isidoro",
+   "populacao": {
+    "valor": 17825,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2704906",
+   "nome": "Mar Vermelho",
+   "uf": "AL",
+   "slug": "mar-vermelho",
+   "populacao": {
+    "valor": 3207,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2704500",
+   "nome": "Maragogi",
+   "uf": "AL",
+   "slug": "maragogi",
+   "populacao": {
+    "valor": 33283,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2704609",
+   "nome": "Maravilha",
+   "uf": "AL",
+   "slug": "maravilha",
+   "populacao": {
+    "valor": 9706,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2704708",
+   "nome": "Marechal Deodoro",
+   "uf": "AL",
+   "slug": "marechal-deodoro",
+   "populacao": {
+    "valor": 62528,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2704807",
+   "nome": "Maribondo",
+   "uf": "AL",
+   "slug": "maribondo",
+   "populacao": {
+    "valor": 13971,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2705002",
+   "nome": "Mata Grande",
+   "uf": "AL",
+   "slug": "mata-grande",
+   "populacao": {
+    "valor": 22119,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2705101",
+   "nome": "Matriz de Camaragibe",
+   "uf": "AL",
+   "slug": "matriz-de-camaragibe",
+   "populacao": {
+    "valor": 24331,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2705200",
+   "nome": "Messias",
+   "uf": "AL",
+   "slug": "messias",
+   "populacao": {
+    "valor": 15706,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2705309",
+   "nome": "Minador do Negrão",
+   "uf": "AL",
+   "slug": "minador-do-negrao",
+   "populacao": {
+    "valor": 4934,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2705408",
+   "nome": "Monteirópolis",
+   "uf": "AL",
+   "slug": "monteiropolis",
+   "populacao": {
+    "valor": 7345,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2705507",
+   "nome": "Murici",
+   "uf": "AL",
+   "slug": "murici",
+   "populacao": {
+    "valor": 25923,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2705606",
+   "nome": "Novo Lino",
+   "uf": "AL",
+   "slug": "novo-lino",
+   "populacao": {
+    "valor": 10280,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2705903",
+   "nome": "Olho d'Água Grande",
+   "uf": "AL",
+   "slug": "olho-d-agua-grande",
+   "populacao": {
+    "valor": 4379,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2705705",
+   "nome": "Olho d'Água das Flores",
+   "uf": "AL",
+   "slug": "olho-d-agua-das-flores",
+   "populacao": {
+    "valor": 21137,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2705804",
+   "nome": "Olho d'Água do Casado",
+   "uf": "AL",
+   "slug": "olho-d-agua-do-casado",
+   "populacao": {
+    "valor": 8522,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706000",
+   "nome": "Olivença",
+   "uf": "AL",
+   "slug": "olivenca",
+   "populacao": {
+    "valor": 11047,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706109",
+   "nome": "Ouro Branco",
+   "uf": "AL",
+   "slug": "ouro-branco",
+   "populacao": {
+    "valor": 11709,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706208",
+   "nome": "Palestina",
+   "uf": "AL",
+   "slug": "palestina",
+   "populacao": {
+    "valor": 4407,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706307",
+   "nome": "Palmeira dos Índios",
+   "uf": "AL",
+   "slug": "palmeira-dos-indios",
+   "populacao": {
+    "valor": 73631,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706422",
+   "nome": "Pariconha",
+   "uf": "AL",
+   "slug": "pariconha",
+   "populacao": {
+    "valor": 10809,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706448",
+   "nome": "Paripueira",
+   "uf": "AL",
+   "slug": "paripueira",
+   "populacao": {
+    "valor": 14208,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706505",
+   "nome": "Passo de Camaragibe",
+   "uf": "AL",
+   "slug": "passo-de-camaragibe",
+   "populacao": {
+    "valor": 14068,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706604",
+   "nome": "Paulo Jacinto",
+   "uf": "AL",
+   "slug": "paulo-jacinto",
+   "populacao": {
+    "valor": 6689,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706703",
+   "nome": "Penedo",
+   "uf": "AL",
+   "slug": "penedo",
+   "populacao": {
+    "valor": 60183,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706802",
+   "nome": "Piaçabuçu",
+   "uf": "AL",
+   "slug": "piacabucu",
+   "populacao": {
+    "valor": 16189,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706901",
+   "nome": "Pilar",
+   "uf": "AL",
+   "slug": "pilar",
+   "populacao": {
+    "valor": 36534,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2707008",
+   "nome": "Pindoba",
+   "uf": "AL",
+   "slug": "pindoba",
+   "populacao": {
+    "valor": 2785,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2707107",
+   "nome": "Piranhas",
+   "uf": "AL",
+   "slug": "piranhas",
+   "populacao": {
+    "valor": 23053,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2707305",
+   "nome": "Porto Calvo",
+   "uf": "AL",
+   "slug": "porto-calvo",
+   "populacao": {
+    "valor": 24505,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2707503",
+   "nome": "Porto Real do Colégio",
+   "uf": "AL",
+   "slug": "porto-real-do-colegio",
+   "populacao": {
+    "valor": 20277,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2707404",
+   "nome": "Porto de Pedras",
+   "uf": "AL",
+   "slug": "porto-de-pedras",
+   "populacao": {
+    "valor": 9520,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2707206",
+   "nome": "Poço das Trincheiras",
+   "uf": "AL",
+   "slug": "poco-das-trincheiras",
+   "populacao": {
+    "valor": 12962,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2706406",
+   "nome": "Pão de Açúcar",
+   "uf": "AL",
+   "slug": "pao-de-acucar",
+   "populacao": {
+    "valor": 24291,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2707602",
+   "nome": "Quebrangulo",
+   "uf": "AL",
+   "slug": "quebrangulo",
+   "populacao": {
+    "valor": 11303,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2707701",
+   "nome": "Rio Largo",
+   "uf": "AL",
+   "slug": "rio-largo",
+   "populacao": {
+    "valor": 97742,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2707800",
+   "nome": "Roteiro",
+   "uf": "AL",
+   "slug": "roteiro",
+   "populacao": {
+    "valor": 6606,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2707909",
+   "nome": "Santa Luzia do Norte",
+   "uf": "AL",
+   "slug": "santa-luzia-do-norte",
+   "populacao": {
+    "valor": 7067,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708006",
+   "nome": "Santana do Ipanema",
+   "uf": "AL",
+   "slug": "santana-do-ipanema",
+   "populacao": {
+    "valor": 47426,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708105",
+   "nome": "Santana do Mundaú",
+   "uf": "AL",
+   "slug": "santana-do-mundau",
+   "populacao": {
+    "valor": 11574,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708907",
+   "nome": "Satuba",
+   "uf": "AL",
+   "slug": "satuba",
+   "populacao": {
+    "valor": 25145,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708956",
+   "nome": "Senador Rui Palmeira",
+   "uf": "AL",
+   "slug": "senador-rui-palmeira",
+   "populacao": {
+    "valor": 12544,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708204",
+   "nome": "São Brás",
+   "uf": "AL",
+   "slug": "sao-bras",
+   "populacao": {
+    "valor": 6557,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708303",
+   "nome": "São José da Laje",
+   "uf": "AL",
+   "slug": "sao-jose-da-laje",
+   "populacao": {
+    "valor": 21175,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708402",
+   "nome": "São José da Tapera",
+   "uf": "AL",
+   "slug": "sao-jose-da-tapera",
+   "populacao": {
+    "valor": 31574,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708501",
+   "nome": "São Luís do Quitunde",
+   "uf": "AL",
+   "slug": "sao-luis-do-quitunde",
+   "populacao": {
+    "valor": 31783,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708600",
+   "nome": "São Miguel dos Campos",
+   "uf": "AL",
+   "slug": "sao-miguel-dos-campos",
+   "populacao": {
+    "valor": 53376,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708709",
+   "nome": "São Miguel dos Milagres",
+   "uf": "AL",
+   "slug": "sao-miguel-dos-milagres",
+   "populacao": {
+    "valor": 8705,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2708808",
+   "nome": "São Sebastião",
+   "uf": "AL",
+   "slug": "sao-sebastiao",
+   "populacao": {
+    "valor": 32709,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2709004",
+   "nome": "Tanque d'Arca",
+   "uf": "AL",
+   "slug": "tanque-d-arca",
+   "populacao": {
+    "valor": 5905,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2709103",
+   "nome": "Taquarana",
+   "uf": "AL",
+   "slug": "taquarana",
+   "populacao": {
+    "valor": 19431,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2709152",
+   "nome": "Teotônio Vilela",
+   "uf": "AL",
+   "slug": "teotonio-vilela",
+   "populacao": {
+    "valor": 39137,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2709202",
+   "nome": "Traipu",
+   "uf": "AL",
+   "slug": "traipu",
+   "populacao": {
+    "valor": 24099,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2709301",
+   "nome": "União dos Palmares",
+   "uf": "AL",
+   "slug": "uniao-dos-palmares",
+   "populacao": {
+    "valor": 60855,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2709400",
+   "nome": "Viçosa",
+   "uf": "AL",
+   "slug": "vicosa",
+   "populacao": {
+    "valor": 24411,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "2700102",
+   "nome": "Água Branca",
+   "uf": "AL",
+   "slug": "agua-branca",
+   "populacao": {
+    "valor": 19549,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

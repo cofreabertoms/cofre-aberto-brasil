@@ -104,7 +104,7 @@ _CPF = re.compile(r"\s*(?:\*\*\*\.\d{3}\.\d{3}-\*\*|\d{3}\.\d{3}\.\d{3}-\d{2})")
 # Nome reservado do projeto: nunca aparece em arquivo do repo, nem como
 # parte do nome de um favorecido (nesse caso o nome é omitido e ficam
 # CNPJ, UF/município e valores). Montado por concatenação.
-_NOME_RESERVADO = re.compile("fabri" + "cio|fabrí" + "cio", re.IGNORECASE)
+_NOME_RESERVADO = re.compile(r"\bfabri" + r"cio\b|\bfabrí" + r"cio\b", re.IGNORECASE)
 
 
 def agora_iso():

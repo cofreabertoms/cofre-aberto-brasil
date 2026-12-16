@@ -10,6 +10,27 @@ cobertura de cada recorte sempre declarada.
 
 ## Estado atual
 
+V1.1 (15/12/2026): capa de abertura igual à Home do Cofre Aberto MS (foto do
+cofre em `assets/capa/`, mesma imagem do projeto, texto nacional) e duas
+bases novas. **Municípios**: lista oficial IBGE dos 5.570 municípios com
+população estimada 2026, página por município (`site/municipio/<uf>-<slug>/`),
+eleitos de 2024 do TSE (prefeito em 5.556; 14 sem prefeito no arquivo como
+"não verificado" com motivo; 58.165 vereadores; nome reservado do projeto
+omitido também em eleito homônimo) e camada SICONFI (RREO/RGF: receita,
+despesa, pessoal e limite, saúde, educação/FUNDEB, dívida) coletada para
+40 municípios na primeira amostra (RR inteira + capitais, 40 com entrega,
+80 percentuais recomputados sem divergência) — o rodízio diário no Actions
+completa os 5.570 em 3 rodadas, gravando UF a UF; sem entrega coletada é
+"não verificado" com o bimestre faltante, nunca zero. **Alertas PNCP**:
+coleta nacional em rodízio por UF com limitador anti-429; primeira cobertura
+AC, AL, AP e RR (8.081 compras analisadas) e 58 alertas de regra objetiva
+publicados (34 dispensa acima do teto, 12 possível fracionamento, 2
+sancionada contratada, 10 inexigibilidade em série), cobertura por UF
+declarada na página — UF não coletada é "não verificado", não zero
+contratação. ICP ganhou as bases Municípios (peso 3, nota 50) e PNCP/alertas
+(peso 2, nota 50), nível 1 com teto honesto de cobertura parcial, sem nota
+geral. Site gerado: 6.202 páginas.
+
 **V1 no ar desde 15/12/2026 em
 https://cofreabertoms.github.io/cofre-aberto-brasil/** (GitHub Pages,
 Source: GitHub Actions, sem domínio personalizado). O site é gerado pelo
@@ -19,7 +40,9 @@ não foi registrado pelo responsável pelo projeto — quando registrar e
 apontar o DNS, entra o arquivo CNAME e o endereço próprio assume.
 
 Coleta diária ativa (`coleta.yml`, horários America/Campo_Grande): Senado
-00:37, Presidência 01:47, STF 02:17, Emendas 03:07 e CEAP/Câmara 13:07.
+00:37, Presidência 01:47, STF 02:17, Emendas 03:07, municípios/SICONFI em
+rodízio de 3 rodadas (04:37, 05:37 e 06:37), CEAP/Câmara 13:07 e PNCP em
+rodízio por UF às 15:07.
 Cada coleta commita só a sua base e dispara a republicação do site; se a
 verificação (contagens, CPF = 0, nome proibido = 0, HTML, links) falhar,
 nada é publicado.

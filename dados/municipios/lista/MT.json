@@ -1,0 +1,1855 @@
+{
+ "uf": "MT",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "5100102",
+   "nome": "Acorizal",
+   "uf": "MT",
+   "slug": "acorizal",
+   "populacao": {
+    "valor": 4907,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5100250",
+   "nome": "Alta Floresta",
+   "uf": "MT",
+   "slug": "alta-floresta",
+   "populacao": {
+    "valor": 63017,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5100300",
+   "nome": "Alto Araguaia",
+   "uf": "MT",
+   "slug": "alto-araguaia",
+   "populacao": {
+    "valor": 17888,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5100359",
+   "nome": "Alto Boa Vista",
+   "uf": "MT",
+   "slug": "alto-boa-vista",
+   "populacao": {
+    "valor": 5966,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5100409",
+   "nome": "Alto Garças",
+   "uf": "MT",
+   "slug": "alto-garcas",
+   "populacao": {
+    "valor": 14201,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5100508",
+   "nome": "Alto Paraguai",
+   "uf": "MT",
+   "slug": "alto-paraguai",
+   "populacao": {
+    "valor": 7335,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5100607",
+   "nome": "Alto Taquari",
+   "uf": "MT",
+   "slug": "alto-taquari",
+   "populacao": {
+    "valor": 12136,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5100805",
+   "nome": "Apiacás",
+   "uf": "MT",
+   "slug": "apiacas",
+   "populacao": {
+    "valor": 8693,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101001",
+   "nome": "Araguaiana",
+   "uf": "MT",
+   "slug": "araguaiana",
+   "populacao": {
+    "valor": 4059,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101209",
+   "nome": "Araguainha",
+   "uf": "MT",
+   "slug": "araguainha",
+   "populacao": {
+    "valor": 989,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101258",
+   "nome": "Araputanga",
+   "uf": "MT",
+   "slug": "araputanga",
+   "populacao": {
+    "valor": 14756,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101308",
+   "nome": "Arenápolis",
+   "uf": "MT",
+   "slug": "arenapolis",
+   "populacao": {
+    "valor": 10791,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101407",
+   "nome": "Aripuanã",
+   "uf": "MT",
+   "slug": "aripuana",
+   "populacao": {
+    "valor": 27101,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101704",
+   "nome": "Barra do Bugres",
+   "uf": "MT",
+   "slug": "barra-do-bugres",
+   "populacao": {
+    "valor": 29238,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101803",
+   "nome": "Barra do Garças",
+   "uf": "MT",
+   "slug": "barra-do-garcas",
+   "populacao": {
+    "valor": 75524,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101605",
+   "nome": "Barão de Melgaço",
+   "uf": "MT",
+   "slug": "barao-de-melgaco",
+   "populacao": {
+    "valor": 7071,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101837",
+   "nome": "Boa Esperança do Norte",
+   "uf": "MT",
+   "slug": "boa-esperanca-do-norte",
+   "populacao": {
+    "valor": 5983,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101852",
+   "nome": "Bom Jesus do Araguaia",
+   "uf": "MT",
+   "slug": "bom-jesus-do-araguaia",
+   "populacao": {
+    "valor": 8091,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5101902",
+   "nome": "Brasnorte",
+   "uf": "MT",
+   "slug": "brasnorte",
+   "populacao": {
+    "valor": 17793,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5102603",
+   "nome": "Campinápolis",
+   "uf": "MT",
+   "slug": "campinapolis",
+   "populacao": {
+    "valor": 15902,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5102637",
+   "nome": "Campo Novo do Parecis",
+   "uf": "MT",
+   "slug": "campo-novo-do-parecis",
+   "populacao": {
+    "valor": 53393,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5102678",
+   "nome": "Campo Verde",
+   "uf": "MT",
+   "slug": "campo-verde",
+   "populacao": {
+    "valor": 51969,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5102686",
+   "nome": "Campos de Júlio",
+   "uf": "MT",
+   "slug": "campos-de-julio",
+   "populacao": {
+    "valor": 10281,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5102694",
+   "nome": "Canabrava do Norte",
+   "uf": "MT",
+   "slug": "canabrava-do-norte",
+   "populacao": {
+    "valor": 4422,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5102702",
+   "nome": "Canarana",
+   "uf": "MT",
+   "slug": "canarana",
+   "populacao": {
+    "valor": 28985,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5102793",
+   "nome": "Carlinda",
+   "uf": "MT",
+   "slug": "carlinda",
+   "populacao": {
+    "valor": 10196,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5102850",
+   "nome": "Castanheira",
+   "uf": "MT",
+   "slug": "castanheira",
+   "populacao": {
+    "valor": 7325,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103007",
+   "nome": "Chapada dos Guimarães",
+   "uf": "MT",
+   "slug": "chapada-dos-guimaraes",
+   "populacao": {
+    "valor": 19541,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103056",
+   "nome": "Cláudia",
+   "uf": "MT",
+   "slug": "claudia",
+   "populacao": {
+    "valor": 9168,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103106",
+   "nome": "Cocalinho",
+   "uf": "MT",
+   "slug": "cocalinho",
+   "populacao": {
+    "valor": 6560,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103254",
+   "nome": "Colniza",
+   "uf": "MT",
+   "slug": "colniza",
+   "populacao": {
+    "valor": 25963,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103205",
+   "nome": "Colíder",
+   "uf": "MT",
+   "slug": "colider",
+   "populacao": {
+    "valor": 32099,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103304",
+   "nome": "Comodoro",
+   "uf": "MT",
+   "slug": "comodoro",
+   "populacao": {
+    "valor": 18477,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103353",
+   "nome": "Confresa",
+   "uf": "MT",
+   "slug": "confresa",
+   "populacao": {
+    "valor": 39368,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103361",
+   "nome": "Conquista D'Oeste",
+   "uf": "MT",
+   "slug": "conquista-d-oeste",
+   "populacao": {
+    "valor": 3941,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103379",
+   "nome": "Cotriguaçu",
+   "uf": "MT",
+   "slug": "cotriguacu",
+   "populacao": {
+    "valor": 9665,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103403",
+   "nome": "Cuiabá",
+   "uf": "MT",
+   "slug": "cuiaba",
+   "populacao": {
+    "valor": 698917,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103437",
+   "nome": "Curvelândia",
+   "uf": "MT",
+   "slug": "curvelandia",
+   "populacao": {
+    "valor": 4972,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5102504",
+   "nome": "Cáceres",
+   "uf": "MT",
+   "slug": "caceres",
+   "populacao": {
+    "valor": 91908,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103452",
+   "nome": "Denise",
+   "uf": "MT",
+   "slug": "denise",
+   "populacao": {
+    "valor": 6536,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103502",
+   "nome": "Diamantino",
+   "uf": "MT",
+   "slug": "diamantino",
+   "populacao": {
+    "valor": 22766,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103601",
+   "nome": "Dom Aquino",
+   "uf": "MT",
+   "slug": "dom-aquino",
+   "populacao": {
+    "valor": 7865,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103700",
+   "nome": "Feliz Natal",
+   "uf": "MT",
+   "slug": "feliz-natal",
+   "populacao": {
+    "valor": 10482,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103809",
+   "nome": "Figueirópolis D'Oeste",
+   "uf": "MT",
+   "slug": "figueiropolis-d-oeste",
+   "populacao": {
+    "valor": 3000,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103858",
+   "nome": "Gaúcha do Norte",
+   "uf": "MT",
+   "slug": "gaucha-do-norte",
+   "populacao": {
+    "valor": 9610,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103908",
+   "nome": "General Carneiro",
+   "uf": "MT",
+   "slug": "general-carneiro",
+   "populacao": {
+    "valor": 5913,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5103957",
+   "nome": "Glória D'Oeste",
+   "uf": "MT",
+   "slug": "gloria-d-oeste",
+   "populacao": {
+    "valor": 2858,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5104104",
+   "nome": "Guarantã do Norte",
+   "uf": "MT",
+   "slug": "guaranta-do-norte",
+   "populacao": {
+    "valor": 31092,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5104203",
+   "nome": "Guiratinga",
+   "uf": "MT",
+   "slug": "guiratinga",
+   "populacao": {
+    "valor": 9975,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5104500",
+   "nome": "Indiavaí",
+   "uf": "MT",
+   "slug": "indiavai",
+   "populacao": {
+    "valor": 2150,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5104526",
+   "nome": "Ipiranga do Norte",
+   "uf": "MT",
+   "slug": "ipiranga-do-norte",
+   "populacao": {
+    "valor": 8904,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5104542",
+   "nome": "Itanhangá",
+   "uf": "MT",
+   "slug": "itanhanga",
+   "populacao": {
+    "valor": 8463,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5104559",
+   "nome": "Itaúba",
+   "uf": "MT",
+   "slug": "itauba",
+   "populacao": {
+    "valor": 5241,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5104609",
+   "nome": "Itiquira",
+   "uf": "MT",
+   "slug": "itiquira",
+   "populacao": {
+    "valor": 12654,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5104807",
+   "nome": "Jaciara",
+   "uf": "MT",
+   "slug": "jaciara",
+   "populacao": {
+    "valor": 30044,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5104906",
+   "nome": "Jangada",
+   "uf": "MT",
+   "slug": "jangada",
+   "populacao": {
+    "valor": 7380,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105002",
+   "nome": "Jauru",
+   "uf": "MT",
+   "slug": "jauru",
+   "populacao": {
+    "valor": 7522,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105101",
+   "nome": "Juara",
+   "uf": "MT",
+   "slug": "juara",
+   "populacao": {
+    "valor": 36276,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105176",
+   "nome": "Juruena",
+   "uf": "MT",
+   "slug": "juruena",
+   "populacao": {
+    "valor": 9965,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105200",
+   "nome": "Juscimeira",
+   "uf": "MT",
+   "slug": "juscimeira",
+   "populacao": {
+    "valor": 11728,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105150",
+   "nome": "Juína",
+   "uf": "MT",
+   "slug": "juina",
+   "populacao": {
+    "valor": 48987,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105234",
+   "nome": "Lambari D'Oeste",
+   "uf": "MT",
+   "slug": "lambari-d-oeste",
+   "populacao": {
+    "valor": 4602,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105259",
+   "nome": "Lucas do Rio Verde",
+   "uf": "MT",
+   "slug": "lucas-do-rio-verde",
+   "populacao": {
+    "valor": 99291,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105309",
+   "nome": "Luciara",
+   "uf": "MT",
+   "slug": "luciara",
+   "populacao": {
+    "valor": 2642,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105580",
+   "nome": "Marcelândia",
+   "uf": "MT",
+   "slug": "marcelandia",
+   "populacao": {
+    "valor": 11298,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105606",
+   "nome": "Matupá",
+   "uf": "MT",
+   "slug": "matupa",
+   "populacao": {
+    "valor": 22497,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105622",
+   "nome": "Mirassol d'Oeste",
+   "uf": "MT",
+   "slug": "mirassol-d-oeste",
+   "populacao": {
+    "valor": 27763,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105903",
+   "nome": "Nobres",
+   "uf": "MT",
+   "slug": "nobres",
+   "populacao": {
+    "valor": 15838,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106000",
+   "nome": "Nortelândia",
+   "uf": "MT",
+   "slug": "nortelandia",
+   "populacao": {
+    "valor": 5845,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106109",
+   "nome": "Nossa Senhora do Livramento",
+   "uf": "MT",
+   "slug": "nossa-senhora-do-livramento",
+   "populacao": {
+    "valor": 11659,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106158",
+   "nome": "Nova Bandeirantes",
+   "uf": "MT",
+   "slug": "nova-bandeirantes",
+   "populacao": {
+    "valor": 14519,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106208",
+   "nome": "Nova Brasilândia",
+   "uf": "MT",
+   "slug": "nova-brasilandia",
+   "populacao": {
+    "valor": 3730,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106216",
+   "nome": "Nova Canaã do Norte",
+   "uf": "MT",
+   "slug": "nova-canaa-do-norte",
+   "populacao": {
+    "valor": 11697,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108808",
+   "nome": "Nova Guarita",
+   "uf": "MT",
+   "slug": "nova-guarita",
+   "populacao": {
+    "valor": 4513,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106182",
+   "nome": "Nova Lacerda",
+   "uf": "MT",
+   "slug": "nova-lacerda",
+   "populacao": {
+    "valor": 7178,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108857",
+   "nome": "Nova Marilândia",
+   "uf": "MT",
+   "slug": "nova-marilandia",
+   "populacao": {
+    "valor": 3784,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108907",
+   "nome": "Nova Maringá",
+   "uf": "MT",
+   "slug": "nova-maringa",
+   "populacao": {
+    "valor": 5636,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108956",
+   "nome": "Nova Monte Verde",
+   "uf": "MT",
+   "slug": "nova-monte-verde",
+   "populacao": {
+    "valor": 8489,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106224",
+   "nome": "Nova Mutum",
+   "uf": "MT",
+   "slug": "nova-mutum",
+   "populacao": {
+    "valor": 65663,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106174",
+   "nome": "Nova Nazaré",
+   "uf": "MT",
+   "slug": "nova-nazare",
+   "populacao": {
+    "valor": 4681,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106232",
+   "nome": "Nova Olímpia",
+   "uf": "MT",
+   "slug": "nova-olimpia",
+   "populacao": {
+    "valor": 16094,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106190",
+   "nome": "Nova Santa Helena",
+   "uf": "MT",
+   "slug": "nova-santa-helena",
+   "populacao": {
+    "valor": 4572,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106240",
+   "nome": "Nova Ubiratã",
+   "uf": "MT",
+   "slug": "nova-ubirata",
+   "populacao": {
+    "valor": 9929,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106257",
+   "nome": "Nova Xavantina",
+   "uf": "MT",
+   "slug": "nova-xavantina",
+   "populacao": {
+    "valor": 26340,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106273",
+   "nome": "Novo Horizonte do Norte",
+   "uf": "MT",
+   "slug": "novo-horizonte-do-norte",
+   "populacao": {
+    "valor": 3227,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106265",
+   "nome": "Novo Mundo",
+   "uf": "MT",
+   "slug": "novo-mundo",
+   "populacao": {
+    "valor": 6292,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106315",
+   "nome": "Novo Santo Antônio",
+   "uf": "MT",
+   "slug": "novo-santo-antonio",
+   "populacao": {
+    "valor": 2041,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106281",
+   "nome": "Novo São Joaquim",
+   "uf": "MT",
+   "slug": "novo-sao-joaquim",
+   "populacao": {
+    "valor": 7317,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106307",
+   "nome": "Paranatinga",
+   "uf": "MT",
+   "slug": "paranatinga",
+   "populacao": {
+    "valor": 29528,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106299",
+   "nome": "Paranaíta",
+   "uf": "MT",
+   "slug": "paranaita",
+   "populacao": {
+    "valor": 12167,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106372",
+   "nome": "Pedra Preta",
+   "uf": "MT",
+   "slug": "pedra-preta",
+   "populacao": {
+    "valor": 19168,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106422",
+   "nome": "Peixoto de Azevedo",
+   "uf": "MT",
+   "slug": "peixoto-de-azevedo",
+   "populacao": {
+    "valor": 33907,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106455",
+   "nome": "Planalto da Serra",
+   "uf": "MT",
+   "slug": "planalto-da-serra",
+   "populacao": {
+    "valor": 3369,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106505",
+   "nome": "Poconé",
+   "uf": "MT",
+   "slug": "pocone",
+   "populacao": {
+    "valor": 31138,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106653",
+   "nome": "Pontal do Araguaia",
+   "uf": "MT",
+   "slug": "pontal-do-araguaia",
+   "populacao": {
+    "valor": 7580,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106703",
+   "nome": "Ponte Branca",
+   "uf": "MT",
+   "slug": "ponte-branca",
+   "populacao": {
+    "valor": 2119,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106752",
+   "nome": "Pontes e Lacerda",
+   "uf": "MT",
+   "slug": "pontes-e-lacerda",
+   "populacao": {
+    "valor": 56720,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106778",
+   "nome": "Porto Alegre do Norte",
+   "uf": "MT",
+   "slug": "porto-alegre-do-norte",
+   "populacao": {
+    "valor": 12774,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106828",
+   "nome": "Porto Esperidião",
+   "uf": "MT",
+   "slug": "porto-esperidiao",
+   "populacao": {
+    "valor": 10011,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106851",
+   "nome": "Porto Estrela",
+   "uf": "MT",
+   "slug": "porto-estrela",
+   "populacao": {
+    "valor": 3102,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5106802",
+   "nome": "Porto dos Gaúchos",
+   "uf": "MT",
+   "slug": "porto-dos-gauchos",
+   "populacao": {
+    "valor": 5720,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107008",
+   "nome": "Poxoréu",
+   "uf": "MT",
+   "slug": "poxoreu",
+   "populacao": {
+    "valor": 25614,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107040",
+   "nome": "Primavera do Leste",
+   "uf": "MT",
+   "slug": "primavera-do-leste",
+   "populacao": {
+    "valor": 99053,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107065",
+   "nome": "Querência",
+   "uf": "MT",
+   "slug": "querencia",
+   "populacao": {
+    "valor": 32368,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107156",
+   "nome": "Reserva do Cabaçal",
+   "uf": "MT",
+   "slug": "reserva-do-cabacal",
+   "populacao": {
+    "valor": 1978,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107180",
+   "nome": "Ribeirão Cascalheira",
+   "uf": "MT",
+   "slug": "ribeirao-cascalheira",
+   "populacao": {
+    "valor": 10650,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107198",
+   "nome": "Ribeirãozinho",
+   "uf": "MT",
+   "slug": "ribeiraozinho",
+   "populacao": {
+    "valor": 2768,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107206",
+   "nome": "Rio Branco",
+   "uf": "MT",
+   "slug": "rio-branco",
+   "populacao": {
+    "valor": 4391,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107578",
+   "nome": "Rondolândia",
+   "uf": "MT",
+   "slug": "rondolandia",
+   "populacao": {
+    "valor": 3508,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107602",
+   "nome": "Rondonópolis",
+   "uf": "MT",
+   "slug": "rondonopolis",
+   "populacao": {
+    "valor": 268202,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107701",
+   "nome": "Rosário Oeste",
+   "uf": "MT",
+   "slug": "rosario-oeste",
+   "populacao": {
+    "valor": 14848,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107750",
+   "nome": "Salto do Céu",
+   "uf": "MT",
+   "slug": "salto-do-ceu",
+   "populacao": {
+    "valor": 3636,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107248",
+   "nome": "Santa Carmem",
+   "uf": "MT",
+   "slug": "santa-carmem",
+   "populacao": {
+    "valor": 5912,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107743",
+   "nome": "Santa Cruz do Xingu",
+   "uf": "MT",
+   "slug": "santa-cruz-do-xingu",
+   "populacao": {
+    "valor": 2974,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107768",
+   "nome": "Santa Rita do Trivelato",
+   "uf": "MT",
+   "slug": "santa-rita-do-trivelato",
+   "populacao": {
+    "valor": 3609,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107776",
+   "nome": "Santa Terezinha",
+   "uf": "MT",
+   "slug": "santa-terezinha",
+   "populacao": {
+    "valor": 7754,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107263",
+   "nome": "Santo Afonso",
+   "uf": "MT",
+   "slug": "santo-afonso",
+   "populacao": {
+    "valor": 2372,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107800",
+   "nome": "Santo Antônio de Leverger",
+   "uf": "MT",
+   "slug": "santo-antonio-de-leverger",
+   "populacao": {
+    "valor": 16882,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107792",
+   "nome": "Santo Antônio do Leste",
+   "uf": "MT",
+   "slug": "santo-antonio-do-leste",
+   "populacao": {
+    "valor": 4275,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107875",
+   "nome": "Sapezal",
+   "uf": "MT",
+   "slug": "sapezal",
+   "populacao": {
+    "valor": 33520,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107883",
+   "nome": "Serra Nova Dourada",
+   "uf": "MT",
+   "slug": "serra-nova-dourada",
+   "populacao": {
+    "valor": 1981,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107909",
+   "nome": "Sinop",
+   "uf": "MT",
+   "slug": "sinop",
+   "populacao": {
+    "valor": 231452,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107925",
+   "nome": "Sorriso",
+   "uf": "MT",
+   "slug": "sorriso",
+   "populacao": {
+    "valor": 128727,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107859",
+   "nome": "São Félix do Araguaia",
+   "uf": "MT",
+   "slug": "sao-felix-do-araguaia",
+   "populacao": {
+    "valor": 14873,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107297",
+   "nome": "São José do Povo",
+   "uf": "MT",
+   "slug": "sao-jose-do-povo",
+   "populacao": {
+    "valor": 2653,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107305",
+   "nome": "São José do Rio Claro",
+   "uf": "MT",
+   "slug": "sao-jose-do-rio-claro",
+   "populacao": {
+    "valor": 14250,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107354",
+   "nome": "São José do Xingu",
+   "uf": "MT",
+   "slug": "sao-jose-do-xingu",
+   "populacao": {
+    "valor": 6299,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107107",
+   "nome": "São José dos Quatro Marcos",
+   "uf": "MT",
+   "slug": "sao-jose-dos-quatro-marcos",
+   "populacao": {
+    "valor": 17613,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107404",
+   "nome": "São Pedro da Cipa",
+   "uf": "MT",
+   "slug": "sao-pedro-da-cipa",
+   "populacao": {
+    "valor": 4253,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107941",
+   "nome": "Tabaporã",
+   "uf": "MT",
+   "slug": "tabapora",
+   "populacao": {
+    "valor": 9882,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5107958",
+   "nome": "Tangará da Serra",
+   "uf": "MT",
+   "slug": "tangara-da-serra",
+   "populacao": {
+    "valor": 116637,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108006",
+   "nome": "Tapurah",
+   "uf": "MT",
+   "slug": "tapurah",
+   "populacao": {
+    "valor": 16001,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108055",
+   "nome": "Terra Nova do Norte",
+   "uf": "MT",
+   "slug": "terra-nova-do-norte",
+   "populacao": {
+    "valor": 10541,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108105",
+   "nome": "Tesouro",
+   "uf": "MT",
+   "slug": "tesouro",
+   "populacao": {
+    "valor": 2893,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108204",
+   "nome": "Torixoréu",
+   "uf": "MT",
+   "slug": "torixoreu",
+   "populacao": {
+    "valor": 4245,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108303",
+   "nome": "União do Sul",
+   "uf": "MT",
+   "slug": "uniao-do-sul",
+   "populacao": {
+    "valor": 3910,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108352",
+   "nome": "Vale de São Domingos",
+   "uf": "MT",
+   "slug": "vale-de-sao-domingos",
+   "populacao": {
+    "valor": 3043,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108501",
+   "nome": "Vera",
+   "uf": "MT",
+   "slug": "vera",
+   "populacao": {
+    "valor": 10930,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5105507",
+   "nome": "Vila Bela da Santíssima Trindade",
+   "uf": "MT",
+   "slug": "vila-bela-da-santissima-trindade",
+   "populacao": {
+    "valor": 17798,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108600",
+   "nome": "Vila Rica",
+   "uf": "MT",
+   "slug": "vila-rica",
+   "populacao": {
+    "valor": 19545,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5108402",
+   "nome": "Várzea Grande",
+   "uf": "MT",
+   "slug": "varzea-grande",
+   "populacao": {
+    "valor": 323172,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5100201",
+   "nome": "Água Boa",
+   "uf": "MT",
+   "slug": "agua-boa",
+   "populacao": {
+    "valor": 32876,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

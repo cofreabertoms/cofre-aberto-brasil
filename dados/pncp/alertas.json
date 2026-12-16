@@ -1,0 +1,2593 @@
+{
+ "geradoEm": "2026-12-15T20:15:18-04:00",
+ "fuso": "America/Campo_Grande",
+ "ano": 2026,
+ "coletaAte": "2026-12-15",
+ "fonte": "PNCP (Portal Nacional de Contratações Públicas); sanções: Portal da Transparência (CGU) — CEIS/CNEP",
+ "metodo": {
+  "tetos2026": {
+   "18": 130984.2,
+   "19": 65492.11
+  },
+  "baseLegal": {
+   "18": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
+   "19": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025"
+  },
+  "cortePorRegra": 80,
+  "inexigibilidadeSerie": {
+   "minOrgaos": 5,
+   "minSoma": 100000.0
+  },
+  "sancionadaOutroEnteMin": 50000.0,
+  "nota": "Sinal de atenção por regra objetiva, nunca acusação. Cobertura parcial declarada em cobertura.json; ausência de alerta em UF não coletada é 'não verificado'."
+ },
+ "comprasAnalisadas": 8081,
+ "detectadosPorRegra": {
+  "dispensa_acima_teto": 34,
+  "fracionamento": 12,
+  "sancionada": 2,
+  "inexigibilidade_serie": 10
+ },
+ "publicadosPorRegra": {
+  "dispensa_acima_teto": 34,
+  "fracionamento": 12,
+  "sancionada": 2,
+  "inexigibilidade_serie": 10
+ },
+ "naoVerificado": [],
+ "coberturaUfs": {
+  "AC": {
+   "status": "coletado",
+   "completo": false,
+   "falta": "resultados (fornecedor) lidos em 382 de 1061 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
+  },
+  "AL": {
+   "status": "coletado",
+   "completo": false,
+   "falta": "resultados (fornecedor) lidos em 379 de 2921 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
+  },
+  "AM": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "AP": {
+   "status": "coletado",
+   "completo": false,
+   "falta": "resultados (fornecedor) lidos em 249 de 915 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
+  },
+  "BA": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "CE": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "DF": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "ES": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "GO": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "MA": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "MG": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "MS": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "MT": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "PA": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "PB": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "PE": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "PI": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "PR": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "RJ": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "RN": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "RO": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "RR": {
+   "status": "coletado",
+   "completo": false,
+   "falta": "resultados (fornecedor) lidos em 534 de 986 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
+  },
+  "RS": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "SC": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "SE": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "SP": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "TO": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  }
+ },
+ "alertas": [
+  {
+   "id": "fc1bbe123ae9",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE DOIS RIACHOS",
+   "cnpjOrgao": "12250908000132",
+   "municipio": "Dois Riachos",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 260960000.0,
+   "data": "2026-03-20",
+   "periodo": null,
+   "objeto": "AQUISIÇÃO DE PEIXES, PARA DISTRIBUIÇÃO GRATUITA ÀS FAMÍLIAS CARENTES DA ZONA URBANA E RURAL, DURANTE O PERÍODO DA SEMANA SANTA, EM CONSONÂNCIA COM AS DEMANDAS PREVISTAS, CONFORME ESPECIFICAÇÕES, QUANTIDADES E DEMAIS EXIGÊNCIAS ESTABELECIDAS DO TERMO DE REFERÊNCIA",
+   "link": "https://pncp.gov.br/app/editais/12250908000132/2026/12",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 260.960.000,00 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 260960000.0,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "53a5ababde54",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE RIO BRANCO",
+   "cnpjOrgao": "04034583000122",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "T M DA SILVA",
+    "cnpj": "47408056000143",
+    "pessoaFisica": false
+   },
+   "valor": 16260300.0,
+   "data": "2026-04-01",
+   "periodo": null,
+   "objeto": "Contratação de empresa especializada para prestação de serviços de comunicação institucional digital, compreendendo produção de conteúdos gráficos e audiovisuais, cobertura fotográfica, produção de vídeos institucionais e gestãopublicação de conteúdos em canais oficiais da SEINFRA.",
+   "link": "https://pncp.gov.br/app/editais/04034583000122/2026/51",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 16.260.300,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 60900.0,
+   "valorHomologado": 16260300.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "3051d229a750",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "SECRETARIA MUNICIPAL DE EDUCACAO, CULTURA E DESPORTO",
+   "cnpjOrgao": "06079282000140",
+   "municipio": "Boca da Mata",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 11845257.5,
+   "data": "2026-05-06",
+   "periodo": null,
+   "objeto": "AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS PARA ATENDER À DEMANDA DA MERENDA ESCOLAR DA REDE MUNICIPAL DE ENSINO",
+   "link": "https://pncp.gov.br/app/editais/06079282000140/2026/4",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 11.845.257,50 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 11845257.5,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "a2a2de0ad75b",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE JUNDIA",
+   "cnpjOrgao": "12248100000110",
+   "municipio": "Jundiá",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "pessoa física",
+    "cnpj": null,
+    "pessoaFisica": true
+   },
+   "valor": 9562500.0,
+   "data": "2026-08-06",
+   "periodo": null,
+   "objeto": "serviços especializados de funilaria, pintura e fuselagem metálica, incluindo reparos, recuperação e execução de soldagens em estruturas, equipamentos e componentes metálicos.",
+   "link": "https://pncp.gov.br/app/editais/12248100000110/2026/33",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 9.562.500,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 9562500.0,
+   "valorHomologado": 9562500.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "b62c723e0034",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "6 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AC, AP, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "COMPANHIA BRASILEIRA DE CARTUCHOS",
+    "cnpj": "57494031000163",
+    "pessoaFisica": false
+   },
+   "valor": 4766052.69,
+   "data": "2026-11-06",
+   "periodo": "2026 (2026-02-04 a 2026-11-06)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 6 órgãos distintos (7 compras, AC, AP, RR), somando R$ 4.766.052,69. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: aquisição de materiais, de equipamentos ou de gêneros ou con (6); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (1).",
+   "exemplos": [
+    {
+     "valor": 1999000.0,
+     "data": "2026-11-06",
+     "link": "https://pncp.gov.br/app/editais/63608947000108/2026/75",
+     "orgao": "SECRETARIA DE ESTADO DA JUSTICA E SEGURANCA PUBLICA SEJUSP",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Contratação de empresa especializada para aquisição de munição nos calibres de 9mm, 5,56mm e 308win, para a Polícia Civil, com recursos do oriundos dos Planos d"
+    },
+    {
+     "valor": 1563630.0,
+     "data": "2026-07-24",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/420",
+     "orgao": "ESTADO DO ACRE",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Aquisição de munições institucionais, necessárias para o atendimento das atividades operacionais, pedagógicas e de capacitação da Polícia Militar do Estado do A"
+    },
+    {
+     "valor": 500158.65,
+     "data": "2026-05-06",
+     "link": "https://pncp.gov.br/app/editais/05943030000155/2026/135",
+     "orgao": "MUNICIPIO DE BOA VISTA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Aquisição de Munições de calibres diversos, para atender as necessidades da Guarda Civil Municipal da Secretaria Municipal de Segurança e Ordem Pública – SMSOP."
+    },
+    {
+     "valor": 364812.5,
+     "data": "2026-05-06",
+     "link": "https://pncp.gov.br/app/editais/05943030000155/2026/136",
+     "orgao": "MUNICIPIO DE BOA VISTA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "AQUISIÇÃO DE CARTUCHOS DE CALIBRE .12, PARA ATENDER AS NECESSIDADES DA GUARDA CIVIL MUNICIPAL DA SECRETARIA MUNICIPAL DE SEGURANÇA E ORDEM PÚBLICA – SMSOP."
+    },
+    {
+     "valor": 217900.0,
+     "data": "2026-03-25",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/74",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Aquisição de munição comum e de treinamento, por meio de inexigibilidade de licitação."
+    },
+    {
+     "valor": 92826.54,
+     "data": "2026-02-04",
+     "link": "https://pncp.gov.br/app/editais/04034872000121/2025/183",
+     "orgao": "PODER JUDICIARIO",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Contratação direta, por inexigibilidade de licitação, da empresa Companhia Brasileira de Cartuchos – CBC, inscrita no Cadastro Nacional da Pessoa Jurídica (CNPJ"
+    }
+   ],
+   "quantidade": 7,
+   "orgaosDistintos": 6
+  },
+  {
+   "id": "540ce3220007",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "5 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "SAIA RODADA PROMOCOES ARTISTICAS LTDA",
+    "cnpj": "05323996000190",
+    "pessoaFisica": false
+   },
+   "valor": 2605000.0,
+   "data": "2026-11-26",
+   "periodo": "2026 (2026-01-12 a 2026-11-26)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (6 compras, AL), somando R$ 2.605.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (4); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (2).",
+   "exemplos": [
+    {
+     "valor": 455000.0,
+     "data": "2026-06-01",
+     "link": "https://pncp.gov.br/app/editais/12198693000158/2026/98",
+     "orgao": "MUNICIPIO DE ARAPIRACA",
+     "municipio": "Arapiraca",
+     "uf": "AL",
+     "objeto": "Contratação de empresa, por inexigibilidade de licitação, para apresentação da Banda Saia Rodada, na abertura dos festejos juninos de 2026"
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-02-26",
+     "link": "https://pncp.gov.br/app/editais/12200150000128/2026/24",
+     "orgao": "MUNICIPIO DE PILAR",
+     "municipio": "Pilar",
+     "uf": "AL",
+     "objeto": "CONTRATAÇÃO DE EMPRESA RESPONSÁVEL PELA APRESENTAÇÃO MUSICAL DA BANDA SAIA RODADA NAS FESTIVIDADES DO CARNAVAL 2026"
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-06-23",
+     "link": "https://pncp.gov.br/app/editais/12200267000101/2026/27",
+     "orgao": "GABINETE CIVIL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "Contratação, por inexigibilidade de licitação, dos artistas Raí Saia Rodada e Luan Estilizado, por intermédio de seus empresários exclusivos, para realização de"
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-01-12",
+     "link": "https://pncp.gov.br/app/editais/12332953000136/2026/18",
+     "orgao": "MUNICIPIO DE MURICI",
+     "municipio": "Murici",
+     "uf": "AL",
+     "objeto": "Contratação de artista ou empresa detentora de representação e exclusividade da banda RAÍ SAIA RODADA, para apresentação a ser realizada no dia 17 de fevereiro "
+    },
+    {
+     "valor": 400000.0,
+     "data": "2026-09-15",
+     "link": "https://pncp.gov.br/app/editais/12200267000101/2026/48",
+     "orgao": "GABINETE CIVIL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "Contratação de empresas para a prestação de serviços de apresentações artísticas no município de Viçosa."
+    },
+    {
+     "valor": 400000.0,
+     "data": "2026-11-26",
+     "link": "https://pncp.gov.br/app/editais/12241865000129/2026/29",
+     "orgao": "MUNICIPIO DE TANQUE D'ARCA",
+     "municipio": "Tanque d'Arca",
+     "uf": "AL",
+     "objeto": "Contratação de Bandas para as Festividades de Emancipação Politica de Tanque d´Arca/AL."
+    }
+   ],
+   "quantidade": 6,
+   "orgaosDistintos": 5
+  },
+  {
+   "id": "7b84a77eba95",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "PINHEIRO ENGENHARIA IMP EXP LTDA",
+    "cnpj": "23864271000190",
+    "pessoaFisica": false
+   },
+   "valor": 2588095.5,
+   "data": "2026-06-09",
+   "periodo": null,
+   "objeto": "Constitui objeto do presente instrumento a contratação de empresa de engenharia para execução de saldo remanescente da Obra de Reforma e Ampliação da Escola Estadual João de Deus, no Município do Bujari - Acre.",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/289",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 2.588.095,50 (homologado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 130984.2,
+   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 2588095.5,
+   "valorHomologado": 2588095.5,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "c546f92ea60a",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE PILAR",
+   "cnpjOrgao": "12200150000128",
+   "municipio": "Pilar",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 2543200.0,
+   "data": "2026-04-10",
+   "periodo": null,
+   "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇO DE ARBITRAGEM, a fim de atender as necessidades da SECRETARIA MUNICIPAL DE ESPORTE E LAZER.",
+   "link": "https://pncp.gov.br/app/editais/12200150000128/2026/38",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 2.543.200,00 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 2543200.0,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "dcd44a673ff6",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "8 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AC, AP, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "TECHBIZ FORENSE DIGITAL LTDA",
+    "cnpj": "05757597000218",
+    "pessoaFisica": false
+   },
+   "valor": 2430230.01,
+   "data": "2026-09-21",
+   "periodo": "2026 (2026-01-09 a 2026-09-21)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 8 órgãos distintos (9 compras, AC, AP, RR), somando R$ 2.430.230,01. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: aquisição de materiais, de equipamentos ou de gêneros ou con (8); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (1).",
+   "exemplos": [
+    {
+     "valor": 831468.16,
+     "data": "2026-01-09",
+     "link": "https://pncp.gov.br/app/editais/63608947000108/2026/1",
+     "orgao": "SECRETARIA DE ESTADO DA JUSTICA E SEGURANCA PUBLICA SEJUSP",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Contratação de empresa especializada para o fornecimento de solução integrada de extração de dados voltada à investigação digital, compreendendo hardware, softw"
+    },
+    {
+     "valor": 524426.12,
+     "data": "2026-07-28",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/161",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de empresa especializada no fornecimento da ferramenta forense GrayKey para desbloqueio e análise de dados de dispositivos móveis, especialmente iPh"
+    },
+    {
+     "valor": 211999.95,
+     "data": "2026-07-21",
+     "link": "https://pncp.gov.br/app/editais/04034450000156/2027/7",
+     "orgao": "MINISTERIO PUBLICO DO ESTADO DO ACRE",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Contratação de disponibilização de licença anual de uso da solução tecnológica SNAP Crimewall, em modelo SaaS (Software as a Service), destinada ao apoio das at"
+    },
+    {
+     "valor": 205359.31,
+     "data": "2026-08-27",
+     "link": "https://pncp.gov.br/app/editais/07231209000105/2026/10",
+     "orgao": "DELEGACIA GERAL DE POLICIA CIVIL",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "AQUISIÇÃO DE FERRAMENTA ESPECIALIZADA EM EXTRAÇÃO DE DADOS DE DISPOSITIVOS SISTEMAS IOS (IPHONES E IPADS), REPRESENTADO EXCLUSIVAMENTE PELA EMPRESA TECHBIZ FORE"
+    },
+    {
+     "valor": 194378.81,
+     "data": "2026-05-07",
+     "link": "https://pncp.gov.br/app/editais/34943480000146/2026/4",
+     "orgao": "POLICIA TECNICO CIENTIFICA",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "Aquisição de 65 créditos de desbloqueio de senhas de Aparelho Celular com validade por 1 ano para atender a Polícia Científica do Amapá."
+    },
+    {
+     "valor": 183268.52,
+     "data": "2026-04-30",
+     "link": "https://pncp.gov.br/app/editais/38299379000155/2026/12",
+     "orgao": "PROCURADORIA-GERAL DO ESTADO DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Aquisição de solução de inteligência investigativa para atender demanda do Laboratório de Tecnologia Contra Lavagem de Dinheiro - LABLD do Grupo de Atuação Espe"
+    }
+   ],
+   "quantidade": 9,
+   "orgaosDistintos": 8
+  },
+  {
+   "id": "c480fe4d04f2",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "HYDROS - CONSULTORIA E DESENVOLVIMENTO LTDA",
+    "cnpj": "01817985000105",
+    "pessoaFisica": false
+   },
+   "valor": 2430042.0,
+   "data": "2026-08-06",
+   "periodo": null,
+   "objeto": "contratação sob demanda de empresa especializada para o fornecimento de sistemas, incluindo serviços técnicos especializados em Tecnologia da Informação (TI), como: suporte técnico, manutenção evolutiva, sustentação operacional e implantação de outras soluções do âmbito desta secretaria de estado",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/426",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 2.430.042,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 2430042.0,
+   "valorHomologado": 2430042.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "1c687f6fdcbd",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "14 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AC, AP, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "NP TECNOLOGIA E GESTAO DE DADOS LTDA",
+    "cnpj": "07797967000195",
+    "pessoaFisica": false
+   },
+   "valor": 1833805.6,
+   "data": "2026-12-11",
+   "periodo": "2026 (2026-01-15 a 2026-12-11)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 14 órgãos distintos (21 compras, AC, AP, RR), somando R$ 1.833.805,60. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: aquisição de materiais, de equipamentos ou de gêneros ou con (18); Inexigibilidade de Licitação: f) treinamento e aperfeiçoamento de pessoal (2); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (1).",
+   "exemplos": [
+    {
+     "valor": 598000.0,
+     "data": "2026-05-20",
+     "link": "https://pncp.gov.br/app/editais/05943030000155/2026/147",
+     "orgao": "MUNICIPIO DE BOA VISTA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "AQUISIÇÃO DE LICENÇAS DE BANCO DE PESQUISA DE PREÇOS."
+    },
+    {
+     "valor": 176978.4,
+     "data": "2026-09-02",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/181",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Aquisição de licenças de uso da ferramenta Banco de Preços, por meio de inexigibilidade de licitação, visando atender às demandas da Secretaria de Estado do Tra"
+    },
+    {
+     "valor": 147304.0,
+     "data": "2026-08-28",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/476",
+     "orgao": "ESTADO DO ACRE",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Contratação de empresa especializada para fornecimento de licença e acessos à sistema informatizado para realização de pesquisas e comparações de preços pratica"
+    },
+    {
+     "valor": 116850.0,
+     "data": "2026-12-11",
+     "link": "https://pncp.gov.br/app/editais/08186277000162/2026/9",
+     "orgao": "UNIVERSIDADE DO ESTADO DO AMAPA",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "Contratação de empresa especializada no fornecimento de assinatura de acesso a ferramenta de pesquisa e comparação de preços praticados pela Administração Públi"
+    },
+    {
+     "valor": 108000.0,
+     "data": "2026-10-23",
+     "link": "https://pncp.gov.br/app/editais/45386905000180/2026/12",
+     "orgao": "INSTITUTO DE ASSISTENCIA TECNICA E EXTENSAO RURAL DO ESTADO DE RORAIMA IATER",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Despesas com a contratação de empresa especializada na prestação de serviços de pesquisa e comparação de preços por meio do sistema on-line Banco de Preços, com"
+    },
+    {
+     "valor": 100000.0,
+     "data": "2026-06-26",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/151",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de ferramenta eletrônica de pesquisa, consulta, comparação e análise de preços praticados pela Administração Pública, denominada Banco de Preços, me"
+    }
+   ],
+   "quantidade": 21,
+   "orgaosDistintos": 14
+  },
+  {
+   "id": "00afa9eb9b05",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 1503674.13,
+   "data": "2026-04-30",
+   "periodo": null,
+   "objeto": "Objeto é a contratação de empresa de engenharia para execução de saldo remanescente da obra de construção de 11 (onze) escolas indígenas, no município de Feijó – Acre, em favor da empresa GAMA CONSTRUCOES COM E REP. LTDA",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/193",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 1.503.674,13 (estimado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 130984.2,
+   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 1503674.13,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "2703eeda768a",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE SANTANA DO MUNDAU",
+   "cnpjOrgao": "12332979000184",
+   "municipio": "Santana do Mundaú",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 1503204.72,
+   "data": "2026-04-08",
+   "periodo": null,
+   "objeto": "CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA EXECUÇÃO DE SERVIÇOS DE MANUTENÇÃO EM ESTRADAS VICINAIS, ABRANGENDO MELHORIAS NA INFRAESTRUTURA VIÁRIA DO MUNICÍPIO DE SANTANA DO MUNDAÚ-AL, VISANDO GARANTIR CONDIÇÕES ADEQUADAS DE TRÁFEGO E SEGURANÇA PARA A POPUL",
+   "link": "https://pncp.gov.br/app/editais/12332979000184/2026/7",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 1.503.204,72 (homologado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 130984.2,
+   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 1503204.72,
+   "valorHomologado": 1503204.72,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "b4a21cb74086",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 837146.7,
+   "data": "2026-04-29",
+   "periodo": null,
+   "objeto": "aquisição de botijões de Gás Liquefeito de Petróleo (GLP) de 13 kg e recargas, visando atender às necessidades das unidades administrativas da Secretaria de Estado de Justiça e Segurança Pública – SEJUSP, por meio da Divisão de Logística e Almoxarifado – DIVLA, conforme especificações, quantidades e",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/191",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 837.146,70 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 837146.7,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "16d1f8082303",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE MAR VERMELHO",
+   "cnpjOrgao": "12333761000144",
+   "municipio": "Mar Vermelho",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "FORZA DISTRIBUIDORA LTDA",
+    "cnpj": "46135499000145",
+    "pessoaFisica": false
+   },
+   "valor": 453000.0,
+   "data": "2026-06-17",
+   "periodo": null,
+   "objeto": "AQUISIÇÃO DE VEÍCULO CAMINHÃO O KM, TOCO, TIPO BASCULANTE 6M³",
+   "link": "https://pncp.gov.br/app/editais/12333761000144/2026/12",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 453.000,00 (homologado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 130984.2,
+   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 453000.0,
+   "valorHomologado": 453000.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "9f8e160f9e8d",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 399000.0,
+   "data": "2026-05-04",
+   "periodo": null,
+   "objeto": "Adesão à Ata de Registro de Preços nº 03/2026, decorrente do Pregão Eletrônico nº 569/2025, para aquisição de estações de trabalho do tipo Tiny/Mini PC, acompanhadas de 2 (dois) monitores de vídeo por unidade, destinados à estruturação tecnológica da Nova Sede da Controladoria-Geral do Estado do Acr",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/200",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 399.000,00 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 399000.0,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "dc13505e847b",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "CONSORCIO INTERMUNICIPAL DO SUL DO ESTADO DE ALAGOAS - CONISUL",
+   "cnpjOrgao": "18538208000124",
+   "municipio": "Penedo",
+   "uf": "AL",
+   "esfera": "N",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 327459.6,
+   "data": "2026-12-09",
+   "periodo": null,
+   "objeto": "Atendimento das necessidades de infraestrutura de tecnologia da informação do Consórcio Intermunicipal do Sul do Estado de Alagoas – CONISUL, visando à sustentação das atividades operacionais e administrativas.",
+   "link": "https://pncp.gov.br/app/editais/18538208000124/2026/26",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 327.459,60 (estimado), igual ou acima do teto de R$ 130.984,22 (dobro do art. 75, §2º, consórcio público). Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 130984.22,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 327459.6,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "26c41d74425a",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE MAR VERMELHO",
+   "cnpjOrgao": "12333761000144",
+   "municipio": "Mar Vermelho",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "OK PROMO LTDA",
+    "cnpj": "48460426000154",
+    "pessoaFisica": false
+   },
+   "valor": 300000.0,
+   "data": "2026-06-16",
+   "periodo": null,
+   "objeto": "Show musical por parte da atração “YASMIN SENSAÇÃO”",
+   "link": "https://pncp.gov.br/app/editais/12333761000144/2026/5",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 300.000,00 (homologado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 130984.2,
+   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 300000.0,
+   "valorHomologado": 300000.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "478f199c58b2",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "ESTADO DE ALAGOAS - ASSEMBLEIA LEGISLATIVA",
+   "cnpjOrgao": "12343976000146",
+   "municipio": "Maceió",
+   "uf": "AL",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "J R M NETO & CIA LTDA",
+    "cnpj": "33009212000199",
+    "pessoaFisica": false
+   },
+   "valor": 201600.0,
+   "data": "2026-04-24",
+   "periodo": null,
+   "objeto": "Contratação de empresa para a prestação de serviços de locação de central telefônica PABX com ramais e DDR, com voz híbrida, com 4 linhas e 80 ramais, com implantação e manutenção, as linhas estarão interligadas para chamada local e interurbana",
+   "link": "https://pncp.gov.br/app/editais/12343976000146/2024/5",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 201.600,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 201600.0,
+   "valorHomologado": 201600.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "dfb9c5dcf068",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "DIOCESE DE CRUZEIRO DO SUL",
+   "cnpjOrgao": "04021218002046",
+   "municipio": "Cruzeiro do Sul",
+   "uf": "AC",
+   "esfera": "N",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 194033.5,
+   "data": "2026-04-09",
+   "periodo": null,
+   "objeto": "Contratação de empresa especializada no fornecimento de materiais de consumo (expediente, higiene/limpeza, informática, esportivos e de manutenção e reparos), com entrega conforme solicitação, para atender as necessidades das escolas do Centro Educacional Diocesano, no município de Cruzeiro do Sul, ",
+   "link": "https://pncp.gov.br/app/editais/04021218002046/2026/2",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 194.033,50 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 194033.5,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "79479159c6df",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "forte",
+   "orgao": "TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA",
+   "cnpjOrgao": "84008440000185",
+   "municipio": "Boa Vista",
+   "uf": "RR",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "46.231.819 JULIO LACERDA DE PINHO SILVA",
+    "cnpj": "46231819000160",
+    "pessoaFisica": false
+   },
+   "valor": 178510.0,
+   "data": "2026-04-09",
+   "periodo": "2026 (2026-02-20 a 2026-04-09)",
+   "objeto": "Contratação de empresa especializada na organização de eventos, sob demanda, incluindo a disponibilidade de espaço, organização e pessoal de apoio.",
+   "link": "https://pncp.gov.br/app/editais/84008440000185/2026/18",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 3 processos do ramo \"eventos e shows\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 178.510,00. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 61550.0,
+     "data": "2026-04-09",
+     "link": "https://pncp.gov.br/app/editais/84008440000185/2026/30",
+     "objeto": "Contratação dos serviços de iluminação, sonorização e locação de estruturas de palco e painel em LED, sob demanda, para atender aos eventos institucionais.",
+     "numero": "30"
+    },
+    {
+     "valor": 60600.0,
+     "data": "2026-02-20",
+     "link": "https://pncp.gov.br/app/editais/84008440000185/2026/18",
+     "objeto": "Contratação de empresa especializada na organização de eventos, sob demanda, incluindo a disponibilidade de espaço, organização e pessoal de apoio.",
+     "numero": "19"
+    },
+    {
+     "valor": 56360.0,
+     "data": "2026-04-01",
+     "link": "https://pncp.gov.br/app/editais/84008440000185/2026/26",
+     "objeto": "Contratação de serviços de locação, sob demanda, de mobiliários diversos, equipamentos e tendas, para atender às demandas estruturais dos eventos institucionais",
+     "numero": "26"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "eventos e shows",
+   "quantidade": 3
+  },
+  {
+   "id": "a1545c27a4ab",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
+   "cnpjOrgao": "12356879000198",
+   "municipio": "Palmeira dos Índios",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "SUPERMERCADO DA FAMILIA LTDA-ME",
+    "cnpj": "12726985000116",
+    "pessoaFisica": false
+   },
+   "valor": 158400.0,
+   "data": "2026-12-04",
+   "periodo": null,
+   "objeto": "Formalização da dispensa de licitação, em razão do valor, para aquisição de suplemento alimentar especial, alimento em pó para dieta com restrição de fenilalanina, para atender as necessidades do aluno LEONARDO FARIAS BARBOSA, com diagnóstico de CID:E70.0",
+   "link": "https://pncp.gov.br/app/editais/12356879000198/2026/105",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 158.400,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 158400.0,
+   "valorHomologado": 158400.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "95a682c425ae",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "UNIVERSIDADE ESTADUAL DE CIENCIAS DA SAUDE DE ALAGOAS",
+   "cnpjOrgao": "12517793000108",
+   "municipio": "Maceió",
+   "uf": "AL",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 155309.44,
+   "data": "2026-08-05",
+   "periodo": null,
+   "objeto": "Ração peletizada para ratos e camundongos de laboratório",
+   "link": "https://pncp.gov.br/app/editais/12517793000108/2026/30",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 155.309,44 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 155309.44,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "ec4da0208f7f",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "AFA ABRAHAO LTDA",
+    "cnpj": "84304765000105",
+    "pessoaFisica": false
+   },
+   "valor": 143475.0,
+   "data": "2026-04-09",
+   "periodo": null,
+   "objeto": "serviços de alimentação (almoço e/ou jantar)",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/148",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 143.475,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 155775.0,
+   "valorHomologado": 143475.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "cd2283d53582",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "AGENCIA DE DESENVOLVIMENTO ECONOMICO DO AMAPA",
+   "cnpjOrgao": "22918796000107",
+   "municipio": "Macapá",
+   "uf": "AP",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "FUMDACAO ESCOLA DE SOCIOLOGIA E POLITICA DE SAO PAULO",
+    "cnpj": "63056469000162",
+    "pessoaFisica": false
+   },
+   "valor": 3541440.0,
+   "data": "2026-01-07",
+   "periodo": null,
+   "objeto": "CONTRATAÇÃO DE ASSESSORIA PARA DESENVOLVIMENTO INSTITUCIONAL VISANDO A REVISÃO DE DOCUMENTOS DE CONSTITUIÇÃO E CAPACITAÇÃO DAS ÁREAS DE ATUAÇÃO DA AGÊNCIA AMAPÁ.",
+   "link": "https://pncp.gov.br/app/editais/22918796000107/2025/12",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 3.541.440,00 (homologado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, teto de ata de registro de preços, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 130984.2,
+   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 3541440.0,
+   "valorHomologado": 3541440.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "9bf06695c947",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "médio",
+   "orgao": "8 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AP, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "INSTITUTO NEGOCIOS PUBLICOS DO BRASIL - ESTUDOS E PESQUISAS NA ADMNIISTRACAO PUB",
+    "cnpj": "10498974000281",
+    "pessoaFisica": false
+   },
+   "valor": 669413.35,
+   "data": "2026-10-16",
+   "periodo": "2026 (2026-02-25 a 2026-10-16)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 8 órgãos distintos (11 compras, AP, RR), somando R$ 669.413,35. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: f) treinamento e aperfeiçoamento de pessoal (10); Inexigibilidade de Licitação: c) assessorias ou consultorias técnicas e auditorias finance (1).",
+   "exemplos": [
+    {
+     "valor": 224972.0,
+     "data": "2026-08-10",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/164",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de empresa especializada para a prestação de serviços técnicos especializados de capacitação, mediante a aquisição de 45 (quarenta e cinco) inscriçõ"
+    },
+    {
+     "valor": 127545.35,
+     "data": "2026-10-05",
+     "link": "https://pncp.gov.br/app/editais/84013408000198/2026/56",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "PAGAMENTO DE 23 (VINTE E TRÊS) TAXAS DE INSCRIÇÕES E 01 (UMA) CORTESIA COM VAGAS PRESENCIAIS, PARA PARTICIPAREM DA \"13ª EDIÇÃO DO CONTRATOS WEEK: SEMANA NACIONA"
+    },
+    {
+     "valor": 65970.0,
+     "data": "2026-03-19",
+     "link": "https://pncp.gov.br/app/editais/34808220000168/2026/12",
+     "orgao": "ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de 10 (dez) inscrições para “Vigésimo Primeiro Congresso Brasileiro de Pregoeiros e Agentes de Contratação”, a ser realizado pelo Instituto de Negóc"
+    },
+    {
+     "valor": 43980.0,
+     "data": "2026-06-08",
+     "link": "https://pncp.gov.br/app/editais/10839508000131/2026/25",
+     "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Pagamento de inscrições para servidores do IFRR participarem do 7º Congresso Brasileiro de Compras Públicas."
+    },
+    {
+     "valor": 36780.0,
+     "data": "2026-10-16",
+     "link": "https://pncp.gov.br/app/editais/84013408000198/2026/61",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Pagamento de 06 (seis) taxas de inscrições, com vagas presenciais, para participarem do \"20º Pregão Week\""
+    },
+    {
+     "valor": 32500.0,
+     "data": "2026-03-13",
+     "link": "https://pncp.gov.br/app/editais/84013408000198/2026/18",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "PAGAMENTO DE 5 (CINCO) INSCRIÇÕES PARA PARTICIPAÇÃO PRESENCIAL NA 21ª EDIÇÃO DO CONGRESSO BRASILEIRO DE PREGOEIROS E AGENTES DE CONTRATAÇÃO, PREVISTO PARA OS DI"
+    }
+   ],
+   "quantidade": 11,
+   "orgaosDistintos": 8
+  },
+  {
+   "id": "9ee38a10a5e1",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "médio",
+   "orgao": "5 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AC, AP, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "ESAFI - ESCOLA DE ADMINISTRAÇÃO E TREINAMENTO LTDA",
+    "cnpj": "35963479000146",
+    "pessoaFisica": false
+   },
+   "valor": 486571.02,
+   "data": "2026-12-02",
+   "periodo": "2026 (2026-03-24 a 2026-12-02)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (11 compras, AC, AP, RR), somando R$ 486.571,02. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: f) treinamento e aperfeiçoamento de pessoal (11).",
+   "exemplos": [
+    {
+     "valor": 96390.0,
+     "data": "2026-08-19",
+     "link": "https://pncp.gov.br/app/editais/63608947000108/2026/51",
+     "orgao": "SECRETARIA DE ESTADO DA JUSTICA E SEGURANCA PUBLICA SEJUSP",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Contratação de empresa especializada para a prestação de serviços de capacitação, por meio do curso “Inteligência Artificial (IA) nos fluxos e rotinas de trabal"
+    },
+    {
+     "valor": 55770.0,
+     "data": "2026-10-30",
+     "link": "https://pncp.gov.br/app/editais/31443333000119/2026/31",
+     "orgao": "FUNDO ESTADUAL DE SEGURANCA PUBLICA DO ESTADO DO AMAPA - FUNSEP",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "CONTRATAÇÃO DE INSCRIÇÕES DE 13 SERVIDORES DA SEJUSP, PARA PARTICIPAR NO CURSO DE CAPACITAÇÃO ¿SCDP ¿ SISTEMA DE CONCESSÃO DE DIÁRIAS E PASSAGENS ¿ COM PRÁTICA "
+    },
+    {
+     "valor": 50490.0,
+     "data": "2026-03-24",
+     "link": "https://pncp.gov.br/app/editais/63608947000108/2026/14",
+     "orgao": "SECRETARIA DE ESTADO DA JUSTICA E SEGURANCA PUBLICA SEJUSP",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Curso Inteligência artificial (IA) nos fluxos e rotinas de trabalho da Administração Pública. Data: 15, 16 e 17 de Abril de 2026. Modalidade: Presencial."
+    },
+    {
+     "valor": 49480.02,
+     "data": "2026-11-06",
+     "link": "https://pncp.gov.br/app/editais/31443333000119/2026/33",
+     "orgao": "FUNDO ESTADUAL DE SEGURANCA PUBLICA DO ESTADO DO AMAPA - FUNSEP",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "CONTRATAÇÃO DE INSCRIÇÕES EM CURSOS PARA CAPACITAÇÃO E APERFEIÇOAMENTO DE SERVIDORES DA SEJUSP, COM RECURSOS DO FUNSEP, EIXO ECV 2019 - AÇÃO ORÇAMENTÁRIA 2255."
+    },
+    {
+     "valor": 47900.0,
+     "data": "2026-10-16",
+     "link": "https://pncp.gov.br/app/editais/84013408000198/2026/60",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "PAGAMENTO DE TAXAS DE INSCRIÇÃO PARA PARTICIPAÇÃO NO CURSO “AUDITORIA GOVERNAMENTAL, CONTROLES INTERNO E EXTERNO, COMPLIANCE, GOVERNANÇA E GESTÃO DE RISCOS, COM"
+    },
+    {
+     "valor": 43605.0,
+     "data": "2026-11-03",
+     "link": "https://pncp.gov.br/app/editais/63608947000108/2026/71",
+     "orgao": "SECRETARIA DE ESTADO DA JUSTICA E SEGURANCA PUBLICA SEJUSP",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Contratação de empresa especializada para realizar o curso \"Inteligência Artificial (IA) nos fluxos e rotinas de trabalho da Administração Pública\", na modalida"
+    }
+   ],
+   "quantidade": 11,
+   "orgaosDistintos": 5
+  },
+  {
+   "id": "abbcb81565b5",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "médio",
+   "orgao": "5 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AC, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "INSTITUTO NEGOCIOS PUBLICOS DO BRASIL - ESTUDOS E PESQUISAS NA ADMNIISTRACAO PUB",
+    "cnpj": "10498974000109",
+    "pessoaFisica": false
+   },
+   "valor": 390930.0,
+   "data": "2026-12-02",
+   "periodo": "2026 (2026-04-16 a 2026-12-02)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (6 compras, AC, RR), somando R$ 390.930,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: f) treinamento e aperfeiçoamento de pessoal (6).",
+   "exemplos": [
+    {
+     "valor": 186000.0,
+     "data": "2026-04-16",
+     "link": "https://pncp.gov.br/app/editais/07161699000110/2026/19",
+     "orgao": "DEFENSORIA PUBLICA DO ESTADO DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação do curso presencial de capacitação em Licitações e Contratos Administrativos, à luz da Lei nº 14.133/2021, estruturado em três módulos temáticos (Pl"
+    },
+    {
+     "valor": 65000.0,
+     "data": "2026-11-19",
+     "link": "https://pncp.gov.br/app/editais/05943030000155/2026/272",
+     "orgao": "MUNICIPIO DE BOA VISTA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "TREINAMENTO, NA MODALIDADE IN COMPANY, COM O TEMA: GESTÃO E FISCALIZAÇÃO DE OBRAS E SERVIÇOS DE ENGENHARIA."
+    },
+    {
+     "valor": 50000.0,
+     "data": "2026-12-02",
+     "link": "https://pncp.gov.br/app/editais/04071106000137/2026/70",
+     "orgao": "FUNDACAO UNIVERSIDADE FEDERAL DO ACRE",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Contratação de empresa especializada para realização de capacitação presencial, na modalidade In Company, sobre Planilha de Custos e Formação de Preços, com car"
+    },
+    {
+     "valor": 37980.0,
+     "data": "2026-05-14",
+     "link": "https://pncp.gov.br/app/editais/34812669000108/2026/65",
+     "orgao": "TRIBUNAL DE JUSTICA DO ESTADO DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "O presente instrumento tem por objeto a Contratação de empresa especializada para viabilizar a participação de 6 (seis) servidores do TJRR na \"13ª Edição do Con"
+    },
+    {
+     "valor": 26000.0,
+     "data": "2026-05-15",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/121",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Inscrição de servidores públicos da Secretaria Estadual de Licitação e Contratação (SELC) no 21° Congresso Brasileiro de Pregoeiros e Agentes de Contratação, Ed"
+    },
+    {
+     "valor": 25950.0,
+     "data": "2026-10-07",
+     "link": "https://pncp.gov.br/app/editais/34812669000108/2026/86",
+     "orgao": "TRIBUNAL DE JUSTICA DO ESTADO DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de empresa especializada para viabilizar a participação de 6 (seis) servidores do TJRR no Masterclass Reforma Tributária e Contratos Administrativos"
+    }
+   ],
+   "quantidade": 6,
+   "orgaosDistintos": 5
+  },
+  {
+   "id": "27ca2bd5015b",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "médio",
+   "orgao": "6 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AP, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "OPEN SOLUCOES TRIBUTARIAS LTDA",
+    "cnpj": "09094300000151",
+    "pessoaFisica": false
+   },
+   "valor": 374920.0,
+   "data": "2026-11-11",
+   "periodo": "2026 (2026-08-12 a 2026-11-11)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 6 órgãos distintos (7 compras, AP, RR), somando R$ 374.920,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: aquisição de materiais, de equipamentos ou de gêneros ou con (4); Inexigibilidade de Licitação: f) treinamento e aperfeiçoamento de pessoal (2); Inexigibilidade de Licitação: c) assessorias ou consultorias técnicas e auditorias finance (1).",
+   "exemplos": [
+    {
+     "valor": 93600.0,
+     "data": "2026-09-23",
+     "link": "https://pncp.gov.br/app/editais/38299379000155/2026/43",
+     "orgao": "PROCURADORIA-GERAL DO ESTADO DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Aquisição de 1 (uma) assinatura anual de acesso ao “Sistema Web Gestão Tributária\", na modalidade Plano GT Premium, visando atender o Departamento Orçamentário "
+    },
+    {
+     "valor": 62900.0,
+     "data": "2026-09-02",
+     "link": "https://pncp.gov.br/app/editais/05955085000185/2026/80",
+     "orgao": "TRIBUNAL REGIONAL ELEITORAL DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de ação de capacitação in company, na modalidade presencial, sobre o tema “Reforma Tributária para Órgãos Públicos e Sistema S”, com carga horária d"
+    },
+    {
+     "valor": 58680.0,
+     "data": "2026-10-13",
+     "link": "https://pncp.gov.br/app/editais/34927343000118/2026/68",
+     "orgao": "TRIBUNAL REGIONAL ELEITORAL DO AMAPA",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "CONTRATAÇÃO de serviços de assinatura de acesso ao Sistema Web Gestão Tributária e Informação Fiscal (IF), necessário para orientação e auxílio dos servidores q"
+    },
+    {
+     "valor": 51480.0,
+     "data": "2026-10-15",
+     "link": "https://pncp.gov.br/app/editais/84008440000185/2027/5",
+     "orgao": "TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "1- LICENÇA DE ACESSO AO SISTEMA WEB GESTÃO TRIBUTÁRIA, fornecido pela Open Soluções Tributárias Ltda, plano Gt Reinf + Gt Fácil, pelo período de 12 meses.\nServi"
+    },
+    {
+     "valor": 40680.0,
+     "data": "2026-08-26",
+     "link": "https://pncp.gov.br/app/editais/05955085000185/2026/73",
+     "orgao": "TRIBUNAL REGIONAL ELEITORAL DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de sistema de acesso a informações relevantes acerca da tributação de seus contratos, abordando os principais impostos e contribuições incidentes na"
+    },
+    {
+     "valor": 40680.0,
+     "data": "2026-11-11",
+     "link": "https://pncp.gov.br/app/editais/00508903000188/2026/2199",
+     "orgao": "JUSTICA FEDERAL DE PRIMEIRA INSTANCIA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação do Sistema Web Gestão Tributária pelo período de 12 (doze) meses, para apoio à gestão das retenções tributárias, consulta à legislação aplicável e c"
+    }
+   ],
+   "quantidade": 7,
+   "orgaosDistintos": 6
+  },
+  {
+   "id": "ea69cb714567",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "médio",
+   "orgao": "7 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AP, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "VIRTU SOLUCOES EM GESTAO PUBLICA LTDA",
+    "cnpj": "52551729000150",
+    "pessoaFisica": false
+   },
+   "valor": 304590.0,
+   "data": "2026-06-23",
+   "periodo": "2026 (2026-03-13 a 2026-06-23)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 7 órgãos distintos (7 compras, AP, RR), somando R$ 304.590,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: f) treinamento e aperfeiçoamento de pessoal (7).",
+   "exemplos": [
+    {
+     "valor": 83800.0,
+     "data": "2026-05-28",
+     "link": "https://pncp.gov.br/app/editais/55515312000120/2026/26",
+     "orgao": "SECRETARIA DE ESTADO DE COMPRAS E LICITACOES DO AMAPA",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "CONTRATAÇÃO DE SERVIÇOS DE CAPACITAÇÃO TÉCNICA, MEDIANTE A AQUISIÇÃO DE 20 (VINTE) INSCRIÇÕES PARA O CURSO PRESENCIAL INTITULADO ¿INTELIGÊNCIA ARTIFICIAL NA ELA"
+    },
+    {
+     "valor": 62000.0,
+     "data": "2026-06-23",
+     "link": "https://pncp.gov.br/app/editais/31443333000119/2026/17",
+     "orgao": "FUNDO ESTADUAL DE SEGURANCA PUBLICA DO ESTADO DO AMAPA - FUNSEP",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "CURSO DE INTELIGÊNCIA ARTIFICIAL NA ELABORAÇÃO DOS DOCUMENTOS DA FASE DE PLANEJAMENTO (DFD, ETP, MR, TR), NO FORMATO IN COMPANY, PARA ATENDER OS SERVIDORES DE S"
+    },
+    {
+     "valor": 45480.0,
+     "data": "2026-03-23",
+     "link": "https://pncp.gov.br/app/editais/01591392000173/2026/4",
+     "orgao": "CENTRO DE GESTAO DA TECNOLOGIA DA INFORMACAO",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "Promover inscrição de servidores no curso de Inteligência Artificial na Elaboração de Documentos da Fase de Planejamento (DFD, ETP, MR e TR), na modalidade pres"
+    },
+    {
+     "valor": 37900.0,
+     "data": "2026-04-10",
+     "link": "https://pncp.gov.br/app/editais/11762128000109/2026/2",
+     "orgao": "SECRETARIA DE ESTADO DA FAZENDA",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "CONTRATAÇÃO DE INSCRIÇÕES PARA PARTICIPAÇÃO DE SERVIDORES DA SECRETARIA DE ESTADO DA FAZENDA DO AMAPÁ - SEFAZ/AP NO CURSO NA MODALIDADE PRESENCIAL INTITULADO - "
+    },
+    {
+     "valor": 27930.0,
+     "data": "2026-05-26",
+     "link": "https://pncp.gov.br/app/editais/07161699000110/2027/7",
+     "orgao": "DEFENSORIA PUBLICA DO ESTADO DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de solução de treinamento presencial intitulada \"VII Licitações do Futuro - Edição Jurídico e Controle\". A capacitação visa à atualização técnica do"
+    },
+    {
+     "valor": 26530.0,
+     "data": "2026-03-13",
+     "link": "https://pncp.gov.br/app/editais/11762144000100/2026/1",
+     "orgao": "DEFENSORIA PUBLICA DO ESTADO",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "Contratação de inscrições para capacitação presencial de servidores da Defensoria Pública do Estado do Amapá - DPE/AP, voltada ao uso de ferramentas de inteligê"
+    }
+   ],
+   "quantidade": 7,
+   "orgaosDistintos": 7
+  },
+  {
+   "id": "fb0f24a81d50",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "médio",
+   "orgao": "5 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AP, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "CONSULTRE CONSULTORIA E TREINAMENTO LTDA",
+    "cnpj": "36003671000153",
+    "pessoaFisica": false
+   },
+   "valor": 255435.96,
+   "data": "2026-12-15",
+   "periodo": "2026 (2026-01-12 a 2026-12-15)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (8 compras, AP, RR), somando R$ 255.435,96. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: f) treinamento e aperfeiçoamento de pessoal (8).",
+   "exemplos": [
+    {
+     "valor": 53334.96,
+     "data": "2026-07-15",
+     "link": "https://pncp.gov.br/app/editais/08186277000162/2026/4",
+     "orgao": "UNIVERSIDADE DO ESTADO DO AMAPA",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "Contratacao de empresa especializada para a realização de inscrição de curso de treinamento e aperfeiçoamento referente ao planejamento de contratações, compree"
+    },
+    {
+     "valor": 49950.0,
+     "data": "2026-07-24",
+     "link": "https://pncp.gov.br/app/editais/84013408000198/2026/37",
+     "orgao": "SECRETARIA DE ESTADO DA SAUDE",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "PAGAMENTO DE 10 (DEZ) INSCRIÇÕES E 03 (TRÊS) CORTESIAS PARA SERVIDORES DESTA SECRETARIA DE ESTADO DA SAÚDE, PARA PARTICIPAREM PRESENCIALMENTE DO CURSO DE ELABOR"
+    },
+    {
+     "valor": 29970.0,
+     "data": "2026-05-12",
+     "link": "https://pncp.gov.br/app/editais/34808220000168/2026/16",
+     "orgao": "ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de 06 (seis) inscrições para o Curso “Estudo e Elaboração de Planilha de Custos e Formação de Preços, Repactuação, Reajuste e Julgamento da Exequibi"
+    },
+    {
+     "valor": 29106.0,
+     "data": "2026-01-12",
+     "link": "https://pncp.gov.br/app/editais/11778653000112/2025/11",
+     "orgao": "SECRETARIA DO ESTADO DA ADMINISTRACAO",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "Curso Completo de Licitações e Contratos para Formação de Gestores: Contratações Públicas com Abordagens de IA na Fase Preparatória"
+    },
+    {
+     "valor": 24876.0,
+     "data": "2026-12-15",
+     "link": "https://pncp.gov.br/app/editais/11778653000112/2026/20",
+     "orgao": "SECRETARIA DO ESTADO DA ADMINISTRACAO",
+     "municipio": "Macapá",
+     "uf": "AP",
+     "objeto": "Contratação de 06 (seis) inscrições para servidores da Secretaria de Estado da Administração ¿ SEAD participarem do curso ¿Execução Orçamentária, Financeira e C"
+    },
+    {
+     "valor": 23560.0,
+     "data": "2026-11-05",
+     "link": "https://pncp.gov.br/app/editais/22900328000105/2026/19",
+     "orgao": "DEPARTAMENTO ESTADUAL DE TRANSITO",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "\"pagamento de inscrição no Seminário Nacional de Administração Pública: Execução Orçamentária, Financeira, Contábil, Controle e Auditoria, promovido pela Consul"
+    }
+   ],
+   "quantidade": 8,
+   "orgaosDistintos": 5
+  },
+  {
+   "id": "d2f5d53f20e5",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "TRIBUNAL REGIONAL ELEITORAL DO AMAPA",
+   "cnpjOrgao": "34927343000118",
+   "municipio": "Macapá",
+   "uf": "AP",
+   "esfera": "F",
+   "fornecedor": {
+    "nome": "SOL ENGENHARIA E SOLUCOES ENERGETICAS LTDA",
+    "cnpj": "49852897000170",
+    "pessoaFisica": false
+   },
+   "valor": 152000.0,
+   "data": "2026-06-23",
+   "periodo": "2026 (2026-05-19 a 2026-06-23)",
+   "objeto": "Contratação de serviços técnicos especializados de engenharia elétrica para elaboração de estudos técnicos, projetos executivos e fiscalização da execução de sistemas de geração de energia solar fotovoltaica para as unidades da Sede, Casa da Cidadania e Zona Norte do TRE/AP.",
+   "link": "https://pncp.gov.br/app/editais/34927343000118/2026/29",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"obras e engenharia\". Cada um ficou abaixo do teto de R$ 130.984,20, mas juntos somam R$ 152.000,00. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 82000.0,
+     "data": "2026-06-23",
+     "link": "https://pncp.gov.br/app/editais/34927343000118/2026/38",
+     "objeto": "Contratação de empresa especializada de engenharia para prestação de serviços de manutenção preventiva e corretiva em sistemas de energia solar fotovoltaica.",
+     "numero": "74"
+    },
+    {
+     "valor": 70000.0,
+     "data": "2026-05-19",
+     "link": "https://pncp.gov.br/app/editais/34927343000118/2026/29",
+     "objeto": "Contratação de serviços técnicos especializados de engenharia elétrica para elaboração de estudos técnicos, projetos executivos e fiscalização da execução de si",
+     "numero": "69"
+    }
+   ],
+   "teto": 130984.2,
+   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "obras e engenharia",
+   "quantidade": 2
+  },
+  {
+   "id": "3ff55e612cd4",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE ROTEIRO",
+   "cnpjOrgao": "12264248000149",
+   "municipio": "Roteiro",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "HEITOR SANTOS PRODUÇÕES E EVENTOS LTDA",
+    "cnpj": "62255221000168",
+    "pessoaFisica": false
+   },
+   "valor": 150000.0,
+   "data": "2026-10-14",
+   "periodo": null,
+   "objeto": "Contratação do artista HEITOR SANTOS, por meio de seu empresário exclusivo, a empresa HEITOR SANTOS PRODUÇÕES E EVENTOS LTDA para apresentação de show musical na FESTA DA PADROEIRA no município de Roteiro/AL.",
+   "link": "https://pncp.gov.br/app/editais/12264248000149/2026/26",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 150.000,00 (homologado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 130984.2,
+   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 150000.0,
+   "valorHomologado": 150000.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "1281a48ed8a9",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "COMANDO DO EXERCITO",
+   "cnpjOrgao": "00394452000103",
+   "municipio": "Boa Vista",
+   "uf": "RR",
+   "esfera": "F",
+   "fornecedor": {
+    "nome": "C B LINHARES SOLUCOES",
+    "cnpj": "49731388000190",
+    "pessoaFisica": false
+   },
+   "valor": 130734.0,
+   "data": "2026-12-09",
+   "periodo": "2026 (2026-04-13 a 2026-12-09)",
+   "objeto": "Aquisição de material de permanente (contratação direta)",
+   "link": "https://pncp.gov.br/app/editais/00394452000103/2026/7536",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 3 processos do ramo \"outros serviços e compras\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 130.734,00. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 65000.0,
+     "data": "2026-04-13",
+     "link": "https://pncp.gov.br/app/editais/00394452000103/2026/7536",
+     "objeto": "Aquisição de material de permanente (contratação direta)",
+     "numero": "41"
+    },
+    {
+     "valor": 64314.0,
+     "data": "2026-09-21",
+     "link": "https://pncp.gov.br/app/editais/00394452000103/2026/19804",
+     "objeto": "Locação de banheiro\ncontêiner, incluindo\nentrega,\ninstalação, retirada e\ndemais encargos,\nconforme\nespecificações do\nitem 5 do Termo de\nReferência",
+     "numero": "83"
+    },
+    {
+     "valor": 1420.0,
+     "data": "2026-12-09",
+     "link": "https://pncp.gov.br/app/editais/00394452000103/2026/24519",
+     "objeto": "Aquisição de material permanente",
+     "numero": "54"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "outros serviços e compras",
+   "quantidade": 3
+  },
+  {
+   "id": "9d31cac383ba",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 129100.0,
+   "data": "2026-05-29",
+   "periodo": null,
+   "objeto": "Contratação de empresa especializada na área de Engenharia e Geotecnia para prestação de serviços técnicos de sondagem, visando atender às necessidades do Serviço de Água e Esgoto do Estado do Acre – SANEACRE.",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/255",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 129.100,00 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 129100.0,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "877b3e8cfa05",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "UNIVERSIDADE FEDERAL DE RORAIMA",
+   "cnpjOrgao": "34792077000163",
+   "municipio": "Boa Vista",
+   "uf": "RR",
+   "esfera": "F",
+   "fornecedor": {
+    "nome": "E J TAVARES LEDO JUNIOR",
+    "cnpj": "41449454000121",
+    "pessoaFisica": false
+   },
+   "valor": 126632.03,
+   "data": "2026-09-22",
+   "periodo": "2026 (2026-07-31 a 2026-09-22)",
+   "objeto": "Contratação de empresa para prestar serviços de fornecimento de lanche, disponibilização temporária de conjuntos compostos por uma mesa e quatro cadeiras e mesas",
+   "link": "https://pncp.gov.br/app/editais/34792077000163/2026/38",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"alimentação e gêneros\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 126.632,03. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 64832.03,
+     "data": "2026-09-22",
+     "link": "https://pncp.gov.br/app/editais/34792077000163/2026/45",
+     "objeto": "Aquisição de lanches para atendimento das demandas com processos seletivos da Universidade Federal de Roraima",
+     "numero": "231"
+    },
+    {
+     "valor": 61800.0,
+     "data": "2026-07-31",
+     "link": "https://pncp.gov.br/app/editais/34792077000163/2026/38",
+     "objeto": "Contratação de empresa para prestar serviços de fornecimento de lanche, disponibilização temporária de conjuntos compostos por uma mesa e quatro cadeiras e mesa",
+     "numero": "223"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "alimentação e gêneros",
+   "quantidade": 2
+  },
+  {
+   "id": "2e84a8dabf2c",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "IP SOLUCOES",
+    "cnpj": "11797843000187",
+    "pessoaFisica": false
+   },
+   "valor": 125182.0,
+   "data": "2026-12-07",
+   "periodo": "2026 (2026-07-16 a 2026-12-07)",
+   "objeto": "O objetivo desta contratação é prover a infraestrutura física completa e definitiva de rede lógica e elétrica, garantindo a conectividade e o pleno funcionamento dos equipamentos de Tecnologia da Informação (TI) em todas as estações de trabalho da nova sede administrativa da Controladoria Geral do E",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/380",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"outros serviços e compras\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 125.182,00. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 63500.0,
+     "data": "2026-12-07",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/690",
+     "objeto": "Contratação de Empresa Especializada para prestação de serviço de solução de segurança de perímetro com Firewall de Próxima Geração (NGFW), na modalidade de loc",
+     "numero": "AVISO Nº 28/2026/SEMULHER - DEPCGC"
+    },
+    {
+     "valor": 61682.0,
+     "data": "2026-07-16",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/380",
+     "objeto": "O objetivo desta contratação é prover a infraestrutura física completa e definitiva de rede lógica e elétrica, garantindo a conectividade e o pleno funcionament",
+     "numero": "4004.017444.00012/2026-02"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "outros serviços e compras",
+   "quantidade": 2
+  },
+  {
+   "id": "87527e64de97",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 122567.56,
+   "data": "2026-03-17",
+   "periodo": null,
+   "objeto": "Material e Serviços gráficos, reprográficos e análogos",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/101",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 122.567,56 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 122567.56,
+   "valorHomologado": 122567.56,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "049b5a329cc2",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "AMAZONIA RUN LTDA",
+    "cnpj": "59426435000145",
+    "pessoaFisica": false
+   },
+   "valor": 122385.0,
+   "data": "2026-05-28",
+   "periodo": "2026 (2026-03-12 a 2026-05-28)",
+   "objeto": "Contratação de pessoa jurídica especializada na prestação de serviços de gestão e organização de eventos (Corrida de rua em alusão ao Dia Internacional da Mulher), visando atender a Secretaria de Estado da Mulher - SEMULHER, conforme condições e exigências estabelecidas no Termo de referência",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/62",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"eventos e shows\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 122.385,00. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 61400.0,
+     "data": "2026-05-28",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/220",
+     "objeto": "Contratação dos serviços especializados em gestão e organização de corrida de rua, que terá por objetivo promover o planejamento, a produção, organização e exec",
+     "numero": "AVISO Nº 5/2026/SEMA - DPLIC"
+    },
+    {
+     "valor": 60985.0,
+     "data": "2026-03-12",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/62",
+     "objeto": "Contratação de pessoa jurídica especializada na prestação de serviços de gestão e organização de eventos (Corrida de rua em alusão ao Dia Internacional da Mulhe",
+     "numero": "CONVITE 001/2026"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "eventos e shows",
+   "quantidade": 2
+  },
+  {
+   "id": "a837a150a624",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE ALTO ALEGRE",
+   "cnpjOrgao": "04056206000194",
+   "municipio": "Alto Alegre",
+   "uf": "RR",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "J5 COMERCIO, SERVICO E CONSULTORIA LTDA",
+    "cnpj": "58641348000148",
+    "pessoaFisica": false
+   },
+   "valor": 114392.64,
+   "data": "2026-12-04",
+   "periodo": "2026 (2026-11-18 a 2026-12-04)",
+   "objeto": "Contratação de empresa especializada para a prestação de serviços de lavagem, higienização e limpeza automotiva, compreendendo, higienização dos compartimentos e demais procedimentos necessários à conservação dos veículos da frota própria (Ônibus Escolares), bem como os veiculos locados utilizados n",
+   "link": "https://pncp.gov.br/app/editais/04056206000194/2026/6",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"veículos e manutenção\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 114.392,64. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 63165.84,
+     "data": "2026-12-04",
+     "link": "https://pncp.gov.br/app/editais/04056206000194/2026/8",
+     "objeto": "Constitui objeto da presente demanda a contratação de empresa especializada para prestação de serviços de lavagem e higienização de veículos oficiais, por meio ",
+     "numero": "9"
+    },
+    {
+     "valor": 51226.8,
+     "data": "2026-11-18",
+     "link": "https://pncp.gov.br/app/editais/04056206000194/2026/6",
+     "objeto": "Contratação de empresa especializada para a prestação de serviços de lavagem, higienização e limpeza automotiva, compreendendo, higienização dos compartimentos ",
+     "numero": "10"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "veículos e manutenção",
+   "quantidade": 2
+  },
+  {
+   "id": "91629b6794e0",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "EXTREMO OESTE CONSTRUCOES SERVICOS E COMERCIO LTDA",
+    "cnpj": "30596438000145",
+    "pessoaFisica": false
+   },
+   "valor": 110000.0,
+   "data": "2026-08-21",
+   "periodo": null,
+   "objeto": "Construção de Cobertura Metálica Frontal",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/459",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 110.000,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 122173.07,
+   "valorHomologado": 110000.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "2223abe56ffb",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "Silva & Silva Filho Ltda",
+    "cnpj": "13479881000117",
+    "pessoaFisica": false
+   },
+   "valor": 109265.0,
+   "data": "2026-07-28",
+   "periodo": "2026 (2026-05-28 a 2026-07-28)",
+   "objeto": "Aquisição de Materiais de consumo e serviços de recarga de gás e água mineral",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/359",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"outros serviços e compras\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 109.265,00. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 56465.0,
+     "data": "2026-05-28",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/359",
+     "objeto": "Aquisição de Materiais de consumo e serviços de recarga de gás e água mineral",
+     "numero": "Dispensa de licitação nº 01/2025"
+    },
+    {
+     "valor": 52800.0,
+     "data": "2026-07-28",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/429",
+     "objeto": "Contratação de empresa especializada para fornecimento 3.000 metros de concertina clipada de alta resistência, destinada ao reforço da segurança perimetral da U",
+     "numero": "Dispensa n.º 11"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "outros serviços e compras",
+   "quantidade": 2
+  },
+  {
+   "id": "a6bee9ba75b9",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "FUNDO DE REEQUIPAMENTO DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO AMAPA - FREBOM",
+   "cnpjOrgao": "25002757000145",
+   "municipio": "Macapá",
+   "uf": "AP",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 106920.0,
+   "data": "2026-04-27",
+   "periodo": null,
+   "objeto": "AQUISIÇÃO DE MEDALHAS CONDECORATIVAS, VISANDO ATENDER ÀS NECESSIDADES DO CORPO DE BOMBEIROS MILITAR DO ESTADO DO AMAPÁ (CBMAP)",
+   "link": "https://pncp.gov.br/app/editais/25002757000145/2026/1",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 106.920,00 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 106920.0,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "c5e803fa1390",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "INSTITUTO DE PESQUISA E PLANEJAMENTO URBANO DE MACEIO",
+   "cnpjOrgao": "51130072000194",
+   "municipio": "Maceió",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 102099.14,
+   "data": "2026-06-18",
+   "periodo": null,
+   "objeto": "Aquisição de 22 (vinte e dois) tablets de alto desempenho, incluindo todos os acessórios necessários para o devido funcionamento, conforme quantidades e exigências a seguir estabelecidas:",
+   "link": "https://pncp.gov.br/app/editais/51130072000194/2026/3",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 102.099,14 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 102099.14,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "48715cdd7f3e",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE RIO BRANCO",
+   "cnpjOrgao": "04034583000122",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "SILVA & SILVA FILHO LTDA",
+    "cnpj": "13479881000117",
+    "pessoaFisica": false
+   },
+   "valor": 100000.0,
+   "data": "2026-06-16",
+   "periodo": "2026 (2026-06-12 a 2026-06-16)",
+   "objeto": "contratação de empresa para aquisição de equipamentos visando o fortalecimento das ações da Economia Solidaria ECOSOL diretamente da do papel de assistência e apoio da Diretoria de Desenvolvimento Econômico-DDE, através da execução da Emenda parlamentar 02.86732025 do Sr. Deputado Afonso Fernandes a",
+   "link": "https://pncp.gov.br/app/editais/04034583000122/2026/96",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"outros serviços e compras\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 100.000,00. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 50000.0,
+     "data": "2026-06-12",
+     "link": "https://pncp.gov.br/app/editais/04034583000122/2026/96",
+     "objeto": "contratação de empresa para aquisição de equipamentos visando o fortalecimento das ações da Economia Solidaria ECOSOL diretamente da do papel de assistência e a",
+     "numero": "000001-sdti"
+    },
+    {
+     "valor": 50000.0,
+     "data": "2026-06-16",
+     "link": "https://pncp.gov.br/app/editais/04034583000122/2026/97",
+     "objeto": "contratação de empresa para aquisição de equipamentos visando o fortalecimento das ações da Economia Solidaria ECOSOL diretamente da do papel de assistência e a",
+     "numero": "000008-SDTI"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "outros serviços e compras",
+   "quantidade": 2
+  },
+  {
+   "id": "1c77b6ed8dfe",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "TRIBUNAL DE CONTAS DO ESTADO DE RORAIMA",
+   "cnpjOrgao": "84008440000185",
+   "municipio": "Boa Vista",
+   "uf": "RR",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "M. N. O. GOMES DA SILVA",
+    "cnpj": "03576946000199",
+    "pessoaFisica": false
+   },
+   "valor": 95632.0,
+   "data": "2026-09-02",
+   "periodo": "2026 (2026-05-08 a 2026-09-02)",
+   "objeto": "Contratação de serviços de comunicação via satélite em órbita terrestre baixa (leo), incluso equipamentos em comodato para atender as necessidades do Tribunal de Contas do Estado de Roraima.",
+   "link": "https://pncp.gov.br/app/editais/84008440000185/2026/35",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"outros serviços e compras\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 95.632,00. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 60832.0,
+     "data": "2026-09-02",
+     "link": "https://pncp.gov.br/app/editais/84008440000185/2026/53",
+     "objeto": "Aquisição de mobiliário para atender as necessidades do TCE/RR",
+     "numero": "49"
+    },
+    {
+     "valor": 34800.0,
+     "data": "2026-05-08",
+     "link": "https://pncp.gov.br/app/editais/84008440000185/2026/35",
+     "objeto": "Contratação de serviços de comunicação via satélite em órbita terrestre baixa (leo), incluso equipamentos em comodato para atender as necessidades do Tribunal d",
+     "numero": "34"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "outros serviços e compras",
+   "quantidade": 2
+  },
+  {
+   "id": "b898d878941a",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "Silva & Silva Filho LTDA",
+    "cnpj": "13479881000117",
+    "pessoaFisica": false
+   },
+   "valor": 93805.5,
+   "data": "2026-05-15",
+   "periodo": "2026 (2026-04-06 a 2026-05-15)",
+   "objeto": "Contratação de pessoa jurídica para aquisição de equipamentos de informática, audiovisuais e acessórios, conforme condições, quantidades, exigências e estimativas, estabelecidas neste instrumento, para atender as necessidades da Secretaria de Estado da Mulher.",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2026/126",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"informática e sistemas\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 93.805,50. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 50225.5,
+     "data": "2026-05-15",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/126",
+     "objeto": "Contratação de pessoa jurídica para aquisição de equipamentos de informática, audiovisuais e acessórios, conforme condições, quantidades, exigências e estimativ",
+     "numero": "AVISO Nº 2/2026/SEMULHER - DEPCGC"
+    },
+    {
+     "valor": 43580.0,
+     "data": "2026-04-06",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/167",
+     "objeto": "Aquisição de EQUIPAMENTOS DE INFORMÁTICA (máquinas e equipamentos energéticos, equipamentos de processamento de dados, material de processamento de dados), visa",
+     "numero": "03"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "informática e sistemas",
+   "quantidade": 2
+  },
+  {
+   "id": "57984ca8c558",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "INSTITUTO MUNICIPAL DE TRANSITO E TRANSPORTE - IMTRANS",
+   "cnpjOrgao": "32665025000109",
+   "municipio": "Oiapoque",
+   "uf": "AP",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "J. P. LIMA DE ABREU LTDA",
+    "cnpj": "30989087000132",
+    "pessoaFisica": false
+   },
+   "valor": 79278.75,
+   "data": "2026-04-10",
+   "periodo": null,
+   "objeto": "[LICITANET] - Contratação de empresa especializada para Futuro ou Eventual fornecimento de combustíveis (Diesel S10 e Gasolina Comum), de forma contínua e sob demanda, para atender às necessidades operacionais do Instituto Municipal de Trânsito e Transporte – IMTRANS, no exercício de 2026, pelo perí",
+   "link": "https://pncp.gov.br/app/editais/32665025000109/2026/2",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 79.278,75 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 79278.75,
+   "valorHomologado": 79278.75,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "17c7005a6f46",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE PARICONHA",
+   "cnpjOrgao": "35634435000172",
+   "municipio": "Pariconha",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "SUPERMERCADO SAO FRANCISCO & FAMILIA LTDA",
+    "cnpj": "10862657000111",
+    "pessoaFisica": false
+   },
+   "valor": 76313.9,
+   "data": "2026-05-05",
+   "periodo": null,
+   "objeto": "[LICITANET] - Contratação de empresa especializada fornecimento de gêneros alimentícios para elaboração de merenda escolar, destinado aos alunos da rede municipal de educação de Pariconha-AL em atenção a continuidade ao atendimento do Programa Nacional de Alimentação Escolar – PNAE.",
+   "link": "https://pncp.gov.br/app/editais/35634435000172/2026/15",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 76.313,90 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 86207.3,
+   "valorHomologado": 76313.9,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "12347a531655",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "SAAE - SERVICO AUTONOMO DE AGUA E ESGOTO DO MUNICIPIO DE TEOTONIO VILELA",
+   "cnpjOrgao": "11513268000143",
+   "municipio": "Teotônio Vilela",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 73556.56,
+   "data": "2026-11-18",
+   "periodo": null,
+   "objeto": "Aquisição de Equipamentos e Ferramentas para Expansão, Operação e Manutenção do SAAE.",
+   "link": "https://pncp.gov.br/app/editais/11513268000143/2026/10",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 73.556,56 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 73556.56,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "61d2c9012d80",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE IGREJA NOVA",
+   "cnpjOrgao": "12242350000143",
+   "municipio": "Igreja Nova",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 73386.0,
+   "data": "2026-03-13",
+   "periodo": null,
+   "objeto": "A presente contratação tem por objeto o fornecimento de gás medicinal (oxigênio medicinal), destinado a suprir as necessidades da rede pública de saúde, assegurando a continuidade dos atendimentos médicos, ambulatoriais, hospitalares e de urgência e emergência, garantindo a assistência adequada aos ",
+   "link": "https://pncp.gov.br/app/editais/12242350000143/2026/20",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 73.386,00 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 73386.0,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "9ff01da25377",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE RIO BRANCO",
+   "cnpjOrgao": "04034583000122",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 70625.0,
+   "data": "2026-06-22",
+   "periodo": null,
+   "objeto": "contratação de pessoa jurídica especializada para a prestação de serviços técnicos de natureza predominantemente intelectual e artística, consistentes na concepção, criação, produção e execução de intervenções artísticas urbanas, compreendendo a confecção de escultura temática e a realização de pint",
+   "link": "https://pncp.gov.br/app/editais/04034583000122/2026/105",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 70.625,00 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 70625.0,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "e7444c10635f",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE SANTANA DO MUNDAU",
+   "cnpjOrgao": "12332979000184",
+   "municipio": "Santana do Mundaú",
+   "uf": "AL",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 68264.57,
+   "data": "2026-10-29",
+   "periodo": null,
+   "objeto": "AQUISIÇÃO EMERGENCIAL DE EQUIPAMENTOS DE INFORMÁTICA, PARA ATENDER AS NECESSIDADES URGENTES DAS SECRETARIAS MUNICIPAIS DE SANTANA DO MUNDAÚ/AL",
+   "link": "https://pncp.gov.br/app/editais/12332979000184/2026/17",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 68.264,57 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 68264.57,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "804784adf9ad",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE CARACARAI",
+   "cnpjOrgao": "04653408000113",
+   "municipio": "Caracaraí",
+   "uf": "RR",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 66682.5,
+   "data": "2026-11-09",
+   "periodo": null,
+   "objeto": "aquisição de toner para impressoras, destinados ao atendimento das necessidades administrativas e operacionais das unidades vinculadas à Secretaria Municipal de Saúde do Município de Caracaraí–RR – SEMSA",
+   "link": "https://pncp.gov.br/app/editais/04653408000113/2026/49",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 66.682,50 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 66682.5,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "c1eb70f719dc",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "médio",
+   "orgao": "ESTADO DO ACRE",
+   "cnpjOrgao": "63606479000124",
+   "municipio": "Rio Branco",
+   "uf": "AC",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 66144.5,
+   "data": "2026-05-08",
+   "periodo": null,
+   "objeto": "Contração de empresa especializada para aquisição de cortinas sob medida, com instalação, para atender às necessidades da sede administrativa do IMAC",
+   "link": "https://pncp.gov.br/app/editais/63606479000124/2025/1021",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 66.144,50 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP, ou agência executiva com teto em dobro (art. 75, §2º), que o PNCP não identifica — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 66144.5,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "61d132e6bb50",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE RORAIMA",
+   "cnpjOrgao": "10839508000131",
+   "municipio": "Boa Vista",
+   "uf": "RR",
+   "esfera": "F",
+   "fornecedor": {
+    "nome": "M7 DISTRIBUIDORA COMERCIO E SERVICOS LTDA",
+    "cnpj": "37128778000190",
+    "pessoaFisica": false
+   },
+   "valor": 66078.66,
+   "data": "2026-10-29",
+   "periodo": "2026 (2026-08-05 a 2026-10-29)",
+   "objeto": "Aquisição de portas venezianas com Acessórios materiais para instalação no IFRR/Campus Boa Vista.",
+   "link": "https://pncp.gov.br/app/editais/10839508000131/2026/11",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"outros serviços e compras\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 66.078,66. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 47264.61,
+     "data": "2026-10-29",
+     "link": "https://pncp.gov.br/app/editais/10839508000131/2026/61",
+     "objeto": "Contratação de empresa para aquisição de material de consumo diversos para atender aos cursos ofertados pelo Programa Mulheres Mil +Cuidados no exercício 2026.",
+     "numero": "16"
+    },
+    {
+     "valor": 18814.05,
+     "data": "2026-08-05",
+     "link": "https://pncp.gov.br/app/editais/10839508000131/2026/11",
+     "objeto": "Aquisição de portas venezianas com Acessórios materiais para instalação no IFRR/Campus Boa Vista.",
+     "numero": "23"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "outros serviços e compras",
+   "quantidade": 2
+  },
+  {
+   "id": "e5fa57d6ccd7",
+   "regra": "sancionada",
+   "rotulo": "Empresa sancionada contratada durante a sanção",
+   "forca": "médio",
+   "orgao": "COMANDO DO EXERCITO",
+   "cnpjOrgao": "00394452000103",
+   "municipio": "Boa Vista",
+   "uf": "RR",
+   "esfera": "F",
+   "fornecedor": {
+    "nome": "UDIMAXBR COMERCIO LTDA",
+    "cnpj": "57115331000194",
+    "pessoaFisica": false
+   },
+   "valor": 56736.0,
+   "data": "2026-09-24",
+   "periodo": "2026 (2026-09-24 a 2026-09-24)",
+   "objeto": "TELEFONE CELULAR VIA SATÉLITE IRIDIUM 9555, COM AS SEGUINTES CARACTERÍSTICAS\nMÍNIMAS: BATERIA\nDE LITHIUM-ION,\n3.7 VOLTS, TEMPO\nEM CHAMADA DE\n3.1 HORAS, TEMPO\nEM STANDBY DE\n30 HORAS,\nPROTEGIDO\nCONTRA POEIRA E\nPROJEÇÕES DE\nÁGUA (IP54), ENTRADAS MINI\nUSB, ENTRADA DE\nÁUDIO, PORTA\nPARA ANTENA,\nTEMPERATUR",
+   "link": "https://pncp.gov.br/app/editais/00394452000103/2026/19792",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "A empresa consta no CEIS (CGU): Impedimento/proibição de contratar com prazo determinado, aplicada por Câmara Municipal de Araraquara (SP) (SP), de 2026-06-24 a 2027-06-24; abrangência declarada: Em todos os Poderes da Esfera do órgão sancionador — a sanção foi aplicada por outro ente/órgão e não alcança este contratante. Contratada em 1 compra(s) somando R$ 56.736,00 com resultado dentro do período da sanção. Pode haver decisão judicial suspendendo a punição — confira no Portal da Transparência.",
+   "exemplos": [
+    {
+     "valor": 56736.0,
+     "data": "2026-09-24",
+     "link": "https://pncp.gov.br/app/editais/00394452000103/2026/19792",
+     "objeto": "TELEFONE CELULAR VIA SATÉLITE IRIDIUM 9555, COM AS SEGUINTES CARACTERÍSTICAS\nMÍNIMAS: BATERIA\nDE LITHIUM-ION,\n3.7 VOLTS, TEMPO\nEM CHAMADA DE\n3.1 HORAS, TEMPO\nEM",
+     "modalidade": "Dispensa"
+    }
+   ],
+   "sancao": {
+    "cadastro": "CEIS",
+    "categoria": "Impedimento/proibição de contratar com prazo determinado",
+    "inicio": "2026-06-24",
+    "fim": "2027-06-24",
+    "abrangencia": "Em todos os Poderes da Esfera do órgão sancionador",
+    "orgaoSancionador": "Câmara Municipal de Araraquara (SP)",
+    "ufSancionador": "SP",
+    "esferaSancionador": "MUNICIPAL",
+    "processo": "026/2026"
+   },
+   "alcance": "a sanção foi aplicada por outro ente/órgão e não alcança este contratante",
+   "quantidade": 1
+  },
+  {
+   "id": "43466931458d",
+   "regra": "sancionada",
+   "rotulo": "Empresa sancionada contratada durante a sanção",
+   "forca": "médio",
+   "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+   "cnpjOrgao": "53212344000120",
+   "municipio": "Boa Vista",
+   "uf": "RR",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "VIDEBAND INDUSTRIA E COMERCIO DE CONFECCOES LTDA",
+    "cnpj": "03574465000144",
+    "pessoaFisica": false
+   },
+   "valor": 50950.0,
+   "data": "2026-11-04",
+   "periodo": "2026 (2026-11-04 a 2026-11-04)",
+   "objeto": "Aquisição de bandeiras oficiais, compreendendo Bandeira Nacional, Bandeira do Estado de Roraima e Bandeira da Polícia Militar de Roraima, destinadas ao atendimento das necessidades institucionais da Polícia Militar do Estado de Roraima – PMRR.",
+   "link": "https://pncp.gov.br/app/editais/53212344000120/2026/209",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "A empresa consta no CEIS (CGU): Impedimento/proibição de contratar com prazo determinado, aplicada por MINISTERIO PUBLICO DA UNIAO (SP), de 2026-02-06 a 2027-02-05; abrangência declarada: Em todos os Poderes da Esfera do órgão sancionador — a sanção foi aplicada por outro ente/órgão e não alcança este contratante. Contratada em 1 compra(s) somando R$ 50.950,00 com resultado dentro do período da sanção. Pode haver decisão judicial suspendendo a punição — confira no Portal da Transparência.",
+   "exemplos": [
+    {
+     "valor": 50950.0,
+     "data": "2026-11-04",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/209",
+     "objeto": "Aquisição de bandeiras oficiais, compreendendo Bandeira Nacional, Bandeira do Estado de Roraima e Bandeira da Polícia Militar de Roraima, destinadas ao atendime",
+     "modalidade": "Dispensa"
+    }
+   ],
+   "sancao": {
+    "cadastro": "CEIS",
+    "categoria": "Impedimento/proibição de contratar com prazo determinado",
+    "inicio": "2026-02-06",
+    "fim": "2027-02-05",
+    "abrangencia": "Em todos os Poderes da Esfera do órgão sancionador",
+    "orgaoSancionador": "MINISTERIO PUBLICO DA UNIAO",
+    "ufSancionador": "SP",
+    "esferaSancionador": "FEDERAL",
+    "processo": "1245/2025-60"
+   },
+   "alcance": "a sanção foi aplicada por outro ente/órgão e não alcança este contratante",
+   "quantidade": 1
+  }
+ ]
+}

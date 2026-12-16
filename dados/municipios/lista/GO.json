@@ -1,0 +1,3207 @@
+{
+ "uf": "GO",
+ "coletadoEm": "2026-12-15T17:49:46-04:00",
+ "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
+ "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
+ "anoPopulacao": 2026,
+ "municipios": [
+  {
+   "ibge": "5200050",
+   "nome": "Abadia de Goiás",
+   "uf": "GO",
+   "slug": "abadia-de-goias",
+   "populacao": {
+    "valor": 22918,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200100",
+   "nome": "Abadiânia",
+   "uf": "GO",
+   "slug": "abadiania",
+   "populacao": {
+    "valor": 17835,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200134",
+   "nome": "Acreúna",
+   "uf": "GO",
+   "slug": "acreuna",
+   "populacao": {
+    "valor": 22161,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200159",
+   "nome": "Adelândia",
+   "uf": "GO",
+   "slug": "adelandia",
+   "populacao": {
+    "valor": 2268,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200308",
+   "nome": "Alexânia",
+   "uf": "GO",
+   "slug": "alexania",
+   "populacao": {
+    "valor": 28474,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200506",
+   "nome": "Aloândia",
+   "uf": "GO",
+   "slug": "aloandia",
+   "populacao": {
+    "valor": 1971,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200555",
+   "nome": "Alto Horizonte",
+   "uf": "GO",
+   "slug": "alto-horizonte",
+   "populacao": {
+    "valor": 6595,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200605",
+   "nome": "Alto Paraíso de Goiás",
+   "uf": "GO",
+   "slug": "alto-paraiso-de-goias",
+   "populacao": {
+    "valor": 11421,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200803",
+   "nome": "Alvorada do Norte",
+   "uf": "GO",
+   "slug": "alvorada-do-norte",
+   "populacao": {
+    "valor": 8640,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200829",
+   "nome": "Amaralina",
+   "uf": "GO",
+   "slug": "amaralina",
+   "populacao": {
+    "valor": 3254,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200852",
+   "nome": "Americano do Brasil",
+   "uf": "GO",
+   "slug": "americano-do-brasil",
+   "populacao": {
+    "valor": 5239,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200902",
+   "nome": "Amorinópolis",
+   "uf": "GO",
+   "slug": "amorinopolis",
+   "populacao": {
+    "valor": 2861,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5201207",
+   "nome": "Anhanguera",
+   "uf": "GO",
+   "slug": "anhanguera",
+   "populacao": {
+    "valor": 906,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5201306",
+   "nome": "Anicuns",
+   "uf": "GO",
+   "slug": "anicuns",
+   "populacao": {
+    "valor": 18172,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5201108",
+   "nome": "Anápolis",
+   "uf": "GO",
+   "slug": "anapolis",
+   "populacao": {
+    "valor": 424647,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5201405",
+   "nome": "Aparecida de Goiânia",
+   "uf": "GO",
+   "slug": "aparecida-de-goiania",
+   "populacao": {
+    "valor": 560996,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5201454",
+   "nome": "Aparecida do Rio Doce",
+   "uf": "GO",
+   "slug": "aparecida-do-rio-doce",
+   "populacao": {
+    "valor": 3078,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5201504",
+   "nome": "Aporé",
+   "uf": "GO",
+   "slug": "apore",
+   "populacao": {
+    "valor": 4524,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5201702",
+   "nome": "Aragarças",
+   "uf": "GO",
+   "slug": "aragarcas",
+   "populacao": {
+    "valor": 18599,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5201801",
+   "nome": "Aragoiânia",
+   "uf": "GO",
+   "slug": "aragoiania",
+   "populacao": {
+    "valor": 13053,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5202155",
+   "nome": "Araguapaz",
+   "uf": "GO",
+   "slug": "araguapaz",
+   "populacao": {
+    "valor": 7122,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5201603",
+   "nome": "Araçu",
+   "uf": "GO",
+   "slug": "aracu",
+   "populacao": {
+    "valor": 3838,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5202353",
+   "nome": "Arenópolis",
+   "uf": "GO",
+   "slug": "arenopolis",
+   "populacao": {
+    "valor": 2879,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5202502",
+   "nome": "Aruanã",
+   "uf": "GO",
+   "slug": "aruana",
+   "populacao": {
+    "valor": 8623,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5202601",
+   "nome": "Aurilândia",
+   "uf": "GO",
+   "slug": "aurilandia",
+   "populacao": {
+    "valor": 3209,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5202809",
+   "nome": "Avelinópolis",
+   "uf": "GO",
+   "slug": "avelinopolis",
+   "populacao": {
+    "valor": 3021,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203104",
+   "nome": "Baliza",
+   "uf": "GO",
+   "slug": "baliza",
+   "populacao": {
+    "valor": 3279,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203203",
+   "nome": "Barro Alto",
+   "uf": "GO",
+   "slug": "barro-alto",
+   "populacao": {
+    "valor": 10967,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203302",
+   "nome": "Bela Vista de Goiás",
+   "uf": "GO",
+   "slug": "bela-vista-de-goias",
+   "populacao": {
+    "valor": 38010,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203401",
+   "nome": "Bom Jardim de Goiás",
+   "uf": "GO",
+   "slug": "bom-jardim-de-goias",
+   "populacao": {
+    "valor": 7727,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203500",
+   "nome": "Bom Jesus de Goiás",
+   "uf": "GO",
+   "slug": "bom-jesus-de-goias",
+   "populacao": {
+    "valor": 25145,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203559",
+   "nome": "Bonfinópolis",
+   "uf": "GO",
+   "slug": "bonfinopolis",
+   "populacao": {
+    "valor": 11218,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203575",
+   "nome": "Bonópolis",
+   "uf": "GO",
+   "slug": "bonopolis",
+   "populacao": {
+    "valor": 3273,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203609",
+   "nome": "Brazabrantes",
+   "uf": "GO",
+   "slug": "brazabrantes",
+   "populacao": {
+    "valor": 4252,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203807",
+   "nome": "Britânia",
+   "uf": "GO",
+   "slug": "britania",
+   "populacao": {
+    "valor": 5808,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203906",
+   "nome": "Buriti Alegre",
+   "uf": "GO",
+   "slug": "buriti-alegre",
+   "populacao": {
+    "valor": 11028,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203939",
+   "nome": "Buriti de Goiás",
+   "uf": "GO",
+   "slug": "buriti-de-goias",
+   "populacao": {
+    "valor": 2811,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5203962",
+   "nome": "Buritinópolis",
+   "uf": "GO",
+   "slug": "buritinopolis",
+   "populacao": {
+    "valor": 3126,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204003",
+   "nome": "Cabeceiras",
+   "uf": "GO",
+   "slug": "cabeceiras",
+   "populacao": {
+    "valor": 7700,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204102",
+   "nome": "Cachoeira Alta",
+   "uf": "GO",
+   "slug": "cachoeira-alta",
+   "populacao": {
+    "valor": 11917,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204250",
+   "nome": "Cachoeira Dourada",
+   "uf": "GO",
+   "slug": "cachoeira-dourada",
+   "populacao": {
+    "valor": 7724,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204201",
+   "nome": "Cachoeira de Goiás",
+   "uf": "GO",
+   "slug": "cachoeira-de-goias",
+   "populacao": {
+    "valor": 1415,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204409",
+   "nome": "Caiapônia",
+   "uf": "GO",
+   "slug": "caiaponia",
+   "populacao": {
+    "valor": 16602,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204508",
+   "nome": "Caldas Novas",
+   "uf": "GO",
+   "slug": "caldas-novas",
+   "populacao": {
+    "valor": 108805,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204557",
+   "nome": "Caldazinha",
+   "uf": "GO",
+   "slug": "caldazinha",
+   "populacao": {
+    "valor": 4901,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204607",
+   "nome": "Campestre de Goiás",
+   "uf": "GO",
+   "slug": "campestre-de-goias",
+   "populacao": {
+    "valor": 3904,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204656",
+   "nome": "Campinaçu",
+   "uf": "GO",
+   "slug": "campinacu",
+   "populacao": {
+    "valor": 3761,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204706",
+   "nome": "Campinorte",
+   "uf": "GO",
+   "slug": "campinorte",
+   "populacao": {
+    "valor": 13084,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204805",
+   "nome": "Campo Alegre de Goiás",
+   "uf": "GO",
+   "slug": "campo-alegre-de-goias",
+   "populacao": {
+    "valor": 7901,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204854",
+   "nome": "Campo Limpo de Goiás",
+   "uf": "GO",
+   "slug": "campo-limpo-de-goias",
+   "populacao": {
+    "valor": 8707,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204904",
+   "nome": "Campos Belos",
+   "uf": "GO",
+   "slug": "campos-belos",
+   "populacao": {
+    "valor": 18196,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204953",
+   "nome": "Campos Verdes",
+   "uf": "GO",
+   "slug": "campos-verdes",
+   "populacao": {
+    "valor": 3747,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205000",
+   "nome": "Carmo do Rio Verde",
+   "uf": "GO",
+   "slug": "carmo-do-rio-verde",
+   "populacao": {
+    "valor": 10039,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205059",
+   "nome": "Castelândia",
+   "uf": "GO",
+   "slug": "castelandia",
+   "populacao": {
+    "valor": 2823,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205109",
+   "nome": "Catalão",
+   "uf": "GO",
+   "slug": "catalao",
+   "populacao": {
+    "valor": 124683,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205208",
+   "nome": "Caturaí",
+   "uf": "GO",
+   "slug": "caturai",
+   "populacao": {
+    "valor": 5385,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205307",
+   "nome": "Cavalcante",
+   "uf": "GO",
+   "slug": "cavalcante",
+   "populacao": {
+    "valor": 9739,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5204300",
+   "nome": "Caçu",
+   "uf": "GO",
+   "slug": "cacu",
+   "populacao": {
+    "valor": 14062,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205406",
+   "nome": "Ceres",
+   "uf": "GO",
+   "slug": "ceres",
+   "populacao": {
+    "valor": 22655,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205455",
+   "nome": "Cezarina",
+   "uf": "GO",
+   "slug": "cezarina",
+   "populacao": {
+    "valor": 8336,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205471",
+   "nome": "Chapadão do Céu",
+   "uf": "GO",
+   "slug": "chapadao-do-ceu",
+   "populacao": {
+    "valor": 14735,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205497",
+   "nome": "Cidade Ocidental",
+   "uf": "GO",
+   "slug": "cidade-ocidental",
+   "populacao": {
+    "valor": 104114,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205513",
+   "nome": "Cocalzinho de Goiás",
+   "uf": "GO",
+   "slug": "cocalzinho-de-goias",
+   "populacao": {
+    "valor": 27741,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205521",
+   "nome": "Colinas do Sul",
+   "uf": "GO",
+   "slug": "colinas-do-sul",
+   "populacao": {
+    "valor": 4222,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205901",
+   "nome": "Corumbaíba",
+   "uf": "GO",
+   "slug": "corumbaiba",
+   "populacao": {
+    "valor": 9549,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205802",
+   "nome": "Corumbá de Goiás",
+   "uf": "GO",
+   "slug": "corumba-de-goias",
+   "populacao": {
+    "valor": 10733,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5206206",
+   "nome": "Cristalina",
+   "uf": "GO",
+   "slug": "cristalina",
+   "populacao": {
+    "valor": 67922,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5206305",
+   "nome": "Cristianópolis",
+   "uf": "GO",
+   "slug": "cristianopolis",
+   "populacao": {
+    "valor": 3709,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5206404",
+   "nome": "Crixás",
+   "uf": "GO",
+   "slug": "crixas",
+   "populacao": {
+    "valor": 17616,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5206503",
+   "nome": "Cromínia",
+   "uf": "GO",
+   "slug": "crominia",
+   "populacao": {
+    "valor": 4020,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5206602",
+   "nome": "Cumari",
+   "uf": "GO",
+   "slug": "cumari",
+   "populacao": {
+    "valor": 2947,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5205703",
+   "nome": "Córrego do Ouro",
+   "uf": "GO",
+   "slug": "corrego-do-ouro",
+   "populacao": {
+    "valor": 2427,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5206701",
+   "nome": "Damianópolis",
+   "uf": "GO",
+   "slug": "damianopolis",
+   "populacao": {
+    "valor": 3950,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5206800",
+   "nome": "Damolândia",
+   "uf": "GO",
+   "slug": "damolandia",
+   "populacao": {
+    "valor": 2752,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5206909",
+   "nome": "Davinópolis",
+   "uf": "GO",
+   "slug": "davinopolis",
+   "populacao": {
+    "valor": 1877,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5207105",
+   "nome": "Diorama",
+   "uf": "GO",
+   "slug": "diorama",
+   "populacao": {
+    "valor": 1960,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5208301",
+   "nome": "Divinópolis de Goiás",
+   "uf": "GO",
+   "slug": "divinopolis-de-goias",
+   "populacao": {
+    "valor": 4370,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5207253",
+   "nome": "Doverlândia",
+   "uf": "GO",
+   "slug": "doverlandia",
+   "populacao": {
+    "valor": 6752,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5207352",
+   "nome": "Edealina",
+   "uf": "GO",
+   "slug": "edealina",
+   "populacao": {
+    "valor": 4121,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5207402",
+   "nome": "Edéia",
+   "uf": "GO",
+   "slug": "edeia",
+   "populacao": {
+    "valor": 12010,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5207501",
+   "nome": "Estrela do Norte",
+   "uf": "GO",
+   "slug": "estrela-do-norte",
+   "populacao": {
+    "valor": 3204,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5207535",
+   "nome": "Faina",
+   "uf": "GO",
+   "slug": "faina",
+   "populacao": {
+    "valor": 7169,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5207600",
+   "nome": "Fazenda Nova",
+   "uf": "GO",
+   "slug": "fazenda-nova",
+   "populacao": {
+    "valor": 5807,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5207808",
+   "nome": "Firminópolis",
+   "uf": "GO",
+   "slug": "firminopolis",
+   "populacao": {
+    "valor": 10185,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5207907",
+   "nome": "Flores de Goiás",
+   "uf": "GO",
+   "slug": "flores-de-goias",
+   "populacao": {
+    "valor": 14388,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5208004",
+   "nome": "Formosa",
+   "uf": "GO",
+   "slug": "formosa",
+   "populacao": {
+    "valor": 122613,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5208103",
+   "nome": "Formoso",
+   "uf": "GO",
+   "slug": "formoso",
+   "populacao": {
+    "valor": 4643,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5208152",
+   "nome": "Gameleira de Goiás",
+   "uf": "GO",
+   "slug": "gameleira-de-goias",
+   "populacao": {
+    "valor": 3584,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5208509",
+   "nome": "Goiandira",
+   "uf": "GO",
+   "slug": "goiandira",
+   "populacao": {
+    "valor": 4938,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5208806",
+   "nome": "Goianira",
+   "uf": "GO",
+   "slug": "goianira",
+   "populacao": {
+    "valor": 84170,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5208400",
+   "nome": "Goianápolis",
+   "uf": "GO",
+   "slug": "goianapolis",
+   "populacao": {
+    "valor": 14956,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5208608",
+   "nome": "Goianésia",
+   "uf": "GO",
+   "slug": "goianesia",
+   "populacao": {
+    "valor": 78980,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209101",
+   "nome": "Goiatuba",
+   "uf": "GO",
+   "slug": "goiatuba",
+   "populacao": {
+    "valor": 37187,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5208905",
+   "nome": "Goiás",
+   "uf": "GO",
+   "slug": "goias",
+   "populacao": {
+    "valor": 24113,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5208707",
+   "nome": "Goiânia",
+   "uf": "GO",
+   "slug": "goiania",
+   "populacao": {
+    "valor": 1511709,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209150",
+   "nome": "Gouvelândia",
+   "uf": "GO",
+   "slug": "gouvelandia",
+   "populacao": {
+    "valor": 4271,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209200",
+   "nome": "Guapó",
+   "uf": "GO",
+   "slug": "guapo",
+   "populacao": {
+    "valor": 21373,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209408",
+   "nome": "Guarani de Goiás",
+   "uf": "GO",
+   "slug": "guarani-de-goias",
+   "populacao": {
+    "valor": 4076,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209291",
+   "nome": "Guaraíta",
+   "uf": "GO",
+   "slug": "guaraita",
+   "populacao": {
+    "valor": 2156,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209457",
+   "nome": "Guarinos",
+   "uf": "GO",
+   "slug": "guarinos",
+   "populacao": {
+    "valor": 2143,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209606",
+   "nome": "Heitoraí",
+   "uf": "GO",
+   "slug": "heitorai",
+   "populacao": {
+    "valor": 3325,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209804",
+   "nome": "Hidrolina",
+   "uf": "GO",
+   "slug": "hidrolina",
+   "populacao": {
+    "valor": 3441,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209705",
+   "nome": "Hidrolândia",
+   "uf": "GO",
+   "slug": "hidrolandia",
+   "populacao": {
+    "valor": 31328,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209903",
+   "nome": "Iaciara",
+   "uf": "GO",
+   "slug": "iaciara",
+   "populacao": {
+    "valor": 10151,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209937",
+   "nome": "Inaciolândia",
+   "uf": "GO",
+   "slug": "inaciolandia",
+   "populacao": {
+    "valor": 6091,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5209952",
+   "nome": "Indiara",
+   "uf": "GO",
+   "slug": "indiara",
+   "populacao": {
+    "valor": 18217,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5210000",
+   "nome": "Inhumas",
+   "uf": "GO",
+   "slug": "inhumas",
+   "populacao": {
+    "valor": 54133,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5210109",
+   "nome": "Ipameri",
+   "uf": "GO",
+   "slug": "ipameri",
+   "populacao": {
+    "valor": 26282,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5210158",
+   "nome": "Ipiranga de Goiás",
+   "uf": "GO",
+   "slug": "ipiranga-de-goias",
+   "populacao": {
+    "valor": 2972,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5210208",
+   "nome": "Iporá",
+   "uf": "GO",
+   "slug": "ipora",
+   "populacao": {
+    "valor": 37575,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5210307",
+   "nome": "Israelândia",
+   "uf": "GO",
+   "slug": "israelandia",
+   "populacao": {
+    "valor": 2490,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5210406",
+   "nome": "Itaberaí",
+   "uf": "GO",
+   "slug": "itaberai",
+   "populacao": {
+    "valor": 48247,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5210562",
+   "nome": "Itaguari",
+   "uf": "GO",
+   "slug": "itaguari",
+   "populacao": {
+    "valor": 5150,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5210604",
+   "nome": "Itaguaru",
+   "uf": "GO",
+   "slug": "itaguaru",
+   "populacao": {
+    "valor": 4796,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5210802",
+   "nome": "Itajá",
+   "uf": "GO",
+   "slug": "itaja",
+   "populacao": {
+    "valor": 4225,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5210901",
+   "nome": "Itapaci",
+   "uf": "GO",
+   "slug": "itapaci",
+   "populacao": {
+    "valor": 22068,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5211008",
+   "nome": "Itapirapuã",
+   "uf": "GO",
+   "slug": "itapirapua",
+   "populacao": {
+    "valor": 8142,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5211206",
+   "nome": "Itapuranga",
+   "uf": "GO",
+   "slug": "itapuranga",
+   "populacao": {
+    "valor": 26532,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5211305",
+   "nome": "Itarumã",
+   "uf": "GO",
+   "slug": "itaruma",
+   "populacao": {
+    "valor": 6106,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5211404",
+   "nome": "Itauçu",
+   "uf": "GO",
+   "slug": "itaucu",
+   "populacao": {
+    "valor": 7573,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5211503",
+   "nome": "Itumbiara",
+   "uf": "GO",
+   "slug": "itumbiara",
+   "populacao": {
+    "valor": 114331,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5211602",
+   "nome": "Ivolândia",
+   "uf": "GO",
+   "slug": "ivolandia",
+   "populacao": {
+    "valor": 2732,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5211701",
+   "nome": "Jandaia",
+   "uf": "GO",
+   "slug": "jandaia",
+   "populacao": {
+    "valor": 6369,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5211800",
+   "nome": "Jaraguá",
+   "uf": "GO",
+   "slug": "jaragua",
+   "populacao": {
+    "valor": 46835,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5211909",
+   "nome": "Jataí",
+   "uf": "GO",
+   "slug": "jatai",
+   "populacao": {
+    "valor": 112835,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212006",
+   "nome": "Jaupaci",
+   "uf": "GO",
+   "slug": "jaupaci",
+   "populacao": {
+    "valor": 2932,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212055",
+   "nome": "Jesúpolis",
+   "uf": "GO",
+   "slug": "jesupolis",
+   "populacao": {
+    "valor": 2100,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212105",
+   "nome": "Joviânia",
+   "uf": "GO",
+   "slug": "joviania",
+   "populacao": {
+    "valor": 7246,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212204",
+   "nome": "Jussara",
+   "uf": "GO",
+   "slug": "jussara",
+   "populacao": {
+    "valor": 19949,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212253",
+   "nome": "Lagoa Santa",
+   "uf": "GO",
+   "slug": "lagoa-santa",
+   "populacao": {
+    "valor": 1444,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212303",
+   "nome": "Leopoldo de Bulhões",
+   "uf": "GO",
+   "slug": "leopoldo-de-bulhoes",
+   "populacao": {
+    "valor": 9210,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212501",
+   "nome": "Luziânia",
+   "uf": "GO",
+   "slug": "luziania",
+   "populacao": {
+    "valor": 223596,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212600",
+   "nome": "Mairipotaba",
+   "uf": "GO",
+   "slug": "mairipotaba",
+   "populacao": {
+    "valor": 2643,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212709",
+   "nome": "Mambaí",
+   "uf": "GO",
+   "slug": "mambai",
+   "populacao": {
+    "valor": 8579,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212808",
+   "nome": "Mara Rosa",
+   "uf": "GO",
+   "slug": "mara-rosa",
+   "populacao": {
+    "valor": 10797,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212907",
+   "nome": "Marzagão",
+   "uf": "GO",
+   "slug": "marzagao",
+   "populacao": {
+    "valor": 2990,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5212956",
+   "nome": "Matrinchã",
+   "uf": "GO",
+   "slug": "matrincha",
+   "populacao": {
+    "valor": 3975,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213004",
+   "nome": "Maurilândia",
+   "uf": "GO",
+   "slug": "maurilandia",
+   "populacao": {
+    "valor": 10052,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213053",
+   "nome": "Mimoso de Goiás",
+   "uf": "GO",
+   "slug": "mimoso-de-goias",
+   "populacao": {
+    "valor": 2619,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213087",
+   "nome": "Minaçu",
+   "uf": "GO",
+   "slug": "minacu",
+   "populacao": {
+    "valor": 26301,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213103",
+   "nome": "Mineiros",
+   "uf": "GO",
+   "slug": "mineiros",
+   "populacao": {
+    "valor": 76188,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213400",
+   "nome": "Moiporá",
+   "uf": "GO",
+   "slug": "moipora",
+   "populacao": {
+    "valor": 1680,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213509",
+   "nome": "Monte Alegre de Goiás",
+   "uf": "GO",
+   "slug": "monte-alegre-de-goias",
+   "populacao": {
+    "valor": 6456,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213707",
+   "nome": "Montes Claros de Goiás",
+   "uf": "GO",
+   "slug": "montes-claros-de-goias",
+   "populacao": {
+    "valor": 9074,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213756",
+   "nome": "Montividiu",
+   "uf": "GO",
+   "slug": "montividiu",
+   "populacao": {
+    "valor": 13227,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213772",
+   "nome": "Montividiu do Norte",
+   "uf": "GO",
+   "slug": "montividiu-do-norte",
+   "populacao": {
+    "valor": 3717,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213806",
+   "nome": "Morrinhos",
+   "uf": "GO",
+   "slug": "morrinhos",
+   "populacao": {
+    "valor": 54995,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213855",
+   "nome": "Morro Agudo de Goiás",
+   "uf": "GO",
+   "slug": "morro-agudo-de-goias",
+   "populacao": {
+    "valor": 2511,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5213905",
+   "nome": "Mossâmedes",
+   "uf": "GO",
+   "slug": "mossamedes",
+   "populacao": {
+    "valor": 4599,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214002",
+   "nome": "Mozarlândia",
+   "uf": "GO",
+   "slug": "mozarlandia",
+   "populacao": {
+    "valor": 15287,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214051",
+   "nome": "Mundo Novo",
+   "uf": "GO",
+   "slug": "mundo-novo",
+   "populacao": {
+    "valor": 6181,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214101",
+   "nome": "Mutunópolis",
+   "uf": "GO",
+   "slug": "mutunopolis",
+   "populacao": {
+    "valor": 3517,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214408",
+   "nome": "Nazário",
+   "uf": "GO",
+   "slug": "nazario",
+   "populacao": {
+    "valor": 8367,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214507",
+   "nome": "Nerópolis",
+   "uf": "GO",
+   "slug": "neropolis",
+   "populacao": {
+    "valor": 34826,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214606",
+   "nome": "Niquelândia",
+   "uf": "GO",
+   "slug": "niquelandia",
+   "populacao": {
+    "valor": 33329,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214705",
+   "nome": "Nova América",
+   "uf": "GO",
+   "slug": "nova-america",
+   "populacao": {
+    "valor": 2384,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214804",
+   "nome": "Nova Aurora",
+   "uf": "GO",
+   "slug": "nova-aurora",
+   "populacao": {
+    "valor": 2133,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214838",
+   "nome": "Nova Crixás",
+   "uf": "GO",
+   "slug": "nova-crixas",
+   "populacao": {
+    "valor": 13210,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214861",
+   "nome": "Nova Glória",
+   "uf": "GO",
+   "slug": "nova-gloria",
+   "populacao": {
+    "valor": 8337,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214879",
+   "nome": "Nova Iguaçu de Goiás",
+   "uf": "GO",
+   "slug": "nova-iguacu-de-goias",
+   "populacao": {
+    "valor": 3096,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5214903",
+   "nome": "Nova Roma",
+   "uf": "GO",
+   "slug": "nova-roma",
+   "populacao": {
+    "valor": 2992,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215009",
+   "nome": "Nova Veneza",
+   "uf": "GO",
+   "slug": "nova-veneza",
+   "populacao": {
+    "valor": 9973,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215207",
+   "nome": "Novo Brasil",
+   "uf": "GO",
+   "slug": "novo-brasil",
+   "populacao": {
+    "valor": 3566,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215231",
+   "nome": "Novo Gama",
+   "uf": "GO",
+   "slug": "novo-gama",
+   "populacao": {
+    "valor": 108219,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215256",
+   "nome": "Novo Planalto",
+   "uf": "GO",
+   "slug": "novo-planalto",
+   "populacao": {
+    "valor": 3684,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215306",
+   "nome": "Orizona",
+   "uf": "GO",
+   "slug": "orizona",
+   "populacao": {
+    "valor": 17177,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215405",
+   "nome": "Ouro Verde de Goiás",
+   "uf": "GO",
+   "slug": "ouro-verde-de-goias",
+   "populacao": {
+    "valor": 4109,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215504",
+   "nome": "Ouvidor",
+   "uf": "GO",
+   "slug": "ouvidor",
+   "populacao": {
+    "valor": 7785,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215603",
+   "nome": "Padre Bernardo",
+   "uf": "GO",
+   "slug": "padre-bernardo",
+   "populacao": {
+    "valor": 37709,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215652",
+   "nome": "Palestina de Goiás",
+   "uf": "GO",
+   "slug": "palestina-de-goias",
+   "populacao": {
+    "valor": 3094,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215702",
+   "nome": "Palmeiras de Goiás",
+   "uf": "GO",
+   "slug": "palmeiras-de-goias",
+   "populacao": {
+    "valor": 34985,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215801",
+   "nome": "Palmelo",
+   "uf": "GO",
+   "slug": "palmelo",
+   "populacao": {
+    "valor": 2260,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5215900",
+   "nome": "Palminópolis",
+   "uf": "GO",
+   "slug": "palminopolis",
+   "populacao": {
+    "valor": 3978,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5216007",
+   "nome": "Panamá",
+   "uf": "GO",
+   "slug": "panama",
+   "populacao": {
+    "valor": 2414,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5216304",
+   "nome": "Paranaiguara",
+   "uf": "GO",
+   "slug": "paranaiguara",
+   "populacao": {
+    "valor": 7245,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5216403",
+   "nome": "Paraúna",
+   "uf": "GO",
+   "slug": "parauna",
+   "populacao": {
+    "valor": 10706,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5216452",
+   "nome": "Perolândia",
+   "uf": "GO",
+   "slug": "perolandia",
+   "populacao": {
+    "valor": 2999,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5216809",
+   "nome": "Petrolina de Goiás",
+   "uf": "GO",
+   "slug": "petrolina-de-goias",
+   "populacao": {
+    "valor": 9464,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5216908",
+   "nome": "Pilar de Goiás",
+   "uf": "GO",
+   "slug": "pilar-de-goias",
+   "populacao": {
+    "valor": 2221,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5217104",
+   "nome": "Piracanjuba",
+   "uf": "GO",
+   "slug": "piracanjuba",
+   "populacao": {
+    "valor": 25436,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5217203",
+   "nome": "Piranhas",
+   "uf": "GO",
+   "slug": "piranhas",
+   "populacao": {
+    "valor": 11965,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5217302",
+   "nome": "Pirenópolis",
+   "uf": "GO",
+   "slug": "pirenopolis",
+   "populacao": {
+    "valor": 28292,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5217401",
+   "nome": "Pires do Rio",
+   "uf": "GO",
+   "slug": "pires-do-rio",
+   "populacao": {
+    "valor": 33974,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5217609",
+   "nome": "Planaltina",
+   "uf": "GO",
+   "slug": "planaltina",
+   "populacao": {
+    "valor": 113950,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5217708",
+   "nome": "Pontalina",
+   "uf": "GO",
+   "slug": "pontalina",
+   "populacao": {
+    "valor": 18838,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218003",
+   "nome": "Porangatu",
+   "uf": "GO",
+   "slug": "porangatu",
+   "populacao": {
+    "valor": 45620,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218052",
+   "nome": "Porteirão",
+   "uf": "GO",
+   "slug": "porteirao",
+   "populacao": {
+    "valor": 4325,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218102",
+   "nome": "Portelândia",
+   "uf": "GO",
+   "slug": "portelandia",
+   "populacao": {
+    "valor": 3149,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218300",
+   "nome": "Posse",
+   "uf": "GO",
+   "slug": "posse",
+   "populacao": {
+    "valor": 36517,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218391",
+   "nome": "Professor Jamil",
+   "uf": "GO",
+   "slug": "professor-jamil",
+   "populacao": {
+    "valor": 3768,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218508",
+   "nome": "Quirinópolis",
+   "uf": "GO",
+   "slug": "quirinopolis",
+   "populacao": {
+    "valor": 50665,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218607",
+   "nome": "Rialma",
+   "uf": "GO",
+   "slug": "rialma",
+   "populacao": {
+    "valor": 12776,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218706",
+   "nome": "Rianápolis",
+   "uf": "GO",
+   "slug": "rianapolis",
+   "populacao": {
+    "valor": 3849,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218789",
+   "nome": "Rio Quente",
+   "uf": "GO",
+   "slug": "rio-quente",
+   "populacao": {
+    "valor": 4072,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218805",
+   "nome": "Rio Verde",
+   "uf": "GO",
+   "slug": "rio-verde",
+   "populacao": {
+    "valor": 244881,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5218904",
+   "nome": "Rubiataba",
+   "uf": "GO",
+   "slug": "rubiataba",
+   "populacao": {
+    "valor": 20239,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219001",
+   "nome": "Sanclerlândia",
+   "uf": "GO",
+   "slug": "sanclerlandia",
+   "populacao": {
+    "valor": 8107,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219100",
+   "nome": "Santa Bárbara de Goiás",
+   "uf": "GO",
+   "slug": "santa-barbara-de-goias",
+   "populacao": {
+    "valor": 6332,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219209",
+   "nome": "Santa Cruz de Goiás",
+   "uf": "GO",
+   "slug": "santa-cruz-de-goias",
+   "populacao": {
+    "valor": 2993,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219258",
+   "nome": "Santa Fé de Goiás",
+   "uf": "GO",
+   "slug": "santa-fe-de-goias",
+   "populacao": {
+    "valor": 5058,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219308",
+   "nome": "Santa Helena de Goiás",
+   "uf": "GO",
+   "slug": "santa-helena-de-goias",
+   "populacao": {
+    "valor": 39719,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219357",
+   "nome": "Santa Isabel",
+   "uf": "GO",
+   "slug": "santa-isabel",
+   "populacao": {
+    "valor": 3531,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219407",
+   "nome": "Santa Rita do Araguaia",
+   "uf": "GO",
+   "slug": "santa-rita-do-araguaia",
+   "populacao": {
+    "valor": 5690,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219456",
+   "nome": "Santa Rita do Novo Destino",
+   "uf": "GO",
+   "slug": "santa-rita-do-novo-destino",
+   "populacao": {
+    "valor": 2575,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219506",
+   "nome": "Santa Rosa de Goiás",
+   "uf": "GO",
+   "slug": "santa-rosa-de-goias",
+   "populacao": {
+    "valor": 2819,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219605",
+   "nome": "Santa Tereza de Goiás",
+   "uf": "GO",
+   "slug": "santa-tereza-de-goias",
+   "populacao": {
+    "valor": 3120,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219704",
+   "nome": "Santa Terezinha de Goiás",
+   "uf": "GO",
+   "slug": "santa-terezinha-de-goias",
+   "populacao": {
+    "valor": 10856,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219712",
+   "nome": "Santo Antônio da Barra",
+   "uf": "GO",
+   "slug": "santo-antonio-da-barra",
+   "populacao": {
+    "valor": 4266,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219738",
+   "nome": "Santo Antônio de Goiás",
+   "uf": "GO",
+   "slug": "santo-antonio-de-goias",
+   "populacao": {
+    "valor": 8254,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219753",
+   "nome": "Santo Antônio do Descoberto",
+   "uf": "GO",
+   "slug": "santo-antonio-do-descoberto",
+   "populacao": {
+    "valor": 75814,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220454",
+   "nome": "Senador Canedo",
+   "uf": "GO",
+   "slug": "senador-canedo",
+   "populacao": {
+    "valor": 180111,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220504",
+   "nome": "Serranópolis",
+   "uf": "GO",
+   "slug": "serranopolis",
+   "populacao": {
+    "valor": 8272,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220603",
+   "nome": "Silvânia",
+   "uf": "GO",
+   "slug": "silvania",
+   "populacao": {
+    "valor": 23356,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220686",
+   "nome": "Simolândia",
+   "uf": "GO",
+   "slug": "simolandia",
+   "populacao": {
+    "valor": 5576,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219803",
+   "nome": "São Domingos",
+   "uf": "GO",
+   "slug": "sao-domingos",
+   "populacao": {
+    "valor": 9336,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5219902",
+   "nome": "São Francisco de Goiás",
+   "uf": "GO",
+   "slug": "sao-francisco-de-goias",
+   "populacao": {
+    "valor": 6522,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220009",
+   "nome": "São João d'Aliança",
+   "uf": "GO",
+   "slug": "sao-joao-d-alianca",
+   "populacao": {
+    "valor": 15290,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220058",
+   "nome": "São João da Paraúna",
+   "uf": "GO",
+   "slug": "sao-joao-da-parauna",
+   "populacao": {
+    "valor": 1817,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220157",
+   "nome": "São Luiz do Norte",
+   "uf": "GO",
+   "slug": "sao-luiz-do-norte",
+   "populacao": {
+    "valor": 4953,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220108",
+   "nome": "São Luís de Montes Belos",
+   "uf": "GO",
+   "slug": "sao-luis-de-montes-belos",
+   "populacao": {
+    "valor": 35539,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220207",
+   "nome": "São Miguel do Araguaia",
+   "uf": "GO",
+   "slug": "sao-miguel-do-araguaia",
+   "populacao": {
+    "valor": 22001,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220264",
+   "nome": "São Miguel do Passa Quatro",
+   "uf": "GO",
+   "slug": "sao-miguel-do-passa-quatro",
+   "populacao": {
+    "valor": 4719,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220280",
+   "nome": "São Patrício",
+   "uf": "GO",
+   "slug": "sao-patricio",
+   "populacao": {
+    "valor": 2210,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220405",
+   "nome": "São Simão",
+   "uf": "GO",
+   "slug": "sao-simao",
+   "populacao": {
+    "valor": 17167,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5220702",
+   "nome": "Sítio d'Abadia",
+   "uf": "GO",
+   "slug": "sitio-d-abadia",
+   "populacao": {
+    "valor": 2982,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221007",
+   "nome": "Taquaral de Goiás",
+   "uf": "GO",
+   "slug": "taquaral-de-goias",
+   "populacao": {
+    "valor": 4213,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221080",
+   "nome": "Teresina de Goiás",
+   "uf": "GO",
+   "slug": "teresina-de-goias",
+   "populacao": {
+    "valor": 2636,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221197",
+   "nome": "Terezópolis de Goiás",
+   "uf": "GO",
+   "slug": "terezopolis-de-goias",
+   "populacao": {
+    "valor": 8435,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221403",
+   "nome": "Trindade",
+   "uf": "GO",
+   "slug": "trindade",
+   "populacao": {
+    "valor": 156197,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221452",
+   "nome": "Trombas",
+   "uf": "GO",
+   "slug": "trombas",
+   "populacao": {
+    "valor": 3054,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221304",
+   "nome": "Três Ranchos",
+   "uf": "GO",
+   "slug": "tres-ranchos",
+   "populacao": {
+    "valor": 2981,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221551",
+   "nome": "Turvelândia",
+   "uf": "GO",
+   "slug": "turvelandia",
+   "populacao": {
+    "valor": 5210,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221502",
+   "nome": "Turvânia",
+   "uf": "GO",
+   "slug": "turvania",
+   "populacao": {
+    "valor": 4422,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221577",
+   "nome": "Uirapuru",
+   "uf": "GO",
+   "slug": "uirapuru",
+   "populacao": {
+    "valor": 2786,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221700",
+   "nome": "Uruana",
+   "uf": "GO",
+   "slug": "uruana",
+   "populacao": {
+    "valor": 13843,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221601",
+   "nome": "Uruaçu",
+   "uf": "GO",
+   "slug": "uruacu",
+   "populacao": {
+    "valor": 44907,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221809",
+   "nome": "Urutaí",
+   "uf": "GO",
+   "slug": "urutai",
+   "populacao": {
+    "valor": 3733,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221858",
+   "nome": "Valparaíso de Goiás",
+   "uf": "GO",
+   "slug": "valparaiso-de-goias",
+   "populacao": {
+    "valor": 223210,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5221908",
+   "nome": "Varjão",
+   "uf": "GO",
+   "slug": "varjao",
+   "populacao": {
+    "valor": 3772,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5222005",
+   "nome": "Vianópolis",
+   "uf": "GO",
+   "slug": "vianopolis",
+   "populacao": {
+    "valor": 15808,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5222054",
+   "nome": "Vicentinópolis",
+   "uf": "GO",
+   "slug": "vicentinopolis",
+   "populacao": {
+    "valor": 9271,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5222203",
+   "nome": "Vila Boa",
+   "uf": "GO",
+   "slug": "vila-boa",
+   "populacao": {
+    "valor": 4106,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5222302",
+   "nome": "Vila Propício",
+   "uf": "GO",
+   "slug": "vila-propicio",
+   "populacao": {
+    "valor": 6073,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200175",
+   "nome": "Água Fria de Goiás",
+   "uf": "GO",
+   "slug": "agua-fria-de-goias",
+   "populacao": {
+    "valor": 4967,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200209",
+   "nome": "Água Limpa",
+   "uf": "GO",
+   "slug": "agua-limpa",
+   "populacao": {
+    "valor": 1831,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  },
+  {
+   "ibge": "5200258",
+   "nome": "Águas Lindas de Goiás",
+   "uf": "GO",
+   "slug": "aguas-lindas-de-goias",
+   "populacao": {
+    "valor": 249978,
+    "ano": 2026,
+    "fonte": "IBGE, estimativa da população residente (tabela 6579)"
+   },
+   "populacaoStatus": "estimativa_ibge",
+   "populacaoMotivo": null
+  }
+ ]
+}

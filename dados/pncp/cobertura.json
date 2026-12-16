@@ -1,0 +1,316 @@
+{
+ "geradoEm": "2026-12-15T19:08:36-04:00",
+ "ano": 2026,
+ "fuso": "America/Campo_Grande",
+ "fonte": "Portal Nacional de Contratações Públicas (PNCP), API de consulta",
+ "nota": "Cobertura declarada por UF. Parcial nunca é completo; UF não coletada é 'não verificado', não zero contratação. PNCP sem registro localizado não prova que não houve contratação.",
+ "ufs": {
+  "AC": {
+   "status": "coletado",
+   "completo": false,
+   "listagemCompleta": true,
+   "periodo": {
+    "de": "20260101",
+    "ate": "20261215"
+   },
+   "coletadoEm": "2026-12-15T18:49:25-04:00",
+   "paginasLidasNestaRodada": 45,
+   "registrosLidosNestaRodada": 1707,
+   "registrosSoResumoNestaRodada": 344,
+   "totalDeclaradoPncpPorMesModalidade": {
+    "2026-12-9": 24,
+    "2026-12-8": 53,
+    "2026-11-9": 96,
+    "2026-11-8": 102,
+    "2026-10-8": 91,
+    "2026-10-9": 65,
+    "2026-09-8": 89,
+    "2026-09-9": 92,
+    "2026-08-8": 79,
+    "2026-08-9": 68,
+    "2026-07-9": 72,
+    "2026-07-8": 112,
+    "2026-06-8": 83,
+    "2026-06-9": 73,
+    "2026-05-8": 97,
+    "2026-05-9": 59,
+    "2026-04-8": 82,
+    "2026-04-9": 57,
+    "2026-03-8": 91,
+    "2026-03-9": 70,
+    "2026-02-8": 48,
+    "2026-02-9": 38,
+    "2026-01-9": 28,
+    "2026-01-8": 38
+   },
+   "meses": {
+    "esperados": 24,
+    "completos": 24,
+    "faltantes": []
+   },
+   "comprasGravadas": 1363,
+   "resultados": {
+    "homologadas": 1061,
+    "comFornecedorLido": 382,
+    "lidasNestaRodada": 382,
+    "errosNestaRodada": 18,
+    "pisoValorHomologado": 5000
+   },
+   "falta": "resultados (fornecedor) lidos em 382 de 1061 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
+  },
+  "AL": {
+   "status": "coletado",
+   "completo": false,
+   "listagemCompleta": true,
+   "periodo": {
+    "de": "20260101",
+    "ate": "20261215"
+   },
+   "coletadoEm": "2026-12-15T19:08:36-04:00",
+   "paginasLidasNestaRodada": 119,
+   "registrosLidosNestaRodada": 5371,
+   "registrosSoResumoNestaRodada": 721,
+   "totalDeclaradoPncpPorMesModalidade": {
+    "2026-12-9": 67,
+    "2026-12-8": 108,
+    "2026-11-9": 128,
+    "2026-11-8": 263,
+    "2026-10-9": 166,
+    "2026-10-8": 321,
+    "2026-09-8": 328,
+    "2026-09-9": 138,
+    "2026-08-9": 157,
+    "2026-08-8": 296,
+    "2026-07-9": 211,
+    "2026-07-8": 331,
+    "2026-06-8": 240,
+    "2026-06-9": 294,
+    "2026-05-8": 237,
+    "2026-05-9": 177,
+    "2026-04-9": 187,
+    "2026-04-8": 284,
+    "2026-03-9": 230,
+    "2026-03-8": 392,
+    "2026-02-9": 208,
+    "2026-02-8": 234,
+    "2026-01-9": 161,
+    "2026-01-8": 213
+   },
+   "meses": {
+    "esperados": 24,
+    "completos": 24,
+    "faltantes": []
+   },
+   "comprasGravadas": 4650,
+   "resultados": {
+    "homologadas": 2921,
+    "comFornecedorLido": 379,
+    "lidasNestaRodada": 379,
+    "errosNestaRodada": 19,
+    "pisoValorHomologado": 5000
+   },
+   "falta": "resultados (fornecedor) lidos em 379 de 2921 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
+  },
+  "AP": {
+   "status": "coletado",
+   "completo": false,
+   "listagemCompleta": true,
+   "periodo": {
+    "de": "20260101",
+    "ate": "20261215"
+   },
+   "coletadoEm": "2026-12-15T18:11:04-04:00",
+   "paginasLidasNestaRodada": 40,
+   "registrosLidosNestaRodada": 1354,
+   "registrosSoResumoNestaRodada": 334,
+   "totalDeclaradoPncpPorMesModalidade": {
+    "2026-12-9": 38,
+    "2026-12-8": 36,
+    "2026-11-9": 46,
+    "2026-11-8": 75,
+    "2026-10-8": 68,
+    "2026-10-9": 77,
+    "2026-09-8": 69,
+    "2026-09-9": 70,
+    "2026-08-8": 61,
+    "2026-08-9": 56,
+    "2026-07-8": 62,
+    "2026-07-9": 66,
+    "2026-06-9": 68,
+    "2026-06-8": 86,
+    "2026-05-8": 61,
+    "2026-05-9": 61,
+    "2026-04-8": 67,
+    "2026-04-9": 47,
+    "2026-03-9": 60,
+    "2026-03-8": 53,
+    "2026-02-8": 37,
+    "2026-01-8": 31,
+    "2026-02-9": 23,
+    "2026-01-9": 36
+   },
+   "meses": {
+    "esperados": 24,
+    "completos": 24,
+    "faltantes": []
+   },
+   "comprasGravadas": 1020,
+   "resultados": {
+    "homologadas": 915,
+    "comFornecedorLido": 249,
+    "lidasNestaRodada": 249,
+    "errosNestaRodada": 1,
+    "pisoValorHomologado": 5000
+   },
+   "falta": "resultados (fornecedor) lidos em 249 de 915 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
+  },
+  "AM": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "BA": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "CE": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "DF": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "ES": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "GO": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "MA": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "MT": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "MS": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "MG": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "PA": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "PB": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "PR": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "PE": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "PI": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "RJ": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "RN": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "RS": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "RO": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "RR": {
+   "status": "coletado",
+   "completo": false,
+   "listagemCompleta": true,
+   "periodo": {
+    "de": "20260101",
+    "ate": "20261215"
+   },
+   "coletadoEm": "2026-12-15T18:24:16-04:00",
+   "paginasLidasNestaRodada": 6,
+   "registrosLidosNestaRodada": 202,
+   "registrosSoResumoNestaRodada": 58,
+   "totalDeclaradoPncpPorMesModalidade": {
+    "2026-12-9": 18,
+    "2026-12-8": 39,
+    "2026-11-9": 79,
+    "2026-11-8": 66
+   },
+   "meses": {
+    "esperados": 24,
+    "completos": 24,
+    "faltantes": []
+   },
+   "comprasGravadas": 1048,
+   "resultados": {
+    "homologadas": 986,
+    "comFornecedorLido": 534,
+    "lidasNestaRodada": 290,
+    "errosNestaRodada": 10,
+    "pisoValorHomologado": 5000
+   },
+   "falta": "resultados (fornecedor) lidos em 534 de 986 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
+  },
+  "SC": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "SP": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "SE": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  },
+  "TO": {
+   "status": "não coletado",
+   "completo": false,
+   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+  }
+ }
+}
