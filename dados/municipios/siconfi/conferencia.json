@@ -1,8 +1,17 @@
 {
- "geradoEm": "2026-12-16T15:42:35-04:00",
+ "geradoEm": "2026-12-16T16:12:40-04:00",
  "metodo": "percentuais de pessoal (DTP/RCL ajustada), do limite máximo de pessoal e da dívida consolidada líquida (DCL/RCL ajustada de endividamento) recomputados dos valores do RGF e confrontados com os percentuais declarados pela fonte, sem tolerância depois do arredondamento a 2 casas (precisão publicada pela fonte). Saúde/educação/FUNDEB não são recomputáveis do Anexo 14, que não publica a base de cálculo.",
- "percentuaisConferidos": 4530,
+ "percentuaisConferidos": 5012,
  "divergencias": [
+  {
+   "ibge": "3200904",
+   "nome": "Barra de São Francisco",
+   "uf": "ES",
+   "campo": "pessoal_limite_maximo_percentual",
+   "declaradoFonte": 60,
+   "recomputado": 54.0,
+   "diferencaPontosPercentuais": -6.0
+  },
   {
    "ibge": "3138609",
    "nome": "Lima Duarte",

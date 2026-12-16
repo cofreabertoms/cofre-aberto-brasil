@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-16T15:42:35-04:00",
+  "geradoEm": "2026-12-16T16:12:40-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -484,17 +484,17 @@
       "nota": 50,
       "nivel": 1,
       "nivelRotulo": "Integridade interna",
-      "dataColeta": "2026-12-16T15:42:35-04:00",
+      "dataColeta": "2026-12-16T16:12:40-04:00",
       "dataConferencia": null,
       "fonte": "SICONFI/Tesouro Nacional (RREO e RGF), TSE (eleitos 2024), IBGE",
       "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
       "metodoConferencia": "percentuais de pessoal (DTP/RCL ajustada), do limite máximo de pessoal e da dívida consolidada líquida (DCL/RCL ajustada de endividamento) recomputados dos valores do RGF e confrontados com os percentuais declarados pela fonte, sem tolerância depois do arredondamento a 2 casas (precisão publicada pela fonte). Saúde/educação/FUNDEB não são recomputáveis do Anexo 14, que não publica a base de cálculo.",
       "cobertura": {
         "unidadesBase": 5570,
-        "unidadesConferidas": 2264,
+        "unidadesConferidas": 2505,
         "unidade": "municípios com entrega SICONFI coletada",
-        "percentualUnidades": 40.65,
-        "unidadesSemColeta": 3306
+        "percentualUnidades": 44.97,
+        "unidadesSemColeta": 3065
       },
       "dimensoes": {
         "P": null,
@@ -506,6 +506,15 @@
       },
       "tetos": [],
       "divergencias": [
+        {
+          "ibge": "3200904",
+          "nome": "Barra de São Francisco",
+          "uf": "ES",
+          "campo": "pessoal_limite_maximo_percentual",
+          "declaradoFonte": 60,
+          "recomputado": 54.0,
+          "diferencaPontosPercentuais": -6.0
+        },
         {
           "ibge": "3138609",
           "nome": "Lima Duarte",
@@ -526,8 +535,8 @@
         }
       ],
       "limitacoes": [
-        "Cobertura SICONFI parcial e declarada: entrega coletada para 2264 de 5570 municípios; o restante entra em rodízio diário e fica como \"não verificado\" com o bimestre faltante — ausência nunca vira zero. A nota não sobe enquanto a cobertura não fechar.",
-        "Conferência registrada: 4530 percentuais recomputados, 2 divergências. Saúde/educação/FUNDEB não são recomputáveis do Anexo 14 (a fonte não publica a base) — declarado na página do município. Sem unidades contáveis no formato do ICP e sem total declarado para confrontar, Precisão (P) e Integridade (I) valem 0.",
+        "Cobertura SICONFI parcial e declarada: entrega coletada para 2505 de 5570 municípios; o restante entra em rodízio diário e fica como \"não verificado\" com o bimestre faltante — ausência nunca vira zero. A nota não sobe enquanto a cobertura não fechar.",
+        "Conferência registrada: 5012 percentuais recomputados, 3 divergências. Saúde/educação/FUNDEB não são recomputáveis do Anexo 14 (a fonte não publica a base) — declarado na página do município. Sem unidades contáveis no formato do ICP e sem total declarado para confrontar, Precisão (P) e Integridade (I) valem 0.",
         "Eleitos de 2024 (TSE) e lista/população (IBGE) entram na mesma página; município sem prefeito no arquivo do TSE fica \"não verificado\" com motivo, sem nome inventado."
       ],
       "arquivos": []
