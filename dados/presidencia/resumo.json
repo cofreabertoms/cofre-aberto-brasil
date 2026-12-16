@@ -3,7 +3,7 @@
  "titulo": "Presidência da República — cartão corporativo, viagens, orçamento e remuneração de ministros",
  "fonte": "Portal da Transparência do Governo Federal (CGU) — dados abertos",
  "fonteUrl": "https://portaldatransparencia.gov.br/download-de-dados",
- "coletaOriginal": "2026-12-15T00:37:45",
+ "coletaOriginal": "2026-12-16T12:19:35",
  "fuso": "America/Campo_Grande",
  "cobertura": {
   "cartao": {
@@ -19,9 +19,7 @@
   ],
   "orcamentoAnos": [
    2023,
-   2024,
-   2025,
-   2026
+   2024
   ],
   "remuneracaoMinistros": {
    "mes": "11/2026",
@@ -57,7 +55,7 @@
     "meses": 48,
     "total": 78052976.88,
     "sigiloso": 77599361.69,
-    "mediaMensal": 1626103.69,
+    "mediaMensal": 1626103.68,
     "vice": 4017476.28
    },
    {
@@ -81,16 +79,6 @@
     "ano": 2024,
     "empenhado": 3004474617.23,
     "realizado": 2318744826.44
-   },
-   {
-    "ano": 2025,
-    "empenhado": 4192175025.33,
-    "realizado": 3358924467.67
-   },
-   {
-    "ano": 2026,
-    "empenhado": 3258390069.64,
-    "realizado": 2432256279.26
    }
   ],
   "viagensPresidencia": {
@@ -113,10 +101,10 @@
     "outros": -134061.69
    },
    "2026": {
-    "viagens": 7907,
-    "diarias": 9635628.42,
-    "passagens": 21136825.5,
-    "outros": -97899.89
+    "viagens": 8114,
+    "diarias": 9909596.19,
+    "passagens": 21701462.88,
+    "outros": -98578.12
    }
   }
  },
