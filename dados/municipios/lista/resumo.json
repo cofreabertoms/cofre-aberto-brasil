@@ -39,50 +39,55 @@
   "Fernando de Noronha (PE) consta na lista do IBGE e foi mantido; é distrito estadual, sem prefeito/câmara eleitos — eleitos ficam 'não verificado' com motivo"
  ],
  "projecaoColetaSiconfi": {
-  "medidoEm": "2026-12-17T11:21:18-04:00",
-  "amostraMunicipios": 184,
+  "medidoEm": "2026-12-17T12:52:28-04:00",
+  "amostraMunicipios": 2745,
   "threads": 4,
-  "segundosPorMunicipioMedia": 3.06,
-  "segundosParedePorMunicipio": 0.8,
-  "estimativaBrasilInteiroMinutos": 74,
-  "municipiosPorRodada50MinMedido": 3769,
-  "municipiosPorRodadaRecomendado": 1884,
+  "segundosPorMunicipioMedia": 4.58,
+  "segundosParedePorMunicipio": 1.15,
+  "estimativaBrasilInteiroMinutos": 107,
+  "municipiosPorRodada50MinMedido": 2604,
+  "municipiosPorRodadaRecomendado": 1302,
   "rodizioRecomendado": [
    {
     "ufs": [
-     "MG",
-     "SP"
+     "MG"
     ],
-    "municipios": 1498
+    "municipios": 853
    },
    {
     "ufs": [
-     "RS",
+     "SP",
+     "RS"
+    ],
+    "municipios": 1142
+   },
+   {
+    "ufs": [
      "BA",
      "PR",
-     "SC",
-     "GO"
+     "SC"
     ],
-    "municipios": 1854
+    "municipios": 1111
    },
    {
     "ufs": [
+     "GO",
      "PI",
      "PB",
      "MA",
      "PE",
-     "CE",
+     "CE"
+    ],
+    "municipios": 1279
+   },
+   {
+    "ufs": [
      "RN",
      "PA",
      "MT",
      "TO",
      "AL",
-     "RJ"
-    ],
-    "municipios": 1819
-   },
-   {
-    "ufs": [
+     "RJ",
      "MS",
      "ES",
      "SE",
@@ -92,7 +97,7 @@
      "AP",
      "RR"
     ],
-    "municipios": 399
+    "municipios": 1185
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
