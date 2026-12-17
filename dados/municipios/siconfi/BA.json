@@ -1,6 +1,6 @@
 {
  "uf": "BA",
- "coletadoEm": "2026-12-16T15:10:02-04:00",
+ "coletadoEm": "2026-12-17T11:19:09-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "municipios": {
   "2900108": {
@@ -893,8 +893,8 @@
     "dividaMotivo": null,
     "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2901205&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:05:30-04:00",
-   "duracaoSegundos": 11.21
+   "coletadoEm": "2026-12-17T11:19:09-04:00",
+   "duracaoSegundos": 16.97
   },
   "2901304": {
    "ibge": "2901304",
@@ -21701,18 +21701,68 @@
    "ibge": "2927200",
    "nome": "Ruy Barbosa",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 4,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 29590,
+    "receitaRealizada": 99507113.08,
+    "despesaEmpenhada": 126326318.16,
+    "despesaLiquidada": 103510912.04,
+    "despesaPaga": 94944411.63,
+    "receitaCorrenteLiquida": 141781898.46,
+    "saude": {
+     "valorApurado": 8577415.98,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 15.54,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 16410760.19,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 28.56,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 24524728.51,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 81.93,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=2927200&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 82223086.71,
+     "percentualRclDeclarado": 59.71,
+     "rclAjustada": 137712842.46,
+     "limiteMaximoValor": 74364934.93,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 70646688.18,
+     "limiteAlertaValor": 66928441.44
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2927200&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:17-04:00",
-   "duracaoSegundos": 11.61
+   "coletadoEm": "2026-12-17T11:18:55-04:00",
+   "duracaoSegundos": 3.54
   },
   "2927309": {
    "ibge": "2927309",
@@ -21971,52 +22021,187 @@
    "ibge": "2927705",
    "nome": "Santa Cruz Cabrália",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 31007,
+    "receitaRealizada": 175219536.71,
+    "despesaEmpenhada": 225932052.87,
+    "despesaLiquidada": 173016379.31,
+    "despesaPaga": 158463056.09,
+    "receitaCorrenteLiquida": 208446871.2,
+    "saude": {
+     "valorApurado": 15728262.78,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 16.83,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 27142725.61,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 27.64,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 50521247.1,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 89.54,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2927705&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 115469313.23,
+     "percentualRclDeclarado": 57.29,
+     "rclAjustada": 201554778.03,
+     "limiteMaximoValor": 108839580.14,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 103397601.13,
+     "limiteAlertaValor": 97955622.13
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2927705&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:17-04:00",
-   "duracaoSegundos": 10.02
+   "coletadoEm": "2026-12-17T11:18:54-04:00",
+   "duracaoSegundos": 1.87
   },
   "2927804": {
    "ibge": "2927804",
    "nome": "Santa Cruz da Vitória",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 4663,
+    "receitaRealizada": 37011789.33,
+    "despesaEmpenhada": 42761833,
+    "despesaLiquidada": 39006338.99,
+    "despesaPaga": 38166348.48,
+    "receitaCorrenteLiquida": 45065156,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2927804&no_anexo=RREO-Anexo%2014",
+    "saudeMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "educacaoMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "fundebMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 23253105.5,
+     "percentualRclDeclarado": 52.58,
+     "rclAjustada": 44224319.72,
+     "limiteMaximoValor": 23881132.65,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 22687076.02,
+     "limiteAlertaValor": 21493019.39
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2927804&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:17-04:00",
-   "duracaoSegundos": 9.52
+   "coletadoEm": "2026-12-17T11:18:54-04:00",
+   "duracaoSegundos": 2.07
   },
   "2927903": {
    "ibge": "2927903",
    "nome": "Santa Inês",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 10625,
+    "receitaRealizada": 81192502.03,
+    "despesaEmpenhada": 95156574.5,
+    "despesaLiquidada": 76959243.52,
+    "despesaPaga": 74794786.91,
+    "receitaCorrenteLiquida": 83370897.23,
+    "saude": {
+     "valorApurado": 7247691.29,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 25.07,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 8606047.75,
+     "percentualMinimo": 72,
+     "percentualAplicadoDeclarado": 27.5,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 19813693.33,
+     "percentualMinimo": 0.7,
+     "percentualAplicadoDeclarado": 83.32,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2927903&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 37766235.95,
+     "percentualRclDeclarado": 45.9,
+     "rclAjustada": 82280044.33,
+     "limiteMaximoValor": 44431223.94,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 42209662.74,
+     "limiteAlertaValor": 39988101.55
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2927903&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:17-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:18:55-04:00",
+   "duracaoSegundos": 1.61
   },
   "2928000": {
    "ibge": "2928000",
@@ -22074,35 +22259,135 @@
    "ibge": "2928059",
    "nome": "Santa Luzia",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 14392,
+    "receitaRealizada": 76850028.56,
+    "despesaEmpenhada": 89882372.5,
+    "despesaLiquidada": 76969333.12,
+    "despesaPaga": 75328455.47,
+    "receitaCorrenteLiquida": 87108579.24,
+    "saude": {
+     "valorApurado": 6425308.78,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 17.32,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 10826847.39,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 27.01,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 20994221.99,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 74.68,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2928059&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 50437232.28,
+     "percentualRclDeclarado": 62.09,
+     "rclAjustada": 81227600.13,
+     "limiteMaximoValor": 43862904.07,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 41669758.87,
+     "limiteAlertaValor": 39476613.66
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2928059&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:26-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:18:56-04:00",
+   "duracaoSegundos": 1.91
   },
   "2928109": {
    "ibge": "2928109",
    "nome": "Santa Maria da Vitória",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 40474,
+    "receitaRealizada": 238673631.54,
+    "despesaEmpenhada": 279600976.71,
+    "despesaLiquidada": 256099406.9,
+    "despesaPaga": 250649449.99,
+    "receitaCorrenteLiquida": 266867649.66,
+    "saude": {
+     "valorApurado": 32767483.02,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 36.35,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 20155122.77,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 21.1,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 45510715.47,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 64.46,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2928109&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 121924175.91,
+     "percentualRclDeclarado": 47.1,
+     "rclAjustada": 258875535.19,
+     "limiteMaximoValor": 139792789,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 132803149.55,
+     "limiteAlertaValor": 125813510.1
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2928109&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:26-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:18:57-04:00",
+   "duracaoSegundos": 2.21
   },
   "2928208": {
    "ibge": "2928208",
@@ -22242,35 +22527,135 @@
    "ibge": "2928406",
    "nome": "Santa Rita de Cássia",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 28890,
+    "receitaRealizada": 145241975.41,
+    "despesaEmpenhada": 151882339.25,
+    "despesaLiquidada": 134533779.13,
+    "despesaPaga": 132008036.81,
+    "receitaCorrenteLiquida": 166366923.84,
+    "saude": {
+     "valorApurado": 11198341.73,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 18.09,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 16912138.28,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 25.59,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 35149948.05,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 68.77,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2928406&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 58344480.78,
+     "percentualRclDeclarado": 36.62,
+     "rclAjustada": 159315487.53,
+     "limiteMaximoValor": 86030363.27,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 81728845.11,
+     "limiteAlertaValor": 77427326.94
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2928406&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:26-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:18:57-04:00",
+   "duracaoSegundos": 2.25
   },
   "2928505": {
    "ibge": "2928505",
    "nome": "Santa Terezinha",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 10882,
+    "receitaRealizada": 62805025.85,
+    "despesaEmpenhada": 74107224.33,
+    "despesaLiquidada": 66116920.24,
+    "despesaPaga": 63927631.61,
+    "receitaCorrenteLiquida": 73960847.43,
+    "saude": {
+     "valorApurado": 6105590.56,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 19.67,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 9742611.84,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 29.15,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 15136516.28,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 71.25,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2928505&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 39031920.13,
+     "percentualRclDeclarado": 55.47,
+     "rclAjustada": 70364304.88,
+     "limiteMaximoValor": 37996724.64,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 36096888.41,
+     "limiteAlertaValor": 34197052.18
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2928505&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:26-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-17T11:18:58-04:00",
+   "duracaoSegundos": 1.95
   },
   "2928604": {
    "ibge": "2928604",
@@ -23184,18 +23569,68 @@
    "ibge": "2929503",
    "nome": "São Sebastião do Passé",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 4,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 42944,
+    "receitaRealizada": 163152633.77,
+    "despesaEmpenhada": 223922330.15,
+    "despesaLiquidada": 158094954.97,
+    "despesaPaga": 157862510.17,
+    "receitaCorrenteLiquida": 242335600.2,
+    "saude": {
+     "valorApurado": 24121647.95,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 23.57,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 25049402.9,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 23.82,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 27357185.38,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 94.26,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&id_ente=2929503&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 117521970.26,
+     "percentualRclDeclarado": 49.88,
+     "rclAjustada": 235625028.2,
+     "limiteMaximoValor": 127237515.23,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 120875639.47,
+     "limiteAlertaValor": 114513763.71
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2929503&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:58-04:00",
-   "duracaoSegundos": 11.57
+   "coletadoEm": "2026-12-17T11:19:01-04:00",
+   "duracaoSegundos": 3.6
   },
   "2929602": {
    "ibge": "2929602",
@@ -24392,52 +24827,202 @@
    "ibge": "2930907",
    "nome": "Tabocas do Brejo Velho",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 12368,
+    "receitaRealizada": 77320755.66,
+    "despesaEmpenhada": 79530788.82,
+    "despesaLiquidada": 76365642.99,
+    "despesaPaga": 74947209.23,
+    "receitaCorrenteLiquida": 81234627.32,
+    "saude": {
+     "valorApurado": 7082858.77,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 18.53,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 9652395.37,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 23.65,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 10722659.25,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 75.59,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2930907&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 34471713.08,
+     "percentualRclDeclarado": 44.12,
+     "rclAjustada": 78138180.3,
+     "limiteMaximoValor": 42194617.36,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 40084886.49,
+     "limiteAlertaValor": 37975155.62
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2930907&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:58-04:00",
-   "duracaoSegundos": 10.76
+   "coletadoEm": "2026-12-17T11:18:59-04:00",
+   "duracaoSegundos": 1.87
   },
   "2931004": {
    "ibge": "2931004",
    "nome": "Tanhaçu",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 21787,
+    "receitaRealizada": 135605492.77,
+    "despesaEmpenhada": 140331139.11,
+    "despesaLiquidada": 135906813.23,
+    "despesaPaga": 131861899.15,
+    "receitaCorrenteLiquida": 155585530.18,
+    "saude": {
+     "valorApurado": 8547778.1,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 16.87,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 13245026.84,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 24.41,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 42463709.98,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 78.16,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2931004&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 65924569.58,
+     "percentualRclDeclarado": 45.89,
+     "rclAjustada": 143650252.83,
+     "limiteMaximoValor": 77571136.53,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 73692579.7,
+     "limiteAlertaValor": 69814022.88
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2931004&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:58-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:19:01-04:00",
+   "duracaoSegundos": 3.17
   },
   "2931053": {
    "ibge": "2931053",
    "nome": "Tanque Novo",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 17812,
+    "receitaRealizada": 98539919.36,
+    "despesaEmpenhada": 80900447.76,
+    "despesaLiquidada": 68222560.34,
+    "despesaPaga": 67254782.05,
+    "receitaCorrenteLiquida": 104493206.5,
+    "saude": {
+     "valorApurado": 6323206.68,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 17.87,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 9938133.57,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 28.09,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 17999575.7,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 72.48,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2931053&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 71155929.75,
+     "percentualRclDeclarado": 62.86,
+     "rclAjustada": 113199093.81,
+     "limiteMaximoValor": 61127510.66,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 58071135.13,
+     "limiteAlertaValor": 55014759.59
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2931053&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:08:58-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:19:01-04:00",
+   "duracaoSegundos": 1.6
   },
   "2931103": {
    "ibge": "2931103",
@@ -25577,86 +26162,321 @@
    "ibge": "2932606",
    "nome": "Urandi",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 15776,
+    "receitaRealizada": 108665982.27,
+    "despesaEmpenhada": 132842607.82,
+    "despesaLiquidada": 115355316.27,
+    "despesaPaga": 108428297.75,
+    "receitaCorrenteLiquida": 131670386.14,
+    "saude": {
+     "valorApurado": 11909048.1,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 26.1,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 14173589.35,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 28.93,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 27422365.75,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 73.25,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2932606&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 50550695.97,
+     "percentualRclDeclarado": 38.89,
+     "rclAjustada": 129982875.33,
+     "limiteMaximoValor": 70190752.68,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 66681215.05,
+     "limiteAlertaValor": 63171677.41
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2932606&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:22-04:00",
-   "duracaoSegundos": 10.51
+   "coletadoEm": "2026-12-17T11:19:03-04:00",
+   "duracaoSegundos": 2.05
   },
   "2932705": {
    "ibge": "2932705",
    "nome": "Uruçuca",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 22155,
+    "receitaRealizada": 100347899.47,
+    "despesaEmpenhada": 127445177.45,
+    "despesaLiquidada": 109240206.5,
+    "despesaPaga": 105247908.57,
+    "receitaCorrenteLiquida": 121428588.57,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2932705&no_anexo=RREO-Anexo%2014",
+    "saudeMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "educacaoMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "fundebMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 71553477.66,
+     "percentualRclDeclarado": 58.96,
+     "rclAjustada": 121368137.82,
+     "limiteMaximoValor": 65538794.42,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 62261854.7,
+     "limiteAlertaValor": 58984914.98
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2932705&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:22-04:00",
-   "duracaoSegundos": 10.1
+   "coletadoEm": "2026-12-17T11:19:03-04:00",
+   "duracaoSegundos": 2.01
   },
   "2932804": {
    "ibge": "2932804",
    "nome": "Utinga",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 16645,
+    "receitaRealizada": 73899079.17,
+    "despesaEmpenhada": 82815264.05,
+    "despesaLiquidada": 67241787.68,
+    "despesaPaga": 66145911.95,
+    "receitaCorrenteLiquida": 86289369.31,
+    "saude": {
+     "valorApurado": 10851684.18,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 27.05,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 11244028.13,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 25.86,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 16776359.27,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 80.56,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2932804&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 36914998.56,
+     "percentualRclDeclarado": 45.87,
+     "rclAjustada": 80471618.59,
+     "limiteMaximoValor": 43454674.04,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 41281940.34,
+     "limiteAlertaValor": 39109206.64
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2932804&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:22-04:00",
-   "duracaoSegundos": 9.61
+   "coletadoEm": "2026-12-17T11:19:03-04:00",
+   "duracaoSegundos": 1.74
   },
   "2932903": {
    "ibge": "2932903",
    "nome": "Valença",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 90053,
+    "receitaRealizada": 340064352.2,
+    "despesaEmpenhada": 440207717.77,
+    "despesaLiquidada": 364816643.84,
+    "despesaPaga": 354459730.97,
+    "receitaCorrenteLiquida": 415102316.63,
+    "saude": {
+     "valorApurado": 22980959.86,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 14.63,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 33086461.04,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 19.95,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 88827761.06,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 79.52,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2932903&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 201349579.73,
+     "percentualRclDeclarado": 50.74,
+     "rclAjustada": 396789806.02,
+     "limiteMaximoValor": 214266495.25,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 203553170.49,
+     "limiteAlertaValor": 192839845.73
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2932903&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:31-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-17T11:19:05-04:00",
+   "duracaoSegundos": 2.27
   },
   "2933000": {
    "ibge": "2933000",
    "nome": "Valente",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 25132,
+    "receitaRealizada": 129924472.29,
+    "despesaEmpenhada": 134576546.74,
+    "despesaLiquidada": 119145984.95,
+    "despesaPaga": 113944059,
+    "receitaCorrenteLiquida": 155770283.74,
+    "saude": {
+     "valorApurado": 12141000.49,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 22.14,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 12335737.63,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 21.67,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 39742954.71,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 71.98,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2933000&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 78216968.93,
+     "percentualRclDeclarado": 53.25,
+     "rclAjustada": 146872783.01,
+     "limiteMaximoValor": 79311302.83,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 75345737.69,
+     "limiteAlertaValor": 71380172.55
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2933000&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:23-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:19:04-04:00",
+   "duracaoSegundos": 1.61
   },
   "2933059": {
    "ibge": "2933059",
@@ -25729,18 +26549,68 @@
    "ibge": "2933109",
    "nome": "Várzea do Poço",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 8334,
+    "receitaRealizada": 55716730.12,
+    "despesaEmpenhada": 62924259.43,
+    "despesaLiquidada": 53529563.27,
+    "despesaPaga": 50789303.14,
+    "receitaCorrenteLiquida": 62278789.56,
+    "saude": {
+     "valorApurado": 4737593.78,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 21.41,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 6403657.03,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 26.78,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 10387800.41,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 50.08,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2933109&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 17898180.95,
+     "percentualRclDeclarado": 31.44,
+     "rclAjustada": 56928569.15,
+     "limiteMaximoValor": 30741427.34,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 29204355.97,
+     "limiteAlertaValor": 27667284.61
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2933109&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:51-04:00",
-   "duracaoSegundos": 19.26
+   "coletadoEm": "2026-12-17T11:19:07-04:00",
+   "duracaoSegundos": 1.73
   },
   "2933158": {
    "ibge": "2933158",
@@ -25798,52 +26668,187 @@
    "ibge": "2933174",
    "nome": "Varzedo",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 10328,
+    "receitaRealizada": 57370089.35,
+    "despesaEmpenhada": 56217982.69,
+    "despesaLiquidada": 54306342.85,
+    "despesaPaga": 54303583.51,
+    "receitaCorrenteLiquida": 68532141.77,
+    "saude": {
+     "valorApurado": 4797710.32,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 15.13,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 9483828.73,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 29.9,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 11835127.77,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 80.76,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2933174&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 25567317.76,
+     "percentualRclDeclarado": 40.62,
+     "rclAjustada": 62935148.3,
+     "limiteMaximoValor": 33984980.08,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 32285731.08,
+     "limiteAlertaValor": 30586482.07
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2933174&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:31-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:19:05-04:00",
+   "duracaoSegundos": 1.97
   },
   "2933208": {
    "ibge": "2933208",
    "nome": "Vera Cruz",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 45191,
+    "receitaRealizada": 210379839.77,
+    "despesaEmpenhada": 234565218.2,
+    "despesaLiquidada": 208419560.74,
+    "despesaPaga": 202333236.04,
+    "receitaCorrenteLiquida": 254597960.87,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2933208&no_anexo=RREO-Anexo%2014",
+    "saudeMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "educacaoMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "fundebMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 119657546.65,
+     "percentualRclDeclarado": 48.34,
+     "rclAjustada": 247521470.91,
+     "limiteMaximoValor": 133661594.29,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 126978514.58,
+     "limiteAlertaValor": 120295434.86
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2933208&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:31-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:19:06-04:00",
+   "duracaoSegundos": 1.93
   },
   "2933257": {
    "ibge": "2933257",
    "nome": "Vereda",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 6157,
+    "receitaRealizada": 41660003.3,
+    "despesaEmpenhada": 52943225.91,
+    "despesaLiquidada": 46731396.43,
+    "despesaPaga": 45915867.57,
+    "receitaCorrenteLiquida": 50812399.14,
+    "saude": {
+     "valorApurado": 4433330.81,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 19.88,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 6014769.98,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 24.97,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 8871367.63,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 87.56,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2933257&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 23408321.34,
+     "percentualRclDeclarado": 48.62,
+     "rclAjustada": 48147894.51,
+     "limiteMaximoValor": 25999863.04,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 24699869.89,
+     "limiteAlertaValor": 23399876.74
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2933257&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:32-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:19:07-04:00",
+   "duracaoSegundos": 1.94
   },
   "2933307": {
    "ibge": "2933307",
@@ -25916,52 +26921,187 @@
    "ibge": "2933406",
    "nome": "Wagner",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 9866,
+    "receitaRealizada": 50801871.52,
+    "despesaEmpenhada": 53348457.54,
+    "despesaLiquidada": 50520867.31,
+    "despesaPaga": 49286176.35,
+    "receitaCorrenteLiquida": 57354732.5,
+    "saude": {
+     "valorApurado": 4707004.32,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 19.84,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 6361787.98,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 24.93,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 11949264.33,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 77.15,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2933406&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 27160534.74,
+     "percentualRclDeclarado": 51.8,
+     "rclAjustada": 52435474.75,
+     "limiteMaximoValor": 28315156.37,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 26899398.55,
+     "limiteAlertaValor": 25483640.73
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2933406&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:51-04:00",
-   "duracaoSegundos": 9.57
+   "coletadoEm": "2026-12-17T11:19:08-04:00",
+   "duracaoSegundos": 1.88
   },
   "2933455": {
    "ibge": "2933455",
    "nome": "Wanderley",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 13460,
+    "receitaRealizada": 77977101.47,
+    "despesaEmpenhada": 78948941.69,
+    "despesaLiquidada": 75809750.88,
+    "despesaPaga": 73388247.33,
+    "receitaCorrenteLiquida": 92808938.76,
+    "saude": {
+     "valorApurado": 8763596.03,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 24.51,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 9848939.66,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 25.82,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 19200391.2,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 72.97,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2933455&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 39663026.52,
+     "percentualRclDeclarado": 43.94,
+     "rclAjustada": 90275388.41,
+     "limiteMaximoValor": 48748709.74,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 46311274.25,
+     "limiteAlertaValor": 43873838.77
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2933455&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:51-04:00",
-   "duracaoSegundos": 9.33
+   "coletadoEm": "2026-12-17T11:19:09-04:00",
+   "duracaoSegundos": 1.78
   },
   "2933505": {
    "ibge": "2933505",
    "nome": "Wenceslau Guimarães",
    "uf": "BA",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 25535,
+    "receitaRealizada": 131792571.81,
+    "despesaEmpenhada": 145705285.64,
+    "despesaLiquidada": 136228708.95,
+    "despesaPaga": 133082585.32,
+    "receitaCorrenteLiquida": 156548113.01,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=2933505&no_anexo=RREO-Anexo%2014",
+    "saudeMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "educacaoMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "fundebMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 72784848.55,
+     "percentualRclDeclarado": 50.23,
+     "rclAjustada": 144914767.16,
+     "limiteMaximoValor": 78253974.27,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 74341275.56,
+     "limiteAlertaValor": 70428576.84
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=2933505&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:09:51-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:19:09-04:00",
+   "duracaoSegundos": 2.0
   },
   "2933604": {
    "ibge": "2933604",

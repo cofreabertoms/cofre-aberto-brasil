@@ -1,6 +1,6 @@
 {
  "uf": "RS",
- "coletadoEm": "2026-12-16T15:35:24-04:00",
+ "coletadoEm": "2026-12-17T11:21:08-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "municipios": {
   "4300034": {
@@ -5407,52 +5407,151 @@
    "ibge": "4305355",
    "nome": "Charqueadas",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 36110,
+    "receitaRealizada": 190992445.31,
+    "despesaEmpenhada": 184152140.45,
+    "despesaLiquidada": 176820883.77,
+    "despesaPaga": 176353773.61,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4305355&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 93891952.08,
+     "percentualRclDeclarado": 49.73,
+     "rclAjustada": 188795298.51,
+     "limiteMaximoValor": 101949461.2,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 96851988.14,
+     "limiteAlertaValor": 91754515.08
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4305355&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:27:09-04:00",
-   "duracaoSegundos": 11.81
+   "coletadoEm": "2026-12-17T11:20:24-04:00",
+   "duracaoSegundos": 3.36
   },
   "4305371": {
    "ibge": "4305371",
    "nome": "Charrua",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2800,
+    "receitaRealizada": 27607681.39,
+    "despesaEmpenhada": 29238494.8,
+    "despesaLiquidada": 23763383.33,
+    "despesaPaga": 23101975.71,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4305371&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 12453036.41,
+     "percentualRclDeclarado": 41.64,
+     "rclAjustada": 29909260.17,
+     "limiteMaximoValor": 16151000.49,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 15343450.47,
+     "limiteAlertaValor": 14535900.44
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4305371&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:27:09-04:00",
-   "duracaoSegundos": 10.35
+   "coletadoEm": "2026-12-17T11:20:24-04:00",
+   "duracaoSegundos": 2.78
   },
   "4305405": {
    "ibge": "4305405",
    "nome": "Chiapetta",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 3991,
+    "receitaRealizada": 36889636.58,
+    "despesaEmpenhada": 37957204.45,
+    "despesaLiquidada": 35071632.32,
+    "despesaPaga": 34305616.56,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4305405&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 16677723.02,
+     "percentualRclDeclarado": 38.63,
+     "rclAjustada": 43175846.94,
+     "limiteMaximoValor": 23314957.35,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 22149209.48,
+     "limiteAlertaValor": 20983461.62
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4305405&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:27:09-04:00",
-   "duracaoSegundos": 9.45
+   "coletadoEm": "2026-12-17T11:20:24-04:00",
+   "duracaoSegundos": 2.7
   },
   "4305439": {
    "ibge": "4305439",
@@ -5508,18 +5607,51 @@
    "ibge": "4305447",
    "nome": "Chuvisca",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 4682,
+    "receitaRealizada": 32740505.91,
+    "despesaEmpenhada": 36625837.91,
+    "despesaLiquidada": 33473930.62,
+    "despesaPaga": 32880062.5,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4305447&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 17427502.46,
+     "percentualRclDeclarado": 46.21,
+     "rclAjustada": 37716689.71,
+     "limiteMaximoValor": 20367012.44,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 19348661.82,
+     "limiteAlertaValor": 18330311.2
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4305447&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:27:09-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:20:24-04:00",
+   "duracaoSegundos": 3.15
   },
   "4305454": {
    "ibge": "4305454",
@@ -5775,69 +5907,201 @@
    "ibge": "4305801",
    "nome": "Constantina",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 10631,
+    "receitaRealizada": 68720781.58,
+    "despesaEmpenhada": 72662016.36,
+    "despesaLiquidada": 62515699.86,
+    "despesaPaga": 61720636.65,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4305801&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 34657854.29,
+     "percentualRclDeclarado": 50.17,
+     "rclAjustada": 69078616.86,
+     "limiteMaximoValor": 37302453.1,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 35437330.45,
+     "limiteAlertaValor": 33572207.79
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4305801&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:27:34-04:00",
-   "duracaoSegundos": 12.02
+   "coletadoEm": "2026-12-17T11:20:27-04:00",
+   "duracaoSegundos": 3.17
   },
   "4305835": {
    "ibge": "4305835",
    "nome": "Coqueiro Baixo",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 1308,
+    "receitaRealizada": 24207541.55,
+    "despesaEmpenhada": 23550853.44,
+    "despesaLiquidada": 22692299.37,
+    "despesaPaga": 22411411.56,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4305835&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 9644050.27,
+     "percentualRclDeclarado": 35.52,
+     "rclAjustada": 27153798.62,
+     "limiteMaximoValor": 14663051.25,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 13929898.69,
+     "limiteAlertaValor": 13196746.13
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4305835&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:27:34-04:00",
-   "duracaoSegundos": 11.29
+   "coletadoEm": "2026-12-17T11:20:27-04:00",
+   "duracaoSegundos": 3.19
   },
   "4305850": {
    "ibge": "4305850",
    "nome": "Coqueiros do Sul",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2248,
+    "receitaRealizada": 35982898.8,
+    "despesaEmpenhada": 36691066.99,
+    "despesaLiquidada": 28958060.39,
+    "despesaPaga": 28446749.79,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4305850&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 15236275.83,
+     "percentualRclDeclarado": 45.21,
+     "rclAjustada": 33703050.87,
+     "limiteMaximoValor": 18199647.47,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 17289665.1,
+     "limiteAlertaValor": 16379682.72
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4305850&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:27:34-04:00",
-   "duracaoSegundos": 10.12
+   "coletadoEm": "2026-12-17T11:20:27-04:00",
+   "duracaoSegundos": 2.77
   },
   "4305871": {
    "ibge": "4305871",
    "nome": "Coronel Barros",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2896,
+    "receitaRealizada": 38734629.18,
+    "despesaEmpenhada": 38962795.34,
+    "despesaLiquidada": 35383638.55,
+    "despesaPaga": 34962030.88,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4305871&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 17821895.14,
+     "percentualRclDeclarado": 48.76,
+     "rclAjustada": 36551277.45,
+     "limiteMaximoValor": 19737689.82,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 18750805.33,
+     "limiteAlertaValor": 17763920.84
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4305871&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:27:34-04:00",
-   "duracaoSegundos": 9.61
+   "coletadoEm": "2026-12-17T11:20:28-04:00",
+   "duracaoSegundos": 3.2
   },
   "4305900": {
    "ibge": "4305900",
@@ -6395,35 +6659,101 @@
    "ibge": "4306320",
    "nome": "Derrubadas",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2793,
+    "receitaRealizada": 31116281.65,
+    "despesaEmpenhada": 33277411.05,
+    "despesaLiquidada": 30116537.86,
+    "despesaPaga": 29338254.71,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4306320&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 12775098.15,
+     "percentualRclDeclarado": 36.31,
+     "rclAjustada": 35178798.49,
+     "limiteMaximoValor": 18996551.18,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 18046723.62,
+     "limiteAlertaValor": 17096896.06
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4306320&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:02-04:00",
-   "duracaoSegundos": 11.38
+   "coletadoEm": "2026-12-17T11:20:31-04:00",
+   "duracaoSegundos": 3.8
   },
   "4306353": {
    "ibge": "4306353",
    "nome": "Dezesseis de Novembro",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2540,
+    "receitaRealizada": 31686251.69,
+    "despesaEmpenhada": 28512047.89,
+    "despesaLiquidada": 27570824.09,
+    "despesaPaga": 27025855.83,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4306353&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 13394916.92,
+     "percentualRclDeclarado": 45.68,
+     "rclAjustada": 29326514.57,
+     "limiteMaximoValor": 15836317.87,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 15044501.98,
+     "limiteAlertaValor": 14252686.08
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4306353&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:03-04:00",
-   "duracaoSegundos": 11.51
+   "coletadoEm": "2026-12-17T11:20:30-04:00",
+   "duracaoSegundos": 2.73
   },
   "4306379": {
    "ibge": "4306379",
@@ -6481,35 +6811,101 @@
    "ibge": "4306403",
    "nome": "Dois Irmãos",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 31804,
+    "receitaRealizada": 213829625.17,
+    "despesaEmpenhada": 218571079.16,
+    "despesaLiquidada": 181376452.98,
+    "despesaPaga": 179821011.11,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4306403&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 85136709.3,
+     "percentualRclDeclarado": 41.1,
+     "rclAjustada": 207155058.31,
+     "limiteMaximoValor": 111863731.49,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 106270544.92,
+     "limiteAlertaValor": 100677358.34
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4306403&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:03-04:00",
-   "duracaoSegundos": 9.58
+   "coletadoEm": "2026-12-17T11:20:30-04:00",
+   "duracaoSegundos": 3.32
   },
   "4306429": {
    "ibge": "4306429",
    "nome": "Dois Irmãos das Missões",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2132,
+    "receitaRealizada": 35973344.78,
+    "despesaEmpenhada": 32614496.04,
+    "despesaLiquidada": 32292464.67,
+    "despesaPaga": 30478029.76,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4306429&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 13460125.4,
+     "percentualRclDeclarado": 41.22,
+     "rclAjustada": 32655834.83,
+     "limiteMaximoValor": 17634150.81,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 16752443.27,
+     "limiteAlertaValor": 15870735.73
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4306429&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:02-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:20:30-04:00",
+   "duracaoSegundos": 2.9
   },
   "4306452": {
    "ibge": "4306452",
@@ -7166,17 +7562,37 @@
    "nome": "Erebango",
    "uf": "RS",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=3&co_tipo_demonstrativo=RREO+S)",
    "rreo": {
     "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "bimestreFaltante": "5º bimestre de 2026",
+    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2025,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 14625519.13,
+     "percentualRclDeclarado": 47.14,
+     "rclAjustada": 31023059.49,
+     "limiteMaximoValor": 16752452.12,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 15914829.51,
+     "limiteAlertaValor": 15077206.91
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=4306973&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:26-04:00",
-   "duracaoSegundos": 11.74
+   "coletadoEm": "2026-12-17T11:20:40-04:00",
+   "duracaoSegundos": 10.87
   },
   "4307005": {
    "ibge": "4307005",
@@ -7249,18 +7665,51 @@
    "ibge": "4307054",
    "nome": "Ernestina",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 3097,
+    "receitaRealizada": 36251179.01,
+    "despesaEmpenhada": 37578922.8,
+    "despesaLiquidada": 36466194.95,
+    "despesaPaga": 36056807.97,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4307054&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 17774035.26,
+     "percentualRclDeclarado": 49.07,
+     "rclAjustada": 36218353.91,
+     "limiteMaximoValor": 19557911.11,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 18580015.55,
+     "limiteAlertaValor": 17602120
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4307054&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:26-04:00",
-   "duracaoSegundos": 10.1
+   "coletadoEm": "2026-12-17T11:20:33-04:00",
+   "duracaoSegundos": 2.62
   },
   "4307104": {
    "ibge": "4307104",
@@ -7316,103 +7765,301 @@
    "ibge": "4307203",
    "nome": "Erval Grande",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 5027,
+    "receitaRealizada": 43610791.37,
+    "despesaEmpenhada": 43790947.69,
+    "despesaLiquidada": 43741273.22,
+    "despesaPaga": 41032911.96,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4307203&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 18268926.74,
+     "percentualRclDeclarado": 41.81,
+     "rclAjustada": 43699036.43,
+     "limiteMaximoValor": 23597479.67,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 22417605.69,
+     "limiteAlertaValor": 21237731.7
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4307203&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:26-04:00",
-   "duracaoSegundos": 9.47
+   "coletadoEm": "2026-12-17T11:20:33-04:00",
+   "duracaoSegundos": 2.7
   },
   "4307302": {
    "ibge": "4307302",
    "nome": "Erval Seco",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 6892,
+    "receitaRealizada": 44727700.85,
+    "despesaEmpenhada": 50397141.24,
+    "despesaLiquidada": 44256725.95,
+    "despesaPaga": 42699396.31,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4307302&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 22046392.99,
+     "percentualRclDeclarado": 43.87,
+     "rclAjustada": 50256429.62,
+     "limiteMaximoValor": 27138471.99,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 25781548.39,
+     "limiteAlertaValor": 24424624.79
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4307302&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:26-04:00",
-   "duracaoSegundos": 9.64
+   "coletadoEm": "2026-12-17T11:20:34-04:00",
+   "duracaoSegundos": 3.05
   },
   "4307401": {
    "ibge": "4307401",
    "nome": "Esmeralda",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 3264,
+    "receitaRealizada": 35496807.62,
+    "despesaEmpenhada": 41473112.69,
+    "despesaLiquidada": 35304863.58,
+    "despesaPaga": 34958993.02,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4307401&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 17398282.9,
+     "percentualRclDeclarado": 42.9,
+     "rclAjustada": 40559595.8,
+     "limiteMaximoValor": 21902181.73,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 20807072.64,
+     "limiteAlertaValor": 19711963.56
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4307401&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:46-04:00",
-   "duracaoSegundos": 20.35
+   "coletadoEm": "2026-12-17T11:20:36-04:00",
+   "duracaoSegundos": 3.12
   },
   "4307450": {
    "ibge": "4307450",
    "nome": "Esperança do Sul",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 3293,
+    "receitaRealizada": 33395229.01,
+    "despesaEmpenhada": 37059666.93,
+    "despesaLiquidada": 32508593.41,
+    "despesaPaga": 31796768.52,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4307450&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 15589467.51,
+     "percentualRclDeclarado": 40.67,
+     "rclAjustada": 38331816.39,
+     "limiteMaximoValor": 20699180.85,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 19664221.81,
+     "limiteAlertaValor": 18629262.77
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4307450&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:46-04:00",
-   "duracaoSegundos": 20.19
+   "coletadoEm": "2026-12-17T11:20:36-04:00",
+   "duracaoSegundos": 2.92
   },
   "4307500": {
    "ibge": "4307500",
    "nome": "Espumoso",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 15478,
+    "receitaRealizada": 104568212.39,
+    "despesaEmpenhada": 103361608.14,
+    "despesaLiquidada": 95789796.77,
+    "despesaPaga": 93349819.71,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4307500&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 45192829.43,
+     "percentualRclDeclarado": 45.53,
+     "rclAjustada": 99257544.34,
+     "limiteMaximoValor": 53599073.94,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 50919120.24,
+     "limiteAlertaValor": 48239166.55
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4307500&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:46-04:00",
-   "duracaoSegundos": 20.41
+   "coletadoEm": "2026-12-17T11:20:37-04:00",
+   "duracaoSegundos": 3.08
   },
   "4307559": {
    "ibge": "4307559",
    "nome": "Estação",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 5685,
+    "receitaRealizada": 50221280.53,
+    "despesaEmpenhada": 50597404.06,
+    "despesaLiquidada": 43635546.53,
+    "despesaPaga": 43033782.55,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4307559&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 19580602.37,
+     "percentualRclDeclarado": 42.56,
+     "rclAjustada": 46004836.75,
+     "limiteMaximoValor": 24842611.85,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 23600481.26,
+     "limiteAlertaValor": 22358350.67
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4307559&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:28:46-04:00",
-   "duracaoSegundos": 20.35
+   "coletadoEm": "2026-12-17T11:20:39-04:00",
+   "duracaoSegundos": 3.16
   },
   "4307609": {
    "ibge": "4307609",
@@ -7685,18 +8332,51 @@
    "ibge": "4307864",
    "nome": "Fagundes Varela",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2620,
+    "receitaRealizada": 38027414.46,
+    "despesaEmpenhada": 41810892.96,
+    "despesaLiquidada": 33307694.41,
+    "despesaPaga": 32550944.72,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4307864&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 12836230.14,
+     "percentualRclDeclarado": 37.48,
+     "rclAjustada": 34247842.67,
+     "limiteMaximoValor": 18493835.04,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 17569143.29,
+     "limiteAlertaValor": 16644451.54
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4307864&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:04-04:00",
-   "duracaoSegundos": 12.04
+   "coletadoEm": "2026-12-17T11:20:39-04:00",
+   "duracaoSegundos": 3.4
   },
   "4307906": {
    "ibge": "4307906",
@@ -7754,120 +8434,351 @@
    "ibge": "4308003",
    "nome": "Faxinal do Soturno",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 6846,
+    "receitaRealizada": 53034787.75,
+    "despesaEmpenhada": 54066946.99,
+    "despesaLiquidada": 42990516.18,
+    "despesaPaga": 42520556.2,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4308003&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 19043332.19,
+     "percentualRclDeclarado": 41.37,
+     "rclAjustada": 46030238.55,
+     "limiteMaximoValor": 24856328.82,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 23613512.38,
+     "limiteAlertaValor": 22370695.94
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4308003&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:04-04:00",
-   "duracaoSegundos": 11.26
+   "coletadoEm": "2026-12-17T11:20:40-04:00",
+   "duracaoSegundos": 3.09
   },
   "4308052": {
    "ibge": "4308052",
    "nome": "Faxinalzinho",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2572,
+    "receitaRealizada": 25951389.85,
+    "despesaEmpenhada": 30080852.98,
+    "despesaLiquidada": 27648803.55,
+    "despesaPaga": 25570625.56,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4308052&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 10711204.63,
+     "percentualRclDeclarado": 35.42,
+     "rclAjustada": 30242315.41,
+     "limiteMaximoValor": 16330850.32,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 15514307.8,
+     "limiteAlertaValor": 14697765.29
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4308052&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:04-04:00",
-   "duracaoSegundos": 10.7
+   "coletadoEm": "2026-12-17T11:20:42-04:00",
+   "duracaoSegundos": 2.8
   },
   "4308078": {
    "ibge": "4308078",
    "nome": "Fazenda Vilanova",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 4405,
+    "receitaRealizada": 42385298.65,
+    "despesaEmpenhada": 47419832.03,
+    "despesaLiquidada": 39858472.2,
+    "despesaPaga": 37872625.31,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4308078&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 18043714.81,
+     "percentualRclDeclarado": 41.22,
+     "rclAjustada": 43773249.33,
+     "limiteMaximoValor": 23637554.64,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 22455676.91,
+     "limiteAlertaValor": 21273799.18
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4308078&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:04-04:00",
-   "duracaoSegundos": 9.61
+   "coletadoEm": "2026-12-17T11:20:43-04:00",
+   "duracaoSegundos": 3.08
   },
   "4308102": {
    "ibge": "4308102",
    "nome": "Feliz",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 13994,
+    "receitaRealizada": 118855413.59,
+    "despesaEmpenhada": 110503618.17,
+    "despesaLiquidada": 87138845.97,
+    "despesaPaga": 86490920.06,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4308102&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 40560543.5,
+     "percentualRclDeclarado": 40.32,
+     "rclAjustada": 100607348.16,
+     "limiteMaximoValor": 54327968.01,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 51611569.61,
+     "limiteAlertaValor": 48895171.21
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4308102&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:13-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:20:43-04:00",
+   "duracaoSegundos": 2.79
   },
   "4308201": {
    "ibge": "4308201",
    "nome": "Flores da Cunha",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 32015,
+    "receitaRealizada": 243198861.54,
+    "despesaEmpenhada": 219397913.45,
+    "despesaLiquidada": 186720043.16,
+    "despesaPaga": 185799407.69,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4308201&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 90396114.22,
+     "percentualRclDeclarado": 41.75,
+     "rclAjustada": 216499213.35,
+     "limiteMaximoValor": 116909575.21,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 111064096.45,
+     "limiteAlertaValor": 105218617.69
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4308201&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:13-04:00",
-   "duracaoSegundos": 9.03
+   "coletadoEm": "2026-12-17T11:20:44-04:00",
+   "duracaoSegundos": 3.3
   },
   "4308250": {
    "ibge": "4308250",
    "nome": "Floriano Peixoto",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 1690,
+    "receitaRealizada": 29143310.32,
+    "despesaEmpenhada": 32192751.89,
+    "despesaLiquidada": 23725174.69,
+    "despesaPaga": 23467589.19,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4308250&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 10547467.13,
+     "percentualRclDeclarado": 34.54,
+     "rclAjustada": 30540632.01,
+     "limiteMaximoValor": 16491941.29,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 15667344.23,
+     "limiteAlertaValor": 14842747.16
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4308250&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:13-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:20:45-04:00",
+   "duracaoSegundos": 2.78
   },
   "4308300": {
    "ibge": "4308300",
    "nome": "Fontoura Xavier",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 9710,
+    "receitaRealizada": 70470456.55,
+    "despesaEmpenhada": 67576555.08,
+    "despesaLiquidada": 64401643.35,
+    "despesaPaga": 63466985.13,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4308300&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 29239979.47,
+     "percentualRclDeclarado": 46.98,
+     "rclAjustada": 62238010.7,
+     "limiteMaximoValor": 33608525.78,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 31928099.49,
+     "limiteAlertaValor": 30247673.2
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4308300&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:13-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:20:45-04:00",
+   "duracaoSegundos": 2.91
   },
   "4308409": {
    "ibge": "4308409",
@@ -8373,52 +9284,151 @@
    "ibge": "4309001",
    "nome": "Giruá",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 16273,
+    "receitaRealizada": 132115998.46,
+    "despesaEmpenhada": 133765424.11,
+    "despesaLiquidada": 115702407.77,
+    "despesaPaga": 114167384.05,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4309001&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 54311083.56,
+     "percentualRclDeclarado": 43.18,
+     "rclAjustada": 125763923.47,
+     "limiteMaximoValor": 67912518.67,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 64516892.74,
+     "limiteAlertaValor": 61121266.8
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4309001&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:35-04:00",
-   "duracaoSegundos": 10.92
+   "coletadoEm": "2026-12-17T11:20:46-04:00",
+   "duracaoSegundos": 3.44
   },
   "4309050": {
    "ibge": "4309050",
    "nome": "Glorinha",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 7851,
+    "receitaRealizada": 62856229.14,
+    "despesaEmpenhada": 71401093.68,
+    "despesaLiquidada": 55634936.6,
+    "despesaPaga": 54372043.82,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4309050&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 27547527.56,
+     "percentualRclDeclarado": 43.97,
+     "rclAjustada": 62648582.49,
+     "limiteMaximoValor": 33830234.54,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 32138722.81,
+     "limiteAlertaValor": 30447211.09
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4309050&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:35-04:00",
-   "duracaoSegundos": 10.67
+   "coletadoEm": "2026-12-17T11:20:47-04:00",
+   "duracaoSegundos": 3.06
   },
   "4309100": {
    "ibge": "4309100",
    "nome": "Gramado",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 41705,
+    "receitaRealizada": 484051753.69,
+    "despesaEmpenhada": 525471378.66,
+    "despesaLiquidada": 431690262.84,
+    "despesaPaga": 422549319.56,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4309100&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 231609300.61,
+     "percentualRclDeclarado": 41.69,
+     "rclAjustada": 555541851.76,
+     "limiteMaximoValor": 299992599.95,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 284992969.95,
+     "limiteAlertaValor": 269993339.96
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4309100&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:36-04:00",
-   "duracaoSegundos": 10.93
+   "coletadoEm": "2026-12-17T11:20:47-04:00",
+   "duracaoSegundos": 2.47
   },
   "4309126": {
    "ibge": "4309126",
@@ -8474,18 +9484,51 @@
    "ibge": "4309159",
    "nome": "Gramado Xavier",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 3350,
+    "receitaRealizada": 34604903.74,
+    "despesaEmpenhada": 29747641.26,
+    "despesaLiquidada": 27508708.78,
+    "despesaPaga": 26849778,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4309159&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 15333671.49,
+     "percentualRclDeclarado": 47.08,
+     "rclAjustada": 32570594.65,
+     "limiteMaximoValor": 17588121.11,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 16708715.05,
+     "limiteAlertaValor": 15829309
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4309159&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:29:35-04:00",
-   "duracaoSegundos": 10.43
+   "coletadoEm": "2026-12-17T11:20:48-04:00",
+   "duracaoSegundos": 2.55
   },
   "4309209": {
    "ibge": "4309209",
@@ -18648,69 +19691,218 @@
    "ibge": "4318002",
    "nome": "São Borja",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 61311,
+    "receitaRealizada": 357959595.73,
+    "despesaEmpenhada": 363592628,
+    "despesaLiquidada": 336495804.89,
+    "despesaPaga": 331428778.76,
+    "receitaCorrenteLiquida": 345176530.22,
+    "saude": {
+     "valorApurado": 43908380.18,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 24.72,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 50767171.1,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 27.6,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 33677155.59,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 79.28,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=4318002&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 154491787.26,
+     "percentualRclDeclarado": 46.31,
+     "rclAjustada": 333626413.87,
+     "limiteMaximoValor": 180158263.49,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 171150350.32,
+     "limiteAlertaValor": 162142437.14
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=4318002&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:14-04:00",
-   "duracaoSegundos": 9.49
+   "coletadoEm": "2026-12-17T11:20:57-04:00",
+   "duracaoSegundos": 1.53
   },
   "4318051": {
    "ibge": "4318051",
    "nome": "São Domingos do Sul",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2806,
+    "receitaRealizada": 27992188.27,
+    "despesaEmpenhada": 31018567.65,
+    "despesaLiquidada": 27455283.97,
+    "despesaPaga": 26829243.31,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4318051&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 10814935.53,
+     "percentualRclDeclarado": 34.55,
+     "rclAjustada": 31304306.4,
+     "limiteMaximoValor": 16904325.46,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 16059109.19,
+     "limiteAlertaValor": 15213892.91
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4318051&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:14-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:20:59-04:00",
+   "duracaoSegundos": 2.96
   },
   "4318101": {
    "ibge": "4318101",
    "nome": "São Francisco de Assis",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 17934,
+    "receitaRealizada": 104210031.51,
+    "despesaEmpenhada": 107965795.9,
+    "despesaLiquidada": 96489252.29,
+    "despesaPaga": 94551664.51,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4318101&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 48172960.6,
+     "percentualRclDeclarado": 49.16,
+     "rclAjustada": 98001722.95,
+     "limiteMaximoValor": 52920930.39,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 50274883.87,
+     "limiteAlertaValor": 47628837.35
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4318101&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:14-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-17T11:20:59-04:00",
+   "duracaoSegundos": 3.13
   },
   "4318200": {
    "ibge": "4318200",
    "nome": "São Francisco de Paula",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 22388,
+    "receitaRealizada": 153057958.67,
+    "despesaEmpenhada": 140536848.73,
+    "despesaLiquidada": 122527979.77,
+    "despesaPaga": 117994179.09,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4318200&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 66536617.41,
+     "percentualRclDeclarado": 45.38,
+     "rclAjustada": 146621338.37,
+     "limiteMaximoValor": 79175522.72,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 75216746.58,
+     "limiteAlertaValor": 71257970.45
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4318200&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:14-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:21:00-04:00",
+   "duracaoSegundos": 3.08
   },
   "4318309": {
    "ibge": "4318309",
@@ -19752,137 +20944,403 @@
    "ibge": "4319208",
    "nome": "São Nicolau",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 4,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 5243,
+    "receitaRealizada": 34572109.55,
+    "despesaEmpenhada": 34955678.53,
+    "despesaLiquidada": 34711837.97,
+    "despesaPaga": 33417527.22,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4319208&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 19055192.55,
+     "percentualRclDeclarado": 51.77,
+     "rclAjustada": 36808113.47,
+     "limiteMaximoValor": 19876381.27,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 18882562.21,
+     "limiteAlertaValor": 17888743.14
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4319208&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:42-04:00",
-   "duracaoSegundos": 11.85
+   "coletadoEm": "2026-12-17T11:21:01-04:00",
+   "duracaoSegundos": 3.54
   },
   "4319307": {
    "ibge": "4319307",
    "nome": "São Paulo das Missões",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 5943,
+    "receitaRealizada": 50327553.65,
+    "despesaEmpenhada": 50088701.74,
+    "despesaLiquidada": 45765085.12,
+    "despesaPaga": 45340445.35,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4319307&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 22574514.46,
+     "percentualRclDeclarado": 51.62,
+     "rclAjustada": 43731856.96,
+     "limiteMaximoValor": 23615202.76,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 22434442.62,
+     "limiteAlertaValor": 21253682.48
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4319307&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:43-04:00",
-   "duracaoSegundos": 11.76
+   "coletadoEm": "2026-12-17T11:21:02-04:00",
+   "duracaoSegundos": 2.5
   },
   "4319356": {
    "ibge": "4319356",
    "nome": "São Pedro da Serra",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 3618,
+    "receitaRealizada": 40758141.32,
+    "despesaEmpenhada": 36265951.17,
+    "despesaLiquidada": 27906576.57,
+    "despesaPaga": 27391868.54,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4319356&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 15771798.88,
+     "percentualRclDeclarado": 39.66,
+     "rclAjustada": 39763653.83,
+     "limiteMaximoValor": 21472373.07,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 20398754.42,
+     "limiteAlertaValor": 19325135.76
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4319356&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:42-04:00",
-   "duracaoSegundos": 10.58
+   "coletadoEm": "2026-12-17T11:21:02-04:00",
+   "duracaoSegundos": 2.35
   },
   "4319364": {
    "ibge": "4319364",
    "nome": "São Pedro das Missões",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 1790,
+    "receitaRealizada": 24332853.25,
+    "despesaEmpenhada": 26539841.19,
+    "despesaLiquidada": 26271008.43,
+    "despesaPaga": 25322519.5,
+    "receitaCorrenteLiquida": 28689640.06,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=4319364&no_anexo=RREO-Anexo%2014",
+    "saudeMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "educacaoMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "fundebMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 14563180.06,
+     "percentualRclDeclarado": 51.55,
+     "rclAjustada": 28249557.14,
+     "limiteMaximoValor": 15254760.86,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 14492022.82,
+     "limiteAlertaValor": 13729284.77
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=4319364&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:42-04:00",
-   "duracaoSegundos": 9.07
+   "coletadoEm": "2026-12-17T11:21:01-04:00",
+   "duracaoSegundos": 1.54
   },
   "4319372": {
    "ibge": "4319372",
    "nome": "São Pedro do Butiá",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 3142,
+    "receitaRealizada": 37518411.46,
+    "despesaEmpenhada": 38739536.7,
+    "despesaLiquidada": 34327008.19,
+    "despesaPaga": 33951129.37,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4319372&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 16319085.12,
+     "percentualRclDeclarado": 45.55,
+     "rclAjustada": 35824157.39,
+     "limiteMaximoValor": 19345044.99,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 18377792.74,
+     "limiteAlertaValor": 17410540.49
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4319372&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:51-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-17T11:21:04-04:00",
+   "duracaoSegundos": 3.24
   },
   "4319406": {
    "ibge": "4319406",
    "nome": "São Pedro do Sul",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 15863,
+    "receitaRealizada": 93392451.32,
+    "despesaEmpenhada": 89210510.58,
+    "despesaLiquidada": 79823882.49,
+    "despesaPaga": 78007427.21,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4319406&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 39967777.48,
+     "percentualRclDeclarado": 48.04,
+     "rclAjustada": 83189502.52,
+     "limiteMaximoValor": 44922331.36,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 42676214.79,
+     "limiteAlertaValor": 40430098.22
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4319406&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:52-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:21:04-04:00",
+   "duracaoSegundos": 2.65
   },
   "4319505": {
    "ibge": "4319505",
    "nome": "São Sebastião do Caí",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 24898,
+    "receitaRealizada": 168838288.88,
+    "despesaEmpenhada": 146529302.18,
+    "despesaLiquidada": 128379672.37,
+    "despesaPaga": 128033642.2,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4319505&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 65523562.53,
+     "percentualRclDeclarado": 44.98,
+     "rclAjustada": 145663801.53,
+     "limiteMaximoValor": 78658452.83,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 74725530.19,
+     "limiteAlertaValor": 70792607.55
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4319505&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:52-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:21:04-04:00",
+   "duracaoSegundos": 2.62
   },
   "4319604": {
    "ibge": "4319604",
    "nome": "São Sepé",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 21551,
+    "receitaRealizada": 140587148.59,
+    "despesaEmpenhada": 142866411.22,
+    "despesaLiquidada": 132598394.04,
+    "despesaPaga": 130871979.87,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4319604&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 64473039.53,
+     "percentualRclDeclarado": 49.63,
+     "rclAjustada": 129906631.38,
+     "limiteMaximoValor": 70149580.95,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 66642101.9,
+     "limiteAlertaValor": 63134622.86
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4319604&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:52-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:21:04-04:00",
+   "duracaoSegundos": 2.48
   },
   "4319703": {
    "ibge": "4319703",
@@ -20472,69 +21930,201 @@
    "ibge": "4320305",
    "nome": "Selbach",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 5222,
+    "receitaRealizada": 44030557.23,
+    "despesaEmpenhada": 41163903.99,
+    "despesaLiquidada": 38746281.52,
+    "despesaPaga": 37956729.02,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320305&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 18809986.53,
+     "percentualRclDeclarado": 45.04,
+     "rclAjustada": 41767334.46,
+     "limiteMaximoValor": 22554360.61,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 21426642.58,
+     "limiteAlertaValor": 20298924.55
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320305&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:32:47-04:00",
-   "duracaoSegundos": 11.02
+   "coletadoEm": "2026-12-17T11:20:49-04:00",
+   "duracaoSegundos": 3.13
   },
   "4320321": {
    "ibge": "4320321",
    "nome": "Senador Salgado Filho",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2725,
+    "receitaRealizada": 29032015.25,
+    "despesaEmpenhada": 30690120.8,
+    "despesaLiquidada": 26905497.33,
+    "despesaPaga": 26531230.88,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320321&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 14082887.53,
+     "percentualRclDeclarado": 43.99,
+     "rclAjustada": 32012206.66,
+     "limiteMaximoValor": 17286591.6,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 16422262.02,
+     "limiteAlertaValor": 15557932.44
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320321&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:32:47-04:00",
-   "duracaoSegundos": 11.05
+   "coletadoEm": "2026-12-17T11:20:51-04:00",
+   "duracaoSegundos": 3.86
   },
   "4320354": {
    "ibge": "4320354",
    "nome": "Sentinela do Sul",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 5424,
+    "receitaRealizada": 32486655.39,
+    "despesaEmpenhada": 40178553.91,
+    "despesaLiquidada": 33140550.17,
+    "despesaPaga": 32465777.5,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320354&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 17200978.27,
+     "percentualRclDeclarado": 46.21,
+     "rclAjustada": 37226802.78,
+     "limiteMaximoValor": 20102473.5,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 19097349.83,
+     "limiteAlertaValor": 18092226.15
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320354&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:32:47-04:00",
-   "duracaoSegundos": 10.55
+   "coletadoEm": "2026-12-17T11:20:50-04:00",
+   "duracaoSegundos": 3.01
   },
   "4320404": {
    "ibge": "4320404",
    "nome": "Serafina Corrêa",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 17407,
+    "receitaRealizada": 145942892.64,
+    "despesaEmpenhada": 132663863.43,
+    "despesaLiquidada": 115210370.4,
+    "despesaPaga": 113280362.01,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320404&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 58820755.14,
+     "percentualRclDeclarado": 49.02,
+     "rclAjustada": 119987198.69,
+     "limiteMaximoValor": 64793087.29,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 61553432.93,
+     "limiteAlertaValor": 58313778.56
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320404&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:32:47-04:00",
-   "duracaoSegundos": 10.15
+   "coletadoEm": "2026-12-17T11:20:51-04:00",
+   "duracaoSegundos": 3.07
   },
   "4320453": {
    "ibge": "4320453",
@@ -20590,137 +22180,403 @@
    "ibge": "4320503",
    "nome": "Sertão",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 5630,
+    "receitaRealizada": 42432239.86,
+    "despesaEmpenhada": 46034102.14,
+    "despesaLiquidada": 40887795.13,
+    "despesaPaga": 40457606.25,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320503&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 18799894.13,
+     "percentualRclDeclarado": 39.41,
+     "rclAjustada": 47700433.12,
+     "limiteMaximoValor": 25758233.88,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 24470322.19,
+     "limiteAlertaValor": 23182410.49
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320503&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:32:56-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-17T11:20:52-04:00",
+   "duracaoSegundos": 3.07
   },
   "4320552": {
    "ibge": "4320552",
    "nome": "Sertão Santana",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 5989,
+    "receitaRealizada": 45865251.11,
+    "despesaEmpenhada": 39973572.59,
+    "despesaLiquidada": 37101601.06,
+    "despesaPaga": 35220582.17,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320552&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 20013185.97,
+     "percentualRclDeclarado": 48.03,
+     "rclAjustada": 41672346.36,
+     "limiteMaximoValor": 22503067.03,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 21377913.68,
+     "limiteAlertaValor": 20252760.33
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320552&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:32:56-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:20:53-04:00",
+   "duracaoSegundos": 3.09
   },
   "4320578": {
    "ibge": "4320578",
    "nome": "Sete de Setembro",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 1881,
+    "receitaRealizada": 30299866.48,
+    "despesaEmpenhada": 27803861.37,
+    "despesaLiquidada": 25631370.94,
+    "despesaPaga": 25004951.59,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320578&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 13733881.57,
+     "percentualRclDeclarado": 50.99,
+     "rclAjustada": 26933350.45,
+     "limiteMaximoValor": 14544009.24,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 13816808.78,
+     "limiteAlertaValor": 13089608.32
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320578&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:32:56-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-17T11:20:54-04:00",
+   "duracaoSegundos": 3.27
   },
   "4320602": {
    "ibge": "4320602",
    "nome": "Severiano de Almeida",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 3463,
+    "receitaRealizada": 35509903.85,
+    "despesaEmpenhada": 40180651.16,
+    "despesaLiquidada": 35426169.45,
+    "despesaPaga": 34314170.94,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320602&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 14697962.99,
+     "percentualRclDeclarado": 38.51,
+     "rclAjustada": 38167211.52,
+     "limiteMaximoValor": 20610294.22,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 19579779.51,
+     "limiteAlertaValor": 18549264.8
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320602&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:32:56-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-17T11:20:54-04:00",
+   "duracaoSegundos": 2.71
   },
   "4320651": {
    "ibge": "4320651",
    "nome": "Silveira Martins",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 2056,
+    "receitaRealizada": 32680239.67,
+    "despesaEmpenhada": 28624232.85,
+    "despesaLiquidada": 26590122.73,
+    "despesaPaga": 26219725.46,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320651&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 14705089.65,
+     "percentualRclDeclarado": 48.63,
+     "rclAjustada": 30241655.14,
+     "limiteMaximoValor": 16330493.78,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 15513969.09,
+     "limiteAlertaValor": 14697444.4
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320651&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:05-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-17T11:20:56-04:00",
+   "duracaoSegundos": 3.42
   },
   "4320677": {
    "ibge": "4320677",
    "nome": "Sinimbu",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 8685,
+    "receitaRealizada": 61245395.04,
+    "despesaEmpenhada": 65711695.92,
+    "despesaLiquidada": 60926770.79,
+    "despesaPaga": 56372345.14,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320677&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 28216417.09,
+     "percentualRclDeclarado": 46.35,
+     "rclAjustada": 60882975.81,
+     "limiteMaximoValor": 32876806.94,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 31232966.59,
+     "limiteAlertaValor": 29589126.25
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320677&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:05-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-17T11:20:56-04:00",
+   "duracaoSegundos": 3.01
   },
   "4320701": {
    "ibge": "4320701",
    "nome": "Sobradinho",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 14512,
+    "receitaRealizada": 94818733.27,
+    "despesaEmpenhada": 93031407.1,
+    "despesaLiquidada": 79708285.57,
+    "despesaPaga": 76607575.52,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4320701&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 41845720.13,
+     "percentualRclDeclarado": 50.98,
+     "rclAjustada": 82081724.09,
+     "limiteMaximoValor": 44324131.01,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 42107924.46,
+     "limiteAlertaValor": 39891717.91
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4320701&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:05-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:20:57-04:00",
+   "duracaoSegundos": 2.86
   },
   "4320800": {
    "ibge": "4320800",
    "nome": "Soledade",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 30939,
+    "receitaRealizada": 181092825.7,
+    "despesaEmpenhada": 176553809.38,
+    "despesaLiquidada": 164772358.77,
+    "despesaPaga": 160800769.2,
+    "receitaCorrenteLiquida": 173095545.25,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&id_ente=4320800&no_anexo=RREO-Anexo%2014",
+    "saudeMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "educacaoMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre",
+    "fundebMotivo": "a linha não consta no Anexo 14 entregue pelo município neste bimestre"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "2º quadrimestre",
+    "periodicidade": "Q",
+    "demonstrativo": "RGF",
+    "pessoal": {
+     "despesaTotal12Meses": 71238412.16,
+     "percentualRclDeclarado": 42.84,
+     "rclAjustada": 166296745.3,
+     "limiteMaximoValor": 89800242.46,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 85310230.34,
+     "limiteAlertaValor": 80820218.21
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=4320800&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:33:05-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-17T11:20:56-04:00",
+   "duracaoSegundos": 2.28
   },
   "4320859": {
    "ibge": "4320859",
@@ -21732,18 +23588,51 @@
    "ibge": "4321808",
    "nome": "Três de Maio",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 25466,
+    "receitaRealizada": 151595188.47,
+    "despesaEmpenhada": 170594291.78,
+    "despesaLiquidada": 150675156.74,
+    "despesaPaga": 148926950.15,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4321808&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 66496561.85,
+     "percentualRclDeclarado": 45.08,
+     "rclAjustada": 147523774.71,
+     "limiteMaximoValor": 79662838.34,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 75679696.42,
+     "limiteAlertaValor": 71696554.51
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4321808&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:34:47-04:00",
-   "duracaoSegundos": 11.52
+   "coletadoEm": "2026-12-17T11:21:07-04:00",
+   "duracaoSegundos": 2.57
   },
   "4321832": {
    "ibge": "4321832",
@@ -21849,18 +23738,51 @@
    "ibge": "4321907",
    "nome": "Três Passos",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 26304,
+    "receitaRealizada": 177481200.4,
+    "despesaEmpenhada": 189600937.94,
+    "despesaLiquidada": 165248565.58,
+    "despesaPaga": 161795737.91,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4321907&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 76351918.74,
+     "percentualRclDeclarado": 48.05,
+     "rclAjustada": 158891667.6,
+     "limiteMaximoValor": 85801500.5,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 81511425.48,
+     "limiteAlertaValor": 77221350.45
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4321907&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:34:47-04:00",
-   "duracaoSegundos": 11.73
+   "coletadoEm": "2026-12-17T11:21:07-04:00",
+   "duracaoSegundos": 2.81
   },
   "4321956": {
    "ibge": "4321956",
@@ -21966,35 +23888,101 @@
    "ibge": "4322103",
    "nome": "Tucunduva",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 5,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 5646,
+    "receitaRealizada": 42520469.69,
+    "despesaEmpenhada": 41001636.84,
+    "despesaLiquidada": 38984982.48,
+    "despesaPaga": 38421737.49,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4322103&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 18615785.16,
+     "percentualRclDeclarado": 48.25,
+     "rclAjustada": 38585882.73,
+     "limiteMaximoValor": 20836376.67,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 19794557.84,
+     "limiteAlertaValor": 18752739
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4322103&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:34:48-04:00",
-   "duracaoSegundos": 10.62
+   "coletadoEm": "2026-12-17T11:21:07-04:00",
+   "duracaoSegundos": 2.93
   },
   "4322152": {
    "ibge": "4322152",
    "nome": "Tunas",
    "uf": "RS",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&i)",
+   "status": "entregue_parcial",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue_parcial",
+    "exercicio": 2026,
+    "bimestre": 4,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 01",
+    "populacaoSiconfi": 3732,
+    "receitaRealizada": 29681933.17,
+    "despesaEmpenhada": 27535910.39,
+    "despesaLiquidada": 26657125.68,
+    "despesaPaga": 25889331.68,
+    "receitaCorrenteLiquida": null,
+    "saude": null,
+    "educacao": null,
+    "fundeb": null,
+    "motivoParcial": "o RREO Simplificado deste bimestre não traz o Anexo 14 (saúde/educação/FUNDEB só no fechamento semestral)",
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4322152&no_anexo=RREO-Anexo%2001"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2026,
+    "periodo": "1º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 13694749.96,
+     "percentualRclDeclarado": 38.36,
+     "rclAjustada": 35697477.38,
+     "limiteMaximoValor": 19276637.79,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 18312805.9,
+     "limiteAlertaValor": 17348974.01
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4322152&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-16T15:34:47-04:00",
-   "duracaoSegundos": 9.99
+   "coletadoEm": "2026-12-17T11:21:08-04:00",
+   "duracaoSegundos": 3.88
   },
   "4322186": {
    "ibge": "4322186",
