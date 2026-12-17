@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-15T19:08:36-04:00",
+ "geradoEm": "2026-12-16T21:42:36-04:00",
  "ano": 2026,
  "fuso": "America/Campo_Grande",
  "fonte": "Portal Nacional de Contratações Públicas (PNCP), API de consulta",
@@ -165,14 +165,113 @@
    "falta": "resultados (fornecedor) lidos em 249 de 915 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "AM": {
-   "status": "não coletado",
+   "status": "coletado",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "listagemCompleta": true,
+   "periodo": {
+    "de": "20260101",
+    "ate": "20261216"
+   },
+   "coletadoEm": "2026-12-16T21:20:41-04:00",
+   "paginasLidasNestaRodada": 199,
+   "registrosLidosNestaRodada": 9266,
+   "registrosSoResumoNestaRodada": 1708,
+   "totalDeclaradoPncpPorMesModalidade": {
+    "2026-12-9": 85,
+    "2026-12-8": 308,
+    "2026-11-9": 230,
+    "2026-10-8": 814,
+    "2026-11-8": 671,
+    "2026-10-9": 263,
+    "2026-09-9": 250,
+    "2026-09-8": 810,
+    "2026-08-9": 209,
+    "2026-08-8": 605,
+    "2026-07-9": 211,
+    "2026-07-8": 736,
+    "2026-06-9": 193,
+    "2026-06-8": 509,
+    "2026-05-9": 222,
+    "2026-05-8": 458,
+    "2026-04-9": 256,
+    "2026-04-8": 612,
+    "2026-03-9": 216,
+    "2026-03-8": 627,
+    "2026-02-9": 145,
+    "2026-02-8": 423,
+    "2026-01-8": 217,
+    "2026-01-9": 196
+   },
+   "meses": {
+    "esperados": 24,
+    "completos": 24,
+    "faltantes": []
+   },
+   "comprasGravadas": 7558,
+   "resultados": {
+    "homologadas": 6197,
+    "comFornecedorLido": 389,
+    "lidasNestaRodada": 389,
+    "errosNestaRodada": 11,
+    "pisoValorHomologado": 5000
+   },
+   "falta": "resultados (fornecedor) lidos em 389 de 6197 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "BA": {
-   "status": "não coletado",
+   "status": "parcial",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "listagemCompleta": false,
+   "periodo": {
+    "de": "20260101",
+    "ate": "20261216"
+   },
+   "coletadoEm": "2026-12-16T21:42:36-04:00",
+   "paginasLidasNestaRodada": 303,
+   "registrosLidosNestaRodada": 14858,
+   "registrosSoResumoNestaRodada": 1604,
+   "totalDeclaradoPncpPorMesModalidade": {
+    "2026-12-9": 627,
+    "2026-12-8": 1702,
+    "2026-11-9": 967,
+    "2026-11-8": 3106,
+    "2026-10-8": 3586,
+    "2026-10-9": 1095,
+    "2026-09-9": 1575,
+    "2026-08-8": 3683,
+    "2026-09-8": 3466
+   },
+   "meses": {
+    "esperados": 24,
+    "completos": 7,
+    "faltantes": [
+     "2026-01-8",
+     "2026-01-9",
+     "2026-02-8",
+     "2026-02-9",
+     "2026-03-8",
+     "2026-03-9",
+     "2026-04-8",
+     "2026-04-9",
+     "2026-05-8",
+     "2026-05-9",
+     "2026-06-8",
+     "2026-06-9",
+     "2026-07-8",
+     "2026-07-9",
+     "2026-08-8",
+     "2026-08-9",
+     "2026-09-8"
+    ]
+   },
+   "comprasGravadas": 13254,
+   "resultados": {
+    "homologadas": 6466,
+    "comFornecedorLido": 0,
+    "lidasNestaRodada": 0,
+    "errosNestaRodada": 0,
+    "pisoValorHomologado": 5000
+   },
+   "falta": "listagem incompleta: faltam 17 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-08-8: tempo da rodada esgotado antes de terminar a listagem; 2026-08-9: tempo da rodada esgotado, fica para a próxima; 2026-07-8: tempo da rodada esgotado, fica para a próxima; 2026-07-9: tempo da rodada esgotado, fica para a próxima; resultados (fornecedor) lidos em 0 de 6466 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "CE": {
    "status": "não coletado",
