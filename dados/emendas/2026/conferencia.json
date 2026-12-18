@@ -1,22 +1,22 @@
 {
  "ano": 2026,
- "coletadoEm": "2026-12-17T10:09:53-04:00",
+ "coletadoEm": "2026-12-18T09:45:33-04:00",
  "fonte": "Portal da Transparência (CGU), download em massa de emendas parlamentares",
  "metodo": "recomputação linha a linha do arquivo oficial: soma bruta das linhas do ano confrontada com a soma do que foi gravado por autor, etapa a etapa, sem tolerância (centavo conta)",
- "linhasEmendasDoAno": 6226,
- "codigosDeEmendaDistintos": 6226,
+ "linhasEmendasDoAno": 6246,
+ "codigosDeEmendaDistintos": 6246,
  "somaBrutaFonte": {
-  "empenhado": "43929122088.51",
-  "liquidado": "32671408209.11",
-  "pago": "31994021599.41",
+  "empenhado": "44008088340.16",
+  "liquidado": "32929623305.20",
+  "pago": "32252504480.54",
   "restosInscritos": "0.00",
   "restosCancelados": "0.00",
   "restosPagos": "0.00"
  },
  "somaGravadaPorAutor": {
-  "empenhado": "43929122088.51",
-  "liquidado": "32671408209.11",
-  "pago": "31994021599.41",
+  "empenhado": "44008088340.16",
+  "liquidado": "32929623305.20",
+  "pago": "32252504480.54",
   "restosInscritos": "0.00",
   "restosCancelados": "0.00",
   "restosPagos": "0.00"
@@ -33,9 +33,9 @@
  "totalDeclaradoStatus": "nao_verificado",
  "totalDeclaradoMotivo": "o arquivo de download em massa da CGU não traz total declarado para confrontar; a conferência é a recomputação linha a linha",
  "favorecidos": {
-  "linhasPagamentosNoAno": 104021,
-  "somaBrutaFonte": "43088606170.52",
-  "somaGravada": "43088606170.52",
+  "linhasPagamentosNoAno": 105067,
+  "somaBrutaFonte": "43429468787.50",
+  "somaGravada": "43429468787.50",
   "diferenca": "0.00"
  },
  "observacoes": {
