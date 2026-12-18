@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-17T19:35:03-04:00",
+ "geradoEm": "2026-12-18T19:31:34-04:00",
  "ano": 2026,
  "fuso": "America/Campo_Grande",
  "fonte": "Portal Nacional de Contratações Públicas (PNCP), API de consulta",
@@ -330,9 +330,57 @@
    "falta": "listagem incompleta: faltam 7 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-03-8: tempo da rodada esgotado antes de terminar a listagem; 2026-03-9: tempo da rodada esgotado, fica para a próxima; 2026-02-8: tempo da rodada esgotado, fica para a próxima; 2026-02-9: tempo da rodada esgotado, fica para a próxima; resultados (fornecedor) lidos em 0 de 21472 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "DF": {
-   "status": "não coletado",
+   "status": "coletado",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "listagemCompleta": true,
+   "periodo": {
+    "de": "20260101",
+    "ate": "20261218"
+   },
+   "coletadoEm": "2026-12-18T19:31:33-04:00",
+   "paginasLidasNestaRodada": 386,
+   "registrosLidosNestaRodada": 18581,
+   "registrosSoResumoNestaRodada": 7176,
+   "totalDeclaradoPncpPorMesModalidade": {
+    "2026-12-8": 395,
+    "2026-12-9": 432,
+    "2026-11-8": 786,
+    "2026-11-9": 977,
+    "2026-10-8": 707,
+    "2026-10-9": 896,
+    "2026-09-8": 640,
+    "2026-08-8": 637,
+    "2026-09-9": 1015,
+    "2026-08-9": 803,
+    "2026-07-8": 639,
+    "2026-07-9": 751,
+    "2026-06-8": 582,
+    "2026-05-8": 653,
+    "2026-06-9": 718,
+    "2026-04-8": 523,
+    "2026-05-9": 805,
+    "2026-04-9": 851,
+    "2026-03-8": 670,
+    "2026-02-8": 406,
+    "2026-03-9": 906,
+    "2026-02-9": 470,
+    "2026-01-9": 566,
+    "2026-01-8": 2753
+   },
+   "meses": {
+    "esperados": 24,
+    "completos": 24,
+    "faltantes": []
+   },
+   "comprasGravadas": 11405,
+   "resultados": {
+    "homologadas": 9090,
+    "comFornecedorLido": 0,
+    "lidasNestaRodada": 0,
+    "errosNestaRodada": 0,
+    "pisoValorHomologado": 5000
+   },
+   "falta": "resultados (fornecedor) lidos em 0 de 9090 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "ES": {
    "status": "não coletado",

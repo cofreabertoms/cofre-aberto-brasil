@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-12-17T19:35:03-04:00",
+ "geradoEm": "2026-12-18T19:31:34-04:00",
  "fuso": "America/Campo_Grande",
  "ano": 2026,
- "coletaAte": "2026-12-17",
+ "coletaAte": "2026-12-18",
  "fonte": "PNCP (Portal Nacional de Contratações Públicas); sanções: Portal da Transparência (CGU) — CEIS/CNEP",
  "metodo": {
   "tetos2026": {
@@ -21,9 +21,9 @@
   "sancionadaOutroEnteMin": 50000.0,
   "nota": "Sinal de atenção por regra objetiva, nunca acusação. Cobertura parcial declarada em cobertura.json; ausência de alerta em UF não coletada é 'não verificado'."
  },
- "comprasAnalisadas": 55240,
+ "comprasAnalisadas": 66645,
  "detectadosPorRegra": {
-  "dispensa_acima_teto": 244,
+  "dispensa_acima_teto": 254,
   "fracionamento": 12,
   "sancionada": 2,
   "inexigibilidade_serie": 15
@@ -67,9 +67,9 @@
    "falta": "listagem incompleta: faltam 7 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-03-8: tempo da rodada esgotado antes de terminar a listagem; 2026-03-9: tempo da rodada esgotado, fica para a próxima; 2026-02-8: tempo da rodada esgotado, fica para a próxima; 2026-02-9: tempo da rodada esgotado, fica para a próxima; resultados (fornecedor) lidos em 0 de 21472 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "DF": {
-   "status": "não coletado",
+   "status": "coletado",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "falta": "resultados (fornecedor) lidos em 0 de 9090 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "ES": {
    "status": "não coletado",
@@ -302,6 +302,35 @@
    ],
    "quantidade": 5,
    "orgaosDistintos": 5
+  },
+  {
+   "id": "853e7885ad3b",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "INSTITUTO CHICO MENDES DE CONSERVACAO DA BIODIVERSIDADE",
+   "cnpjOrgao": "08829974003886",
+   "municipio": "Brasília",
+   "uf": "DF",
+   "esfera": "F",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 41454600.0,
+   "data": "2026-07-02",
+   "periodo": null,
+   "objeto": "Contratação de empresa especializada na prestação de serviços continuados de coleta, transporte, tratamento e destinação final ambientalmente adequada de Resíduos de Serviços de Saúde (RSS), abrangendo resíduos classificados nos subgrupos A1 e A4 e nos grupos B, D e E, gerados pela Base Avançada CMA",
+   "link": "https://pncp.gov.br/app/editais/08829974003886/2026/12",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 41.454.600,00 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 41454600.0,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
   },
   {
    "id": "1e7164cbfb16",
@@ -3147,35 +3176,6 @@
    "valorEstimado": 296900.0,
    "valorHomologado": null,
    "valorUsado": "estimado"
-  },
-  {
-   "id": "d9d1c082ad48",
-   "regra": "dispensa_acima_teto",
-   "rotulo": "Dispensa por valor acima do teto",
-   "forca": "forte",
-   "orgao": "CONSORCIO PUBLICO DE MANEJO DOS RESIDUOS SOLIDOS DO SERTAO DE INHAMUNS",
-   "cnpjOrgao": "36310843000131",
-   "municipio": "Parambu",
-   "uf": "CE",
-   "esfera": "N",
-   "fornecedor": {
-    "nome": "não verificado (resultado ainda não lido)",
-    "cnpj": null,
-    "pessoaFisica": false
-   },
-   "valor": 292800.0,
-   "data": "2026-05-21",
-   "periodo": null,
-   "objeto": "Contratação de empresa especializada para a prestação de serviços técnicos de desenvolvimento, manutenção evolutiva e corretiva de portal de conteúdos institucionais, bem como a criação de peças publicitárias e materiais de comunicação, incluindo a anális",
-   "link": "https://pncp.gov.br/app/editais/36310843000131/2026/3",
-   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Dispensa por valor de R$ 292.800,00 (homologado), igual ou acima do teto de R$ 130.984,22 (dobro do art. 75, §2º, consórcio público). Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
-   "exemplos": [],
-   "teto": 130984.22,
-   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
-   "valorEstimado": 355200.0,
-   "valorHomologado": 292800.0,
-   "valorUsado": "homologado"
   },
   {
    "id": "79479159c6df",
