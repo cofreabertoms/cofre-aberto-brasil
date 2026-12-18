@@ -39,14 +39,14 @@
   "Fernando de Noronha (PE) consta na lista do IBGE e foi mantido; é distrito estadual, sem prefeito/câmara eleitos — eleitos ficam 'não verificado' com motivo"
  ],
  "projecaoColetaSiconfi": {
-  "medidoEm": "2026-12-18T12:15:45-04:00",
-  "amostraMunicipios": 610,
+  "medidoEm": "2026-12-18T12:29:16-04:00",
+  "amostraMunicipios": 6,
   "threads": 4,
-  "segundosPorMunicipioMedia": 7.34,
-  "segundosParedePorMunicipio": 1.94,
-  "estimativaBrasilInteiroMinutos": 180,
-  "municipiosPorRodada50MinMedido": 1542,
-  "municipiosPorRodadaRecomendado": 771,
+  "segundosPorMunicipioMedia": 3.65,
+  "segundosParedePorMunicipio": 2.67,
+  "estimativaBrasilInteiroMinutos": 248,
+  "municipiosPorRodada50MinMedido": 1122,
+  "municipiosPorRodadaRecomendado": 561,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -74,38 +74,48 @@
    },
    {
     "ufs": [
-     "PR",
-     "SC"
+     "PR"
     ],
-    "municipios": 694
+    "municipios": 399
    },
    {
     "ufs": [
-     "GO",
+     "SC",
+     "GO"
+    ],
+    "municipios": 541
+   },
+   {
+    "ufs": [
      "PI",
      "PB"
     ],
-    "municipios": 693
+    "municipios": 447
    },
    {
     "ufs": [
      "MA",
-     "PE",
-     "CE",
-     "RN"
+     "PE"
     ],
-    "municipios": 753
+    "municipios": 402
    },
    {
     "ufs": [
-     "PA",
+     "CE",
+     "RN",
+     "PA"
+    ],
+    "municipios": 495
+   },
+   {
+    "ufs": [
      "MT",
      "TO",
      "AL",
      "RJ",
      "MS"
     ],
-    "municipios": 698
+    "municipios": 554
    },
    {
     "ufs": [

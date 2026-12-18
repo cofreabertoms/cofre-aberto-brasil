@@ -1,10 +1,10 @@
 {
- "geradoEm": "2026-12-18T12:15:45-04:00",
+ "geradoEm": "2026-12-18T12:29:16-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "totalMunicipios": 5570,
  "tentados": 5570,
- "comEntregaRreo": 5177,
- "comEntregaRgf": 5184,
+ "comEntregaRreo": 5182,
+ "comEntregaRgf": 5189,
  "aguardandoRodizio": 0,
  "definicao": "com entrega = RREO (completo ou simplificado) encontrado no SICONFI no período mais recente consultado; aguardando rodízio = ainda não tentado nesta base, nunca zero",
  "porUf": {
@@ -195,9 +195,9 @@
   "SE": {
    "municipios": 75,
    "tentados": 75,
-   "comEntregaRreo": 70,
-   "comEntregaRgf": 70,
-   "semEntrega": 5,
+   "comEntregaRreo": 75,
+   "comEntregaRgf": 75,
+   "semEntrega": 0,
    "aguardandoRodizio": 0
   },
   "SP": {
@@ -2921,41 +2921,6 @@
    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
   },
   {
-   "ibge": "2805505",
-   "nome": "Poço Verde",
-   "uf": "SE",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
-  },
-  {
-   "ibge": "2805703",
-   "nome": "Propriá",
-   "uf": "SE",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
-  },
-  {
-   "ibge": "2805802",
-   "nome": "Riachão do Dantas",
-   "uf": "SE",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
-  },
-  {
-   "ibge": "2806008",
-   "nome": "Ribeirópolis",
-   "uf": "SE",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
-  },
-  {
-   "ibge": "2806107",
-   "nome": "Rosário do Catete",
-   "uf": "SE",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
-  },
-  {
    "ibge": "1702158",
    "nome": "Araguanã",
    "uf": "TO",
@@ -2971,14 +2936,14 @@
   }
  ],
  "projecao": {
-  "medidoEm": "2026-12-18T12:15:45-04:00",
-  "amostraMunicipios": 610,
+  "medidoEm": "2026-12-18T12:29:16-04:00",
+  "amostraMunicipios": 6,
   "threads": 4,
-  "segundosPorMunicipioMedia": 7.34,
-  "segundosParedePorMunicipio": 1.94,
-  "estimativaBrasilInteiroMinutos": 180,
-  "municipiosPorRodada50MinMedido": 1542,
-  "municipiosPorRodadaRecomendado": 771,
+  "segundosPorMunicipioMedia": 3.65,
+  "segundosParedePorMunicipio": 2.67,
+  "estimativaBrasilInteiroMinutos": 248,
+  "municipiosPorRodada50MinMedido": 1122,
+  "municipiosPorRodadaRecomendado": 561,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -3006,38 +2971,48 @@
    },
    {
     "ufs": [
-     "PR",
-     "SC"
+     "PR"
     ],
-    "municipios": 694
+    "municipios": 399
    },
    {
     "ufs": [
-     "GO",
+     "SC",
+     "GO"
+    ],
+    "municipios": 541
+   },
+   {
+    "ufs": [
      "PI",
      "PB"
     ],
-    "municipios": 693
+    "municipios": 447
    },
    {
     "ufs": [
      "MA",
-     "PE",
-     "CE",
-     "RN"
+     "PE"
     ],
-    "municipios": 753
+    "municipios": 402
    },
    {
     "ufs": [
-     "PA",
+     "CE",
+     "RN",
+     "PA"
+    ],
+    "municipios": 495
+   },
+   {
+    "ufs": [
      "MT",
      "TO",
      "AL",
      "RJ",
      "MS"
     ],
-    "municipios": 698
+    "municipios": 554
    },
    {
     "ufs": [
