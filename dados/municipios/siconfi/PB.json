@@ -1,6 +1,6 @@
 {
  "uf": "PB",
- "coletadoEm": "2026-12-17T12:21:17-04:00",
+ "coletadoEm": "2026-12-18T12:03:39-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "municipios": {
   "2500106": {
@@ -328,7 +328,7 @@
    "nome": "Alcantil",
    "uf": "PB",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -337,15 +337,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:48-04:00",
-   "duracaoSegundos": 9.56
+   "coletadoEm": "2026-12-18T12:02:53-04:00",
+   "duracaoSegundos": 9.16
   },
   "2500577": {
    "ibge": "2500577",
    "nome": "Algodão de Jandaíra",
    "uf": "PB",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -354,8 +354,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:49-04:00",
-   "duracaoSegundos": 9.5
+   "coletadoEm": "2026-12-18T12:02:53-04:00",
+   "duracaoSegundos": 9.18
   },
   "2500601": {
    "ibge": "2500601",
@@ -371,8 +371,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:48-04:00",
-   "duracaoSegundos": 9.12
+   "coletadoEm": "2026-12-18T12:02:53-04:00",
+   "duracaoSegundos": 9.18
   },
   "2500700": {
    "ibge": "2500700",
@@ -438,8 +438,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:49-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-18T12:02:53-04:00",
+   "duracaoSegundos": 9.17
   },
   "2500775": {
    "ibge": "2500775",
@@ -1473,7 +1473,7 @@
    "nome": "Belém do Brejo do Cruz",
    "uf": "PB",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -1482,15 +1482,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:14-04:00",
-   "duracaoSegundos": 10.29
+   "coletadoEm": "2026-12-18T12:03:02-04:00",
+   "duracaoSegundos": 9.17
   },
   "2502052": {
    "ibge": "2502052",
    "nome": "Bernardino Batista",
    "uf": "PB",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -1499,8 +1499,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:18-04:00",
-   "duracaoSegundos": 13.99
+   "coletadoEm": "2026-12-18T12:03:02-04:00",
+   "duracaoSegundos": 9.17
   },
   "2502102": {
    "ibge": "2502102",
@@ -1516,8 +1516,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:16-04:00",
-   "duracaoSegundos": 9.07
+   "coletadoEm": "2026-12-18T12:03:02-04:00",
+   "duracaoSegundos": 9.21
   },
   "2502151": {
    "ibge": "2502151",
@@ -1533,8 +1533,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:16-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:03:02-04:00",
+   "duracaoSegundos": 9.16
   },
   "2502201": {
    "ibge": "2502201",
@@ -1550,8 +1550,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:23-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:03:11-04:00",
+   "duracaoSegundos": 9.18
   },
   "2502300": {
    "ibge": "2502300",
@@ -1567,8 +1567,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:25-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:03:11-04:00",
+   "duracaoSegundos": 9.18
   },
   "2502409": {
    "ibge": "2502409",
@@ -1584,8 +1584,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:25-04:00",
-   "duracaoSegundos": 9.07
+   "coletadoEm": "2026-12-18T12:03:11-04:00",
+   "duracaoSegundos": 9.18
   },
   "2502508": {
    "ibge": "2502508",
@@ -1601,8 +1601,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:27-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:03:11-04:00",
+   "duracaoSegundos": 9.21
   },
   "2502607": {
    "ibge": "2502607",
@@ -1738,7 +1738,7 @@
    "nome": "Brejo do Cruz",
    "uf": "PB",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -1747,15 +1747,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:44-04:00",
-   "duracaoSegundos": 19.13
+   "coletadoEm": "2026-12-18T12:03:20-04:00",
+   "duracaoSegundos": 9.16
   },
   "2502904": {
    "ibge": "2502904",
    "nome": "Brejo dos Santos",
    "uf": "PB",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -1764,8 +1764,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:37-04:00",
-   "duracaoSegundos": 12.39
+   "coletadoEm": "2026-12-18T12:03:20-04:00",
+   "duracaoSegundos": 9.17
   },
   "2503001": {
    "ibge": "2503001",
@@ -1848,8 +1848,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:40-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-18T12:03:20-04:00",
+   "duracaoSegundos": 9.16
   },
   "2503209": {
    "ibge": "2503209",
@@ -1865,8 +1865,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:45-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:03:20-04:00",
+   "duracaoSegundos": 9.18
   },
   "2503308": {
    "ibge": "2503308",
@@ -1882,8 +1882,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:46-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:03:29-04:00",
+   "duracaoSegundos": 9.18
   },
   "2503407": {
    "ibge": "2503407",
@@ -1899,8 +1899,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:49-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:03:29-04:00",
+   "duracaoSegundos": 9.18
   },
   "2503506": {
    "ibge": "2503506",
@@ -1916,8 +1916,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:53-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-18T12:03:29-04:00",
+   "duracaoSegundos": 9.16
   },
   "2503555": {
    "ibge": "2503555",
@@ -1933,8 +1933,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:54-04:00",
-   "duracaoSegundos": 9.07
+   "coletadoEm": "2026-12-18T12:03:30-04:00",
+   "duracaoSegundos": 9.17
   },
   "2503605": {
    "ibge": "2503605",
@@ -1950,8 +1950,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:55-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-18T12:03:39-04:00",
+   "duracaoSegundos": 9.18
   },
   "2503704": {
    "ibge": "2503704",
@@ -1967,8 +1967,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:19:58-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:03:39-04:00",
+   "duracaoSegundos": 9.18
   },
   "2503753": {
    "ibge": "2503753",

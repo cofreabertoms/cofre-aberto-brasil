@@ -1,6 +1,6 @@
 {
  "uf": "PA",
- "coletadoEm": "2026-12-17T12:18:37-04:00",
+ "coletadoEm": "2026-12-18T12:02:43-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "municipios": {
   "1500107": {
@@ -127,18 +127,17 @@
    "nome": "Acará",
    "uf": "PA",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
     "status": "nao_verificado",
-    "periodoFaltante": "2º quadrimestre de 2026 (ou semestre equivalente no simplificado)",
-    "motivo": "sem entrega de RGF do Poder Executivo no SICONFI nos períodos consultados"
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:15:41-04:00",
-   "duracaoSegundos": 12.8
+   "coletadoEm": "2026-12-18T12:01:02-04:00",
+   "duracaoSegundos": 22.38
   },
   "1500305": {
    "ibge": "1500305",
@@ -782,8 +781,8 @@
     "dividaMotivo": null,
     "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=1501006&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-17T12:15:41-04:00",
-   "duracaoSegundos": 6.21
+   "coletadoEm": "2026-12-18T12:00:51-04:00",
+   "duracaoSegundos": 11.5
   },
   "1501105": {
    "ibge": "1501105",
@@ -1224,18 +1223,17 @@
    "nome": "Bom Jesus do Tocantins",
    "uf": "PA",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
     "status": "nao_verificado",
-    "periodoFaltante": "2º quadrimestre de 2026 (ou semestre equivalente no simplificado)",
-    "motivo": "sem entrega de RGF do Poder Executivo no SICONFI nos períodos consultados"
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:15:52-04:00",
-   "duracaoSegundos": 10.17
+   "coletadoEm": "2026-12-18T12:01:02-04:00",
+   "duracaoSegundos": 22.34
   },
   "1501600": {
    "ibge": "1501600",
@@ -2321,7 +2319,7 @@
    "nome": "Concórdia do Pará",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=3&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=S&nr_periodo=1&co_tipo_de)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -2330,8 +2328,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:06-04:00",
-   "duracaoSegundos": 14.83
+   "coletadoEm": "2026-12-18T12:01:03-04:00",
+   "duracaoSegundos": 22.94
   },
   "1502764": {
    "ibge": "1502764",
@@ -2405,7 +2403,7 @@
    "nome": "Curionópolis",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=S&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO+S)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -2414,8 +2412,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:07-04:00",
-   "duracaoSegundos": 13.71
+   "coletadoEm": "2026-12-18T12:01:02-04:00",
+   "duracaoSegundos": 10.79
   },
   "1502806": {
    "ibge": "1502806",
@@ -2556,7 +2554,7 @@
    "nome": "Curuçá",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -2565,15 +2563,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:07-04:00",
-   "duracaoSegundos": 10.64
+   "coletadoEm": "2026-12-18T12:01:11-04:00",
+   "duracaoSegundos": 9.16
   },
   "1502939": {
    "ibge": "1502939",
    "nome": "Dom Eliseu",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -2582,8 +2580,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:06-04:00",
-   "duracaoSegundos": 10.13
+   "coletadoEm": "2026-12-18T12:01:11-04:00",
+   "duracaoSegundos": 9.16
   },
   "1502954": {
    "ibge": "1502954",
@@ -3907,18 +3905,17 @@
    "nome": "Marapanim",
    "uf": "PA",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
     "status": "nao_verificado",
-    "periodoFaltante": "2º quadrimestre de 2026 (ou semestre equivalente no simplificado)",
-    "motivo": "sem entrega de RGF do Poder Executivo no SICONFI nos períodos consultados"
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:35-04:00",
-   "duracaoSegundos": 10.27
+   "coletadoEm": "2026-12-18T12:01:11-04:00",
+   "duracaoSegundos": 9.16
   },
   "1504422": {
    "ibge": "1504422",
@@ -4431,7 +4428,7 @@
    "nome": "Nova Esperança do Piriá",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=1&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4440,15 +4437,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:45-04:00",
-   "duracaoSegundos": 13.14
+   "coletadoEm": "2026-12-18T12:01:12-04:00",
+   "duracaoSegundos": 9.19
   },
   "1504976": {
    "ibge": "1504976",
    "nome": "Nova Ipixuna",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4457,15 +4454,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:45-04:00",
-   "duracaoSegundos": 10.12
+   "coletadoEm": "2026-12-18T12:01:21-04:00",
+   "duracaoSegundos": 9.19
   },
   "1505007": {
    "ibge": "1505007",
    "nome": "Nova Timboteua",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4474,15 +4471,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:45-04:00",
-   "duracaoSegundos": 9.25
+   "coletadoEm": "2026-12-18T12:01:21-04:00",
+   "duracaoSegundos": 9.19
   },
   "1505031": {
    "ibge": "1505031",
    "nome": "Novo Progresso",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4491,15 +4488,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:45-04:00",
-   "duracaoSegundos": 9.35
+   "coletadoEm": "2026-12-18T12:01:21-04:00",
+   "duracaoSegundos": 9.16
   },
   "1505064": {
    "ibge": "1505064",
    "nome": "Novo Repartimento",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4508,8 +4505,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:57-04:00",
-   "duracaoSegundos": 12.51
+   "coletadoEm": "2026-12-18T12:01:21-04:00",
+   "duracaoSegundos": 9.16
   },
   "1505106": {
    "ibge": "1505106",
@@ -4583,7 +4580,7 @@
    "nome": "Oeiras do Pará",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4592,15 +4589,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:58-04:00",
-   "duracaoSegundos": 13.23
+   "coletadoEm": "2026-12-18T12:01:30-04:00",
+   "duracaoSegundos": 9.18
   },
   "1505304": {
    "ibge": "1505304",
    "nome": "Oriximiná",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4609,8 +4606,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:59-04:00",
-   "duracaoSegundos": 13.19
+   "coletadoEm": "2026-12-18T12:01:30-04:00",
+   "duracaoSegundos": 9.18
   },
   "1505403": {
    "ibge": "1505403",
@@ -4626,15 +4623,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:06-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:01:30-04:00",
+   "duracaoSegundos": 9.16
   },
   "1505437": {
    "ibge": "1505437",
    "nome": "Ourilândia do Norte",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4643,8 +4640,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:16:58-04:00",
-   "duracaoSegundos": 12.38
+   "coletadoEm": "2026-12-18T12:01:30-04:00",
+   "duracaoSegundos": 9.49
   },
   "1505486": {
    "ibge": "1505486",
@@ -4660,8 +4657,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:07-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-18T12:01:39-04:00",
+   "duracaoSegundos": 9.18
   },
   "1505494": {
    "ibge": "1505494",
@@ -4677,8 +4674,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:07-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:01:39-04:00",
+   "duracaoSegundos": 9.19
   },
   "1505502": {
    "ibge": "1505502",
@@ -4694,8 +4691,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:08-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:01:39-04:00",
+   "duracaoSegundos": 9.18
   },
   "1505536": {
    "ibge": "1505536",
@@ -4711,8 +4708,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:16-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:01:40-04:00",
+   "duracaoSegundos": 9.17
   },
   "1505551": {
    "ibge": "1505551",
@@ -4728,15 +4725,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:16-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:01:48-04:00",
+   "duracaoSegundos": 9.18
   },
   "1505601": {
    "ibge": "1505601",
    "nome": "Peixe-Boi",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4745,8 +4742,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:26-04:00",
-   "duracaoSegundos": 18.5
+   "coletadoEm": "2026-12-18T12:01:48-04:00",
+   "duracaoSegundos": 9.16
   },
   "1505635": {
    "ibge": "1505635",
@@ -4762,15 +4759,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:17-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:01:48-04:00",
+   "duracaoSegundos": 9.17
   },
   "1505650": {
    "ibge": "1505650",
    "nome": "Placas",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4779,8 +4776,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:29-04:00",
-   "duracaoSegundos": 12.96
+   "coletadoEm": "2026-12-18T12:01:49-04:00",
+   "duracaoSegundos": 9.37
   },
   "1505700": {
    "ibge": "1505700",
@@ -4796,8 +4793,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:25-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-18T12:01:57-04:00",
+   "duracaoSegundos": 9.2
   },
   "1505809": {
    "ibge": "1505809",
@@ -4856,7 +4853,7 @@
    "nome": "Porto de Moz",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&i)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4865,8 +4862,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:31-04:00",
-   "duracaoSegundos": 12.75
+   "coletadoEm": "2026-12-18T12:01:57-04:00",
+   "duracaoSegundos": 9.17
   },
   "1506005": {
    "ibge": "1506005",
@@ -4882,8 +4879,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:34-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:01:58-04:00",
+   "duracaoSegundos": 9.16
   },
   "1506104": {
    "ibge": "1506104",
@@ -4899,15 +4896,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:35-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:01:58-04:00",
+   "duracaoSegundos": 9.17
   },
   "1506112": {
    "ibge": "1506112",
    "nome": "Quatipuru",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -4916,8 +4913,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:41-04:00",
-   "duracaoSegundos": 12.37
+   "coletadoEm": "2026-12-18T12:02:07-04:00",
+   "duracaoSegundos": 9.21
   },
   "1506138": {
    "ibge": "1506138",
@@ -4933,8 +4930,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:40-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:02:07-04:00",
+   "duracaoSegundos": 9.2
   },
   "1506161": {
    "ibge": "1506161",
@@ -4950,8 +4947,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:43-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:02:07-04:00",
+   "duracaoSegundos": 9.17
   },
   "1506187": {
    "ibge": "1506187",
@@ -4967,8 +4964,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:44-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:02:07-04:00",
+   "duracaoSegundos": 9.18
   },
   "1506195": {
    "ibge": "1506195",
@@ -4984,8 +4981,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:49-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:02:16-04:00",
+   "duracaoSegundos": 9.18
   },
   "1506203": {
    "ibge": "1506203",
@@ -5001,8 +4998,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:50-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:02:16-04:00",
+   "duracaoSegundos": 9.18
   },
   "1506302": {
    "ibge": "1506302",
@@ -5018,15 +5015,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:52-04:00",
-   "duracaoSegundos": 9.08
+   "coletadoEm": "2026-12-18T12:02:16-04:00",
+   "duracaoSegundos": 9.16
   },
   "1506351": {
    "ibge": "1506351",
    "nome": "Santa Bárbara do Pará",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -5035,8 +5032,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:56-04:00",
-   "duracaoSegundos": 12.27
+   "coletadoEm": "2026-12-18T12:02:16-04:00",
+   "duracaoSegundos": 9.16
   },
   "1506401": {
    "ibge": "1506401",
@@ -5052,8 +5049,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:58-04:00",
-   "duracaoSegundos": 9.04
+   "coletadoEm": "2026-12-18T12:02:25-04:00",
+   "duracaoSegundos": 9.19
   },
   "1506500": {
    "ibge": "1506500",
@@ -5069,8 +5066,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:17:59-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:02:25-04:00",
+   "duracaoSegundos": 9.42
   },
   "1506559": {
    "ibge": "1506559",
@@ -5086,8 +5083,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:01-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:02:25-04:00",
+   "duracaoSegundos": 9.16
   },
   "1506583": {
    "ibge": "1506583",
@@ -5103,8 +5100,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:05-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:02:26-04:00",
+   "duracaoSegundos": 9.2
   },
   "1506609": {
    "ibge": "1506609",
@@ -5120,8 +5117,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:07-04:00",
-   "duracaoSegundos": 9.16
+   "coletadoEm": "2026-12-18T12:02:34-04:00",
+   "duracaoSegundos": 9.2
   },
   "1506708": {
    "ibge": "1506708",
@@ -5137,8 +5134,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:08-04:00",
-   "duracaoSegundos": 9.06
+   "coletadoEm": "2026-12-18T12:02:34-04:00",
+   "duracaoSegundos": 9.16
   },
   "1506807": {
    "ibge": "1506807",
@@ -5154,8 +5151,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:10-04:00",
-   "duracaoSegundos": 9.07
+   "coletadoEm": "2026-12-18T12:02:34-04:00",
+   "duracaoSegundos": 9.18
   },
   "1506906": {
    "ibge": "1506906",
@@ -5171,8 +5168,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:14-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:02:35-04:00",
+   "duracaoSegundos": 9.46
   },
   "1507003": {
    "ibge": "1507003",
@@ -5188,8 +5185,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:16-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:02:43-04:00",
+   "duracaoSegundos": 9.16
   },
   "1507102": {
    "ibge": "1507102",
@@ -5882,15 +5879,15 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:17-04:00",
-   "duracaoSegundos": 9.05
+   "coletadoEm": "2026-12-18T12:02:43-04:00",
+   "duracaoSegundos": 9.18
   },
   "1507805": {
    "ibge": "1507805",
    "nome": "Senador José Porfírio",
    "uf": "PA",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -5899,8 +5896,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-17T12:18:20-04:00",
-   "duracaoSegundos": 9.39
+   "coletadoEm": "2026-12-18T12:02:43-04:00",
+   "duracaoSegundos": 9.17
   },
   "1507904": {
    "ibge": "1507904",
