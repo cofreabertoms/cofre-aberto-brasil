@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-18T12:29:16-04:00",
+ "geradoEm": "2026-12-19T10:30:29-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "totalMunicipios": 5570,
  "tentados": 5570,
@@ -2936,14 +2936,14 @@
   }
  ],
  "projecao": {
-  "medidoEm": "2026-12-18T12:29:16-04:00",
-  "amostraMunicipios": 6,
+  "medidoEm": "2026-12-19T10:30:29-04:00",
+  "amostraMunicipios": 2,
   "threads": 4,
-  "segundosPorMunicipioMedia": 3.65,
-  "segundosParedePorMunicipio": 2.67,
-  "estimativaBrasilInteiroMinutos": 248,
-  "municipiosPorRodada50MinMedido": 1122,
-  "municipiosPorRodadaRecomendado": 561,
+  "segundosPorMunicipioMedia": 15.95,
+  "segundosParedePorMunicipio": 16.27,
+  "estimativaBrasilInteiroMinutos": 1510,
+  "municipiosPorRodada50MinMedido": 184,
+  "municipiosPorRodadaRecomendado": 100,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -2977,54 +2977,119 @@
    },
    {
     "ufs": [
-     "SC",
+     "SC"
+    ],
+    "municipios": 295
+   },
+   {
+    "ufs": [
      "GO"
     ],
-    "municipios": 541
+    "municipios": 246
    },
    {
     "ufs": [
-     "PI",
+     "PI"
+    ],
+    "municipios": 224
+   },
+   {
+    "ufs": [
      "PB"
     ],
-    "municipios": 447
+    "municipios": 223
    },
    {
     "ufs": [
-     "MA",
+     "MA"
+    ],
+    "municipios": 217
+   },
+   {
+    "ufs": [
      "PE"
     ],
-    "municipios": 402
+    "municipios": 185
    },
    {
     "ufs": [
-     "CE",
-     "RN",
+     "CE"
+    ],
+    "municipios": 184
+   },
+   {
+    "ufs": [
+     "RN"
+    ],
+    "municipios": 167
+   },
+   {
+    "ufs": [
      "PA"
     ],
-    "municipios": 495
+    "municipios": 144
    },
    {
     "ufs": [
-     "MT",
-     "TO",
-     "AL",
-     "RJ",
+     "MT"
+    ],
+    "municipios": 142
+   },
+   {
+    "ufs": [
+     "TO"
+    ],
+    "municipios": 139
+   },
+   {
+    "ufs": [
+     "AL"
+    ],
+    "municipios": 102
+   },
+   {
+    "ufs": [
+     "RJ"
+    ],
+    "municipios": 92
+   },
+   {
+    "ufs": [
      "MS"
     ],
-    "municipios": 554
+    "municipios": 79
    },
    {
     "ufs": [
-     "ES",
-     "SE",
-     "AM",
+     "ES"
+    ],
+    "municipios": 78
+   },
+   {
+    "ufs": [
+     "SE"
+    ],
+    "municipios": 75
+   },
+   {
+    "ufs": [
+     "AM"
+    ],
+    "municipios": 62
+   },
+   {
+    "ufs": [
      "RO",
      "AC",
-     "AP",
+     "AP"
+    ],
+    "municipios": 90
+   },
+   {
+    "ufs": [
      "RR"
     ],
-    "municipios": 320
+    "municipios": 15
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
