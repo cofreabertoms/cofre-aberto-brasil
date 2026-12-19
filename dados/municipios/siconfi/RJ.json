@@ -1,6 +1,6 @@
 {
  "uf": "RJ",
- "coletadoEm": "2026-12-18T12:11:02-04:00",
+ "coletadoEm": "2026-12-19T11:14:46-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "municipios": {
   "3300100": {
@@ -2416,7 +2416,7 @@
    "nome": "Mendes",
    "uf": "RJ",
    "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=1&co_tipo_demonstrativo=RREO+S)",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
     "motivo": "consulta falhou"
@@ -2425,8 +2425,8 @@
     "status": "nao_verificado",
     "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-18T12:11:02-04:00",
-   "duracaoSegundos": 14.57
+   "coletadoEm": "2026-12-19T11:14:46-04:00",
+   "duracaoSegundos": 9.07
   },
   "3302858": {
    "ibge": "3302858",

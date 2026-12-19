@@ -39,14 +39,14 @@
   "Fernando de Noronha (PE) consta na lista do IBGE e foi mantido; é distrito estadual, sem prefeito/câmara eleitos — eleitos ficam 'não verificado' com motivo"
  ],
  "projecaoColetaSiconfi": {
-  "medidoEm": "2026-12-19T10:30:29-04:00",
-  "amostraMunicipios": 2,
+  "medidoEm": "2026-12-19T11:16:49-04:00",
+  "amostraMunicipios": 385,
   "threads": 4,
-  "segundosPorMunicipioMedia": 15.95,
-  "segundosParedePorMunicipio": 16.27,
-  "estimativaBrasilInteiroMinutos": 1510,
-  "municipiosPorRodada50MinMedido": 184,
-  "municipiosPorRodadaRecomendado": 100,
+  "segundosPorMunicipioMedia": 4.52,
+  "segundosParedePorMunicipio": 1.31,
+  "estimativaBrasilInteiroMinutos": 122,
+  "municipiosPorRodada50MinMedido": 2292,
+  "municipiosPorRodadaRecomendado": 1146,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -56,143 +56,53 @@
    },
    {
     "ufs": [
-     "SP"
-    ],
-    "municipios": 645
-   },
-   {
-    "ufs": [
+     "SP",
      "RS"
     ],
-    "municipios": 497
+    "municipios": 1142
    },
    {
     "ufs": [
-     "BA"
-    ],
-    "municipios": 417
-   },
-   {
-    "ufs": [
-     "PR"
-    ],
-    "municipios": 399
-   },
-   {
-    "ufs": [
+     "BA",
+     "PR",
      "SC"
     ],
-    "municipios": 295
+    "municipios": 1111
    },
    {
     "ufs": [
-     "GO"
-    ],
-    "municipios": 246
-   },
-   {
-    "ufs": [
-     "PI"
-    ],
-    "municipios": 224
-   },
-   {
-    "ufs": [
-     "PB"
-    ],
-    "municipios": 223
-   },
-   {
-    "ufs": [
-     "MA"
-    ],
-    "municipios": 217
-   },
-   {
-    "ufs": [
+     "GO",
+     "PI",
+     "PB",
+     "MA",
      "PE"
     ],
-    "municipios": 185
+    "municipios": 1095
    },
    {
     "ufs": [
-     "CE"
-    ],
-    "municipios": 184
-   },
-   {
-    "ufs": [
-     "RN"
-    ],
-    "municipios": 167
-   },
-   {
-    "ufs": [
-     "PA"
-    ],
-    "municipios": 144
-   },
-   {
-    "ufs": [
-     "MT"
-    ],
-    "municipios": 142
-   },
-   {
-    "ufs": [
-     "TO"
-    ],
-    "municipios": 139
-   },
-   {
-    "ufs": [
-     "AL"
-    ],
-    "municipios": 102
-   },
-   {
-    "ufs": [
-     "RJ"
-    ],
-    "municipios": 92
-   },
-   {
-    "ufs": [
-     "MS"
-    ],
-    "municipios": 79
-   },
-   {
-    "ufs": [
+     "CE",
+     "RN",
+     "PA",
+     "MT",
+     "TO",
+     "AL",
+     "RJ",
+     "MS",
      "ES"
     ],
-    "municipios": 78
+    "municipios": 1127
    },
    {
     "ufs": [
-     "SE"
-    ],
-    "municipios": 75
-   },
-   {
-    "ufs": [
-     "AM"
-    ],
-    "municipios": 62
-   },
-   {
-    "ufs": [
+     "SE",
+     "AM",
      "RO",
      "AC",
-     "AP"
-    ],
-    "municipios": 90
-   },
-   {
-    "ufs": [
+     "AP",
      "RR"
     ],
-    "municipios": 15
+    "municipios": 242
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
