@@ -39,14 +39,14 @@
   "Fernando de Noronha (PE) consta na lista do IBGE e foi mantido; é distrito estadual, sem prefeito/câmara eleitos — eleitos ficam 'não verificado' com motivo"
  ],
  "projecaoColetaSiconfi": {
-  "medidoEm": "2026-12-20T11:28:10-04:00",
-  "amostraMunicipios": 30,
+  "medidoEm": "2026-12-20T11:48:58-04:00",
+  "amostraMunicipios": 1,
   "threads": 4,
-  "segundosPorMunicipioMedia": 12.41,
-  "segundosParedePorMunicipio": 5.74,
-  "estimativaBrasilInteiroMinutos": 533,
-  "municipiosPorRodada50MinMedido": 522,
-  "municipiosPorRodadaRecomendado": 261,
+  "segundosPorMunicipioMedia": 10.71,
+  "segundosParedePorMunicipio": 11.46,
+  "estimativaBrasilInteiroMinutos": 1064,
+  "municipiosPorRodada50MinMedido": 261,
+  "municipiosPorRodadaRecomendado": 130,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -140,29 +140,54 @@
    },
    {
     "ufs": [
-     "TO",
+     "TO"
+    ],
+    "municipios": 139
+   },
+   {
+    "ufs": [
      "AL"
     ],
-    "municipios": 241
+    "municipios": 102
    },
    {
     "ufs": [
-     "RJ",
-     "MS",
+     "RJ"
+    ],
+    "municipios": 92
+   },
+   {
+    "ufs": [
+     "MS"
+    ],
+    "municipios": 79
+   },
+   {
+    "ufs": [
      "ES"
     ],
-    "municipios": 249
+    "municipios": 78
    },
    {
     "ufs": [
-     "SE",
+     "SE"
+    ],
+    "municipios": 75
+   },
+   {
+    "ufs": [
      "AM",
-     "RO",
+     "RO"
+    ],
+    "municipios": 114
+   },
+   {
+    "ufs": [
      "AC",
      "AP",
      "RR"
     ],
-    "municipios": 242
+    "municipios": 53
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
