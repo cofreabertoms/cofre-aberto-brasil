@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-19T10:29:56-04:00",
+ "coletadoEm": "2026-12-20T10:45:15-04:00",
  "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
  "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
  "anoPopulacao": 2026,
@@ -39,14 +39,14 @@
   "Fernando de Noronha (PE) consta na lista do IBGE e foi mantido; é distrito estadual, sem prefeito/câmara eleitos — eleitos ficam 'não verificado' com motivo"
  ],
  "projecaoColetaSiconfi": {
-  "medidoEm": "2026-12-19T11:36:10-04:00",
-  "amostraMunicipios": 1,
+  "medidoEm": "2026-12-20T10:45:35-04:00",
+  "amostraMunicipios": 2,
   "threads": 4,
-  "segundosPorMunicipioMedia": 11.92,
-  "segundosParedePorMunicipio": 12.84,
-  "estimativaBrasilInteiroMinutos": 1192,
-  "municipiosPorRodada50MinMedido": 233,
-  "municipiosPorRodadaRecomendado": 116,
+  "segundosPorMunicipioMedia": 9.26,
+  "segundosParedePorMunicipio": 9.53,
+  "estimativaBrasilInteiroMinutos": 884,
+  "municipiosPorRodada50MinMedido": 314,
+  "municipiosPorRodadaRecomendado": 157,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -158,36 +158,26 @@
    },
    {
     "ufs": [
-     "MS"
-    ],
-    "municipios": 79
-   },
-   {
-    "ufs": [
+     "MS",
      "ES"
     ],
-    "municipios": 78
+    "municipios": 157
    },
    {
     "ufs": [
-     "SE"
+     "SE",
+     "AM"
     ],
-    "municipios": 75
+    "municipios": 137
    },
    {
     "ufs": [
-     "AM",
-     "RO"
-    ],
-    "municipios": 114
-   },
-   {
-    "ufs": [
+     "RO",
      "AC",
      "AP",
      "RR"
     ],
-    "municipios": 53
+    "municipios": 105
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
