@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-19T18:50:13-04:00",
+  "geradoEm": "2026-12-20T06:26:20-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -17,26 +17,26 @@
       "nivel": 2,
       "nivelRotulo": "Conferência parcial",
       "ano": 2026,
-      "dataColeta": "2026-12-19T06:17:23",
-      "dataConferencia": "2026-12-19T06:17:23",
-      "fonte": "API do Senado Federal — 2026-12-19T06:17:23",
+      "dataColeta": "2026-12-20T06:23:41",
+      "dataConferencia": "2026-12-20T06:23:41",
+      "fonte": "API do Senado Federal — 2026-12-20T06:23:41",
       "origem": null,
       "metodoConferencia": "por unidade (senador): soma das notas da CEAPS lidas uma a uma × total declarado pela fonte oficial (cotaGastaAno), nos registros gravados da coleta; divergência sem tolerância",
       "cobertura": {
         "unidadesBase": 81,
         "unidadesConferidas": 79,
         "unidade": "senador",
-        "registrosBase": 17985,
-        "registrosPorTotais": 17985,
+        "registrosBase": 18183,
+        "registrosPorTotais": 18183,
         "registrosUmAUm": 0,
         "percentualUnidades": 97.53,
-        "divergentes": 33,
-        "ls95": 43.21
+        "divergentes": 6,
+        "ls95": 8.64
       },
       "totais": {
-        "somaNotas": 30099968.02,
+        "somaNotas": 30784205.58,
         "totalDeclaradoFonte": 30628604.62,
-        "diferenca": -528636.6
+        "diferenca": 155600.96
       },
       "dimensoes": {
         "P": 40,
@@ -60,46 +60,6 @@
       ],
       "divergencias": [
         {
-          "unidade": "Professora Dorinha Seabra (TO)",
-          "id": 5386,
-          "notas": 139,
-          "somaNotas": 211029.0,
-          "totalDeclaradoFonte": 356029.0,
-          "diferenca": -145000.0
-        },
-        {
-          "unidade": "Veneziano Vital do Rêgo (PB)",
-          "id": 5748,
-          "notas": 167,
-          "somaNotas": 283821.41,
-          "totalDeclaradoFonte": 385061.17,
-          "diferenca": -101239.76
-        },
-        {
-          "unidade": "Eduardo Braga (AM)",
-          "id": 4994,
-          "notas": 74,
-          "somaNotas": 510525.65,
-          "totalDeclaradoFonte": 584698.85,
-          "diferenca": -74173.2
-        },
-        {
-          "unidade": "Carlos Viana (MG)",
-          "id": 5990,
-          "notas": 444,
-          "somaNotas": 434440.68,
-          "totalDeclaradoFonte": 484440.68,
-          "diferenca": -50000.0
-        },
-        {
-          "unidade": "Styvenson Valentim (RN)",
-          "id": 5959,
-          "notas": 134,
-          "somaNotas": 522073.99,
-          "totalDeclaradoFonte": 566280.85,
-          "diferenca": -44206.86
-        },
-        {
           "unidade": "Angelo Coronel (BA)",
           "id": 5967,
           "notas": 69,
@@ -116,12 +76,12 @@
           "diferenca": 38500.0
         },
         {
-          "unidade": "Jaime Bagattoli (RO)",
-          "id": 6340,
-          "notas": 438,
-          "somaNotas": 517103.75,
-          "totalDeclaradoFonte": 555350.04,
-          "diferenca": -38246.29
+          "unidade": "Astronauta Marcos Pontes (SP)",
+          "id": 6009,
+          "notas": 344,
+          "somaNotas": 480240.65,
+          "totalDeclaradoFonte": 445240.65,
+          "diferenca": 35000.0
         },
         {
           "unidade": "Jaques Wagner (BA)",
@@ -132,118 +92,6 @@
           "diferenca": 32952.57
         },
         {
-          "unidade": "Astronauta Marcos Pontes (SP)",
-          "id": 6009,
-          "notas": 330,
-          "somaNotas": 471887.26,
-          "totalDeclaradoFonte": 445240.65,
-          "diferenca": 26646.61
-        },
-        {
-          "unidade": "Dr. Hiran (RR)",
-          "id": 5793,
-          "notas": 226,
-          "somaNotas": 447327.06,
-          "totalDeclaradoFonte": 473657.0,
-          "diferenca": -26329.94
-        },
-        {
-          "unidade": "Alessandro Vieira (SE)",
-          "id": 5982,
-          "notas": 175,
-          "somaNotas": 516964.09,
-          "totalDeclaradoFonte": 543038.14,
-          "diferenca": -26074.05
-        },
-        {
-          "unidade": "Soraya Thronicke (MS)",
-          "id": 5988,
-          "notas": 250,
-          "somaNotas": 530741.08,
-          "totalDeclaradoFonte": 552918.54,
-          "diferenca": -22177.46
-        },
-        {
-          "unidade": "Izalci Lucas (DF)",
-          "id": 4770,
-          "notas": 25,
-          "somaNotas": 379766.61,
-          "totalDeclaradoFonte": 401766.61,
-          "diferenca": -22000.0
-        },
-        {
-          "unidade": "Roberta Acioly (RR)",
-          "id": 6025,
-          "notas": 52,
-          "somaNotas": 373859.22,
-          "totalDeclaradoFonte": 394859.22,
-          "diferenca": -21000.0
-        },
-        {
-          "unidade": "Dra. Eudócia (AL)",
-          "id": 5906,
-          "notas": 166,
-          "somaNotas": 393105.84,
-          "totalDeclaradoFonte": 411605.84,
-          "diferenca": -18500.0
-        },
-        {
-          "unidade": "Omar Aziz (AM)",
-          "id": 5525,
-          "notas": 81,
-          "somaNotas": 592424.25,
-          "totalDeclaradoFonte": 607854.33,
-          "diferenca": -15430.08
-        },
-        {
-          "unidade": "Jussara Lima (PI)",
-          "id": 6369,
-          "notas": 97,
-          "somaNotas": 472641.6,
-          "totalDeclaradoFonte": 486061.54,
-          "diferenca": -13419.94
-        },
-        {
-          "unidade": "Magno Malta (ES)",
-          "id": 631,
-          "notas": 183,
-          "somaNotas": 370297.81,
-          "totalDeclaradoFonte": 379851.93,
-          "diferenca": -9554.12
-        },
-        {
-          "unidade": "Carlos Portinho (RJ)",
-          "id": 5936,
-          "notas": 616,
-          "somaNotas": 449619.23,
-          "totalDeclaradoFonte": 458806.05,
-          "diferenca": -9186.82
-        },
-        {
-          "unidade": "Jayme Campos (MT)",
-          "id": 4531,
-          "notas": 241,
-          "somaNotas": 495184.46,
-          "totalDeclaradoFonte": 504234.46,
-          "diferenca": -9050.0
-        },
-        {
-          "unidade": "Luis Carlos Heinze (RS)",
-          "id": 1186,
-          "notas": 303,
-          "somaNotas": 352376.81,
-          "totalDeclaradoFonte": 360182.11,
-          "diferenca": -7805.3
-        },
-        {
-          "unidade": "Confúcio Moura (RO)",
-          "id": 475,
-          "notas": 353,
-          "somaNotas": 292951.35,
-          "totalDeclaradoFonte": 299431.35,
-          "diferenca": -6480.0
-        },
-        {
           "unidade": "Esperidião Amin (SC)",
           "id": 22,
           "notas": 508,
@@ -252,76 +100,12 @@
           "diferenca": 6000.0
         },
         {
-          "unidade": "Sergio Moro (PR)",
-          "id": 6331,
-          "notas": 602,
-          "somaNotas": 501469.55,
-          "totalDeclaradoFonte": 506965.92,
-          "diferenca": -5496.37
-        },
-        {
-          "unidade": "Ivete da Silveira (SC)",
-          "id": 6010,
-          "notas": 451,
-          "somaNotas": 343356.08,
-          "totalDeclaradoFonte": 348402.26,
-          "diferenca": -5046.18
-        },
-        {
           "unidade": "Renzo Braz (MG)",
           "id": 5257,
           "notas": 35,
           "somaNotas": 20744.6,
           "totalDeclaradoFonte": 16096.21,
           "diferenca": 4648.39
-        },
-        {
-          "unidade": "Alan Rick (AC)",
-          "id": 5672,
-          "notas": 160,
-          "somaNotas": 277964.11,
-          "totalDeclaradoFonte": 280964.11,
-          "diferenca": -3000.0
-        },
-        {
-          "unidade": "Damares Alves (DF)",
-          "id": 6335,
-          "notas": 469,
-          "somaNotas": 404046.05,
-          "totalDeclaradoFonte": 405343.05,
-          "diferenca": -1297.0
-        },
-        {
-          "unidade": "Otto Alencar (BA)",
-          "id": 5523,
-          "notas": 88,
-          "somaNotas": 271193.61,
-          "totalDeclaradoFonte": 271839.05,
-          "diferenca": -645.44
-        },
-        {
-          "unidade": "Humberto Costa (PE)",
-          "id": 5008,
-          "notas": 769,
-          "somaNotas": 528739.73,
-          "totalDeclaradoFonte": 529000.56,
-          "diferenca": -260.83
-        },
-        {
-          "unidade": "Laércio Oliveira (SE)",
-          "id": 4811,
-          "notas": 253,
-          "somaNotas": 593716.57,
-          "totalDeclaradoFonte": 593873.38,
-          "diferenca": -156.81
-        },
-        {
-          "unidade": "Mara Gabrilli (SP)",
-          "id": 5376,
-          "notas": 234,
-          "somaNotas": 324208.78,
-          "totalDeclaradoFonte": 324316.5,
-          "diferenca": -107.72
         }
       ],
       "testesIntegridade": [
