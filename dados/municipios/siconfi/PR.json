@@ -1,6 +1,6 @@
 {
  "uf": "PR",
- "coletadoEm": "2026-12-20T11:27:13-04:00",
+ "coletadoEm": "2026-12-21T15:24:02-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "municipios": {
   "4100103": {
@@ -3588,8 +3588,8 @@
     "dividaMotivo": null,
     "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=S&nr_periodo=2&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4104709&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-20T11:26:35-04:00",
-   "duracaoSegundos": 8.68
+   "coletadoEm": "2026-12-21T15:23:53-04:00",
+   "duracaoSegundos": 7.94
   },
   "4104808": {
    "ibge": "4104808",
@@ -6777,8 +6777,8 @@
     "periodoFaltante": "2º quadrimestre de 2026 (ou semestre equivalente no simplificado)",
     "motivo": "sem entrega de RGF do Poder Executivo no SICONFI nos períodos consultados"
    },
-   "coletadoEm": "2026-12-20T11:26:35-04:00",
-   "duracaoSegundos": 8.49
+   "coletadoEm": "2026-12-21T15:23:53-04:00",
+   "duracaoSegundos": 8.32
   },
   "4108957": {
    "ibge": "4108957",
@@ -10542,8 +10542,8 @@
     "dividaMotivo": null,
     "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=4114500&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-20T11:26:36-04:00",
-   "duracaoSegundos": 9.02
+   "coletadoEm": "2026-12-21T15:23:54-04:00",
+   "duracaoSegundos": 8.68
   },
   "4114609": {
    "ibge": "4114609",
@@ -11534,8 +11534,8 @@
     "dividaMotivo": null,
     "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2024&in_periodicidade=S&nr_periodo=2&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4115903&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-20T11:26:37-04:00",
-   "duracaoSegundos": 9.77
+   "coletadoEm": "2026-12-21T15:23:56-04:00",
+   "duracaoSegundos": 10.84
   },
   "4116000": {
    "ibge": "4116000",
@@ -13532,8 +13532,8 @@
     "periodoFaltante": "2º quadrimestre de 2026 (ou semestre equivalente no simplificado)",
     "motivo": "sem entrega de RGF do Poder Executivo no SICONFI nos períodos consultados"
    },
-   "coletadoEm": "2026-12-20T11:27:03-04:00",
-   "duracaoSegundos": 27.62
+   "coletadoEm": "2026-12-21T15:24:00-04:00",
+   "duracaoSegundos": 7.4
   },
   "4118857": {
    "ibge": "4118857",
@@ -15756,8 +15756,8 @@
     "periodoFaltante": "2º quadrimestre de 2026 (ou semestre equivalente no simplificado)",
     "motivo": "sem entrega de RGF do Poder Executivo no SICONFI nos períodos consultados"
    },
-   "coletadoEm": "2026-12-20T11:27:02-04:00",
-   "duracaoSegundos": 26.4
+   "coletadoEm": "2026-12-21T15:24:02-04:00",
+   "duracaoSegundos": 8.25
   },
   "4122008": {
    "ibge": "4122008",
@@ -17387,18 +17387,68 @@
    "ibge": "4124301",
    "nome": "Santo Antônio do Paraíso",
    "uf": "PR",
-   "status": "nao_verificado",
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=1&co_tipo_de)",
+   "status": "entregue",
    "rreo": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2025,
+    "bimestre": 6,
+    "demonstrativo": "RREO Simplificado",
+    "anexo": "RREO-Anexo 14",
+    "populacaoSiconfi": 2122,
+    "receitaRealizada": 34762181.5,
+    "despesaEmpenhada": 39877752.94,
+    "despesaLiquidada": 34661963.61,
+    "despesaPaga": 34026064.54,
+    "receitaCorrenteLiquida": 34401422.89,
+    "saude": {
+     "valorApurado": 6607886.64,
+     "percentualMinimo": 15,
+     "percentualAplicadoDeclarado": 22.49,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "educacao": {
+     "valorApurado": 8133684.89,
+     "percentualMinimo": 25,
+     "percentualAplicadoDeclarado": 25.64,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fundeb": {
+     "valorApurado": 1921943.7,
+     "percentualMinimo": 70,
+     "percentualAplicadoDeclarado": 95.2,
+     "percentualRecomputavel": false,
+     "motivoNaoRecomputavel": "o Anexo 14 do RREO não publica a base de cálculo (receita de impostos); percentual é o declarado pela fonte"
+    },
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2025&nr_periodo=6&co_tipo_demonstrativo=RREO%20Simplificado&id_ente=4124301&no_anexo=RREO-Anexo%2014"
    },
    "rgf": {
-    "status": "nao_verificado",
-    "motivo": "consulta falhou"
+    "status": "entregue",
+    "exercicio": 2025,
+    "periodo": "2º semestre",
+    "periodicidade": "S",
+    "demonstrativo": "RGF Simplificado",
+    "pessoal": {
+     "despesaTotal12Meses": 15080254.39,
+     "percentualRclDeclarado": 44.35,
+     "rclAjustada": 34001422.89,
+     "limiteMaximoValor": 18360768.36,
+     "limiteMaximoPercentual": 54,
+     "limitePrudencialValor": 17442729.94,
+     "limiteAlertaValor": 16524691.52
+    },
+    "divida": {
+     "dividaConsolidadaLiquida": null,
+     "percentualRclDeclarado": null,
+     "rclAjustadaEndividamento": null,
+     "limiteSenadoValor": null
+    },
+    "dividaMotivo": null,
+    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=S&nr_periodo=2&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4124301&no_anexo=RGF-Anexo%2001"
    },
-   "coletadoEm": "2026-12-20T11:27:13-04:00",
-   "duracaoSegundos": 23.89
+   "coletadoEm": "2026-12-21T15:24:00-04:00",
+   "duracaoSegundos": 6.45
   },
   "4124400": {
    "ibge": "4124400",

@@ -1,10 +1,10 @@
 {
- "geradoEm": "2026-12-21T14:09:21-04:00",
+ "geradoEm": "2026-12-21T15:24:36-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "totalMunicipios": 5570,
  "tentados": 5570,
- "comEntregaRreo": 5539,
- "comEntregaRgf": 5547,
+ "comEntregaRreo": 5543,
+ "comEntregaRgf": 5552,
  "aguardandoRodizio": 0,
  "definicao": "com entrega = RREO (completo ou simplificado) encontrado no SICONFI no período mais recente consultado; aguardando rodízio = ainda não tentado nesta base, nunca zero",
  "porUf": {
@@ -139,9 +139,9 @@
   "PR": {
    "municipios": 399,
    "tentados": 399,
-   "comEntregaRreo": 392,
-   "comEntregaRgf": 395,
-   "semEntrega": 7,
+   "comEntregaRreo": 393,
+   "comEntregaRgf": 396,
+   "semEntrega": 6,
    "aguardandoRodizio": 0
   },
   "RJ": {
@@ -155,9 +155,9 @@
   "RN": {
    "municipios": 167,
    "tentados": 167,
-   "comEntregaRreo": 163,
-   "comEntregaRgf": 163,
-   "semEntrega": 4,
+   "comEntregaRreo": 166,
+   "comEntregaRgf": 166,
+   "semEntrega": 1,
    "aguardandoRodizio": 0
   },
   "RO": {
@@ -188,7 +188,7 @@
    "municipios": 295,
    "tentados": 295,
    "comEntregaRreo": 294,
-   "comEntregaRgf": 294,
+   "comEntregaRgf": 295,
    "semEntrega": 1,
    "aguardandoRodizio": 0
   },
@@ -366,46 +366,18 @@
    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
   },
   {
-   "ibge": "4124301",
-   "nome": "Santo Antônio do Paraíso",
-   "uf": "PR",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=1&co_tipo_de)"
-  },
-  {
    "ibge": "3302809",
    "nome": "Mendes",
    "uf": "RJ",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+   "bimestreFaltante": "5º bimestre de 2026",
+   "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
   },
   {
    "ibge": "2404002",
    "nome": "Frutuoso Gomes",
    "uf": "RN",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
-  },
-  {
-   "ibge": "2405900",
-   "nome": "João Dias",
-   "uf": "RN",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
-  },
-  {
-   "ibge": "2406106",
-   "nome": "Jucurutu",
-   "uf": "RN",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
-  },
-  {
-   "ibge": "2406155",
-   "nome": "Jundiá",
-   "uf": "RN",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+   "bimestreFaltante": "5º bimestre de 2026",
+   "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
   },
   {
    "ibge": "4306973",
@@ -418,8 +390,8 @@
    "ibge": "4219150",
    "nome": "Vargem",
    "uf": "SC",
-   "bimestreFaltante": null,
-   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)"
+   "bimestreFaltante": "5º bimestre de 2026",
+   "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
   },
   {
    "ibge": "1702158",
@@ -437,14 +409,14 @@
   }
  ],
  "projecao": {
-  "medidoEm": "2026-12-21T14:09:21-04:00",
-  "amostraMunicipios": 2,
+  "medidoEm": "2026-12-21T15:24:36-04:00",
+  "amostraMunicipios": 28,
   "threads": 4,
-  "segundosPorMunicipioMedia": 18.12,
-  "segundosParedePorMunicipio": 18.42,
-  "estimativaBrasilInteiroMinutos": 1710,
-  "municipiosPorRodada50MinMedido": 162,
-  "municipiosPorRodadaRecomendado": 100,
+  "segundosPorMunicipioMedia": 7.66,
+  "segundosParedePorMunicipio": 3.78,
+  "estimativaBrasilInteiroMinutos": 351,
+  "municipiosPorRodada50MinMedido": 793,
+  "municipiosPorRodadaRecomendado": 396,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -508,89 +480,44 @@
    },
    {
     "ufs": [
-     "PE"
-    ],
-    "municipios": 185
-   },
-   {
-    "ufs": [
+     "PE",
      "CE"
     ],
-    "municipios": 184
+    "municipios": 369
    },
    {
     "ufs": [
-     "RN"
-    ],
-    "municipios": 167
-   },
-   {
-    "ufs": [
+     "RN",
      "PA"
     ],
-    "municipios": 144
+    "municipios": 311
    },
    {
     "ufs": [
-     "MT"
-    ],
-    "municipios": 142
-   },
-   {
-    "ufs": [
-     "TO"
-    ],
-    "municipios": 139
-   },
-   {
-    "ufs": [
+     "MT",
+     "TO",
      "AL"
     ],
-    "municipios": 102
+    "municipios": 383
    },
    {
     "ufs": [
-     "RJ"
-    ],
-    "municipios": 92
-   },
-   {
-    "ufs": [
-     "MS"
-    ],
-    "municipios": 79
-   },
-   {
-    "ufs": [
-     "ES"
-    ],
-    "municipios": 78
-   },
-   {
-    "ufs": [
-     "SE"
-    ],
-    "municipios": 75
-   },
-   {
-    "ufs": [
+     "RJ",
+     "MS",
+     "ES",
+     "SE",
      "AM"
     ],
-    "municipios": 62
+    "municipios": 386
    },
    {
     "ufs": [
      "RO",
      "AC",
-     "AP"
-    ],
-    "municipios": 90
-   },
-   {
-    "ufs": [
+     "AP",
      "RR"
     ],
-    "municipios": 15
+    "municipios": 105
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
