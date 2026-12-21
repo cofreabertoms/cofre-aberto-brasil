@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-20T11:48:58-04:00",
+ "geradoEm": "2026-12-21T14:09:21-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "totalMunicipios": 5570,
  "tentados": 5570,
@@ -437,14 +437,14 @@
   }
  ],
  "projecao": {
-  "medidoEm": "2026-12-20T11:48:58-04:00",
-  "amostraMunicipios": 1,
+  "medidoEm": "2026-12-21T14:09:21-04:00",
+  "amostraMunicipios": 2,
   "threads": 4,
-  "segundosPorMunicipioMedia": 10.71,
-  "segundosParedePorMunicipio": 11.46,
-  "estimativaBrasilInteiroMinutos": 1064,
-  "municipiosPorRodada50MinMedido": 261,
-  "municipiosPorRodadaRecomendado": 130,
+  "segundosPorMunicipioMedia": 18.12,
+  "segundosParedePorMunicipio": 18.42,
+  "estimativaBrasilInteiroMinutos": 1710,
+  "municipiosPorRodada50MinMedido": 162,
+  "municipiosPorRodadaRecomendado": 100,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -574,18 +574,23 @@
    },
    {
     "ufs": [
-     "AM",
-     "RO"
+     "AM"
     ],
-    "municipios": 114
+    "municipios": 62
    },
    {
     "ufs": [
+     "RO",
      "AC",
-     "AP",
+     "AP"
+    ],
+    "municipios": 90
+   },
+   {
+    "ufs": [
      "RR"
     ],
-    "municipios": 53
+    "municipios": 15
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
