@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-12-20T19:06:10-04:00",
+ "geradoEm": "2026-12-21T22:10:16-04:00",
  "fuso": "America/Campo_Grande",
  "ano": 2026,
- "coletaAte": "2026-12-20",
+ "coletaAte": "2026-12-21",
  "fonte": "PNCP (Portal Nacional de Contratações Públicas); sanções: Portal da Transparência (CGU) — CEIS/CNEP",
  "metodo": {
   "tetos2026": {
@@ -102,14 +102,14 @@
    "falta": "listagem incompleta: faltam 24 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-12-9: falha de rede/leitura: SSLError; 2026-12-8: falha de rede/leitura: SSLError; 2026-11-9: falha de rede/leitura: SSLError; 2026-11-8: falha de rede/leitura: SSLError"
   },
   "PA": {
-   "status": "não coletado",
+   "status": "parcial",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "falta": "listagem incompleta: faltam 24 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-12-9: falha de rede/leitura: ConnectTimeout; 2026-12-8: falha de rede/leitura: ConnectTimeout; 2026-11-8: falha de rede/leitura: ConnectTimeout; 2026-11-9: falha de rede/leitura: ConnectTimeout"
   },
   "PB": {
-   "status": "não coletado",
+   "status": "parcial",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "falta": "listagem incompleta: faltam 24 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-12-8: falha de rede/leitura: ConnectTimeout; 2026-12-9: falha de rede/leitura: ConnectTimeout; 2026-11-9: falha de rede/leitura: ConnectTimeout; 2026-11-8: falha de rede/leitura: ConnectTimeout"
   },
   "PE": {
    "status": "não coletado",
@@ -122,9 +122,9 @@
    "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
   },
   "PR": {
-   "status": "não coletado",
+   "status": "parcial",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "falta": "listagem incompleta: faltam 24 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-12-8: falha de rede/leitura: ConnectTimeout; 2026-12-9: falha de rede/leitura: ConnectTimeout; 2026-11-8: falha de rede/leitura: ConnectTimeout; 2026-11-9: falha de rede/leitura: ConnectTimeout"
   },
   "RJ": {
    "status": "não coletado",
