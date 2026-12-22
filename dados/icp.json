@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-22T15:09:15-04:00",
+  "geradoEm": "2026-12-22T17:53:20-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -204,8 +204,8 @@
       "nivel": 1,
       "nivelRotulo": "Integridade interna",
       "ano": 2026,
-      "dataColeta": "2026-12-21T19:31:45-04:00",
-      "dataConferencia": "2026-12-21T19:31:45-04:00",
+      "dataColeta": "2026-12-22T17:53:05-04:00",
+      "dataConferencia": "2026-12-22T17:53:05-04:00",
       "fonte": "https://dadosabertos.camara.leg.br/api/v2/deputados?ordem=ASC&ordenarPor=nome&itens=100",
       "origem": null,
       "metodoConferencia": "por unidade (deputado): soma das notas da CEAP lidas uma a uma × soma das categorias × total gravado, conforme dados/ceap/2026/conferencia.json; o CSV anual não traz total declarado por deputado (declarado na conferência); divergência sem tolerância",
@@ -216,8 +216,8 @@
         "unidade": "deputado federal",
         "unidadesSemColeta": 1,
         "registrosBase": null,
-        "registrosColetados": 181830,
-        "registrosPorTotais": 181830,
+        "registrosColetados": 183492,
+        "registrosPorTotais": 183492,
         "registrosUmAUm": 0,
         "percentualUnidades": 99.81,
         "percentualRegistros": null,
@@ -225,8 +225,8 @@
         "ls95": null
       },
       "totais": {
-        "somaNotasColetadas": -145061438.33,
-        "totalDeclaradoArquivos": -145061438.33
+        "somaNotasColetadas": -145840882.69,
+        "totalDeclaradoArquivos": -145840882.69
       },
       "dimensoes": {
         "P": null,
@@ -265,7 +265,7 @@
           "nivel": "ok"
         },
         {
-          "texto": "data futura nas notas: 0 (valor negativo é estorno publicado pela fonte e entra na soma: 147025 nota(s))",
+          "texto": "data futura nas notas: 0 (valor negativo é estorno publicado pela fonte e entra na soma: 147709 nota(s))",
           "nivel": "ok"
         }
       ],
