@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-22T13:10:31-04:00",
+ "geradoEm": "2026-12-22T13:40:47-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "totalMunicipios": 5570,
  "tentados": 5570,
@@ -409,14 +409,14 @@
   }
  ],
  "projecao": {
-  "medidoEm": "2026-12-22T13:10:31-04:00",
-  "amostraMunicipios": 38,
+  "medidoEm": "2026-12-22T13:40:46-04:00",
+  "amostraMunicipios": 23,
   "threads": 4,
-  "segundosPorMunicipioMedia": 5.38,
-  "segundosParedePorMunicipio": 2.68,
-  "estimativaBrasilInteiroMinutos": 249,
-  "municipiosPorRodada50MinMedido": 1120,
-  "municipiosPorRodadaRecomendado": 560,
+  "segundosPorMunicipioMedia": 2.09,
+  "segundosParedePorMunicipio": 1.2,
+  "estimativaBrasilInteiroMinutos": 112,
+  "municipiosPorRodada50MinMedido": 2494,
+  "municipiosPorRodadaRecomendado": 1247,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -426,78 +426,53 @@
    },
    {
     "ufs": [
-     "SP"
-    ],
-    "municipios": 645
-   },
-   {
-    "ufs": [
+     "SP",
      "RS"
     ],
-    "municipios": 497
+    "municipios": 1142
    },
    {
     "ufs": [
-     "BA"
+     "BA",
+     "PR",
+     "SC"
     ],
-    "municipios": 417
+    "municipios": 1111
    },
    {
     "ufs": [
-     "PR"
-    ],
-    "municipios": 399
-   },
-   {
-    "ufs": [
-     "SC",
-     "GO"
-    ],
-    "municipios": 541
-   },
-   {
-    "ufs": [
+     "GO",
      "PI",
-     "PB"
-    ],
-    "municipios": 447
-   },
-   {
-    "ufs": [
+     "PB",
      "MA",
      "PE"
     ],
-    "municipios": 402
+    "municipios": 1095
    },
    {
     "ufs": [
      "CE",
      "RN",
-     "PA"
-    ],
-    "municipios": 495
-   },
-   {
-    "ufs": [
+     "PA",
      "MT",
      "TO",
      "AL",
      "RJ",
-     "MS"
+     "MS",
+     "ES",
+     "SE"
     ],
-    "municipios": 554
+    "municipios": 1202
    },
    {
     "ufs": [
-     "ES",
-     "SE",
      "AM",
      "RO",
      "AC",
      "AP",
      "RR"
     ],
-    "municipios": 320
+    "municipios": 167
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
