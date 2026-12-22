@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-19T12:55:05-04:00",
+ "coletadoEm": "2026-12-22T15:08:57-04:00",
  "fonte": {
   "2023": "https://adm.senado.gov.br/adm-dadosabertos/api/v1/senadores/despesas_ceaps/2023",
   "2024": "https://adm.senado.gov.br/adm-dadosabertos/api/v1/senadores/despesas_ceaps/2024",
@@ -13,8 +13,8 @@
    "notasSemCategoria": 97,
    "cobertura": {
     "senadoresNaFonte": 101,
-    "naListaAtual": 74,
-    "foraDaListaAtual": 27
+    "naListaAtual": 75,
+    "foraDaListaAtual": 26
    },
    "conferencia": {
     "somaCategoriasIgualSomaMeses": true,
@@ -382,7 +382,7 @@
     "739": {
      "id": 739,
      "nomeFonte": "CIRO NOGUEIRA",
-     "naListaAtual": false,
+     "naListaAtual": true,
      "total": 436943.98,
      "numeroNotas": 248,
      "porCategoria": {
@@ -3088,8 +3088,8 @@
    "notasSemCategoria": 111,
    "cobertura": {
     "senadoresNaFonte": 88,
-    "naListaAtual": 72,
-    "foraDaListaAtual": 16
+    "naListaAtual": 73,
+    "foraDaListaAtual": 15
    },
    "conferencia": {
     "somaCategoriasIgualSomaMeses": true,
@@ -3394,7 +3394,7 @@
     "739": {
      "id": 739,
      "nomeFonte": "CIRO NOGUEIRA",
-     "naListaAtual": false,
+     "naListaAtual": true,
      "total": 521142.81,
      "numeroNotas": 255,
      "porCategoria": {
@@ -5933,13 +5933,13 @@
    }
   },
   "2025": {
-   "total": 37192697.54,
-   "numeroNotas": 23935,
+   "total": 37192064.48,
+   "numeroNotas": 23937,
    "notasSemCategoria": 76,
    "cobertura": {
     "senadoresNaFonte": 83,
-    "naListaAtual": 73,
-    "foraDaListaAtual": 10
+    "naListaAtual": 74,
+    "foraDaListaAtual": 9
    },
    "conferencia": {
     "somaCategoriasIgualSomaMeses": true,
@@ -6270,7 +6270,7 @@
     "739": {
      "id": 739,
      "nomeFonte": "CIRO NOGUEIRA",
-     "naListaAtual": false,
+     "naListaAtual": true,
      "total": 557599.27,
      "numeroNotas": 178,
      "porCategoria": {
@@ -7420,15 +7420,15 @@
      "id": 5793,
      "nomeFonte": "DR. HIRAN",
      "naListaAtual": true,
-     "total": 581975.8,
-     "numeroNotas": 232,
+     "total": 581342.74,
+     "numeroNotas": 234,
      "porCategoria": {
       "Aluguel de imóveis para escritório político, compreendendo despesas concernentes a eles.": 33458.31,
       "Aquisição de material de consumo para uso no escritório político, inclusive aquisição ou locação de software, despesas postais, aquisição de publicações, locação de móveis e de equipamentos.": 74842.05,
       "Contratação de consultorias, assessorias, pesquisas, trabalhos técnicos e outros serviços de apoio ao exercício do mandato parlamentar": 75613.8,
       "Divulgação da atividade parlamentar": 251528.0,
       "Locomoção, hospedagem, alimentação, combustíveis e lubrificantes": 109768.77,
-      "Passagens aéreas, aquáticas e terrestres nacionais": 36764.87
+      "Passagens aéreas, aquáticas e terrestres nacionais": 36131.81
      },
      "porMes": {
       "1": 32133.77,
@@ -7437,7 +7437,7 @@
       "4": 37405.57,
       "5": 46618.36,
       "6": 28021.42,
-      "7": 38395.83,
+      "7": 37762.77,
       "8": 49116.14,
       "9": 52217.87,
       "10": 55661.49,
@@ -7445,8 +7445,8 @@
       "12": 47608.87
      },
      "conferencia": {
-      "somaCategorias": 581975.8,
-      "somaMeses": 581975.8,
+      "somaCategorias": 581342.74,
+      "somaMeses": 581342.74,
       "divergencia": 0.0
      }
     },
