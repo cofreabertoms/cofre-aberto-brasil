@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-22T15:08:57-04:00",
+ "coletadoEm": "2026-12-23T14:56:27-04:00",
  "fonte": "https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores?formato=json",
  "metodologia": "Servidores cuja hierarquiaCompleta contém 'GABINETE DO SENADOR/DA SENADORA <nome>', contados por gabinete e agregados por vínculo, função, cargo e categoria. Nome de servidor nunca é gravado. Cargo/categoria ausentes na fonte (típico de comissionado) entram como 'Não informado na fonte'. Casamento gabinete->senador por nome normalizado exato contra dados/senado/senadores.json; gabinete sem casamento fica agregado à parte, sem atribuição a um id.",
  "cobertura": {
-  "servidoresNaFonte": 6614,
-  "servidoresEmGabinetesDeSenador": 1713,
+  "servidoresNaFonte": 6611,
+  "servidoresEmGabinetesDeSenador": 1697,
   "gabinetesNaFonte": 81,
   "senadoresCasados": 80,
   "senadoresNaListaAtual": 81,
@@ -200,9 +200,9 @@
    "nome": "Beto Faro",
    "uf": "PA",
    "gabineteFonte": "BETO FARO",
-   "total": 70,
+   "total": 69,
    "porVinculo": {
-    "COMISSIONADO": 68,
+    "COMISSIONADO": 67,
     "EFETIVO": 2
    },
    "porFuncao": {
@@ -212,7 +212,7 @@
     "AJUDANTE PARLAMENTAR SÊNIOR": 6,
     "ASSESSOR LEGISLATIVO": 1,
     "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
-    "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
     "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 5,
     "AUXILIAR PARLAMENTAR JÚNIOR": 4,
     "AUXILIAR PARLAMENTAR PLENO": 7,
@@ -223,11 +223,11 @@
    },
    "porCargo": {
     "ANALISTA DE ADMINISTRAÇÃO": 2,
-    "Não informado na fonte": 68
+    "Não informado na fonte": 67
    },
    "porCategoria": {
     "ANALISTA LEGISLATIVO": 2,
-    "Não informado na fonte": 68
+    "Não informado na fonte": 67
    }
   },
   "senador:6336": {
@@ -321,15 +321,15 @@
    "nome": "Carlos Viana",
    "uf": "MG",
    "gabineteFonte": "CARLOS VIANA",
-   "total": 13,
+   "total": 12,
    "porVinculo": {
-    "COMISSIONADO": 12,
+    "COMISSIONADO": 11,
     "EFETIVO": 1
    },
    "porFuncao": {
     "AJUDANTE PARLAMENTAR JÚNIOR": 1,
     "ASSESSOR LEGISLATIVO": 1,
-    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 3,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
     "AUXILIAR PARLAMENTAR JÚNIOR": 2,
     "AUXILIAR PARLAMENTAR PLENO": 2,
     "AUXILIAR PARLAMENTAR SÊNIOR": 2,
@@ -338,11 +338,11 @@
    },
    "porCargo": {
     "CONTADOR": 1,
-    "Não informado na fonte": 12
+    "Não informado na fonte": 11
    },
    "porCategoria": {
     "ANALISTA LEGISLATIVO": 1,
-    "Não informado na fonte": 12
+    "Não informado na fonte": 11
    }
   },
   "senador:470": {
@@ -422,25 +422,24 @@
    "nome": "Ciro Nogueira",
    "uf": "PI",
    "gabineteFonte": "CIRO NOGUEIRA",
-   "total": 49,
+   "total": 36,
    "porVinculo": {
-    "COMISSIONADO": 46,
+    "COMISSIONADO": 33,
     "EFETIVO": 3
    },
    "porFuncao": {
     "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
-    "AJUDANTE PARLAMENTAR JÚNIOR": 6,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 5,
     "AJUDANTE PARLAMENTAR PLENO": 1,
     "AJUDANTE PARLAMENTAR SÊNIOR": 3,
     "ASSESSOR PARLAMENTAR": 3,
     "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
     "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
-    "ASSISTENTE PARLAMENTAR PLENO": 4,
-    "ASSISTENTE PARLAMENTAR SÊNIOR": 5,
-    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 4,
-    "AUXILIAR PARLAMENTAR JÚNIOR": 1,
-    "AUXILIAR PARLAMENTAR PLENO": 9,
-    "AUXILIAR PARLAMENTAR SÊNIOR": 4,
+    "ASSISTENTE PARLAMENTAR PLENO": 3,
+    "ASSISTENTE PARLAMENTAR SÊNIOR": 3,
+    "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
+    "AUXILIAR PARLAMENTAR PLENO": 6,
+    "AUXILIAR PARLAMENTAR SÊNIOR": 1,
     "CHEFE DE GABINETE": 1,
     "FUNÇÃO COMISSIONADA": 1,
     "MOTORISTA": 1,
@@ -449,12 +448,12 @@
    "porCargo": {
     "ANALISTA DE COMUNICAÇÃO SOCIAL": 2,
     "CONSULTOR DE ASSESSORAMENTO LEGISLATIVO": 1,
-    "Não informado na fonte": 46
+    "Não informado na fonte": 33
    },
    "porCategoria": {
     "ANALISTA LEGISLATIVO": 2,
     "CONSULTOR LEGISLATIVO": 1,
-    "Não informado na fonte": 46
+    "Não informado na fonte": 33
    }
   },
   "senador:6337": {
@@ -811,9 +810,9 @@
    "nome": "Eliziane Gama",
    "uf": "MA",
    "gabineteFonte": "ELIZIANE GAMA",
-   "total": 31,
+   "total": 29,
    "porVinculo": {
-    "COMISSIONADO": 29,
+    "COMISSIONADO": 27,
     "EFETIVO": 2
    },
    "porFuncao": {
@@ -824,19 +823,18 @@
     "ASSESSOR PARLAMENTAR": 1,
     "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 1,
     "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
-    "AUXILIAR PARLAMENTAR JÚNIOR": 3,
-    "AUXILIAR PARLAMENTAR PLENO": 1,
+    "AUXILIAR PARLAMENTAR JÚNIOR": 2,
     "AUXILIAR PARLAMENTAR SÊNIOR": 1,
     "FUNÇÃO COMISSIONADA": 2,
     "SECRETÁRIO PARLAMENTAR": 3
    },
    "porCargo": {
     "ANALISTA DE COMUNICAÇÃO SOCIAL": 2,
-    "Não informado na fonte": 29
+    "Não informado na fonte": 27
    },
    "porCategoria": {
     "ANALISTA LEGISLATIVO": 2,
-    "Não informado na fonte": 29
+    "Não informado na fonte": 27
    }
   },
   "senador:22": {
@@ -1004,25 +1002,26 @@
    "nome": "Giordano",
    "uf": "SP",
    "gabineteFonte": "GIORDANO",
-   "total": 6,
+   "total": 7,
    "porVinculo": {
-    "COMISSIONADO": 5,
+    "COMISSIONADO": 6,
     "EFETIVO": 1
    },
    "porFuncao": {
     "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
     "AJUDANTE PARLAMENTAR JÚNIOR": 1,
+    "ASSESSOR PARLAMENTAR": 1,
     "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
     "CHEFE DE GABINETE": 1,
     "MOTORISTA": 1,
     "SECRETÁRIO PARLAMENTAR": 1
    },
    "porCargo": {
-    "Não informado na fonte": 5,
+    "Não informado na fonte": 6,
     "POLICIAL LEGISLATIVO FEDERAL": 1
    },
    "porCategoria": {
-    "Não informado na fonte": 5,
+    "Não informado na fonte": 6,
     "TECNICO LEGISLATIVO": 1
    }
   },
@@ -1164,14 +1163,14 @@
    "nome": "Izalci Lucas",
    "uf": "DF",
    "gabineteFonte": "IZALCI LUCAS",
-   "total": 23,
+   "total": 24,
    "porVinculo": {
-    "COMISSIONADO": 20,
+    "COMISSIONADO": 21,
     "EFETIVO": 3
    },
    "porFuncao": {
     "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
-    "AJUDANTE PARLAMENTAR JÚNIOR": 4,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 5,
     "AJUDANTE PARLAMENTAR SÊNIOR": 3,
     "ASSISTENTE PARLAMENTAR JÚNIOR": 3,
     "ASSISTENTE TÉCNICO": 1,
@@ -1186,12 +1185,12 @@
     "AUXILIAR DE PROCESSO INDUSTRIAL GRÁFICO": 1,
     "CONSULTOR DE ASSESSORAMENTO EM ORÇAMENTOS": 1,
     "CONSULTOR DE ASSESSORAMENTO LEGISLATIVO": 1,
-    "Não informado na fonte": 20
+    "Não informado na fonte": 21
    },
    "porCategoria": {
     "AUXILIAR LEGISLATIVO": 1,
     "CONSULTOR LEGISLATIVO": 2,
-    "Não informado na fonte": 20
+    "Não informado na fonte": 21
    }
   },
   "senador:35": {
@@ -1228,9 +1227,9 @@
    "nome": "Jaime Bagattoli",
    "uf": "RO",
    "gabineteFonte": "JAIME BAGATTOLI",
-   "total": 10,
+   "total": 9,
    "porVinculo": {
-    "COMISSIONADO": 9,
+    "COMISSIONADO": 8,
     "EFETIVO": 1
    },
    "porFuncao": {
@@ -1238,17 +1237,16 @@
     "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 2,
     "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
     "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
-    "CHEFE DE GABINETE COMISSIONADO": 1,
     "FUNÇÃO COMISSIONADA SÍMBOLO FC-3": 1,
     "MOTORISTA": 1,
     "SECRETÁRIO PARLAMENTAR": 2
    },
    "porCargo": {
-    "Não informado na fonte": 9,
+    "Não informado na fonte": 8,
     "POLICIAL LEGISLATIVO FEDERAL": 1
    },
    "porCategoria": {
-    "Não informado na fonte": 9,
+    "Não informado na fonte": 8,
     "TECNICO LEGISLATIVO": 1
    }
   },
@@ -2484,9 +2482,9 @@
    "nome": "Veneziano Vital do Rêgo",
    "uf": "PB",
    "gabineteFonte": "VENEZIANO VITAL DO RÊGO",
-   "total": 47,
+   "total": 48,
    "porVinculo": {
-    "COMISSIONADO": 45,
+    "COMISSIONADO": 46,
     "EFETIVO": 2
    },
    "porFuncao": {
@@ -2498,7 +2496,7 @@
     "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
     "ASSISTENTE PARLAMENTAR PLENO": 2,
     "AUXILIAR PARLAMENTAR JÚNIOR": 4,
-    "AUXILIAR PARLAMENTAR PLENO": 8,
+    "AUXILIAR PARLAMENTAR PLENO": 9,
     "AUXILIAR PARLAMENTAR SÊNIOR": 2,
     "CHEFE DE GABINETE COMISSIONADO": 1,
     "FUNÇÃO COMISSIONADA": 2,
@@ -2507,11 +2505,11 @@
    },
    "porCargo": {
     "ANALISTA DE PROCESSO LEGISLATIVO": 2,
-    "Não informado na fonte": 45
+    "Não informado na fonte": 46
    },
    "porCategoria": {
     "ANALISTA LEGISLATIVO": 2,
-    "Não informado na fonte": 45
+    "Não informado na fonte": 46
    }
   },
   "senador:1173": {
@@ -2660,9 +2658,9 @@
  "gabinetesNaoCasados": [
   {
    "gabineteFonte": "WEVERTON ROCHA",
-   "total": 45,
+   "total": 44,
    "porVinculo": {
-    "COMISSIONADO": 41,
+    "COMISSIONADO": 40,
     "EFETIVO": 4
    },
    "porFuncao": {
@@ -2672,7 +2670,7 @@
     "AJUDANTE PARLAMENTAR SÊNIOR": 5,
     "ASSESSOR PARLAMENTAR": 2,
     "ASSISTENTE PARLAMENTAR INTERMEDIÁRIO": 3,
-    "ASSISTENTE PARLAMENTAR JÚNIOR": 2,
+    "ASSISTENTE PARLAMENTAR JÚNIOR": 1,
     "ASSISTENTE PARLAMENTAR PLENO": 1,
     "ASSISTENTE PARLAMENTAR SÊNIOR": 2,
     "ASSISTENTE TÉCNICO PARLAMENTAR": 2,
@@ -2686,13 +2684,13 @@
    "porCargo": {
     "ANALISTA DE ADMINISTRAÇÃO": 1,
     "ANALISTA DE PROCESSO LEGISLATIVO": 1,
-    "Não informado na fonte": 41,
+    "Não informado na fonte": 40,
     "TÉCNICO DE COMUNICAÇÃO SOCIAL": 1,
     "TÉCNICO DE PROCESSO LEGISLATIVO": 1
    },
    "porCategoria": {
     "ANALISTA LEGISLATIVO": 2,
-    "Não informado na fonte": 41,
+    "Não informado na fonte": 40,
     "TECNICO LEGISLATIVO": 2
    },
    "motivo": "gabinete sem senador correspondente na lista atual por nome normalizado exato (não verificado; pode ser nome parlamentar divergente ou senador fora da lista)"
