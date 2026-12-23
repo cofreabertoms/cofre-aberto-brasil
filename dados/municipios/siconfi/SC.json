@@ -1,6 +1,6 @@
 {
  "uf": "SC",
- "coletadoEm": "2026-12-22T13:10:23-04:00",
+ "coletadoEm": "2026-12-23T12:52:31-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "municipios": {
   "4200051": {
@@ -17961,37 +17961,17 @@
    "nome": "Vargem",
    "uf": "SC",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
-    "status": "entregue",
-    "exercicio": 2024,
-    "periodo": "2º semestre",
-    "periodicidade": "S",
-    "demonstrativo": "RGF Simplificado",
-    "pessoal": {
-     "despesaTotal12Meses": 12281784.21,
-     "percentualRclDeclarado": 34.19,
-     "rclAjustada": 35925885.33,
-     "limiteMaximoValor": 19399978.08,
-     "limiteMaximoPercentual": 54,
-     "limitePrudencialValor": 18429979.18,
-     "limiteAlertaValor": 17459980.27
-    },
-    "divida": {
-     "dividaConsolidadaLiquida": null,
-     "percentualRclDeclarado": null,
-     "rclAjustadaEndividamento": null,
-     "limiteSenadoValor": null
-    },
-    "dividaMotivo": null,
-    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2024&in_periodicidade=S&nr_periodo=2&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4219150&no_anexo=RGF-Anexo%2001"
+    "status": "nao_verificado",
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-22T13:10:23-04:00",
-   "duracaoSegundos": 8.17
+   "coletadoEm": "2026-12-23T12:52:31-04:00",
+   "duracaoSegundos": 9.22
   },
   "4219176": {
    "ibge": "4219176",

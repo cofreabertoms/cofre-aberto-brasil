@@ -1,6 +1,6 @@
 {
  "uf": "PR",
- "coletadoEm": "2026-12-22T13:09:58-04:00",
+ "coletadoEm": "2026-12-23T12:52:03-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "municipios": {
   "4100103": {
@@ -3559,37 +3559,17 @@
    "nome": "Carlópolis",
    "uf": "PR",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
-    "status": "entregue",
-    "exercicio": 2025,
-    "periodo": "2º semestre",
-    "periodicidade": "S",
-    "demonstrativo": "RGF Simplificado",
-    "pessoal": {
-     "despesaTotal12Meses": 30087549.67,
-     "percentualRclDeclarado": 32.33,
-     "rclAjustada": 93075182.02,
-     "limiteMaximoValor": 50260598.29,
-     "limiteMaximoPercentual": 54,
-     "limitePrudencialValor": 47747568.38,
-     "limiteAlertaValor": 45234538.46
-    },
-    "divida": {
-     "dividaConsolidadaLiquida": null,
-     "percentualRclDeclarado": null,
-     "rclAjustadaEndividamento": null,
-     "limiteSenadoValor": null
-    },
-    "dividaMotivo": null,
-    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=S&nr_periodo=2&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4104709&no_anexo=RGF-Anexo%2001"
+    "status": "nao_verificado",
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-22T13:09:50-04:00",
-   "duracaoSegundos": 7.11
+   "coletadoEm": "2026-12-23T12:51:53-04:00",
+   "duracaoSegundos": 9.24
   },
   "4104808": {
    "ibge": "4104808",
@@ -6767,18 +6747,17 @@
    "nome": "Guairaçá",
    "uf": "PR",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
     "status": "nao_verificado",
-    "periodoFaltante": "2º quadrimestre de 2026 (ou semestre equivalente no simplificado)",
-    "motivo": "sem entrega de RGF do Poder Executivo no SICONFI nos períodos consultados"
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-22T13:09:52-04:00",
-   "duracaoSegundos": 8.81
+   "coletadoEm": "2026-12-23T12:51:53-04:00",
+   "duracaoSegundos": 9.24
   },
   "4108957": {
    "ibge": "4108957",
@@ -10513,37 +10492,17 @@
    "nome": "Manoel Ribas",
    "uf": "PR",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
-    "status": "entregue",
-    "exercicio": 2025,
-    "periodo": "2º quadrimestre",
-    "periodicidade": "Q",
-    "demonstrativo": "RGF",
-    "pessoal": {
-     "despesaTotal12Meses": 33332985,
-     "percentualRclDeclarado": 39.72,
-     "rclAjustada": 83925038.06,
-     "limiteMaximoValor": 45319520.55,
-     "limiteMaximoPercentual": 54,
-     "limitePrudencialValor": 43053544.52,
-     "limiteAlertaValor": 40787568.5
-    },
-    "divida": {
-     "dividaConsolidadaLiquida": null,
-     "percentualRclDeclarado": null,
-     "rclAjustadaEndividamento": null,
-     "limiteSenadoValor": null
-    },
-    "dividaMotivo": null,
-    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2025&in_periodicidade=Q&nr_periodo=2&co_tipo_demonstrativo=RGF&co_poder=E&id_ente=4114500&no_anexo=RGF-Anexo%2001"
+    "status": "nao_verificado",
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-22T13:09:50-04:00",
-   "duracaoSegundos": 7.08
+   "coletadoEm": "2026-12-23T12:51:53-04:00",
+   "duracaoSegundos": 9.24
   },
   "4114609": {
    "ibge": "4114609",
@@ -11505,37 +11464,17 @@
    "nome": "Mirador",
    "uf": "PR",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
-    "status": "entregue",
-    "exercicio": 2024,
-    "periodo": "2º semestre",
-    "periodicidade": "S",
-    "demonstrativo": "RGF Simplificado",
-    "pessoal": {
-     "despesaTotal12Meses": 11781459.46,
-     "percentualRclDeclarado": 38.26,
-     "rclAjustada": 30789607.19,
-     "limiteMaximoValor": 16626387.88,
-     "limiteMaximoPercentual": 54,
-     "limitePrudencialValor": 15795068.49,
-     "limiteAlertaValor": 14963749.09
-    },
-    "divida": {
-     "dividaConsolidadaLiquida": null,
-     "percentualRclDeclarado": null,
-     "rclAjustadaEndividamento": null,
-     "limiteSenadoValor": null
-    },
-    "dividaMotivo": null,
-    "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2024&in_periodicidade=S&nr_periodo=2&co_tipo_demonstrativo=RGF%20Simplificado&co_poder=E&id_ente=4115903&no_anexo=RGF-Anexo%2001"
+    "status": "nao_verificado",
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-22T13:09:54-04:00",
-   "duracaoSegundos": 9.26
+   "coletadoEm": "2026-12-23T12:51:53-04:00",
+   "duracaoSegundos": 9.24
   },
   "4116000": {
    "ibge": "4116000",
@@ -13522,18 +13461,17 @@
    "nome": "Peabiru",
    "uf": "PR",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
     "status": "nao_verificado",
-    "periodoFaltante": "2º quadrimestre de 2026 (ou semestre equivalente no simplificado)",
-    "motivo": "sem entrega de RGF do Poder Executivo no SICONFI nos períodos consultados"
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-22T13:09:58-04:00",
-   "duracaoSegundos": 8.04
+   "coletadoEm": "2026-12-23T12:52:03-04:00",
+   "duracaoSegundos": 9.36
   },
   "4118857": {
    "ibge": "4118857",
@@ -15746,18 +15684,17 @@
    "nome": "Ribeirão do Pinhal",
    "uf": "PR",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
     "status": "nao_verificado",
-    "periodoFaltante": "2º quadrimestre de 2026 (ou semestre equivalente no simplificado)",
-    "motivo": "sem entrega de RGF do Poder Executivo no SICONFI nos períodos consultados"
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-22T13:09:58-04:00",
-   "duracaoSegundos": 7.36
+   "coletadoEm": "2026-12-23T12:52:03-04:00",
+   "duracaoSegundos": 9.36
   },
   "4122008": {
    "ibge": "4122008",

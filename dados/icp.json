@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-23T10:46:57-04:00",
+  "geradoEm": "2026-12-23T12:52:40-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -724,7 +724,7 @@
       "nota": 50,
       "nivel": 1,
       "nivelRotulo": "Integridade interna",
-      "dataColeta": "2026-12-22T13:40:47-04:00",
+      "dataColeta": "2026-12-23T12:52:40-04:00",
       "dataConferencia": null,
       "fonte": "SICONFI/Tesouro Nacional (RREO e RGF), TSE (eleitos 2024), IBGE",
       "fonteUrl": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
@@ -776,7 +776,7 @@
       ],
       "limitacoes": [
         "Cobertura SICONFI parcial e declarada: entrega coletada para 5543 de 5570 municípios; o restante entra em rodízio diário e fica como \"não verificado\" com o bimestre faltante — ausência nunca vira zero. A nota não sobe enquanto a cobertura não fechar.",
-        "Conferência registrada: 11104 percentuais recomputados, 3 divergências. Saúde/educação/FUNDEB não são recomputáveis do Anexo 14 (a fonte não publica a base) — declarado na página do município. Sem unidades contáveis no formato do ICP e sem total declarado para confrontar, Precisão (P) e Integridade (I) valem 0.",
+        "Conferência registrada: 11096 percentuais recomputados, 3 divergências. Saúde/educação/FUNDEB não são recomputáveis do Anexo 14 (a fonte não publica a base) — declarado na página do município. Sem unidades contáveis no formato do ICP e sem total declarado para confrontar, Precisão (P) e Integridade (I) valem 0.",
         "Eleitos de 2024 (TSE) e lista/população (IBGE) entram na mesma página; município sem prefeito no arquivo do TSE fica \"não verificado\" com motivo, sem nome inventado."
       ],
       "arquivos": []

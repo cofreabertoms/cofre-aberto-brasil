@@ -1,6 +1,6 @@
 {
  "uf": "RJ",
- "coletadoEm": "2026-12-22T13:10:07-04:00",
+ "coletadoEm": "2026-12-23T12:52:12-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "municipios": {
   "3300100": {
@@ -2416,18 +2416,17 @@
    "nome": "Mendes",
    "uf": "RJ",
    "status": "nao_verificado",
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)",
    "rreo": {
     "status": "nao_verificado",
-    "bimestreFaltante": "5º bimestre de 2026",
-    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+    "motivo": "consulta falhou"
    },
    "rgf": {
     "status": "nao_verificado",
-    "periodoFaltante": "2º quadrimestre de 2026 (ou semestre equivalente no simplificado)",
-    "motivo": "sem entrega de RGF do Poder Executivo no SICONFI nos períodos consultados"
+    "motivo": "consulta falhou"
    },
-   "coletadoEm": "2026-12-22T13:10:07-04:00",
-   "duracaoSegundos": 8.21
+   "coletadoEm": "2026-12-23T12:52:12-04:00",
+   "duracaoSegundos": 9.26
   },
   "3302858": {
    "ibge": "3302858",

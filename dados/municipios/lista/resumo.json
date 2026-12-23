@@ -39,14 +39,14 @@
   "Fernando de Noronha (PE) consta na lista do IBGE e foi mantido; é distrito estadual, sem prefeito/câmara eleitos — eleitos ficam 'não verificado' com motivo"
  ],
  "projecaoColetaSiconfi": {
-  "medidoEm": "2026-12-22T13:40:46-04:00",
-  "amostraMunicipios": 23,
+  "medidoEm": "2026-12-23T12:52:40-04:00",
+  "amostraMunicipios": 24,
   "threads": 4,
-  "segundosPorMunicipioMedia": 2.09,
-  "segundosParedePorMunicipio": 1.2,
-  "estimativaBrasilInteiroMinutos": 112,
-  "municipiosPorRodada50MinMedido": 2494,
-  "municipiosPorRodadaRecomendado": 1247,
+  "segundosPorMunicipioMedia": 11.34,
+  "segundosParedePorMunicipio": 5.84,
+  "estimativaBrasilInteiroMinutos": 542,
+  "municipiosPorRodada50MinMedido": 513,
+  "municipiosPorRodadaRecomendado": 256,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -56,53 +56,113 @@
    },
    {
     "ufs": [
-     "SP",
+     "SP"
+    ],
+    "municipios": 645
+   },
+   {
+    "ufs": [
      "RS"
     ],
-    "municipios": 1142
+    "municipios": 497
    },
    {
     "ufs": [
-     "BA",
-     "PR",
+     "BA"
+    ],
+    "municipios": 417
+   },
+   {
+    "ufs": [
+     "PR"
+    ],
+    "municipios": 399
+   },
+   {
+    "ufs": [
      "SC"
     ],
-    "municipios": 1111
+    "municipios": 295
    },
    {
     "ufs": [
-     "GO",
-     "PI",
-     "PB",
-     "MA",
+     "GO"
+    ],
+    "municipios": 246
+   },
+   {
+    "ufs": [
+     "PI"
+    ],
+    "municipios": 224
+   },
+   {
+    "ufs": [
+     "PB"
+    ],
+    "municipios": 223
+   },
+   {
+    "ufs": [
+     "MA"
+    ],
+    "municipios": 217
+   },
+   {
+    "ufs": [
      "PE"
     ],
-    "municipios": 1095
+    "municipios": 185
    },
    {
     "ufs": [
-     "CE",
-     "RN",
-     "PA",
-     "MT",
+     "CE"
+    ],
+    "municipios": 184
+   },
+   {
+    "ufs": [
+     "RN"
+    ],
+    "municipios": 167
+   },
+   {
+    "ufs": [
+     "PA"
+    ],
+    "municipios": 144
+   },
+   {
+    "ufs": [
+     "MT"
+    ],
+    "municipios": 142
+   },
+   {
+    "ufs": [
      "TO",
-     "AL",
+     "AL"
+    ],
+    "municipios": 241
+   },
+   {
+    "ufs": [
      "RJ",
      "MS",
-     "ES",
-     "SE"
+     "ES"
     ],
-    "municipios": 1202
+    "municipios": 249
    },
    {
     "ufs": [
+     "SE",
      "AM",
      "RO",
      "AC",
      "AP",
      "RR"
     ],
-    "municipios": 167
+    "municipios": 242
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
