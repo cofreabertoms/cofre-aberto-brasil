@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-22T20:37:08-04:00",
+ "geradoEm": "2026-12-23T20:32:16-04:00",
  "ano": 2026,
  "fuso": "America/Campo_Grande",
  "fonte": "Portal Nacional de Contratações Públicas (PNCP), API de consulta",
@@ -1026,14 +1026,113 @@
    "falta": "listagem incompleta: faltam 21 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-10-8: tempo da rodada esgotado antes de terminar a listagem; 2026-10-9: tempo da rodada esgotado, fica para a próxima; 2026-09-8: tempo da rodada esgotado, fica para a próxima; 2026-09-9: tempo da rodada esgotado, fica para a próxima; resultados (fornecedor) lidos em 0 de 4223 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "RN": {
-   "status": "não coletado",
+   "status": "coletado",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "listagemCompleta": true,
+   "periodo": {
+    "de": "20260101",
+    "ate": "20261223"
+   },
+   "coletadoEm": "2026-12-23T20:27:48-04:00",
+   "paginasLidasNestaRodada": 361,
+   "registrosLidosNestaRodada": 17370,
+   "registrosSoResumoNestaRodada": 3773,
+   "totalDeclaradoPncpPorMesModalidade": {
+    "2026-12-9": 482,
+    "2026-12-8": 616,
+    "2026-11-9": 487,
+    "2026-11-8": 883,
+    "2026-10-9": 523,
+    "2026-10-8": 756,
+    "2026-09-9": 533,
+    "2026-09-8": 814,
+    "2026-08-9": 885,
+    "2026-08-8": 840,
+    "2026-07-9": 612,
+    "2026-07-8": 914,
+    "2026-06-8": 774,
+    "2026-06-9": 752,
+    "2026-05-9": 570,
+    "2026-05-8": 825,
+    "2026-04-9": 568,
+    "2026-04-8": 830,
+    "2026-03-9": 685,
+    "2026-03-8": 958,
+    "2026-02-8": 723,
+    "2026-02-9": 1102,
+    "2026-01-8": 612,
+    "2026-01-9": 626
+   },
+   "meses": {
+    "esperados": 24,
+    "completos": 24,
+    "faltantes": []
+   },
+   "comprasGravadas": 13597,
+   "resultados": {
+    "homologadas": 11583,
+    "comFornecedorLido": 384,
+    "lidasNestaRodada": 384,
+    "errosNestaRodada": 16,
+    "pisoValorHomologado": 5000
+   },
+   "falta": "resultados (fornecedor) lidos em 384 de 11583 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "RS": {
-   "status": "não coletado",
+   "status": "parcial",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "listagemCompleta": false,
+   "periodo": {
+    "de": "20260101",
+    "ate": "20261223"
+   },
+   "coletadoEm": "2026-12-23T20:32:16-04:00",
+   "paginasLidasNestaRodada": 44,
+   "registrosLidosNestaRodada": 2100,
+   "registrosSoResumoNestaRodada": 561,
+   "totalDeclaradoPncpPorMesModalidade": {
+    "2026-12-9": 1304,
+    "2026-12-8": 6760
+   },
+   "meses": {
+    "esperados": 24,
+    "completos": 0,
+    "faltantes": [
+     "2026-01-8",
+     "2026-01-9",
+     "2026-02-8",
+     "2026-02-9",
+     "2026-03-8",
+     "2026-03-9",
+     "2026-04-8",
+     "2026-04-9",
+     "2026-05-8",
+     "2026-05-9",
+     "2026-06-8",
+     "2026-06-9",
+     "2026-07-8",
+     "2026-07-9",
+     "2026-08-8",
+     "2026-08-9",
+     "2026-09-8",
+     "2026-09-9",
+     "2026-10-8",
+     "2026-10-9",
+     "2026-11-8",
+     "2026-11-9",
+     "2026-12-8",
+     "2026-12-9"
+    ]
+   },
+   "comprasGravadas": 1539,
+   "resultados": {
+    "homologadas": 1323,
+    "comFornecedorLido": 0,
+    "lidasNestaRodada": 0,
+    "errosNestaRodada": 0,
+    "pisoValorHomologado": 5000
+   },
+   "falta": "listagem incompleta: faltam 24 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-12-9: tempo da rodada esgotado antes de terminar a listagem; 2026-11-8: tempo da rodada esgotado, fica para a próxima; 2026-11-9: tempo da rodada esgotado, fica para a próxima; 2026-10-8: tempo da rodada esgotado, fica para a próxima; resultados (fornecedor) lidos em 0 de 1323 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "RO": {
    "status": "não coletado",

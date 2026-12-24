@@ -1,8 +1,8 @@
 {
- "geradoEm": "2026-12-22T20:37:08-04:00",
+ "geradoEm": "2026-12-23T20:32:16-04:00",
  "fuso": "America/Campo_Grande",
  "ano": 2026,
- "coletaAte": "2026-12-22",
+ "coletaAte": "2026-12-23",
  "fonte": "PNCP (Portal Nacional de Contratações Públicas); sanções: Portal da Transparência (CGU) — CEIS/CNEP",
  "metodo": {
   "tetos2026": {
@@ -21,18 +21,18 @@
   "sancionadaOutroEnteMin": 50000.0,
   "nota": "Sinal de atenção por regra objetiva, nunca acusação. Cobertura parcial declarada em cobertura.json; ausência de alerta em UF não coletada é 'não verificado'."
  },
- "comprasAnalisadas": 84185,
+ "comprasAnalisadas": 99321,
  "detectadosPorRegra": {
-  "dispensa_acima_teto": 352,
-  "fracionamento": 13,
-  "sancionada": 4,
-  "inexigibilidade_serie": 18
+  "dispensa_acima_teto": 405,
+  "fracionamento": 14,
+  "sancionada": 10,
+  "inexigibilidade_serie": 31
  },
  "publicadosPorRegra": {
   "dispensa_acima_teto": 80,
-  "fracionamento": 13,
-  "sancionada": 4,
-  "inexigibilidade_serie": 18
+  "fracionamento": 14,
+  "sancionada": 10,
+  "inexigibilidade_serie": 31
  },
  "naoVerificado": [],
  "coberturaUfs": {
@@ -132,9 +132,9 @@
    "falta": "listagem incompleta: faltam 21 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-10-8: tempo da rodada esgotado antes de terminar a listagem; 2026-10-9: tempo da rodada esgotado, fica para a próxima; 2026-09-8: tempo da rodada esgotado, fica para a próxima; 2026-09-9: tempo da rodada esgotado, fica para a próxima; resultados (fornecedor) lidos em 0 de 4223 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "RN": {
-   "status": "não coletado",
+   "status": "coletado",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "falta": "resultados (fornecedor) lidos em 384 de 11583 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "RO": {
    "status": "não coletado",
@@ -147,9 +147,9 @@
    "falta": "resultados (fornecedor) lidos em 534 de 986 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "RS": {
-   "status": "não coletado",
+   "status": "parcial",
    "completo": false,
-   "falta": "listagem de dispensa e inexigibilidade do ano ainda não coletada"
+   "falta": "listagem incompleta: faltam 24 de 24 mês/modalidade (2026-01-8, 2026-01-9, 2026-02-8, 2026-02-9, 2026-03-8, 2026-03-9…); erros nesta rodada: 2026-12-9: tempo da rodada esgotado antes de terminar a listagem; 2026-11-8: tempo da rodada esgotado, fica para a próxima; 2026-11-9: tempo da rodada esgotado, fica para a próxima; 2026-10-8: tempo da rodada esgotado, fica para a próxima; resultados (fornecedor) lidos em 0 de 1323 compras homologadas gravadas (piso R$ 5,000.00 e limite por rodada; prioridade declarada no coletor)"
   },
   "SC": {
    "status": "não coletado",
@@ -230,6 +230,35 @@
    "valorEstimado": 260960000.0,
    "valorHomologado": null,
    "valorUsado": "estimado"
+  },
+  {
+   "id": "725a93f3fdfa",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE PARNAMIRIM",
+   "cnpjOrgao": "08170862000174",
+   "municipio": "Parnamirim",
+   "uf": "RN",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "J. FERNANDES NETO LTDA",
+    "cnpj": "40783060000142",
+    "pessoaFisica": false
+   },
+   "valor": 59625000.0,
+   "data": "2026-09-15",
+   "periodo": null,
+   "objeto": "Aquisição de camisetas",
+   "link": "https://pncp.gov.br/app/editais/08170862000174/2026/72",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 59.625.000,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 39750.0,
+   "valorHomologado": 59625000.0,
+   "valorUsado": "homologado"
   },
   {
    "id": "788e28be72df",
@@ -565,6 +594,87 @@
    "valorUsado": "homologado"
   },
   {
+   "id": "dcd44a673ff6",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "12 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AC, AM, AP, MS, RN, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "TECHBIZ FORENSE DIGITAL LTDA",
+    "cnpj": "05757597000218",
+    "pessoaFisica": false
+   },
+   "valor": 9331848.47,
+   "data": "2026-10-21",
+   "periodo": "2026 (2025-12-30 a 2026-10-21)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 12 órgãos distintos (15 compras, AC, AM, AP, MS, RN, RR), somando R$ 9.331.848,47. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: aquisição de materiais, de equipamentos ou de gêneros ou con (13); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (1); Inexigibilidade de Licitação: f) treinamento e aperfeiçoamento de pessoal (1).",
+   "exemplos": [
+    {
+     "valor": 2531312.97,
+     "data": "2026-10-21",
+     "link": "https://pncp.gov.br/app/editais/08539710000104/2026/251",
+     "orgao": "MINISTERIO PUBLICO DO ESTADO DO RIO GRANDE DO NORTE",
+     "municipio": "Natal",
+     "uf": "RN",
+     "objeto": "Prestação de serviços de subscrição das soluções Inseyets Online Pro, Physical Analyzer Stand Alone Subscription, Inseyets Online UNLIMITED Unlocks, SNAP-CW BAS"
+    },
+    {
+     "valor": 1600000.01,
+     "data": "2026-03-05",
+     "link": "https://pncp.gov.br/app/editais/03015475000140/2025/133",
+     "orgao": "SECRETARIA DE ESTADO DE JUSTICA E SEGURANCA PUBLICA - MS",
+     "municipio": "Campo Grande",
+     "uf": "MS",
+     "objeto": "Aquisição de software com solução tecnológica avançada, destinada à extração, à análise e à gestão de evidências digitais em dispositivos móveis, visando ao ate"
+    },
+    {
+     "valor": 1150000.0,
+     "data": "2026-08-03",
+     "link": "https://pncp.gov.br/app/editais/24082879000126/2026/10",
+     "orgao": "FUNDO ESTADUAL DE SEGURANCA PUBLICA - FESP-AM",
+     "municipio": "Manaus",
+     "uf": "AM",
+     "objeto": "Contratação Plataforma Guardian"
+    },
+    {
+     "valor": 831468.16,
+     "data": "2026-01-09",
+     "link": "https://pncp.gov.br/app/editais/63608947000108/2026/1",
+     "orgao": "SECRETARIA DE ESTADO DA JUSTICA E SEGURANCA PUBLICA SEJUSP",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Contratação de empresa especializada para o fornecimento de solução integrada de extração de dados voltada à investigação digital, compreendendo hardware, softw"
+    },
+    {
+     "valor": 742454.81,
+     "data": "2025-12-30",
+     "link": "https://pncp.gov.br/app/editais/03983541000175/2025/248",
+     "orgao": "MINISTERIO PUBLICO ESTADUAL",
+     "municipio": "Campo Grande",
+     "uf": "MS",
+     "objeto": "Contratação de pessoa jurídica especializada em fornecimento de solução tecnológica"
+    },
+    {
+     "valor": 524426.12,
+     "data": "2026-07-28",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/161",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de empresa especializada no fornecimento da ferramenta forense GrayKey para desbloqueio e análise de dados de dispositivos móveis, especialmente iPh"
+    }
+   ],
+   "quantidade": 15,
+   "orgaosDistintos": 12
+  },
+  {
    "id": "a615330e5c1a",
    "regra": "inexigibilidade_serie",
    "rotulo": "Inexigibilidade em série",
@@ -695,85 +805,166 @@
    "valorUsado": "estimado"
   },
   {
-   "id": "dcd44a673ff6",
+   "id": "b62c723e0034",
    "regra": "inexigibilidade_serie",
    "rotulo": "Inexigibilidade em série",
    "forca": "forte",
-   "orgao": "11 órgãos distintos",
+   "orgao": "8 órgãos distintos",
    "cnpjOrgao": null,
    "municipio": null,
-   "uf": "AC, AM, AP, MS, RR",
+   "uf": "AC, AP, MS, RN, RR",
    "esfera": null,
    "fornecedor": {
-    "nome": "TECHBIZ FORENSE DIGITAL LTDA",
-    "cnpj": "05757597000218",
+    "nome": "COMPANHIA BRASILEIRA DE CARTUCHOS",
+    "cnpj": "57494031000163",
     "pessoaFisica": false
    },
-   "valor": 6800535.5,
-   "data": "2026-09-21",
-   "periodo": "2026 (2025-12-30 a 2026-09-21)",
+   "valor": 6923272.69,
+   "data": "2026-11-06",
+   "periodo": "2026 (2026-02-04 a 2026-11-06)",
    "objeto": null,
    "link": null,
    "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 11 órgãos distintos (14 compras, AC, AM, AP, MS, RR), somando R$ 6.800.535,50. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: aquisição de materiais, de equipamentos ou de gêneros ou con (13); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (1).",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 8 órgãos distintos (9 compras, AC, AP, MS, RN, RR), somando R$ 6.923.272,69. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: aquisição de materiais, de equipamentos ou de gêneros ou con (7); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (2).",
    "exemplos": [
     {
-     "valor": 1600000.01,
-     "data": "2026-03-05",
-     "link": "https://pncp.gov.br/app/editais/03015475000140/2025/133",
-     "orgao": "SECRETARIA DE ESTADO DE JUSTICA E SEGURANCA PUBLICA - MS",
-     "municipio": "Campo Grande",
-     "uf": "MS",
-     "objeto": "Aquisição de software com solução tecnológica avançada, destinada à extração, à análise e à gestão de evidências digitais em dispositivos móveis, visando ao ate"
-    },
-    {
-     "valor": 1150000.0,
-     "data": "2026-08-03",
-     "link": "https://pncp.gov.br/app/editais/24082879000126/2026/10",
-     "orgao": "FUNDO ESTADUAL DE SEGURANCA PUBLICA - FESP-AM",
-     "municipio": "Manaus",
-     "uf": "AM",
-     "objeto": "Contratação Plataforma Guardian"
-    },
-    {
-     "valor": 831468.16,
-     "data": "2026-01-09",
-     "link": "https://pncp.gov.br/app/editais/63608947000108/2026/1",
+     "valor": 1999000.0,
+     "data": "2026-11-06",
+     "link": "https://pncp.gov.br/app/editais/63608947000108/2026/75",
      "orgao": "SECRETARIA DE ESTADO DA JUSTICA E SEGURANCA PUBLICA SEJUSP",
      "municipio": "Rio Branco",
      "uf": "AC",
-     "objeto": "Contratação de empresa especializada para o fornecimento de solução integrada de extração de dados voltada à investigação digital, compreendendo hardware, softw"
+     "objeto": "Contratação de empresa especializada para aquisição de munição nos calibres de 9mm, 5,56mm e 308win, para a Polícia Civil, com recursos do oriundos dos Planos d"
     },
     {
-     "valor": 742454.81,
-     "data": "2025-12-30",
-     "link": "https://pncp.gov.br/app/editais/03983541000175/2025/248",
-     "orgao": "MINISTERIO PUBLICO ESTADUAL",
-     "municipio": "Campo Grande",
-     "uf": "MS",
-     "objeto": "Contratação de pessoa jurídica especializada em fornecimento de solução tecnológica"
+     "valor": 1563630.0,
+     "data": "2026-07-24",
+     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/420",
+     "orgao": "ESTADO DO ACRE",
+     "municipio": "Rio Branco",
+     "uf": "AC",
+     "objeto": "Aquisição de munições institucionais, necessárias para o atendimento das atividades operacionais, pedagógicas e de capacitação da Polícia Militar do Estado do A"
     },
     {
-     "valor": 524426.12,
-     "data": "2026-07-28",
-     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/161",
-     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
-     "municipio": "Boa Vista",
-     "uf": "RR",
-     "objeto": "Contratação de empresa especializada no fornecimento da ferramenta forense GrayKey para desbloqueio e análise de dados de dispositivos móveis, especialmente iPh"
-    },
-    {
-     "valor": 459522.15,
-     "data": "2026-04-15",
-     "link": "https://pncp.gov.br/app/editais/03015475000140/2025/135",
+     "valor": 1402500.0,
+     "data": "2026-11-04",
+     "link": "https://pncp.gov.br/app/editais/03015475000140/2026/61",
      "orgao": "SECRETARIA DE ESTADO DE JUSTICA E SEGURANCA PUBLICA - MS",
      "municipio": "Campo Grande",
      "uf": "MS",
-     "objeto": "Migração de 5 licenças do software UFED 4PC Ultimate para 05 licenças para Inseyets Online Pro, visando atualização e compatibilidade das ferramentas de extraçã"
+     "objeto": "Aquisição de munições (cal.9mm luger+expo 124g Bonded A; cal.5,56x45mm OTM 77g) para atender as necessidades da PMMS, através de Recursos do FESP. (FONTE: SEJUS"
+    },
+    {
+     "valor": 754720.0,
+     "data": "2026-06-01",
+     "link": "https://pncp.gov.br/app/editais/00498299000156/2026/20",
+     "orgao": "SECRETARIA DE ESTADO DA SEGURANCA PUBLICA E DA DEFESA SOCIAL",
+     "municipio": "Natal",
+     "uf": "RN",
+     "objeto": "PC RN\tMunição calibre 5,56X45mm Comum (Ball) M193"
+    },
+    {
+     "valor": 500158.65,
+     "data": "2026-05-06",
+     "link": "https://pncp.gov.br/app/editais/05943030000155/2026/135",
+     "orgao": "MUNICIPIO DE BOA VISTA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Aquisição de Munições de calibres diversos, para atender as necessidades da Guarda Civil Municipal da Secretaria Municipal de Segurança e Ordem Pública – SMSOP."
+    },
+    {
+     "valor": 364812.5,
+     "data": "2026-05-06",
+     "link": "https://pncp.gov.br/app/editais/05943030000155/2026/136",
+     "orgao": "MUNICIPIO DE BOA VISTA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "AQUISIÇÃO DE CARTUCHOS DE CALIBRE .12, PARA ATENDER AS NECESSIDADES DA GUARDA CIVIL MUNICIPAL DA SECRETARIA MUNICIPAL DE SEGURANÇA E ORDEM PÚBLICA – SMSOP."
     }
    ],
-   "quantidade": 14,
-   "orgaosDistintos": 11
+   "quantidade": 9,
+   "orgaosDistintos": 8
+  },
+  {
+   "id": "040c21bbdbf9",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "10 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL, AM, PI, RN",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "ZE VAQUEIRO ORIGINAL MUSIC LTDA",
+    "cnpj": "39415957000134",
+    "pessoaFisica": false
+   },
+   "valor": 6700000.0,
+   "data": "2026-11-13",
+   "periodo": "2026 (2026-02-10 a 2026-11-13)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 10 órgãos distintos (11 compras, AL, AM, PI, RN), somando R$ 6.700.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (10); Inexigibilidade de Licitação: Inviabilidade de competição; (1).",
+   "exemplos": [
+    {
+     "valor": 700000.0,
+     "data": "2026-03-11",
+     "link": "https://pncp.gov.br/app/editais/06554430000131/2026/60",
+     "orgao": "MUNICIPIO DE PARNAIBA",
+     "municipio": "Parnaíba",
+     "uf": "PI",
+     "objeto": "Contratação do show musical do artista “Zé Vaqueiro Original”, no evento CARNAVAL PARNAÍBA 2026, para o dia 15 de fevereiro de 2026, com duração de uma hora e t"
+    },
+    {
+     "valor": 700000.0,
+     "data": "2026-11-13",
+     "link": "https://pncp.gov.br/app/editais/08095283000104/2026/153",
+     "orgao": "MUNICIPIO DE JUCURUTU",
+     "municipio": "Jucurutu",
+     "uf": "RN",
+     "objeto": "Contratação de apresentação artístico-musical do cantor Zé Vaqueiro, para compor a programação das festividades do evento “NATAL EM JUCURUTU, O RN CELEBRA AQUI”"
+    },
+    {
+     "valor": 650000.0,
+     "data": "2026-11-04",
+     "link": "https://pncp.gov.br/app/editais/04241980000175/2026/75",
+     "orgao": "MUNICIPIO DE ITACOATIARA",
+     "municipio": "Itacoatiara",
+     "uf": "AM",
+     "objeto": "[LICITANET] - Contratação Direta De Empresa, Com Representação Exclusiva, Para Agenciar E Administrar A Apresentação Artística Do Cantor “Zé Vaqueiro’’, Durante"
+    },
+    {
+     "valor": 600000.0,
+     "data": "2026-03-16",
+     "link": "https://pncp.gov.br/app/editais/12207429000133/2026/50",
+     "orgao": "MUNICIPIO DE PORTO REAL DO COLEGIO",
+     "municipio": "Porto Real do Colégio",
+     "uf": "AL",
+     "objeto": "CONTRATAÇÃO DE SHOW ARTÍSTICO ATRAVÉS DA APRESENTAÇÃO DO ARTISTA ZÉ VAQUEIRO, NO DIA 26 DE JUNHO DE 2026, NAS FESTIVIDADES ALUSIVAS AO FORRÓ REAL 2026, A SER RE"
+    },
+    {
+     "valor": 600000.0,
+     "data": "2026-07-03",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/70",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação do artista “ZÉ VAQUEIRO ORIGINAL MUSIC LTDA”, representada pela CONTRATADA, para apresentação no evento “SÃO"
+    },
+    {
+     "valor": 600000.0,
+     "data": "2026-09-17",
+     "link": "https://pncp.gov.br/app/editais/12264222000109/2026/77",
+     "orgao": "MUNICIPIO DE SAO MIGUEL DOS CAMPOS",
+     "municipio": "São Miguel dos Campos",
+     "uf": "AL",
+     "objeto": "Contratação da banda ZÉ VAQUEIRO ORIGINAL, para realização de 01 (um) show artístico musical ao vivo, com duração mínima de 1H30MIN (uma hora e trinta minutos),"
+    }
+   ],
+   "quantidade": 11,
+   "orgaosDistintos": 10
   },
   {
    "id": "82f95c7225c5",
@@ -805,6 +996,87 @@
    "valorUsado": "homologado"
   },
   {
+   "id": "42f477d6c5d6",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "9 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL, RN, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "ULTRA PROMOCOES E EVENTOS LTDA",
+    "cnpj": "23626845000192",
+    "pessoaFisica": false
+   },
+   "valor": 6360000.0,
+   "data": "2026-09-21",
+   "periodo": "2026 (2025-12-29 a 2026-09-21)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 9 órgãos distintos (12 compras, AL, RN, RR), somando R$ 6.360.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (10); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (2).",
+   "exemplos": [
+    {
+     "valor": 990000.0,
+     "data": "2026-07-02",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/60",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação do show “A VONTADE”, representado pela CONTRATADA, para apresentação no evento “SÃO JOÃO MASSAYO 2026”, na c"
+    },
+    {
+     "valor": 990000.0,
+     "data": "2026-07-10",
+     "link": "https://pncp.gov.br/app/editais/12200267000101/2026/45",
+     "orgao": "GABINETE CIVIL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "A contratação destina-se à realização de apresentações artísticas nas festividades da Emancipação Política de Santana do Ipanema/AL, promovendo o acesso à cultu"
+    },
+    {
+     "valor": 800000.0,
+     "data": "2026-05-10",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2025/41",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação do show “A VONTADE”, representado pela CONTRATADA, para apresentação no evento “SÃO JOÃO MASSAYO 2025”, na c"
+    },
+    {
+     "valor": 700000.0,
+     "data": "2026-04-08",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/2",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação do artista “ZEZO POTIGUAR”,\nrepresentada pela CONTRATADA, para apresentação no evento “RÉVEILLON 2026”, na\nc"
+    },
+    {
+     "valor": 650000.0,
+     "data": "2026-08-28",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/178",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "\"contração da empresa ULTRA PROMOÇÕES E EVENTOS LTDA, representante da ''ZEZO POTIGUAR\", banda de renome nacional, para realização de 01 (um) show artístico mus"
+    },
+    {
+     "valor": 490000.0,
+     "data": "2026-05-21",
+     "link": "https://pncp.gov.br/app/editais/59058595000189/2026/20",
+     "orgao": "SECRETARIA MUNICIPAL DE CERIMONIAL E EVENTOS OFICIAIS",
+     "municipio": "Assú",
+     "uf": "RN",
+     "objeto": "CONTRATAÇÃO DA EMPRESA ULTRA PROMOÇÕES E EVENTOS LTDA, REFERENETE À APRESENTAÇÃO MUSICAL DO ARTISTA ZEZO DURANTE A PROGRAMAÇÃO DO SÃO JOÃO ASSÚ 2026 - 300 ANOS,"
+    }
+   ],
+   "quantidade": 12,
+   "orgaosDistintos": 9
+  },
+  {
    "id": "03d63e0f8bb4",
    "regra": "dispensa_acima_teto",
    "rotulo": "Dispensa por valor acima do teto",
@@ -834,84 +1106,84 @@
    "valorUsado": "homologado"
   },
   {
-   "id": "b62c723e0034",
+   "id": "087dec31d569",
    "regra": "inexigibilidade_serie",
    "rotulo": "Inexigibilidade em série",
    "forca": "forte",
    "orgao": "7 órgãos distintos",
    "cnpjOrgao": null,
    "municipio": null,
-   "uf": "AC, AP, MS, RR",
+   "uf": "AL, AM, RN",
    "esfera": null,
    "fornecedor": {
-    "nome": "COMPANHIA BRASILEIRA DE CARTUCHOS",
-    "cnpj": "57494031000163",
+    "nome": "HENRY FREITAS PRODUCOES ARTISTICAS LTDA",
+    "cnpj": "30807771000156",
     "pessoaFisica": false
    },
-   "valor": 6168552.69,
-   "data": "2026-11-06",
-   "periodo": "2026 (2026-02-04 a 2026-11-06)",
+   "valor": 6215000.0,
+   "data": "2026-09-15",
+   "periodo": "2026 (2026-01-26 a 2026-09-15)",
    "objeto": null,
    "link": null,
    "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 7 órgãos distintos (8 compras, AC, AP, MS, RR), somando R$ 6.168.552,69. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: aquisição de materiais, de equipamentos ou de gêneros ou con (7); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (1).",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 7 órgãos distintos (10 compras, AL, AM, RN), somando R$ 6.215.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (9); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (1).",
    "exemplos": [
     {
-     "valor": 1999000.0,
-     "data": "2026-11-06",
-     "link": "https://pncp.gov.br/app/editais/63608947000108/2026/75",
-     "orgao": "SECRETARIA DE ESTADO DA JUSTICA E SEGURANCA PUBLICA SEJUSP",
-     "municipio": "Rio Branco",
-     "uf": "AC",
-     "objeto": "Contratação de empresa especializada para aquisição de munição nos calibres de 9mm, 5,56mm e 308win, para a Polícia Civil, com recursos do oriundos dos Planos d"
+     "valor": 750000.0,
+     "data": "2026-04-07",
+     "link": "https://pncp.gov.br/app/editais/04426383000115/2026/12",
+     "orgao": "MUNICIPIO DE TEFE",
+     "municipio": "Tefé",
+     "uf": "AM",
+     "objeto": "Contratação de empresa para apresentação de show artístico do cantor Henry Freitas na XXIII Festa da Castanha do Município de Tefé/AM."
     },
     {
-     "valor": 1563630.0,
-     "data": "2026-07-24",
-     "link": "https://pncp.gov.br/app/editais/63606479000124/2026/420",
-     "orgao": "ESTADO DO ACRE",
-     "municipio": "Rio Branco",
-     "uf": "AC",
-     "objeto": "Aquisição de munições institucionais, necessárias para o atendimento das atividades operacionais, pedagógicas e de capacitação da Polícia Militar do Estado do A"
+     "valor": 700000.0,
+     "data": "2026-02-06",
+     "link": "https://pncp.gov.br/app/editais/08096570000139/2026/9",
+     "orgao": "MUNICIPIO DE CAICO",
+     "municipio": "Caicó",
+     "uf": "RN",
+     "objeto": "Contratação do show musical do cantor Henry Freitas, a ser realizado no dia 14 de fevereiro de 2026, às 16 h, em espaço público, como parte da programação ofici"
     },
     {
-     "valor": 1402500.0,
-     "data": "2026-11-04",
-     "link": "https://pncp.gov.br/app/editais/03015475000140/2026/61",
-     "orgao": "SECRETARIA DE ESTADO DE JUSTICA E SEGURANCA PUBLICA - MS",
-     "municipio": "Campo Grande",
-     "uf": "MS",
-     "objeto": "Aquisição de munições (cal.9mm luger+expo 124g Bonded A; cal.5,56x45mm OTM 77g) para atender as necessidades da PMMS, através de Recursos do FESP. (FONTE: SEJUS"
+     "valor": 700000.0,
+     "data": "2026-02-10",
+     "link": "https://pncp.gov.br/app/editais/08349011000193/2026/14",
+     "orgao": "MUNICIPIO DE APODI",
+     "municipio": "Apodi",
+     "uf": "RN",
+     "objeto": "Contratação de empresa especializada na realização de shows musicais e apresentações artísticas: HENRY FREITAS PRODUCOES ARTISTICAS LTDA (CNPJ – 30.807.771/0001"
     },
     {
-     "valor": 500158.65,
-     "data": "2026-05-06",
-     "link": "https://pncp.gov.br/app/editais/05943030000155/2026/135",
-     "orgao": "MUNICIPIO DE BOA VISTA",
-     "municipio": "Boa Vista",
-     "uf": "RR",
-     "objeto": "Aquisição de Munições de calibres diversos, para atender as necessidades da Guarda Civil Municipal da Secretaria Municipal de Segurança e Ordem Pública – SMSOP."
+     "valor": 600000.0,
+     "data": "2026-06-23",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/44",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação do artísta “HENRY FREITAS”, representada pela CONTRATADA, para apresentação no evento “SÃO JOÃO MASSAYÓ 2026"
     },
     {
-     "valor": 364812.5,
-     "data": "2026-05-06",
-     "link": "https://pncp.gov.br/app/editais/05943030000155/2026/136",
-     "orgao": "MUNICIPIO DE BOA VISTA",
-     "municipio": "Boa Vista",
-     "uf": "RR",
-     "objeto": "AQUISIÇÃO DE CARTUCHOS DE CALIBRE .12, PARA ATENDER AS NECESSIDADES DA GUARDA CIVIL MUNICIPAL DA SECRETARIA MUNICIPAL DE SEGURANÇA E ORDEM PÚBLICA – SMSOP."
+     "valor": 600000.0,
+     "data": "2026-07-03",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/82",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação do artísta “HENRY FREITAS”, representada pela CONTRATADA, para apresentação no evento “SÃO JOÃO MASSAYÓ 2026"
     },
     {
-     "valor": 217900.0,
-     "data": "2026-03-25",
-     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/74",
-     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
-     "municipio": "Boa Vista",
-     "uf": "RR",
-     "objeto": "Aquisição de munição comum e de treinamento, por meio de inexigibilidade de licitação."
+     "valor": 600000.0,
+     "data": "2026-09-15",
+     "link": "https://pncp.gov.br/app/editais/12200267000101/2026/48",
+     "orgao": "GABINETE CIVIL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "Contratação de empresas para a prestação de serviços de apresentações artísticas no município de Viçosa."
     }
    ],
-   "quantidade": 8,
+   "quantidade": 10,
    "orgaosDistintos": 7
   },
   {
@@ -944,6 +1216,87 @@
    "valorUsado": "homologado"
   },
   {
+   "id": "f5b76f657638",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "8 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL, PI, RN",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "ALIC PARTICIPACOES E ENTRETENIMENTOS LTDA",
+    "cnpj": "28791264000120",
+    "pessoaFisica": false
+   },
+   "valor": 5850000.0,
+   "data": "2026-07-03",
+   "periodo": "2026 (2026-01-07 a 2026-07-03)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 8 órgãos distintos (8 compras, AL, PI, RN), somando R$ 5.850.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (8).",
+   "exemplos": [
+    {
+     "valor": 850000.0,
+     "data": "2026-02-05",
+     "link": "https://pncp.gov.br/app/editais/06554430000131/2026/14",
+     "orgao": "MUNICIPIO DE PARNAIBA",
+     "municipio": "Parnaíba",
+     "uf": "PI",
+     "objeto": "contratação de SHOW MUSICAL DO XAND AVIÃO, no evento CARNAVAL PARNAÍBA 2026, no dia 16 de fevereiro de 2026, com duração da apresentação de 1H:40Min (uma hora e"
+    },
+    {
+     "valor": 800000.0,
+     "data": "2026-06-18",
+     "link": "https://pncp.gov.br/app/editais/12198693000158/2026/136",
+     "orgao": "MUNICIPIO DE ARAPIRACA",
+     "municipio": "Arapiraca",
+     "uf": "AL",
+     "objeto": "Contratação de empresa, por inexigibilidade de licitação, para apresentação da BANDA XAND AVIÃO no São João 2026."
+    },
+    {
+     "valor": 800000.0,
+     "data": "2026-07-03",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/76",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação do Artista “XAND AVIÃO”, representado pela CONTRATADA, para apresentação no evento “SÃO JOÃO MASSAYÓ 2026”, "
+    },
+    {
+     "valor": 800000.0,
+     "data": "2026-05-13",
+     "link": "https://pncp.gov.br/app/editais/44647210000141/2026/41",
+     "orgao": "SECRETARIA MUNICIPAL DE CULTURA",
+     "municipio": "Mossoró",
+     "uf": "RN",
+     "objeto": "Contratação de artista nacional XAND AVIÃO consagrado pela crítica especializada ou pela opinião pública para apresentação artística integrante da programação o"
+    },
+    {
+     "valor": 750000.0,
+     "data": "2026-01-07",
+     "link": "https://pncp.gov.br/app/editais/08349011000193/2026/2",
+     "orgao": "MUNICIPIO DE APODI",
+     "municipio": "Apodi",
+     "uf": "RN",
+     "objeto": "CONTRATAÇÃO DE PESSOA JURÍDICA PARA APRESENTAÇÃO ARTÍSICA DA ATRAÇÃO “XAND AVIÃO\", DURANTE O CARNAVAL 2026."
+    },
+    {
+     "valor": 650000.0,
+     "data": "2026-06-12",
+     "link": "https://pncp.gov.br/app/editais/08148421000176/2026/92",
+     "orgao": "MUNICIPIO DE PAU DOS FERROS",
+     "municipio": "Pau dos Ferros",
+     "uf": "RN",
+     "objeto": "Contratação do Show Artístico Musical do Cantor “XAND AVIÃO” (ALIC PARTICIPAÇÕES E ENTRETENIMENTO LTDA), por intermédio de seu empresário exclusivo, para aprese"
+    }
+   ],
+   "quantidade": 8,
+   "orgaosDistintos": 8
+  },
+  {
    "id": "790edc978831",
    "regra": "dispensa_acima_teto",
    "rotulo": "Dispensa por valor acima do teto",
@@ -971,6 +1324,87 @@
    "valorEstimado": 5806898.7,
    "valorHomologado": 5806898.7,
    "valorUsado": "homologado"
+  },
+  {
+   "id": "99d9aa80e522",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "8 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "RN",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "CAERN",
+    "cnpj": "08334385000135",
+    "pessoaFisica": false
+   },
+   "valor": 5482657.14,
+   "data": "2026-02-26",
+   "periodo": "2026 (2026-01-06 a 2026-02-26)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 8 órgãos distintos (8 compras, RN), somando R$ 5.482.657,14. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: aquisição de materiais, de equipamentos ou de gêneros ou con (8).",
+   "exemplos": [
+    {
+     "valor": 1500000.0,
+     "data": "2026-01-16",
+     "link": "https://pncp.gov.br/app/editais/08520389000108/2026/4",
+     "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+     "municipio": "Santa Cruz",
+     "uf": "RN",
+     "objeto": "Contratação de serviço público de fornecimento de água potável para atendimento à demanda do SAAE de Santa Cruz/RN no exercício 2026"
+    },
+    {
+     "valor": 700000.0,
+     "data": "2026-01-22",
+     "link": "https://pncp.gov.br/app/editais/08095283000104/2026/11",
+     "orgao": "MUNICIPIO DE JUCURUTU",
+     "municipio": "Jucurutu",
+     "uf": "RN",
+     "objeto": "CONTRATAÇÃO DOS SERVIÇOS DE FORNECIMENTO DE ÁGUA ENCANADA E COLETA DE ESGOTO"
+    },
+    {
+     "valor": 646600.0,
+     "data": "2026-01-13",
+     "link": "https://pncp.gov.br/app/editais/08079774000161/2026/46",
+     "orgao": "MUNICIPIO DE SAO PAULO DO POTENGI",
+     "municipio": "São Paulo do Potengi",
+     "uf": "RN",
+     "objeto": "Contratação de empresa especializada para o fornecimento contínuo de água tratada encanada, destinada ao atendimento das demandas das Secretarias Municipais e d"
+    },
+    {
+     "valor": 600000.0,
+     "data": "2026-01-09",
+     "link": "https://pncp.gov.br/app/editais/08354896000119/2026/19",
+     "orgao": "MUNICIPIO DE PEDRO VELHO",
+     "municipio": "Pedro Velho",
+     "uf": "RN",
+     "objeto": "CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE ÁGUA E MANUTENÇÃO DE ESGOTO PARA AS UNIDADES DO PODER EXECUTIVO MUNICIPAL DE PEDRO VELHO/RN"
+    },
+    {
+     "valor": 592457.14,
+     "data": "2026-02-05",
+     "link": "https://pncp.gov.br/app/editais/08546103000163/2026/8",
+     "orgao": "MUNICIPIO DE BARAUNA",
+     "municipio": "Baraúna",
+     "uf": "RN",
+     "objeto": "Contratação de Pessoa Jurídica visando à prestação de serviços contínuos de abastecimento de água, coleta e tratamento de esgoto em atendimento as necessidades "
+    },
+    {
+     "valor": 513600.0,
+     "data": "2026-02-05",
+     "link": "https://pncp.gov.br/app/editais/08113466000105/2026/19",
+     "orgao": "MUNICIPIO DE LAJES",
+     "municipio": "Lajes",
+     "uf": "RN",
+     "objeto": "Contratação de empresa especializada para a prestação dos serviços de abastecimento de água potável e de coleta e tratamento de esgoto sanitário, de forma contí"
+    }
+   ],
+   "quantidade": 8,
+   "orgaosDistintos": 8
   },
   {
    "id": "fe04d5b6ecfe",
@@ -1103,6 +1537,330 @@
    "valorUsado": "homologado"
   },
   {
+   "id": "540ce3220007",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "10 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL, RN",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "SAIA RODADA PROMOCOES ARTISTICAS LTDA",
+    "cnpj": "05323996000190",
+    "pessoaFisica": false
+   },
+   "valor": 4705000.0,
+   "data": "2026-11-26",
+   "periodo": "2026 (2026-01-08 a 2026-11-26)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 10 órgãos distintos (11 compras, AL, RN), somando R$ 4.705.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (8); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (2); Inexigibilidade de Licitação: Inviabilidade de competição; (1).",
+   "exemplos": [
+    {
+     "valor": 455000.0,
+     "data": "2026-06-01",
+     "link": "https://pncp.gov.br/app/editais/12198693000158/2026/98",
+     "orgao": "MUNICIPIO DE ARAPIRACA",
+     "municipio": "Arapiraca",
+     "uf": "AL",
+     "objeto": "Contratação de empresa, por inexigibilidade de licitação, para apresentação da Banda Saia Rodada, na abertura dos festejos juninos de 2026"
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-02-26",
+     "link": "https://pncp.gov.br/app/editais/12200150000128/2026/24",
+     "orgao": "MUNICIPIO DE PILAR",
+     "municipio": "Pilar",
+     "uf": "AL",
+     "objeto": "CONTRATAÇÃO DE EMPRESA RESPONSÁVEL PELA APRESENTAÇÃO MUSICAL DA BANDA SAIA RODADA NAS FESTIVIDADES DO CARNAVAL 2026"
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-06-23",
+     "link": "https://pncp.gov.br/app/editais/12200267000101/2026/27",
+     "orgao": "GABINETE CIVIL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "Contratação, por inexigibilidade de licitação, dos artistas Raí Saia Rodada e Luan Estilizado, por intermédio de seus empresários exclusivos, para realização de"
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-01-12",
+     "link": "https://pncp.gov.br/app/editais/12332953000136/2026/18",
+     "orgao": "MUNICIPIO DE MURICI",
+     "municipio": "Murici",
+     "uf": "AL",
+     "objeto": "Contratação de artista ou empresa detentora de representação e exclusividade da banda RAÍ SAIA RODADA, para apresentação a ser realizada no dia 17 de fevereiro "
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-01-12",
+     "link": "https://pncp.gov.br/app/editais/08077265000108/2026/12",
+     "orgao": "MUNICIPIO DE AREIA BRANCA",
+     "municipio": "Areia Branca",
+     "uf": "RN",
+     "objeto": "Apresentação artística da Banda Saia Rodada para os festejos alusivos do Carnaval 2026"
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-02-04",
+     "link": "https://pncp.gov.br/app/editais/59058595000189/2026/1",
+     "orgao": "SECRETARIA MUNICIPAL DE CERIMONIAL E EVENTOS OFICIAIS",
+     "municipio": "Assú",
+     "uf": "RN",
+     "objeto": "CONTRATAÇÃO DA EMPRESA SAIA RODADA PRODUÇÕES ARTÍSTICA LTDA, REFERENTE À APRESENTAÇÃO MUSICAL DA BANDA RAÍ SAIA RODADA,PARA PROGRAMAÇÃO DO CARNAVAL DO ASSÚ 2026"
+    }
+   ],
+   "quantidade": 11,
+   "orgaosDistintos": 10
+  },
+  {
+   "id": "463b8109d06e",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "6 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL, RN",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "AD PRODUCAO MUSICAL LTDA",
+    "cnpj": "26337395000106",
+    "pessoaFisica": false
+   },
+   "valor": 4654000.0,
+   "data": "2026-07-02",
+   "periodo": "2026 (2025-12-30 a 2026-07-02)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 6 órgãos distintos (7 compras, AL, RN), somando R$ 4.654.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (7).",
+   "exemplos": [
+    {
+     "valor": 700000.0,
+     "data": "2026-06-18",
+     "link": "https://pncp.gov.br/app/editais/12198693000158/2026/133",
+     "orgao": "MUNICIPIO DE ARAPIRACA",
+     "municipio": "Arapiraca",
+     "uf": "AL",
+     "objeto": "Contratação de empresa, por inexigibilidade de licitação, para apresentação do show de PABLO – A VOZ ROMÂNTICA no São João 2026."
+    },
+    {
+     "valor": 700000.0,
+     "data": "2026-07-02",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/67",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação do artista “PABLO A VOZ ROMANTICA”, representada pela CONTRATADA, para apresentação no evento “SÃO JOÃO MASS"
+    },
+    {
+     "valor": 700000.0,
+     "data": "2026-04-02",
+     "link": "https://pncp.gov.br/app/editais/08354896000119/2026/44",
+     "orgao": "MUNICIPIO DE PEDRO VELHO",
+     "municipio": "Pedro Velho",
+     "uf": "RN",
+     "objeto": "CONTRATAÇÃO DA EMPRESA AD PRODUÇÃO MUSICAL LTDA, INSCRITA NO CNPJ Nº 26.337.395/0001-06, REPRESENTANTE EXCLUSIVA DO ARTISTA PABLO – “A VOZ ROMÂNTICA”, PARA REAL"
+    },
+    {
+     "valor": 700000.0,
+     "data": "2026-05-13",
+     "link": "https://pncp.gov.br/app/editais/44647210000141/2026/43",
+     "orgao": "SECRETARIA MUNICIPAL DE CULTURA",
+     "municipio": "Mossoró",
+     "uf": "RN",
+     "objeto": "Contratação de artista nacional PABLO consagrado pela crítica especializada ou pela opinião pública para apresentação artística integrante da programação oficia"
+    },
+    {
+     "valor": 700000.0,
+     "data": "2026-06-10",
+     "link": "https://pncp.gov.br/app/editais/08004061000139/2026/79",
+     "orgao": "MUNICIPIO DE CEARA-MIRIM",
+     "municipio": "Ceará-Mirim",
+     "uf": "RN",
+     "objeto": "contratação da atração artística “PABLO”, por meio de seu representante exclusivo, AD PRODUÇÃO MUSICAL LTDA, pessoa jurídica de direito privado, inscrita no CNP"
+    },
+    {
+     "valor": 604000.0,
+     "data": "2025-12-30",
+     "link": "https://pncp.gov.br/app/editais/08349102000129/2025/169",
+     "orgao": "MUNICIPIO DE CARAUBAS",
+     "municipio": "Caraúbas",
+     "uf": "RN",
+     "objeto": "Contratação da atração musical Pablo para a 19ª Festa de São Sebastião no município de Caraúbas/RN, atendendo as demandas da Secretaria Municipal de Cultura e T"
+    }
+   ],
+   "quantidade": 7,
+   "orgaosDistintos": 6
+  },
+  {
+   "id": "eaeea8bbd121",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "7 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL, RN, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "REY VAQUEIRO PRODUCOES ARTISTICAS LTDA",
+    "cnpj": "21488092000170",
+    "pessoaFisica": false
+   },
+   "valor": 4645000.0,
+   "data": "2026-11-03",
+   "periodo": "2026 (2026-05-25 a 2026-11-03)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 7 órgãos distintos (8 compras, AL, RN, RR), somando R$ 4.645.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (8).",
+   "exemplos": [
+    {
+     "valor": 900000.0,
+     "data": "2026-11-03",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/207",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação da empresa REY VAQUEIRO PRODUCOES ARTISTICAS LTDA, representante do cantor REY VAQUEIRO”, profissional do setor artístico cuja consagração pela crít"
+    },
+    {
+     "valor": 900000.0,
+     "data": "2026-11-03",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/208",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação da empresa REY VAQUEIRO PRODUCOES ARTISTICAS LTDA, representante do cantor “REY VAQUEIRO”, profissional do setor artístico cuja consagração pela crí"
+    },
+    {
+     "valor": 500000.0,
+     "data": "2026-06-29",
+     "link": "https://pncp.gov.br/app/editais/08077265000108/2026/57",
+     "orgao": "MUNICIPIO DE AREIA BRANCA",
+     "municipio": "Areia Branca",
+     "uf": "RN",
+     "objeto": "Apresentação artística de Rey Vaqueiro para os festejos alusivos a Festa de Nossa Senhora dos Navegantes, que acontecerá no período de 05 a 15 de agosto de 2026"
+    },
+    {
+     "valor": 500000.0,
+     "data": "2026-09-25",
+     "link": "https://pncp.gov.br/app/editais/08309536000103/2026/69",
+     "orgao": "MUNICIPIO DE JOAO CAMARA",
+     "municipio": "João Câmara",
+     "uf": "RN",
+     "objeto": "Contratação da apresentação artística do Cantor Rey Vaqueiro para apresentação nas festividades de 98 anos de Emancipação Política no município de João Câmara/R"
+    },
+    {
+     "valor": 495000.0,
+     "data": "2026-07-16",
+     "link": "https://pncp.gov.br/app/editais/12356879000198/2026/75",
+     "orgao": "MUNICIPIO DE PALMEIRA DOS INDIOS",
+     "municipio": "Palmeira dos Índios",
+     "uf": "AL",
+     "objeto": "1.1\tContratação direta por inexigibilidade de licitação de REY VAQUEIRO PRODUÇÕES ARTÍSTICAS LTDA, para realização de show musical do artista REY VAQUEIRO, em e"
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-05-25",
+     "link": "https://pncp.gov.br/app/editais/12264628000183/2026/33",
+     "orgao": "MUNICIPIO DE CAMPO ALEGRE",
+     "municipio": "Campo Alegre",
+     "uf": "AL",
+     "objeto": "PRESTAÇÃO DE SERVIÇOS ARTÍSTICOS PARA EVENTO NO MUNICÍPIO – REY VAQUEIRO"
+    }
+   ],
+   "quantidade": 8,
+   "orgaosDistintos": 7
+  },
+  {
+   "id": "5e8e0ca38eb1",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "6 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL, AM, RN",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "FAZMIDIA PUBLICIDADE E EVENTOS LTDA",
+    "cnpj": "25321806000102",
+    "pessoaFisica": false
+   },
+   "valor": 4598000.0,
+   "data": "2026-08-25",
+   "periodo": "2026 (2025-12-30 a 2026-08-25)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 6 órgãos distintos (7 compras, AL, AM, RN), somando R$ 4.598.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (7).",
+   "exemplos": [
+    {
+     "valor": 980000.0,
+     "data": "2026-04-07",
+     "link": "https://pncp.gov.br/app/editais/04426383000115/2026/11",
+     "orgao": "MUNICIPIO DE TEFE",
+     "municipio": "Tefé",
+     "uf": "AM",
+     "objeto": "Contratação de empresa para apresentação de show artístico da Banda Calcinha Preta na XXIII Festa da Castanha do Município de Tefé/AM."
+    },
+    {
+     "valor": 646000.0,
+     "data": "2026-07-03",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/75",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação da banda “CALCINHA PRETA”, representada pela CONTRATADA, para apresentação no evento “SÃO JOÃO MASSAYÓ 2026\""
+    },
+    {
+     "valor": 646000.0,
+     "data": "2026-08-25",
+     "link": "https://pncp.gov.br/app/editais/12842829000110/2026/39",
+     "orgao": "MUNICIPIO DE TEOTONIO VILELA",
+     "municipio": "Teotônio Vilela",
+     "uf": "AL",
+     "objeto": "Pretende-se a contratação da banda/artista “CALCINHA PRETA”, por meio da empresa A FAZMIDIA PUBLICIDADE E EVENTOS LTDA, inscrita no CNPJ sob o no 25.321.806/000"
+    },
+    {
+     "valor": 646000.0,
+     "data": "2026-05-13",
+     "link": "https://pncp.gov.br/app/editais/44647210000141/2026/19",
+     "orgao": "SECRETARIA MUNICIPAL DE CULTURA",
+     "municipio": "Mossoró",
+     "uf": "RN",
+     "objeto": "Apresentação artística da BANDA CALCINHA PRETA na programação oficial do evento Mossoró Cidade Junina 2026, a ser realizada no dia 11 de junho do corrente ano, "
+    },
+    {
+     "valor": 600000.0,
+     "data": "2026-04-27",
+     "link": "https://pncp.gov.br/app/editais/04241980000175/2026/30",
+     "orgao": "MUNICIPIO DE ITACOATIARA",
+     "municipio": "Itacoatiara",
+     "uf": "AM",
+     "objeto": "[LICITANET] - Contratação Direta de Empresa com Representação Exclusiva, Para Agenciar E Administrar A Apresentação Artística Da Banda Calcinha Preta Em Comemor"
+    },
+    {
+     "valor": 590000.0,
+     "data": "2025-12-30",
+     "link": "https://pncp.gov.br/app/editais/08349102000129/2025/170",
+     "orgao": "MUNICIPIO DE CARAUBAS",
+     "municipio": "Caraúbas",
+     "uf": "RN",
+     "objeto": "CONTRATAÇÃO DA ATRAÇÃO MUSICAL DA BANDA CALCINHA PRETA PARA A 19ª FESTA DE SÃO SEBASTIÃO NO MUNICÍPIO DE CARAÚBAS/RN, atendendo as demandas da Secretaria Munici"
+    }
+   ],
+   "quantidade": 7,
+   "orgaosDistintos": 6
+  },
+  {
    "id": "594735096449",
    "regra": "dispensa_acima_teto",
    "rotulo": "Dispensa por valor acima do teto",
@@ -1190,84 +1948,156 @@
    "valorUsado": "homologado"
   },
   {
-   "id": "040c21bbdbf9",
+   "id": "3e4d376ea2ec",
    "regra": "inexigibilidade_serie",
    "rotulo": "Inexigibilidade em série",
    "forca": "forte",
    "orgao": "5 órgãos distintos",
    "cnpjOrgao": null,
    "municipio": null,
-   "uf": "AL, AM, PI",
+   "uf": "AL, MS, RN",
    "esfera": null,
    "fornecedor": {
-    "nome": "ZE VAQUEIRO ORIGINAL MUSIC LTDA",
-    "cnpj": "39415957000134",
+    "nome": "JG SHOWS LTDA",
+    "cnpj": "43099846000133",
     "pessoaFisica": false
    },
-   "valor": 3650000.0,
-   "data": "2026-11-04",
-   "periodo": "2026 (2026-03-11 a 2026-11-04)",
+   "valor": 4050000.0,
+   "data": "2026-07-10",
+   "periodo": "2026 (2026-03-06 a 2026-07-10)",
    "objeto": null,
    "link": null,
    "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (6 compras, AL, AM, PI), somando R$ 3.650.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (6).",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (5 compras, AL, MS, RN), somando R$ 4.050.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (4); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (1).",
+   "exemplos": [
+    {
+     "valor": 900000.0,
+     "data": "2026-04-13",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/15",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação do Artista “JOÃO GOMES (DOMINGUINHO)”, representado pela CONTRATADA, para apresentação no evento “MASSAYÓ VE"
+    },
+    {
+     "valor": 900000.0,
+     "data": "2026-03-06",
+     "link": "https://pncp.gov.br/app/editais/03452307000111/2026/29",
+     "orgao": "MUNICIPIO DE ANASTACIO",
+     "municipio": "Anastácio",
+     "uf": "MS",
+     "objeto": "Contratação de empresa especializada para realização do show do João Gomes com no mínimo 01:30h de show, para apresentação na 18º Festa da Farinha de Anastácio-"
+    },
+    {
+     "valor": 750000.0,
+     "data": "2026-06-22",
+     "link": "https://pncp.gov.br/app/editais/12198693000158/2026/146",
+     "orgao": "MUNICIPIO DE ARAPIRACA",
+     "municipio": "Arapiraca",
+     "uf": "AL",
+     "objeto": "Contratação de empresa, por inexigibilidade de licitação, para apresentação artística de João Gomes e Banda no São João 2026"
+    },
+    {
+     "valor": 750000.0,
+     "data": "2026-07-10",
+     "link": "https://pncp.gov.br/app/editais/12200267000101/2026/45",
+     "orgao": "GABINETE CIVIL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "A contratação destina-se à realização de apresentações artísticas nas festividades da Emancipação Política de Santana do Ipanema/AL, promovendo o acesso à cultu"
+    },
+    {
+     "valor": 750000.0,
+     "data": "2026-05-12",
+     "link": "https://pncp.gov.br/app/editais/44647210000141/2026/31",
+     "orgao": "SECRETARIA MUNICIPAL DE CULTURA",
+     "municipio": "Mossoró",
+     "uf": "RN",
+     "objeto": "Contratação de atração musical consagrada pela crítica especializada ou pela opinião pública, como de renome nacional, JOÃO GOMES para apresentação no POLO\nESTA"
+    }
+   ],
+   "quantidade": 5,
+   "orgaosDistintos": 5
+  },
+  {
+   "id": "82398a5eeefa",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "5 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL, RN, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "MARI FERNANDEZ EVENTOS E PRODUCOES LTDA",
+    "cnpj": "41858720000170",
+    "pessoaFisica": false
+   },
+   "valor": 3700000.0,
+   "data": "2026-07-03",
+   "periodo": "2026 (2026-02-04 a 2026-07-03)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (7 compras, AL, RN, RR), somando R$ 3.700.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (7).",
    "exemplos": [
     {
      "valor": 700000.0,
-     "data": "2026-03-11",
-     "link": "https://pncp.gov.br/app/editais/06554430000131/2026/60",
-     "orgao": "MUNICIPIO DE PARNAIBA",
-     "municipio": "Parnaíba",
-     "uf": "PI",
-     "objeto": "Contratação do show musical do artista “Zé Vaqueiro Original”, no evento CARNAVAL PARNAÍBA 2026, para o dia 15 de fevereiro de 2026, com duração de uma hora e t"
+     "data": "2026-04-16",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/99",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "contratação de artista de renome nacional para apresentação no evento XXXIV Festejos de Bonfim justifica-se pela importância de assegurar a qualidade e a atrati"
     },
     {
-     "valor": 650000.0,
-     "data": "2026-11-04",
-     "link": "https://pncp.gov.br/app/editais/04241980000175/2026/75",
-     "orgao": "MUNICIPIO DE ITACOATIARA",
-     "municipio": "Itacoatiara",
-     "uf": "AM",
-     "objeto": "[LICITANET] - Contratação Direta De Empresa, Com Representação Exclusiva, Para Agenciar E Administrar A Apresentação Artística Do Cantor “Zé Vaqueiro’’, Durante"
+     "valor": 550000.0,
+     "data": "2026-02-04",
+     "link": "https://pncp.gov.br/app/editais/08004061000139/2026/14",
+     "orgao": "MUNICIPIO DE CEARA-MIRIM",
+     "municipio": "Ceará-Mirim",
+     "uf": "RN",
+     "objeto": "contratação de show artístico de “MARI FERNANDEZ”, por intermédio da empresa MARI FERNANDEZ EVENTOS E PRODUÇÕES LTDA, inscrita no CNPJ nº 41.858.720/0001-70, pa"
     },
     {
-     "valor": 600000.0,
-     "data": "2026-03-16",
-     "link": "https://pncp.gov.br/app/editais/12207429000133/2026/50",
-     "orgao": "MUNICIPIO DE PORTO REAL DO COLEGIO",
-     "municipio": "Porto Real do Colégio",
+     "valor": 520000.0,
+     "data": "2026-06-08",
+     "link": "https://pncp.gov.br/app/editais/12264230000147/2026/47",
+     "orgao": "MUNICIPIO DE CORURIPE",
+     "municipio": "Coruripe",
      "uf": "AL",
-     "objeto": "CONTRATAÇÃO DE SHOW ARTÍSTICO ATRAVÉS DA APRESENTAÇÃO DO ARTISTA ZÉ VAQUEIRO, NO DIA 26 DE JUNHO DE 2026, NAS FESTIVIDADES ALUSIVAS AO FORRÓ REAL 2026, A SER RE"
+     "objeto": "CONTRATAÇÃO DA PROFISSIONAL DO SETOR ARTÍSTICO MARI FERNANDEZ PARA COMPOR PROGRAMAÇÃO DA FESTIVIDADE DE SÃO JOÃO DO MUNICÍPIO DE CORURIPE/AL"
     },
     {
-     "valor": 600000.0,
+     "valor": 520000.0,
      "data": "2026-07-03",
-     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/70",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/69",
      "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
      "municipio": "Maceió",
      "uf": "AL",
-     "objeto": "O presente instrumento tem por objeto a contratação do artista “ZÉ VAQUEIRO ORIGINAL MUSIC LTDA”, representada pela CONTRATADA, para apresentação no evento “SÃO"
+     "objeto": "O presente instrumento tem por objeto a contratação da Artista “MARI FERNANDES”, representada pela CONTRATADA, para apresentação no evento “SÃO JOÃO MASSAYÓ 202"
     },
     {
-     "valor": 600000.0,
-     "data": "2026-09-17",
-     "link": "https://pncp.gov.br/app/editais/12264222000109/2026/77",
-     "orgao": "MUNICIPIO DE SAO MIGUEL DOS CAMPOS",
-     "municipio": "São Miguel dos Campos",
-     "uf": "AL",
-     "objeto": "Contratação da banda ZÉ VAQUEIRO ORIGINAL, para realização de 01 (um) show artístico musical ao vivo, com duração mínima de 1H30MIN (uma hora e trinta minutos),"
-    },
-    {
-     "valor": 500000.0,
-     "data": "2026-04-13",
-     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/10",
+     "valor": 480000.0,
+     "data": "2026-05-10",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2025/49",
      "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
      "municipio": "Maceió",
      "uf": "AL",
-     "objeto": "O presente instrumento tem por objeto a contratação do Artista “ZÉ VAQUEIRO ORIGINAL”, representado pela CONTRATADA, para apresentação no evento “MASSAYÓ VERÃO "
+     "objeto": "O presente instrumento tem por objeto a contratação do artista “MARI\nFERNANDEZ”, representada pela CONTRATADA, para apresentação no evento\n“SÃO JOÃO MASSAYÓ 202"
+    },
+    {
+     "valor": 480000.0,
+     "data": "2026-06-22",
+     "link": "https://pncp.gov.br/app/editais/01834835000100/2026/30",
+     "orgao": "FUNDACAO MUNICIPAL DE ACAO CULTURAL",
+     "municipio": "Maceió",
+     "uf": "AL",
+     "objeto": "O presente instrumento tem por objeto a contratação da Artista “MARI FERNANDES”, representado pela CONTRATADA, para apresentação no evento “MASSAYÓ VERÃO 2026”,"
     }
    ],
-   "quantidade": 6,
+   "quantidade": 7,
    "orgaosDistintos": 5
   },
   {
@@ -1350,6 +2180,87 @@
    ],
    "quantidade": 6,
    "orgaosDistintos": 6
+  },
+  {
+   "id": "68cbc98f4c6f",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "7 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL, RN",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "SD PRODUÇÕES E EVENTOS LTDA",
+    "cnpj": "28214459000107",
+    "pessoaFisica": false
+   },
+   "valor": 3330000.0,
+   "data": "2026-09-10",
+   "periodo": "2026 (2026-01-07 a 2026-09-10)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 7 órgãos distintos (7 compras, AL, RN), somando R$ 3.330.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (6); Inexigibilidade de Licitação: Inviabilidade de competição; (1).",
+   "exemplos": [
+    {
+     "valor": 500000.0,
+     "data": "2026-09-10",
+     "link": "https://pncp.gov.br/app/editais/12207536000161/2026/23",
+     "orgao": "MUNICIPIO DE GIRAU DO PONCIANO",
+     "municipio": "Girau do Ponciano",
+     "uf": "AL",
+     "objeto": "Contratação de apresentação artística musicais a se realizarem nos tradicionais festejos em comemoração ao Dia da Liberdade, no Município de Girau do Ponciano/A"
+    },
+    {
+     "valor": 500000.0,
+     "data": "2026-05-25",
+     "link": "https://pncp.gov.br/app/editais/59058595000189/2026/36",
+     "orgao": "SECRETARIA MUNICIPAL DE CERIMONIAL E EVENTOS OFICIAIS",
+     "municipio": "Assú",
+     "uf": "RN",
+     "objeto": "CONTRATÇÃO DA EMPRESA SD PRODUÇÕES E EVENTOS LTDA, REFERENTE À APRESENTAÇÃO MUSICAL DO ARTISTA SEU DESJO - YARA TCHE E ALESSANDRO, DURANTE A PROGRAMAÇÃO DO SÃO "
+    },
+    {
+     "valor": 490000.0,
+     "data": "2026-03-30",
+     "link": "https://pncp.gov.br/app/editais/08358889000195/2026/83",
+     "orgao": "MUNICIPIO DE SANTA CRUZ",
+     "municipio": "Santa Cruz",
+     "uf": "RN",
+     "objeto": "Contratação de artistas e bandas para se apresentarem em local público no período de 16 e 17 de maio de 2026, na cidade de Santa Cruz/RN, a fim de abrilhantar a"
+    },
+    {
+     "valor": 490000.0,
+     "data": "2026-06-12",
+     "link": "https://pncp.gov.br/app/editais/08148421000176/2026/94",
+     "orgao": "MUNICIPIO DE PAU DOS FERROS",
+     "municipio": "Pau dos Ferros",
+     "uf": "RN",
+     "objeto": "Contratação do Show Artístico Musical da banda SEU DESEJO YARA TCHÊ E ALESSANDRO (SD PRODUÇÕES E EVENTOS LTDA), por intermédio de seu empresário exclusivo, para"
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-03-12",
+     "link": "https://pncp.gov.br/app/editais/12207528000115/2026/13",
+     "orgao": "MUNICIPIO DE FEIRA GRANDE",
+     "municipio": "Feira Grande",
+     "uf": "AL",
+     "objeto": "Contratação de serviços comuns de atração artístico-cultural para evento comemorativo da Emancipação Política do Município, nas condições estabelecidas no Termo"
+    },
+    {
+     "valor": 450000.0,
+     "data": "2026-01-07",
+     "link": "https://pncp.gov.br/app/editais/08349102000129/2025/177",
+     "orgao": "MUNICIPIO DE CARAUBAS",
+     "municipio": "Caraúbas",
+     "uf": "RN",
+     "objeto": "CONTRATAÇÃO DA ATRAÇÃO MUSICAL DA BANDA SEU DESEJO PARA A 19ª FESTA DE SÃO SEBASTIÃO NO MUNICÍPIO DE CARAÚBAS/RN, atendendo as demandas da Secretaria Municipal "
+    }
+   ],
+   "quantidade": 7,
+   "orgaosDistintos": 7
   },
   {
    "id": "ade076a201c2",
@@ -1636,87 +2547,6 @@
    "valorUsado": "estimado"
   },
   {
-   "id": "540ce3220007",
-   "regra": "inexigibilidade_serie",
-   "rotulo": "Inexigibilidade em série",
-   "forca": "forte",
-   "orgao": "5 órgãos distintos",
-   "cnpjOrgao": null,
-   "municipio": null,
-   "uf": "AL",
-   "esfera": null,
-   "fornecedor": {
-    "nome": "SAIA RODADA PROMOCOES ARTISTICAS LTDA",
-    "cnpj": "05323996000190",
-    "pessoaFisica": false
-   },
-   "valor": 2605000.0,
-   "data": "2026-11-26",
-   "periodo": "2026 (2026-01-12 a 2026-11-26)",
-   "objeto": null,
-   "link": null,
-   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (6 compras, AL), somando R$ 2.605.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (4); Inexigibilidade de Licitação: Todas as formas de inexigibilidade não previstas no art. 74 (2).",
-   "exemplos": [
-    {
-     "valor": 455000.0,
-     "data": "2026-06-01",
-     "link": "https://pncp.gov.br/app/editais/12198693000158/2026/98",
-     "orgao": "MUNICIPIO DE ARAPIRACA",
-     "municipio": "Arapiraca",
-     "uf": "AL",
-     "objeto": "Contratação de empresa, por inexigibilidade de licitação, para apresentação da Banda Saia Rodada, na abertura dos festejos juninos de 2026"
-    },
-    {
-     "valor": 450000.0,
-     "data": "2026-02-26",
-     "link": "https://pncp.gov.br/app/editais/12200150000128/2026/24",
-     "orgao": "MUNICIPIO DE PILAR",
-     "municipio": "Pilar",
-     "uf": "AL",
-     "objeto": "CONTRATAÇÃO DE EMPRESA RESPONSÁVEL PELA APRESENTAÇÃO MUSICAL DA BANDA SAIA RODADA NAS FESTIVIDADES DO CARNAVAL 2026"
-    },
-    {
-     "valor": 450000.0,
-     "data": "2026-06-23",
-     "link": "https://pncp.gov.br/app/editais/12200267000101/2026/27",
-     "orgao": "GABINETE CIVIL",
-     "municipio": "Maceió",
-     "uf": "AL",
-     "objeto": "Contratação, por inexigibilidade de licitação, dos artistas Raí Saia Rodada e Luan Estilizado, por intermédio de seus empresários exclusivos, para realização de"
-    },
-    {
-     "valor": 450000.0,
-     "data": "2026-01-12",
-     "link": "https://pncp.gov.br/app/editais/12332953000136/2026/18",
-     "orgao": "MUNICIPIO DE MURICI",
-     "municipio": "Murici",
-     "uf": "AL",
-     "objeto": "Contratação de artista ou empresa detentora de representação e exclusividade da banda RAÍ SAIA RODADA, para apresentação a ser realizada no dia 17 de fevereiro "
-    },
-    {
-     "valor": 400000.0,
-     "data": "2026-09-15",
-     "link": "https://pncp.gov.br/app/editais/12200267000101/2026/48",
-     "orgao": "GABINETE CIVIL",
-     "municipio": "Maceió",
-     "uf": "AL",
-     "objeto": "Contratação de empresas para a prestação de serviços de apresentações artísticas no município de Viçosa."
-    },
-    {
-     "valor": 400000.0,
-     "data": "2026-11-26",
-     "link": "https://pncp.gov.br/app/editais/12241865000129/2026/29",
-     "orgao": "MUNICIPIO DE TANQUE D'ARCA",
-     "municipio": "Tanque d'Arca",
-     "uf": "AL",
-     "objeto": "Contratação de Bandas para as Festividades de Emancipação Politica de Tanque d´Arca/AL."
-    }
-   ],
-   "quantidade": 6,
-   "orgaosDistintos": 5
-  },
-  {
    "id": "7b84a77eba95",
    "regra": "dispensa_acima_teto",
    "rotulo": "Dispensa por valor acima do teto",
@@ -1775,6 +2605,78 @@
    "valorUsado": "estimado"
   },
   {
+   "id": "6c1c3991b4d1",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "5 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AL, MS, RN, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "JONATHAN SCARELLO ANJOS LTDA.",
+    "cnpj": "28773491000122",
+    "pessoaFisica": false
+   },
+   "valor": 2489000.0,
+   "data": "2026-07-06",
+   "periodo": "2026 (2026-01-30 a 2026-07-06)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (5 compras, AL, MS, RN, RR), somando R$ 2.489.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (4); Inexigibilidade de Licitação: Inviabilidade de competição; (1).",
+   "exemplos": [
+    {
+     "valor": 650000.0,
+     "data": "2026-06-10",
+     "link": "https://pncp.gov.br/app/editais/53212344000120/2026/134",
+     "orgao": "SECRETARIA DE ESTADO DE LICITACAO E CONTRATACAO - SELC",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação da empresa JONATHAN SCARELLO ANJOS LTDA, representante do cantor PANDA, consagrado pela crítica especializada e pela opinião pública, para realizaçã"
+    },
+    {
+     "valor": 500000.0,
+     "data": "2026-07-06",
+     "link": "https://pncp.gov.br/app/editais/12224895000127/2026/72",
+     "orgao": "MUNICIPIO DE DELMIRO GOUVEIA",
+     "municipio": "Delmiro Gouveia",
+     "uf": "AL",
+     "objeto": "[LICITANET] - Contratação de apresentação artística de Panda Cantor, por meio de inexigibilidade de licitação, nos termos do art. 74, inciso II, da Lei Federal "
+    },
+    {
+     "valor": 483000.0,
+     "data": "2026-05-25",
+     "link": "https://pncp.gov.br/app/editais/59058595000189/2026/38",
+     "orgao": "SECRETARIA MUNICIPAL DE CERIMONIAL E EVENTOS OFICIAIS",
+     "municipio": "Assú",
+     "uf": "RN",
+     "objeto": "CONTRATAÇÃO DA EMPRESA JONATHAN SCARELLO ANJOS LTDA, REFERENTE À APRESENTAÇÃO MUSICAL DA BANDA PANDA, DURANTE A PROGRAMAÇÃO DO SÃO JOÃO DO ASSÚ 2026 - 300 ANOS,"
+    },
+    {
+     "valor": 453000.0,
+     "data": "2026-05-27",
+     "link": "https://pncp.gov.br/app/editais/02598318000141/2026/8",
+     "orgao": "FUNDACAO DA CULTURA E DO PATRIMONIO HISTORICO DE CORUMBA",
+     "municipio": "Corumbá",
+     "uf": "MS",
+     "objeto": "Referente à contratação de apresentação artística (Show Musical) do Cantor Panda, através da empresa JONATHAN SCARELLO ANJOS LTDA, selecionada para integrar a p"
+    },
+    {
+     "valor": 403000.0,
+     "data": "2026-01-30",
+     "link": "https://pncp.gov.br/app/editais/03903176000141/2026/9",
+     "orgao": "MUNICIPIO DE DEODAPOLIS",
+     "municipio": "Deodápolis",
+     "uf": "MS",
+     "objeto": "A PRESENTE LICITAÇÃO POR INEXIGIBILIDADE TEM COMO OBJETIVO A CONTRATAÇÃO\nDE UM SHOW ARTÍSTICO COM A EMPRESA JONATHAN SCARELLO ANJOS LTDA A SER EXECUTADO NO DIA "
+    }
+   ],
+   "quantidade": 5,
+   "orgaosDistintos": 5
+  },
+  {
    "id": "c480fe4d04f2",
    "regra": "dispensa_acima_teto",
    "rotulo": "Dispensa por valor acima do teto",
@@ -1830,6 +2732,35 @@
    "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
    "valorEstimado": 0.0,
    "valorHomologado": 2382490.08,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "558f001ee909",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE SAO GABRIEL",
+   "cnpjOrgao": "88768080000170",
+   "municipio": "São Gabriel",
+   "uf": "RS",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 2340000.0,
+   "data": "2026-12-02",
+   "periodo": null,
+   "objeto": "SOLICITAMOS EMPENHO POR ESTIMATIVAS DE FATURAS DA RGE CPFL CORRESPONDENTES AOS MESES DE ABRIL A DEZEMBRO DE 2026.",
+   "link": "https://pncp.gov.br/app/editais/88768080000170/2026/657",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 2.340.000,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 2340000.0,
+   "valorHomologado": 2340000.0,
    "valorUsado": "homologado"
   },
   {
@@ -2003,6 +2934,35 @@
    "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
    "valorEstimado": 2136103.5,
    "valorHomologado": 2136103.5,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "50136d0e8e01",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE LAGOA DE VELHOS",
+   "cnpjOrgao": "08159162000189",
+   "municipio": "Lagoa de Velhos",
+   "uf": "RN",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 2081200.0,
+   "data": "2026-04-15",
+   "periodo": null,
+   "objeto": "Contratação de empresa especializada para prestação de serviços de cronometragem eletrônica e apuração de resultados para evento esportivo, destinado à realização da corrida de emancipação do município de Lagoa de Velhos/RN, contemplando a participação de até 400 (quatrocentos) atletas, com fornecim",
+   "link": "https://pncp.gov.br/app/editais/08159162000189/2026/24",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 2.081.200,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 2313340.1,
+   "valorHomologado": 2081200.0,
    "valorUsado": "homologado"
   },
   {
@@ -2493,6 +3453,78 @@
    "valorUsado": "homologado"
   },
   {
+   "id": "ee651cfed813",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "forte",
+   "orgao": "5 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "AM, PI, RN, RR",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "MINHA BIBLIOTECA LTDA.",
+    "cnpj": "13183749000163",
+    "pessoaFisica": false
+   },
+   "valor": 1430880.0,
+   "data": "2026-11-24",
+   "periodo": "2026 (2026-03-12 a 2026-11-24)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (5 compras, AM, PI, RN, RR), somando R$ 1.430.880,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: aquisição de materiais, de equipamentos ou de gêneros ou con (5).",
+   "exemplos": [
+    {
+     "valor": 491400.0,
+     "data": "2026-04-27",
+     "link": "https://pncp.gov.br/app/editais/04378626000197/2026/15",
+     "orgao": "FUNDACAO UNIVERSIDADE DO AMAZONAS",
+     "municipio": "Manaus",
+     "uf": "AM",
+     "objeto": "Contratação de empresa especializada, com serviço exclusivo, por meio de inexigibilidade de licitação conforme disposto no artigo 74, I, da lei 14.133/21, para "
+    },
+    {
+     "valor": 455040.0,
+     "data": "2026-10-29",
+     "link": "https://pncp.gov.br/app/editais/24529265000140/2026/115",
+     "orgao": "UNIVERSIDADE FEDERAL RURAL DO SEMI-ARIDO - UFERSA",
+     "municipio": "Mossoró",
+     "uf": "RN",
+     "objeto": "Contratação dos serviços de acesso à plataforma Minha Biblioteca, pelo período de 12 (doze) meses"
+    },
+    {
+     "valor": 224160.0,
+     "data": "2026-04-30",
+     "link": "https://pncp.gov.br/app/editais/08240695000190/2025/23",
+     "orgao": "UNIVERSIDADE ESTADUAL DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de Plataforma Digital de Acervo Acadêmico (e-book), com acesso multiusuário 24h/dia, destinada a atender as necessidades da Universidade Estadual de"
+    },
+    {
+     "valor": 212400.0,
+     "data": "2026-03-12",
+     "link": "https://pncp.gov.br/app/editais/06517387000134/2026/8",
+     "orgao": "FUNDACAO UNIVERSIDADE FEDERAL DO PIAUI",
+     "municipio": "Teresina",
+     "uf": "PI",
+     "objeto": "Contratação de serviço de software sob o modelo de subscrição (Software as a Service – SaaS), caracterizado como serviço de computação em nuvem, destinado à dis"
+    },
+    {
+     "valor": 47880.0,
+     "data": "2026-11-24",
+     "link": "https://pncp.gov.br/app/editais/38299379000155/2026/65",
+     "orgao": "PROCURADORIA-GERAL DO ESTADO DE RORAIMA",
+     "municipio": "Boa Vista",
+     "uf": "RR",
+     "objeto": "Contratação de empresa para fornecimento de 100 licenças para acesso online às obras de diversas áreas disponíveis na base de dados da Plataforma denominada Min"
+    }
+   ],
+   "quantidade": 5,
+   "orgaosDistintos": 5
+  },
+  {
    "id": "6e52eca3dab0",
    "regra": "dispensa_acima_teto",
    "rotulo": "Dispensa por valor acima do teto",
@@ -2519,6 +3551,64 @@
    "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
    "valorEstimado": 1350000.0,
    "valorHomologado": 1350000.0,
+   "valorUsado": "homologado"
+  },
+  {
+   "id": "7c8cea8b0caf",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE MOSSORO",
+   "cnpjOrgao": "08348971000139",
+   "municipio": "Mossoró",
+   "uf": "RN",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 1329766.15,
+   "data": "2026-02-19",
+   "periodo": null,
+   "objeto": "[Portal de Compras Públicas] - O objeto da presente dispensa é a escolha da proposta mais vantajosa para a aquisição de MEDICAMENTOS INJETÁVEIS para dar continuidade nos procedimentos de urgência nas Unidades de Pronto Atendimento - (UPA´S), e demais unidades ligadas a Secretaria Municipal de Saúde ",
+   "link": "https://pncp.gov.br/app/editais/08348971000139/2026/12",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 1.329.766,15 (estimado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 130984.2,
+   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 1329766.15,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
+   "id": "431a5ce2176c",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE PARELHAS",
+   "cnpjOrgao": "08087561000181",
+   "municipio": "Parelhas",
+   "uf": "RN",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "VMI TECNOLOGIAS LTDA.",
+    "cnpj": "02659246000103",
+    "pessoaFisica": false
+   },
+   "valor": 1320000.0,
+   "data": "2026-08-11",
+   "periodo": null,
+   "objeto": "Aquisição de 01 (um) aparelho de Tomografia Computadorizada, novo, sem uso anterior, destinado à implantação e ao funcionamento da Central de Imagens do Município de Parelhas/RN",
+   "link": "https://pncp.gov.br/app/editais/08087561000181/2026/183",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 1.320.000,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 1320000.0,
+   "valorHomologado": 1320000.0,
    "valorUsado": "homologado"
   },
   {
@@ -2841,6 +3931,35 @@
    "valorUsado": "homologado"
   },
   {
+   "id": "8567141b04f7",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE MACAU",
+   "cnpjOrgao": "08184434000109",
+   "municipio": "Macau",
+   "uf": "RN",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 895581.0,
+   "data": "2026-04-27",
+   "periodo": null,
+   "objeto": "O presente processo tem por objetivo a aquisição de medicamentos do tipo PSICOTRÓPICO dos itens fracassados e deserto no pregão eletrônico realizado, para atender as necessidades de diversos serviços de saúde da Secretaria Municipal de Saúde do Município de Macua/RN, pelo período de 12 messes.",
+   "link": "https://pncp.gov.br/app/editais/08184434000109/2025/186",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 895.581,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 1098361.7,
+   "valorHomologado": 895581.0,
+   "valorUsado": "homologado"
+  },
+  {
    "id": "b4a21cb74086",
    "regra": "dispensa_acima_teto",
    "rotulo": "Dispensa por valor acima do teto",
@@ -3102,6 +4221,35 @@
    "valorUsado": "homologado"
   },
   {
+   "id": "4d21edf8b2c2",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE MOSSORO",
+   "cnpjOrgao": "08348971000139",
+   "municipio": "Mossoró",
+   "uf": "RN",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 677138.73,
+   "data": "2026-07-07",
+   "periodo": null,
+   "objeto": "[Portal de Compras Públicas] - O objeto da presente dispensa é a escolha da proposta mais vantajosa para a aquisição de Insulinas Glargina para atender aos usuários do SUS que delas necessitam, bem como, levantar os elementos essenciais que servirão para compor o Termo de Referência, de forma a melh",
+   "link": "https://pncp.gov.br/app/editais/08348971000139/2026/66",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 677.138,73 (estimado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 130984.2,
+   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 677138.73,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
+  },
+  {
    "id": "a5586f964650",
    "regra": "dispensa_acima_teto",
    "rotulo": "Dispensa por valor acima do teto",
@@ -3129,6 +4277,35 @@
    "valorEstimado": 676800.0,
    "valorHomologado": 676800.0,
    "valorUsado": "homologado"
+  },
+  {
+   "id": "3dbc06a5be35",
+   "regra": "dispensa_acima_teto",
+   "rotulo": "Dispensa por valor acima do teto",
+   "forca": "forte",
+   "orgao": "MUNICIPIO DE NATAL",
+   "cnpjOrgao": "08241747000496",
+   "municipio": "Natal",
+   "uf": "RN",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "não verificado (resultado ainda não lido)",
+    "cnpj": null,
+    "pessoaFisica": false
+   },
+   "valor": 673481.91,
+   "data": "2026-03-04",
+   "periodo": null,
+   "objeto": "Aquisição de materiais gráficos diversos destinados ao atendimento das ações institucionais, campanhas educativas, eventos e atividades administrativas desenvolvidas pela Secretaria Municipal de Políticas Públicas para as Mulheres – SEMUL, abrangendo a SEMUL Sede, o Centro de Referência Elizabeth Na",
+   "link": "https://pncp.gov.br/app/editais/08241747000496/2026/60",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Dispensa por valor de R$ 673.481,91 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "exemplos": [],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
+   "valorEstimado": 673481.91,
+   "valorHomologado": null,
+   "valorUsado": "estimado"
   },
   {
    "id": "b6fb1daef347",
@@ -3160,265 +4337,33 @@
    "valorUsado": "homologado"
   },
   {
-   "id": "c402dec651e8",
+   "id": "fe5a0ca4bdef",
    "regra": "dispensa_acima_teto",
    "rotulo": "Dispensa por valor acima do teto",
    "forca": "forte",
-   "orgao": "MUNICIPIO DE PAULO AFONSO",
-   "cnpjOrgao": "14217327000124",
-   "municipio": "Paulo Afonso",
-   "uf": "BA",
+   "orgao": "MUNICIPIO DE SAO GABRIEL",
+   "cnpjOrgao": "88768080000170",
+   "municipio": "São Gabriel",
+   "uf": "RS",
    "esfera": "M",
    "fornecedor": {
     "nome": "não verificado (resultado ainda não lido)",
     "cnpj": null,
     "pessoaFisica": false
    },
-   "valor": 607885.68,
-   "data": "2026-11-13",
-   "periodo": null,
-   "objeto": "CONSTITUI OBJETO DO PRESENTE CONTRATO DE EMPRESA ESPECIALIZADA PRESTAÇÃO DE SERVIÇOS CONTÍNUOS DE SEPARAÇÃO DE RESÍDUOS SÓLIDOS COMERCIAIS E DOMÉSTICOS, DA SEDE DESTE MUNICÍPIO E BAIRROS, NUM TOTAL DE APROXIMADAMENTE 7.508 TONELADAS AO MÊS, CONFORME DISCRIMINADO NO PROCESSO ADMINISTRATIVO, JÁ IDENTI",
-   "link": "https://pncp.gov.br/app/editais/14217327000124/2025/318",
-   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Dispensa por valor de R$ 607.885,68 (estimado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
-   "exemplos": [],
-   "teto": 130984.2,
-   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
-   "valorEstimado": 607885.68,
-   "valorHomologado": null,
-   "valorUsado": "estimado"
-  },
-  {
-   "id": "d8b1b27677dc",
-   "regra": "dispensa_acima_teto",
-   "rotulo": "Dispensa por valor acima do teto",
-   "forca": "forte",
-   "orgao": "MUNICIPIO DE ARACATI",
-   "cnpjOrgao": "07684756000146",
-   "municipio": "Aracati",
-   "uf": "CE",
-   "esfera": "M",
-   "fornecedor": {
-    "nome": "não verificado (resultado ainda não lido)",
-    "cnpj": null,
-    "pessoaFisica": false
-   },
-   "valor": 599548.5,
+   "valor": 612000.0,
    "data": "2026-12-02",
    "periodo": null,
-   "objeto": "ADESÃO A ATA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE MATERIAIS DE HIGIENE PESSOAL INFANTIL, FRALDAS DESCARTÁVEIS INFANTIS, MALAS INFANTIS PARA ACONDICIONAMENTO DOS ITENS DE HIGIENE E MATERIAIS PARA COMPOSIÇÃO DE KITS DE HIGIENE BUCAL E DE HIGIENE ÍNTIMA, DESTINADOS AOS ESTUDANTES DA REDE PÚBLICA MUN",
-   "link": "https://pncp.gov.br/app/editais/07684756000146/2026/143",
+   "objeto": "SOLICITO A ELABORACAO DE EMPENHO POR ESTIMATIVA DE FATURAS DA RGE CPFL CORRESPONDENTES AOS MESES DE ABRIL A DEZEMBRO DE 2026.",
+   "link": "https://pncp.gov.br/app/editais/88768080000170/2026/655",
    "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Dispensa por valor de R$ 599.548,50 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
+   "detalhe": "Dispensa por valor de R$ 612.000,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
    "exemplos": [],
    "teto": 65492.11,
    "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
-   "valorEstimado": 599548.5,
-   "valorHomologado": null,
-   "valorUsado": "estimado"
-  },
-  {
-   "id": "d35a1ea8986b",
-   "regra": "dispensa_acima_teto",
-   "rotulo": "Dispensa por valor acima do teto",
-   "forca": "forte",
-   "orgao": "MUNICIPIO DE ARACATI",
-   "cnpjOrgao": "07684756000146",
-   "municipio": "Aracati",
-   "uf": "CE",
-   "esfera": "M",
-   "fornecedor": {
-    "nome": "não verificado (resultado ainda não lido)",
-    "cnpj": null,
-    "pessoaFisica": false
-   },
-   "valor": 584600.0,
-   "data": "2026-07-30",
-   "periodo": null,
-   "objeto": "Termo de Doação, com encargos, que entre si celebram a União, por intermédio do Ministério da Saúde - MS e a Prefeitura Municipal de Aracati/CE. O presente instrumento tem por objetivo a doação, com encargos de 01 veículo(s) tipo MICRO-ÔNIBUS, com acessibilidade para cadeirante por dispositivo de po",
-   "link": "https://pncp.gov.br/app/editais/07684756000146/2026/102",
-   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Dispensa por valor de R$ 584.600,00 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
-   "exemplos": [],
-   "teto": 65492.11,
-   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
-   "valorEstimado": 584600.0,
-   "valorHomologado": null,
-   "valorUsado": "estimado"
-  },
-  {
-   "id": "93c35b756767",
-   "regra": "dispensa_acima_teto",
-   "rotulo": "Dispensa por valor acima do teto",
-   "forca": "forte",
-   "orgao": "MUNICIPIO DE OROS",
-   "cnpjOrgao": "07670821000184",
-   "municipio": "Orós",
-   "uf": "CE",
-   "esfera": "M",
-   "fornecedor": {
-    "nome": "não verificado (resultado ainda não lido)",
-    "cnpj": null,
-    "pessoaFisica": false
-   },
-   "valor": 576000.0,
-   "data": "2026-04-08",
-   "periodo": null,
-   "objeto": "CONTRATAÇÃO DA PRESTAÇÃO DE SERVIÇOS ESPECIALIZADOS NA IMPLEMENTAÇÃO E TREINAMENTO DE PLATAFROMA WEB PARA MONITORAMENTO E ACOMPANHAMENTO DA SITUAÇÃO FISCAL E TRIBUTÁRIA JUNTO AOS ÓRGÃOS PÚNLICOS FEDERAIS E ESTADUAIS, COM ASSESSORIA NA AREA DE RECURSOS...",
-   "link": "https://pncp.gov.br/app/editais/07670821000184/2026/26",
-   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Dispensa por valor de R$ 576.000,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
-   "exemplos": [],
-   "teto": 65492.11,
-   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
-   "valorEstimado": 576000.0,
-   "valorHomologado": 576000.0,
+   "valorEstimado": 612000.0,
+   "valorHomologado": 612000.0,
    "valorUsado": "homologado"
-  },
-  {
-   "id": "87109b6f837c",
-   "regra": "dispensa_acima_teto",
-   "rotulo": "Dispensa por valor acima do teto",
-   "forca": "forte",
-   "orgao": "MUNICIPIO DE SANTANA DO ACARAU - CAMARA MUNICIPAL",
-   "cnpjOrgao": "10380103000188",
-   "municipio": "Santana do Acaraú",
-   "uf": "CE",
-   "esfera": "M",
-   "fornecedor": {
-    "nome": "não verificado (resultado ainda não lido)",
-    "cnpj": null,
-    "pessoaFisica": false
-   },
-   "valor": 563040.0,
-   "data": "2026-06-09",
-   "periodo": null,
-   "objeto": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA IMPLANTAÇÃO E CESSÃO DE LICENÇA DE USO DE DIVERSOS SISTEMAS INFORMATIZADOS (CONTABILIDADE, LICITAÇÃO, PATRIMÔNIO, ALMOXARIFADO, FOLHA DE PAGAMENTO-RECURSOS HUMANOS, PORTAL DA TRANSPARÊNCIA E FROTA) E SERVIÇO DE IMPLANTAÇÃO, TREINAMENTO, CUSTOMIZA",
-   "link": "https://pncp.gov.br/app/editais/10380103000188/2025/41",
-   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Dispensa por valor de R$ 563.040,00 (homologado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
-   "exemplos": [],
-   "teto": 130984.2,
-   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
-   "valorEstimado": 563040.0,
-   "valorHomologado": 563040.0,
-   "valorUsado": "homologado"
-  },
-  {
-   "id": "940e01ba9335",
-   "regra": "dispensa_acima_teto",
-   "rotulo": "Dispensa por valor acima do teto",
-   "forca": "forte",
-   "orgao": "MUNICIPIO DE BATURITE",
-   "cnpjOrgao": "07387343000108",
-   "municipio": "Baturité",
-   "uf": "CE",
-   "esfera": "M",
-   "fornecedor": {
-    "nome": "não verificado (resultado ainda não lido)",
-    "cnpj": null,
-    "pessoaFisica": false
-   },
-   "valor": 537150.0,
-   "data": "2026-05-07",
-   "periodo": null,
-   "objeto": "AQUISIÇÃO DE KITS SENSORIAIS DESTINADOS AOS ALUNOS DA EDUCAÇÃO INFANTIL E ALUNOS DO ATENDIMENTO EDUCACIONAL ESPECIALIZADO-AEE DA REDE MUNICIPAL DE ENSINO, DE RESPONSABILIDADE DA SECRETARIA DE EDUCAÇÃO DE BATURITÉ-CE.",
-   "link": "https://pncp.gov.br/app/editais/07387343000108/2026/59",
-   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Dispensa por valor de R$ 537.150,00 (homologado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
-   "exemplos": [],
-   "teto": 130984.2,
-   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
-   "valorEstimado": 537150.0,
-   "valorHomologado": 537150.0,
-   "valorUsado": "homologado"
-  },
-  {
-   "id": "0e7f7e6ed6e3",
-   "regra": "dispensa_acima_teto",
-   "rotulo": "Dispensa por valor acima do teto",
-   "forca": "forte",
-   "orgao": "MUNICIPIO DE TABATINGA",
-   "cnpjOrgao": "04011805000191",
-   "municipio": "Tabatinga",
-   "uf": "AM",
-   "esfera": "M",
-   "fornecedor": {
-    "nome": "A B ADORNO",
-    "cnpj": "46377607000196",
-    "pessoaFisica": false
-   },
-   "valor": 500000.0,
-   "data": "2026-05-15",
-   "periodo": null,
-   "objeto": "Serviços de atenção à saúde contemplando os serviços em Mutirão de Cirurgias Eletivas em Oftalmologia, a fim de atender as demandas da Secretaria Municipal de Saúde de Tabatinga - AM, mediante adesão à Ata de Registro de Preços nº 017/2025, oriunda do Pregão Presencial nº 017/2025, na condição de ór",
-   "link": "https://pncp.gov.br/app/editais/04011805000191/2026/28",
-   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Dispensa por valor de R$ 500.000,00 (homologado), igual ou acima do teto de R$ 130.984,20. Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
-   "exemplos": [],
-   "teto": 130984.2,
-   "baseLegal": "Lei 14.133/2021, art. 75, I (obras, serviços de engenharia e manutenção de veículos), valor de 2026 pelo Decreto 12.807/2025",
-   "valorEstimado": 535227.0,
-   "valorHomologado": 500000.0,
-   "valorUsado": "homologado"
-  },
-  {
-   "id": "ece02c732f82",
-   "regra": "dispensa_acima_teto",
-   "rotulo": "Dispensa por valor acima do teto",
-   "forca": "forte",
-   "orgao": "MUNICIPIO DE ITAGUAI",
-   "cnpjOrgao": "29138302000102",
-   "municipio": "Itaguaí",
-   "uf": "RJ",
-   "esfera": "M",
-   "fornecedor": {
-    "nome": "não verificado (resultado ainda não lido)",
-    "cnpj": null,
-    "pessoaFisica": false
-   },
-   "valor": 496200.0,
-   "data": "2026-12-11",
-   "periodo": null,
-   "objeto": "contratação de empresa especializada para execução de solução integrada de iluminação cenográfica e decoração temática natalina nos espaços públicos do Município de Itaguaí/RJ, abrangendo fornecimento dos elementos e equipamentos, transporte, montagem, instalação, manutenção durante a exposição, eve",
-   "link": "https://pncp.gov.br/app/editais/29138302000102/2026/302",
-   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Dispensa por valor de R$ 496.200,00 (homologado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
-   "exemplos": [],
-   "teto": 65492.11,
-   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
-   "valorEstimado": 496200.0,
-   "valorHomologado": 496200.0,
-   "valorUsado": "homologado"
-  },
-  {
-   "id": "4a51a331b69f",
-   "regra": "dispensa_acima_teto",
-   "rotulo": "Dispensa por valor acima do teto",
-   "forca": "forte",
-   "orgao": "MUNICIPIO DE ARACATI",
-   "cnpjOrgao": "07684756000146",
-   "municipio": "Aracati",
-   "uf": "CE",
-   "esfera": "M",
-   "fornecedor": {
-    "nome": "não verificado (resultado ainda não lido)",
-    "cnpj": null,
-    "pessoaFisica": false
-   },
-   "valor": 491832.75,
-   "data": "2026-09-18",
-   "periodo": null,
-   "objeto": "ADESÃO A ATA DE REGISTRO DE PREÇOS PARA AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DESTINADOS AO ATENDIMENTO DAS NECESSIDADES DA SECRETARIA MUNICIPAL DE CIDADANIA E DESENVOLVIMENTO SOCIAL DE ARACATI E DE SEUS EQUIPAMENTOS SOCIOASSISTENCIAIS, VISANDO GARANTIR O FORNECIMENTO DE REFEIÇÕES E LANCHES AOS USUÁRIOS",
-   "link": "https://pncp.gov.br/app/editais/07684756000146/2026/120",
-   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
-   "detalhe": "Dispensa por valor de R$ 491.832,75 (estimado), igual ou acima do teto de R$ 65.492,11. Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025. Pode haver erro de amparo no PNCP — só o processo mostra; vale pedir pela Lei de Acesso à Informação.",
-   "exemplos": [],
-   "teto": 65492.11,
-   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025",
-   "valorEstimado": 491832.75,
-   "valorHomologado": null,
-   "valorUsado": "estimado"
   },
   {
    "id": "79479159c6df",
@@ -3511,6 +4456,357 @@
     "ufSancionador": "DF",
     "esferaSancionador": "FEDERAL",
     "processo": "249431"
+   },
+   "alcance": "a sanção vale só no órgão sancionador, não neste contratante",
+   "quantidade": 1
+  },
+  {
+   "id": "b3ea67e4eca5",
+   "regra": "sancionada",
+   "rotulo": "Empresa sancionada contratada durante a sanção",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE PARELHAS",
+   "cnpjOrgao": "08087561000181",
+   "municipio": "Parelhas",
+   "uf": "RN",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "DF EMPREENDIMENTOS E LOCAÇÕES LTDA",
+    "cnpj": "29048853000185",
+    "pessoaFisica": false
+   },
+   "valor": 1983523.59,
+   "data": "2026-07-22",
+   "periodo": "2026 (2026-07-22 a 2026-07-22)",
+   "objeto": "Contratação de Mão de Obra de Pintor, Eletricista, Gesseiro, Marceneiro e Serralheiro",
+   "link": "https://pncp.gov.br/app/editais/08087561000181/2026/163",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "A empresa consta no CEIS (CGU): Impedimento/proibição de contratar com prazo determinado, aplicada por Prefeitura Municipal de Mãe D'Água (PB) (PB), de 2026-06-11 a 2028-06-11; abrangência declarada: Em todos os Poderes da Esfera do órgão sancionador — a sanção foi aplicada por outro ente/órgão e não alcança este contratante. Contratada em 1 compra(s) somando R$ 1.983.523,59 com resultado dentro do período da sanção. Pode haver decisão judicial suspendendo a punição — confira no Portal da Transparência.",
+   "exemplos": [
+    {
+     "valor": 1983523.59,
+     "data": "2026-07-22",
+     "link": "https://pncp.gov.br/app/editais/08087561000181/2026/163",
+     "objeto": "Contratação de Mão de Obra de Pintor, Eletricista, Gesseiro, Marceneiro e Serralheiro",
+     "modalidade": "Inexigibilidade"
+    }
+   ],
+   "sancao": {
+    "cadastro": "CEIS",
+    "categoria": "Impedimento/proibição de contratar com prazo determinado",
+    "inicio": "2026-06-11",
+    "fim": "2028-06-11",
+    "abrangencia": "Em todos os Poderes da Esfera do órgão sancionador",
+    "orgaoSancionador": "Prefeitura Municipal de Mãe D'Água (PB)",
+    "ufSancionador": "PB",
+    "esferaSancionador": "MUNICIPAL",
+    "processo": "009/2026"
+   },
+   "alcance": "a sanção foi aplicada por outro ente/órgão e não alcança este contratante",
+   "quantidade": 1
+  },
+  {
+   "id": "fea9f1759083",
+   "regra": "sancionada",
+   "rotulo": "Empresa sancionada contratada durante a sanção",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE PARELHAS",
+   "cnpjOrgao": "08087561000181",
+   "municipio": "Parelhas",
+   "uf": "RN",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "DF EMPREENDIMENTOS E LOCAÇÕES LTDA",
+    "cnpj": "29048853000185",
+    "pessoaFisica": false
+   },
+   "valor": 1983523.59,
+   "data": "2026-07-22",
+   "periodo": "2026 (2026-07-22 a 2026-07-22)",
+   "objeto": "Contratação de Mão de Obra de Pintor, Eletricista, Gesseiro, Marceneiro e Serralheiro",
+   "link": "https://pncp.gov.br/app/editais/08087561000181/2026/163",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "A empresa consta no CEIS (CGU): Suspensão, aplicada por COMPANHIA POTIGUAR DE GÁS (POTIGÁS) (RN), de 2025-05-19 a 2027-05-19; abrangência declarada: No órgão sancionador — a sanção vale só no órgão sancionador, não neste contratante. Contratada em 1 compra(s) somando R$ 1.983.523,59 com resultado dentro do período da sanção. Pode haver decisão judicial suspendendo a punição — confira no Portal da Transparência.",
+   "exemplos": [
+    {
+     "valor": 1983523.59,
+     "data": "2026-07-22",
+     "link": "https://pncp.gov.br/app/editais/08087561000181/2026/163",
+     "objeto": "Contratação de Mão de Obra de Pintor, Eletricista, Gesseiro, Marceneiro e Serralheiro",
+     "modalidade": "Inexigibilidade"
+    }
+   ],
+   "sancao": {
+    "cadastro": "CEIS",
+    "categoria": "Suspensão",
+    "inicio": "2025-05-19",
+    "fim": "2027-05-19",
+    "abrangencia": "No órgão sancionador",
+    "orgaoSancionador": "COMPANHIA POTIGUAR DE GÁS (POTIGÁS)",
+    "ufSancionador": "RN",
+    "esferaSancionador": "ESTADUAL",
+    "processo": "05359020505000057"
+   },
+   "alcance": "a sanção vale só no órgão sancionador, não neste contratante",
+   "quantidade": 1
+  },
+  {
+   "id": "18450ab591d5",
+   "regra": "inexigibilidade_serie",
+   "rotulo": "Inexigibilidade em série",
+   "forca": "médio",
+   "orgao": "5 órgãos distintos",
+   "cnpjOrgao": null,
+   "municipio": null,
+   "uf": "RN",
+   "esfera": null,
+   "fornecedor": {
+    "nome": "F. IVO DE MACEDO PRODUCAO DE EVENTOS DE FESTAS LTDA",
+    "cnpj": "27141623000130",
+    "pessoaFisica": false
+   },
+   "valor": 910000.0,
+   "data": "2026-11-19",
+   "periodo": "2026 (2026-01-14 a 2026-11-19)",
+   "objeto": null,
+   "link": null,
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, a empresa venceu inexigibilidade (contratação sem competição, Lei 14.133/2021, art. 74) em 5 órgãos distintos (6 compras, RN), somando R$ 910.000,00. Inexigibilidade é legal quando a competição é inviável; a repetição em muitos órgãos é o sinal de atenção — pode ser fornecedor exclusivo legítimo, e só cada processo confirma. Amparos declarados: Inexigibilidade de Licitação: contratação de profissional do setor artístico, diretamente  (6).",
+   "exemplos": [
+    {
+     "valor": 350000.0,
+     "data": "2026-06-23",
+     "link": "https://pncp.gov.br/app/editais/08355471000124/2026/28",
+     "orgao": "MUNICIPIO DE CORONEL JOAO PESSOA",
+     "municipio": "Coronel João Pessoa",
+     "uf": "RN",
+     "objeto": "contratação de shows artísticos em homenagem as festividades de \"SÃO PEDRO\", no dia 28 de Junho de 2026, no município de Coronel João Pessoa/RN"
+    },
+    {
+     "valor": 150000.0,
+     "data": "2026-11-19",
+     "link": "https://pncp.gov.br/app/editais/08355471000124/2026/48",
+     "orgao": "MUNICIPIO DE CORONEL JOAO PESSOA",
+     "municipio": "Coronel João Pessoa",
+     "uf": "RN",
+     "objeto": "contratação de shows artísticos para compor a programação oficial da Festa de Emancipação Política do Município de Coronel João Pessoa/RN, referente às comemora"
+    },
+    {
+     "valor": 120000.0,
+     "data": "2026-09-03",
+     "link": "https://pncp.gov.br/app/editais/08096083000176/2026/63",
+     "orgao": "MUNICIPIO DE SAO JOSE DO SERIDO",
+     "municipio": "São José do Seridó",
+     "uf": "RN",
+     "objeto": "CONTRATAÇÃO DOS SERVIÇOS DE APRESENTAÇÕES ARTÍSTICO-MUSICAIS DESTINADAS A REALIZAÇÃO DA FESTA DO PADROEIRO SÃO JOSÉ DE 2026."
+    },
+    {
+     "valor": 120000.0,
+     "data": "2026-08-28",
+     "link": "https://pncp.gov.br/app/editais/08095473000121/2026/57",
+     "orgao": "MUNICIPIO DE OURO BRANCO",
+     "municipio": "Ouro Branco",
+     "uf": "RN",
+     "objeto": "Contratação dos artistas Derella Oliveira, Jorge Costa, Circuito Musical, Assum Preto, Dorgival Dantas e Lucas Bloquinho, para os festejos alusivos a Festa Do D"
+    },
+    {
+     "valor": 120000.0,
+     "data": "2026-11-04",
+     "link": "https://pncp.gov.br/app/editais/08079774000161/2026/113",
+     "orgao": "MUNICIPIO DE SAO PAULO DO POTENGI",
+     "municipio": "São Paulo do Potengi",
+     "uf": "RN",
+     "objeto": "Contratação de profissional do setor artístico consagrado pela crítica especializada ou pela opinião pública, denominado “TETE PESSOAL CIRCUITO MUSICAL”, \"THÚLL"
+    },
+    {
+     "valor": 50000.0,
+     "data": "2026-01-14",
+     "link": "https://pncp.gov.br/app/editais/08160467000100/2026/8",
+     "orgao": "MUNICIPIO DE SAO BENTO DO TRAIRI",
+     "municipio": "São Bento do Trairí",
+     "uf": "RN",
+     "objeto": "Contratação da(s) Empresa(s) SAIA RODADA PROMOCOES ARTISTICAS LTDA - CNPJ nº. 05.323.996/0001-90; FERNANDINHA PRODUCOES LTDA – CNPJ Nº. 60.432.376/0001-15; FORR"
+    }
+   ],
+   "quantidade": 6,
+   "orgaosDistintos": 5
+  },
+  {
+   "id": "38207b2517b2",
+   "regra": "sancionada",
+   "rotulo": "Empresa sancionada contratada durante a sanção",
+   "forca": "médio",
+   "orgao": "POLICIA MILITAR DO ESTADO DO RIO GRANDE DO NORTE",
+   "cnpjOrgao": "04058766000188",
+   "municipio": "Natal",
+   "uf": "RN",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "OI S.A. - EM RECUPERACAO JUDICIAL",
+    "cnpj": "76535764000143",
+    "pessoaFisica": false
+   },
+   "valor": 853333.74,
+   "data": "2026-10-20",
+   "periodo": "2026 (2026-10-20 a 2026-10-20)",
+   "objeto": "Prestação dos serviços de Telefonia Fixa Comutada, na modalidade Local, Serviço Telefônico Comutado de Longa Distância Nacional – LDN e Longa Distância Internacional – LDI (tecnologia E1), originários de terminais fixos, nas condições estabelecidas no Termo de Referência",
+   "link": "https://pncp.gov.br/app/editais/04058766000188/2026/12",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "A empresa consta no CEIS (CGU): Impedimento/proibição de contratar com prazo determinado, aplicada por Tribunal Regional do Trabalho da 18ª Região - GO (GO), de 2026-08-19 a 2027-08-18; abrangência declarada: No órgão sancionador — a sanção vale só no órgão sancionador, não neste contratante. Contratada em 1 compra(s) somando R$ 853.333,74 com resultado dentro do período da sanção. Pode haver decisão judicial suspendendo a punição — confira no Portal da Transparência.",
+   "exemplos": [
+    {
+     "valor": 853333.74,
+     "data": "2026-10-20",
+     "link": "https://pncp.gov.br/app/editais/04058766000188/2026/12",
+     "objeto": "Prestação dos serviços de Telefonia Fixa Comutada, na modalidade Local, Serviço Telefônico Comutado de Longa Distância Nacional – LDN e Longa Distância Internac",
+     "modalidade": "Inexigibilidade"
+    }
+   ],
+   "sancao": {
+    "cadastro": "CEIS",
+    "categoria": "Impedimento/proibição de contratar com prazo determinado",
+    "inicio": "2026-08-19",
+    "fim": "2027-08-18",
+    "abrangencia": "No órgão sancionador",
+    "orgaoSancionador": "Tribunal Regional do Trabalho da 18ª Região - GO",
+    "ufSancionador": "GO",
+    "esferaSancionador": "FEDERAL",
+    "processo": "3105/2026"
+   },
+   "alcance": "a sanção vale só no órgão sancionador, não neste contratante",
+   "quantidade": 1
+  },
+  {
+   "id": "0afa16cd215a",
+   "regra": "sancionada",
+   "rotulo": "Empresa sancionada contratada durante a sanção",
+   "forca": "médio",
+   "orgao": "POLICIA MILITAR DO ESTADO DO RIO GRANDE DO NORTE",
+   "cnpjOrgao": "04058766000188",
+   "municipio": "Natal",
+   "uf": "RN",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "OI S.A. - EM RECUPERACAO JUDICIAL",
+    "cnpj": "76535764000143",
+    "pessoaFisica": false
+   },
+   "valor": 853333.74,
+   "data": "2026-10-20",
+   "periodo": "2026 (2026-10-20 a 2026-10-20)",
+   "objeto": "Prestação dos serviços de Telefonia Fixa Comutada, na modalidade Local, Serviço Telefônico Comutado de Longa Distância Nacional – LDN e Longa Distância Internacional – LDI (tecnologia E1), originários de terminais fixos, nas condições estabelecidas no Termo de Referência",
+   "link": "https://pncp.gov.br/app/editais/04058766000188/2026/12",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "A empresa consta no CEIS (CGU): Suspensão, aplicada por PREFEITURA MUNICIPAL DE JI-PARANÁ - RO (RO), de 2026-05-20 a 2028-05-20; abrangência declarada: No órgão sancionador — a sanção vale só no órgão sancionador, não neste contratante. Contratada em 1 compra(s) somando R$ 853.333,74 com resultado dentro do período da sanção. Pode haver decisão judicial suspendendo a punição — confira no Portal da Transparência.",
+   "exemplos": [
+    {
+     "valor": 853333.74,
+     "data": "2026-10-20",
+     "link": "https://pncp.gov.br/app/editais/04058766000188/2026/12",
+     "objeto": "Prestação dos serviços de Telefonia Fixa Comutada, na modalidade Local, Serviço Telefônico Comutado de Longa Distância Nacional – LDN e Longa Distância Internac",
+     "modalidade": "Inexigibilidade"
+    }
+   ],
+   "sancao": {
+    "cadastro": "CEIS",
+    "categoria": "Suspensão",
+    "inicio": "2026-05-20",
+    "fim": "2028-05-20",
+    "abrangencia": "No órgão sancionador",
+    "orgaoSancionador": "PREFEITURA MUNICIPAL DE JI-PARANÁ - RO",
+    "ufSancionador": "RO",
+    "esferaSancionador": "MUNICIPAL",
+    "processo": "1-8996/2022"
+   },
+   "alcance": "a sanção vale só no órgão sancionador, não neste contratante",
+   "quantidade": 1
+  },
+  {
+   "id": "3bb06d2de453",
+   "regra": "sancionada",
+   "rotulo": "Empresa sancionada contratada durante a sanção",
+   "forca": "médio",
+   "orgao": "POLICIA MILITAR DO ESTADO DO RIO GRANDE DO NORTE",
+   "cnpjOrgao": "04058766000188",
+   "municipio": "Natal",
+   "uf": "RN",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "OI S.A. - EM RECUPERACAO JUDICIAL",
+    "cnpj": "76535764000143",
+    "pessoaFisica": false
+   },
+   "valor": 853333.74,
+   "data": "2026-10-20",
+   "periodo": "2026 (2026-10-20 a 2026-10-20)",
+   "objeto": "Prestação dos serviços de Telefonia Fixa Comutada, na modalidade Local, Serviço Telefônico Comutado de Longa Distância Nacional – LDN e Longa Distância Internacional – LDI (tecnologia E1), originários de terminais fixos, nas condições estabelecidas no Termo de Referência",
+   "link": "https://pncp.gov.br/app/editais/04058766000188/2026/12",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "A empresa consta no CEIS (CGU): Suspensão, aplicada por MINISTERIO DA FAZENDA (BA), de 2026-03-31 a 2028-03-31; abrangência declarada: No órgão sancionador — a sanção vale só no órgão sancionador, não neste contratante. Contratada em 1 compra(s) somando R$ 853.333,74 com resultado dentro do período da sanção. Pode haver decisão judicial suspendendo a punição — confira no Portal da Transparência.",
+   "exemplos": [
+    {
+     "valor": 853333.74,
+     "data": "2026-10-20",
+     "link": "https://pncp.gov.br/app/editais/04058766000188/2026/12",
+     "objeto": "Prestação dos serviços de Telefonia Fixa Comutada, na modalidade Local, Serviço Telefônico Comutado de Longa Distância Nacional – LDN e Longa Distância Internac",
+     "modalidade": "Inexigibilidade"
+    }
+   ],
+   "sancao": {
+    "cadastro": "CEIS",
+    "categoria": "Suspensão",
+    "inicio": "2026-03-31",
+    "fim": "2028-03-31",
+    "abrangencia": "No órgão sancionador",
+    "orgaoSancionador": "MINISTERIO DA FAZENDA",
+    "ufSancionador": "BA",
+    "esferaSancionador": "FEDERAL",
+    "processo": "10507.720027/2025"
+   },
+   "alcance": "a sanção vale só no órgão sancionador, não neste contratante",
+   "quantidade": 1
+  },
+  {
+   "id": "f8d3ceaac694",
+   "regra": "sancionada",
+   "rotulo": "Empresa sancionada contratada durante a sanção",
+   "forca": "médio",
+   "orgao": "POLICIA MILITAR DO ESTADO DO RIO GRANDE DO NORTE",
+   "cnpjOrgao": "04058766000188",
+   "municipio": "Natal",
+   "uf": "RN",
+   "esfera": "E",
+   "fornecedor": {
+    "nome": "OI S.A. - EM RECUPERACAO JUDICIAL",
+    "cnpj": "76535764000143",
+    "pessoaFisica": false
+   },
+   "valor": 853333.74,
+   "data": "2026-10-20",
+   "periodo": "2026 (2026-10-20 a 2026-10-20)",
+   "objeto": "Prestação dos serviços de Telefonia Fixa Comutada, na modalidade Local, Serviço Telefônico Comutado de Longa Distância Nacional – LDN e Longa Distância Internacional – LDI (tecnologia E1), originários de terminais fixos, nas condições estabelecidas no Termo de Referência",
+   "link": "https://pncp.gov.br/app/editais/04058766000188/2026/12",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "A empresa consta no CEIS (CGU): Suspensão, aplicada por MIN.DA GEST.E DA INOVACAO EM SERVICOS PUBLICO (SC), de 2026-05-19 a 2028-03-21; abrangência declarada: No órgão sancionador — a sanção vale só no órgão sancionador, não neste contratante. Contratada em 1 compra(s) somando R$ 853.333,74 com resultado dentro do período da sanção. Pode haver decisão judicial suspendendo a punição — confira no Portal da Transparência.",
+   "exemplos": [
+    {
+     "valor": 853333.74,
+     "data": "2026-10-20",
+     "link": "https://pncp.gov.br/app/editais/04058766000188/2026/12",
+     "objeto": "Prestação dos serviços de Telefonia Fixa Comutada, na modalidade Local, Serviço Telefônico Comutado de Longa Distância Nacional – LDN e Longa Distância Internac",
+     "modalidade": "Inexigibilidade"
+    }
+   ],
+   "sancao": {
+    "cadastro": "CEIS",
+    "categoria": "Suspensão",
+    "inicio": "2026-05-19",
+    "fim": "2028-03-21",
+    "abrangencia": "No órgão sancionador",
+    "orgaoSancionador": "MIN.DA GEST.E DA INOVACAO EM SERVICOS PUBLICO",
+    "ufSancionador": "SC",
+    "esferaSancionador": "FEDERAL",
+    "processo": "10983.000212/2025"
    },
    "alcance": "a sanção vale só no órgão sancionador, não neste contratante",
    "quantidade": 1
@@ -4136,6 +5432,49 @@
    "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
    "ramo": "outros serviços e compras",
    "quantidade": 3
+  },
+  {
+   "id": "57e75ee5ac98",
+   "regra": "fracionamento",
+   "rotulo": "Possível fracionamento de dispensa",
+   "forca": "médio",
+   "orgao": "MUNICIPIO DE CERRO-CORA",
+   "cnpjOrgao": "08173502000126",
+   "municipio": "Cerro Corá",
+   "uf": "RN",
+   "esfera": "M",
+   "fornecedor": {
+    "nome": "BRUNO SOLUCOES LTDA",
+    "cnpj": "52638302000193",
+    "pessoaFisica": false
+   },
+   "valor": 126695.0,
+   "data": "2026-05-19",
+   "periodo": "2026 (2026-03-13 a 2026-05-19)",
+   "objeto": "[Portal de Compras Públicas] - Contratação do serviço de arbitragem para futebol de campo, futsal, vôlei e basquete, para atuação nas competições municipais promovidas pela Prefeitura Municipal de Cerro Corá/RN",
+   "link": "https://pncp.gov.br/app/editais/08173502000126/2026/35",
+   "fonte": "PNCP (Portal Nacional de Contratações Públicas)",
+   "detalhe": "Em 2026, o órgão contratou a mesma empresa por dispensa por valor em 2 processos do ramo \"alimentação e gêneros\". Cada um ficou abaixo do teto de R$ 65.492,11, mas juntos somam R$ 126.695,00. O limite da dispensa por valor é pelo somatório anual da unidade gestora no mesmo ramo de atividade (Lei 14.133/2021, art. 75, §1º); dividir uma compra que poderia ser uma só é o padrão chamado de fracionamento. Pode haver explicação — objetos diferentes dentro do ramo, demandas imprevisíveis — que só os processos mostram.",
+   "exemplos": [
+    {
+     "valor": 64255.0,
+     "data": "2026-05-19",
+     "link": "https://pncp.gov.br/app/editais/08173502000126/2026/35",
+     "objeto": "[Portal de Compras Públicas] - Contratação do serviço de arbitragem para futebol de campo, futsal, vôlei e basquete, para atuação nas competições municipais pro",
+     "numero": "004"
+    },
+    {
+     "valor": 62440.0,
+     "data": "2026-03-13",
+     "link": "https://pncp.gov.br/app/editais/08173502000126/2026/37",
+     "objeto": "Contratação dos serviços de arbitragem para futebol de campo, futsal, volei e basquete, para a realização das competições municipais promovidas pela Prefeitura ",
+     "numero": "4"
+    }
+   ],
+   "teto": 65492.11,
+   "baseLegal": "Lei 14.133/2021, art. 75, II (outros serviços e compras), valor de 2026 pelo Decreto 12.807/2025; somatório anual: art. 75, §1º",
+   "ramo": "alimentação e gêneros",
+   "quantidade": 2
   },
   {
    "id": "877b3e8cfa05",

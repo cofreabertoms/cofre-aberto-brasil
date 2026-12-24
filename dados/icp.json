@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-23T14:56:48-04:00",
+  "geradoEm": "2026-12-23T20:32:20-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -791,17 +791,17 @@
       "nota": 50,
       "nivel": 1,
       "nivelRotulo": "Integridade interna",
-      "dataColeta": "2026-12-22T20:37:08-04:00",
+      "dataColeta": "2026-12-23T20:32:16-04:00",
       "dataConferencia": null,
       "fonte": "PNCP (Portal Nacional de Contratações Públicas); sanções CEIS/CNEP (CGU)",
       "fonteUrl": "https://pncp.gov.br",
       "metodoConferencia": "Sinal de atenção por regra objetiva, nunca acusação. Cobertura parcial declarada em cobertura.json; ausência de alerta em UF não coletada é 'não verificado'.",
       "cobertura": {
         "unidadesBase": 27,
-        "unidadesConferidas": 7,
+        "unidadesConferidas": 8,
         "unidade": "UFs com listagem PNCP coletada",
-        "percentualUnidades": 25.93,
-        "unidadesSemColeta": 20
+        "percentualUnidades": 29.63,
+        "unidadesSemColeta": 19
       },
       "dimensoes": {
         "P": null,
@@ -814,8 +814,8 @@
       "tetos": [],
       "divergencias": [],
       "limitacoes": [
-        "Cobertura PNCP parcial e declarada por UF: listagem coletada em 7 de 27 UFs (AC, AL, AM, AP, DF, MS, RR), completa em 0. UF não coletada é \"não verificado\", não zero contratação; PNCP sem registro localizado não prova que não houve contratação. Rodízio diário completa a cobertura.",
-        "84185 compras analisadas e 115 alertas de regra objetiva publicados. Alerta é sinal de atenção por regra declarada, nunca acusação; valor de contrato não é valor pago. Sem conferência independente na fonte no formato do ICP, Precisão (P) e Integridade (I) valem 0."
+        "Cobertura PNCP parcial e declarada por UF: listagem coletada em 8 de 27 UFs (AC, AL, AM, AP, DF, MS, RN, RR), completa em 0. UF não coletada é \"não verificado\", não zero contratação; PNCP sem registro localizado não prova que não houve contratação. Rodízio diário completa a cobertura.",
+        "99321 compras analisadas e 135 alertas de regra objetiva publicados. Alerta é sinal de atenção por regra declarada, nunca acusação; valor de contrato não é valor pago. Sem conferência independente na fonte no formato do ICP, Precisão (P) e Integridade (I) valem 0."
       ],
       "arquivos": []
     },
