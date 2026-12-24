@@ -1,10 +1,10 @@
 {
- "coletadoEm": "2026-12-23T14:56:27-04:00",
+ "coletadoEm": "2026-12-24T14:38:28-04:00",
  "fonte": "https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores?formato=json",
  "metodologia": "Servidores cuja hierarquiaCompleta contém 'GABINETE DO SENADOR/DA SENADORA <nome>', contados por gabinete e agregados por vínculo, função, cargo e categoria. Nome de servidor nunca é gravado. Cargo/categoria ausentes na fonte (típico de comissionado) entram como 'Não informado na fonte'. Casamento gabinete->senador por nome normalizado exato contra dados/senado/senadores.json; gabinete sem casamento fica agregado à parte, sem atribuição a um id.",
  "cobertura": {
-  "servidoresNaFonte": 6611,
-  "servidoresEmGabinetesDeSenador": 1697,
+  "servidoresNaFonte": 6613,
+  "servidoresEmGabinetesDeSenador": 1699,
   "gabinetesNaFonte": 81,
   "senadoresCasados": 80,
   "senadoresNaListaAtual": 81,
@@ -321,14 +321,15 @@
    "nome": "Carlos Viana",
    "uf": "MG",
    "gabineteFonte": "CARLOS VIANA",
-   "total": 12,
+   "total": 13,
    "porVinculo": {
-    "COMISSIONADO": 11,
+    "COMISSIONADO": 12,
     "EFETIVO": 1
    },
    "porFuncao": {
     "AJUDANTE PARLAMENTAR JÚNIOR": 1,
     "ASSESSOR LEGISLATIVO": 1,
+    "ASSISTENTE PARLAMENTAR PLENO": 1,
     "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
     "AUXILIAR PARLAMENTAR JÚNIOR": 2,
     "AUXILIAR PARLAMENTAR PLENO": 2,
@@ -338,11 +339,11 @@
    },
    "porCargo": {
     "CONTADOR": 1,
-    "Não informado na fonte": 11
+    "Não informado na fonte": 12
    },
    "porCategoria": {
     "ANALISTA LEGISLATIVO": 1,
-    "Não informado na fonte": 11
+    "Não informado na fonte": 12
    }
   },
   "senador:470": {
@@ -810,14 +811,14 @@
    "nome": "Eliziane Gama",
    "uf": "MA",
    "gabineteFonte": "ELIZIANE GAMA",
-   "total": 29,
+   "total": 30,
    "porVinculo": {
-    "COMISSIONADO": 27,
+    "COMISSIONADO": 28,
     "EFETIVO": 2
    },
    "porFuncao": {
     "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
-    "AJUDANTE PARLAMENTAR JÚNIOR": 14,
+    "AJUDANTE PARLAMENTAR JÚNIOR": 15,
     "AJUDANTE PARLAMENTAR PLENO": 1,
     "AJUDANTE PARLAMENTAR SÊNIOR": 1,
     "ASSESSOR PARLAMENTAR": 1,
@@ -830,11 +831,11 @@
    },
    "porCargo": {
     "ANALISTA DE COMUNICAÇÃO SOCIAL": 2,
-    "Não informado na fonte": 27
+    "Não informado na fonte": 28
    },
    "porCategoria": {
     "ANALISTA LEGISLATIVO": 2,
-    "Não informado na fonte": 27
+    "Não informado na fonte": 28
    }
   },
   "senador:22": {
@@ -1002,26 +1003,26 @@
    "nome": "Giordano",
    "uf": "SP",
    "gabineteFonte": "GIORDANO",
-   "total": 7,
+   "total": 8,
    "porVinculo": {
-    "COMISSIONADO": 6,
+    "COMISSIONADO": 7,
     "EFETIVO": 1
    },
    "porFuncao": {
     "AJUDANTE PARLAMENTAR INTERMEDIÁRIO": 1,
     "AJUDANTE PARLAMENTAR JÚNIOR": 1,
-    "ASSESSOR PARLAMENTAR": 1,
+    "ASSESSOR PARLAMENTAR": 2,
     "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 1,
     "CHEFE DE GABINETE": 1,
     "MOTORISTA": 1,
     "SECRETÁRIO PARLAMENTAR": 1
    },
    "porCargo": {
-    "Não informado na fonte": 6,
+    "Não informado na fonte": 7,
     "POLICIAL LEGISLATIVO FEDERAL": 1
    },
    "porCategoria": {
-    "Não informado na fonte": 6,
+    "Não informado na fonte": 7,
     "TECNICO LEGISLATIVO": 1
    }
   },
@@ -1359,15 +1360,15 @@
    "nome": "Jorge Seif",
    "uf": "SC",
    "gabineteFonte": "JORGE SEIF",
-   "total": 19,
+   "total": 18,
    "porVinculo": {
-    "COMISSIONADO": 17,
+    "COMISSIONADO": 16,
     "EFETIVO": 2
    },
    "porFuncao": {
     "AJUDANTE PARLAMENTAR JÚNIOR": 1,
     "AJUDANTE PARLAMENTAR SÊNIOR": 2,
-    "ASSESSOR PARLAMENTAR": 5,
+    "ASSESSOR PARLAMENTAR": 4,
     "ASSISTENTE PARLAMENTAR SÊNIOR": 1,
     "AUXILIAR PARLAMENTAR INTERMEDIÁRIO": 2,
     "AUXILIAR PARLAMENTAR JÚNIOR": 3,
@@ -1379,12 +1380,12 @@
    },
    "porCargo": {
     "ANALISTA DE PROCESSO LEGISLATIVO": 1,
-    "Não informado na fonte": 17,
+    "Não informado na fonte": 16,
     "POLICIAL LEGISLATIVO FEDERAL": 1
    },
    "porCategoria": {
     "ANALISTA LEGISLATIVO": 1,
-    "Não informado na fonte": 17,
+    "Não informado na fonte": 16,
     "TECNICO LEGISLATIVO": 1
    }
   },
