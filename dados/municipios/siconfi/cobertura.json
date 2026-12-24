@@ -1,10 +1,10 @@
 {
- "geradoEm": "2026-12-23T13:36:44-04:00",
+ "geradoEm": "2026-12-24T12:25:11-04:00",
  "fonte": "https://apidatalake.tesouro.gov.br/ords/siconfi/tt",
  "totalMunicipios": 5570,
  "tentados": 5570,
- "comEntregaRreo": 5543,
- "comEntregaRgf": 5548,
+ "comEntregaRreo": 5343,
+ "comEntregaRgf": 5348,
  "aguardandoRodizio": 0,
  "definicao": "com entrega = RREO (completo ou simplificado) encontrado no SICONFI no período mais recente consultado; aguardando rodízio = ainda não tentado nesta base, nunca zero",
  "porUf": {
@@ -43,9 +43,9 @@
   "BA": {
    "municipios": 417,
    "tentados": 417,
-   "comEntregaRreo": 416,
-   "comEntregaRgf": 417,
-   "semEntrega": 1,
+   "comEntregaRreo": 413,
+   "comEntregaRgf": 414,
+   "semEntrega": 4,
    "aguardandoRodizio": 0
   },
   "CE": {
@@ -83,9 +83,9 @@
   "MG": {
    "municipios": 853,
    "tentados": 853,
-   "comEntregaRreo": 853,
-   "comEntregaRgf": 853,
-   "semEntrega": 0,
+   "comEntregaRreo": 748,
+   "comEntregaRgf": 748,
+   "semEntrega": 105,
    "aguardandoRodizio": 0
   },
   "MS": {
@@ -179,9 +179,9 @@
   "RS": {
    "municipios": 497,
    "tentados": 497,
-   "comEntregaRreo": 496,
-   "comEntregaRgf": 497,
-   "semEntrega": 1,
+   "comEntregaRreo": 460,
+   "comEntregaRgf": 461,
+   "semEntrega": 37,
    "aguardandoRodizio": 0
   },
   "SC": {
@@ -203,9 +203,9 @@
   "SP": {
    "municipios": 645,
    "tentados": 645,
-   "comEntregaRreo": 645,
-   "comEntregaRgf": 645,
-   "semEntrega": 0,
+   "comEntregaRreo": 589,
+   "comEntregaRgf": 589,
+   "semEntrega": 56,
    "aguardandoRodizio": 0
   },
   "TO": {
@@ -247,6 +247,27 @@
    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
   },
   {
+   "ibge": "2929503",
+   "nome": "São Sebastião do Passé",
+   "uf": "BA",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "2930758",
+   "nome": "Sítio do Mato",
+   "uf": "BA",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "2930766",
+   "nome": "Sítio do Quinto",
+   "uf": "BA",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
    "ibge": "5200555",
    "nome": "Alto Horizonte",
    "uf": "GO",
@@ -259,6 +280,741 @@
    "uf": "GO",
    "bimestreFaltante": "5º bimestre de 2026",
    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
+  },
+  {
+   "ibge": "3115359",
+   "nome": "Catas Altas",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3115409",
+   "nome": "Catas Altas da Noruega",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3116506",
+   "nome": "Claro dos Poções",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3116605",
+   "nome": "Cláudio",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3116704",
+   "nome": "Coimbra",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3116803",
+   "nome": "Coluna",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3120870",
+   "nome": "Curral de Dentro",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3115102",
+   "nome": "Cássia",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3119807",
+   "nome": "Córrego Danta",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3119955",
+   "nome": "Córrego Fundo",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3120003",
+   "nome": "Córrego Novo",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3119906",
+   "nome": "Córrego do Bom Jesus",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3117836",
+   "nome": "Cônego Marinho",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3121001",
+   "nome": "Datas",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3121100",
+   "nome": "Delfim Moreira",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3121209",
+   "nome": "Delfinópolis",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3121258",
+   "nome": "Delta",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3121308",
+   "nome": "Descoberto",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3121407",
+   "nome": "Desterro de Entre Rios",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3121506",
+   "nome": "Desterro do Melo",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3121605",
+   "nome": "Diamantina",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3121704",
+   "nome": "Diogo de Vasconcelos",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3125408",
+   "nome": "Felício dos Santos",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3125903",
+   "nome": "Ferros",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3125952",
+   "nome": "Fervedouro",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3126000",
+   "nome": "Florestal",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3126109",
+   "nome": "Formiga",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3126208",
+   "nome": "Formoso",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3126307",
+   "nome": "Fortaleza de Minas",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3126406",
+   "nome": "Fortuna de Minas",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3126505",
+   "nome": "Francisco Badaró",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3126604",
+   "nome": "Francisco Dumont",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3126703",
+   "nome": "Francisco Sá",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3126752",
+   "nome": "Franciscópolis",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3145109",
+   "nome": "Nova Resende",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3136603",
+   "nome": "Nova União",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3145307",
+   "nome": "Novo Cruzeiro",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3145356",
+   "nome": "Novo Oriente de Minas",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3145802",
+   "nome": "Onça de Pitangui",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3145851",
+   "nome": "Oratórios",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3145877",
+   "nome": "Orizânia",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3145901",
+   "nome": "Ouro Branco",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3146008",
+   "nome": "Ouro Fino",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3146107",
+   "nome": "Ouro Preto",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3146206",
+   "nome": "Ouro Verde de Minas",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3146255",
+   "nome": "Padre Carvalho",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3146701",
+   "nome": "Palma",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3146750",
+   "nome": "Palmópolis",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3146909",
+   "nome": "Papagaios",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3147006",
+   "nome": "Paracatu",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3149705",
+   "nome": "Perdigão",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3149804",
+   "nome": "Perdizes",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3149903",
+   "nome": "Perdões",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3149952",
+   "nome": "Periquito",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150000",
+   "nome": "Pescador",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3148608",
+   "nome": "Peçanha",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150109",
+   "nome": "Piau",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150158",
+   "nome": "Piedade de Caratinga",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150208",
+   "nome": "Piedade de Ponte Nova",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150307",
+   "nome": "Piedade do Rio Grande",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150406",
+   "nome": "Piedade dos Gerais",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150505",
+   "nome": "Pimenta",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150539",
+   "nome": "Pingo-d'Água",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150570",
+   "nome": "Pintópolis",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150604",
+   "nome": "Piracema",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150703",
+   "nome": "Pirajuba",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150802",
+   "nome": "Piranga",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3151008",
+   "nome": "Piranguinho",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3150901",
+   "nome": "Piranguçu",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3151107",
+   "nome": "Pirapetinga",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3151206",
+   "nome": "Pirapora",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3151305",
+   "nome": "Piraúba",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3151404",
+   "nome": "Pitangui",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3151503",
+   "nome": "Piumhi",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3151602",
+   "nome": "Planura",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3151909",
+   "nome": "Pocrane",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3152006",
+   "nome": "Pompéu",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3152105",
+   "nome": "Ponte Nova",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3161908",
+   "nome": "São Gonçalo do Rio Abaixo",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3162005",
+   "nome": "São Gonçalo do Sapucaí",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3162955",
+   "nome": "São José da Lapa",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=3&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3163003",
+   "nome": "São José da Safira",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3163102",
+   "nome": "São José da Varginha",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3163201",
+   "nome": "São José do Alegre",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3163300",
+   "nome": "São José do Divino",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3163409",
+   "nome": "São José do Goiabal",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3163508",
+   "nome": "São José do Jacuri",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3163607",
+   "nome": "São José do Mantimento",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3162906",
+   "nome": "São João Nepomuceno",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3162252",
+   "nome": "São João da Lagoa",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3162302",
+   "nome": "São João da Mata",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3162401",
+   "nome": "São João da Ponte",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3164001",
+   "nome": "São Pedro dos Ferros",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3164209",
+   "nome": "São Romão",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3164308",
+   "nome": "São Roque de Minas",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3164407",
+   "nome": "São Sebastião da Bela Vista",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3164431",
+   "nome": "São Sebastião da Vargem Alegre",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3164472",
+   "nome": "São Sebastião do Anta",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3164506",
+   "nome": "São Sebastião do Maranhão",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3164605",
+   "nome": "São Sebastião do Oeste",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3168606",
+   "nome": "Teófilo Otoni",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3171402",
+   "nome": "Vieiras",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3171600",
+   "nome": "Virgem da Lapa",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3171808",
+   "nome": "Virginópolis",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3171907",
+   "nome": "Virgolândia",
+   "uf": "MG",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
   },
   {
    "ibge": "5106273",
@@ -380,6 +1136,34 @@
    "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
   },
   {
+   "ibge": "4301909",
+   "nome": "Barra do Ribeiro",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "4301800",
+   "nome": "Barracão",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "4302006",
+   "nome": "Barros Cassal",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "4301651",
+   "nome": "Barão",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
    "ibge": "4306973",
    "nome": "Erebango",
    "uf": "RS",
@@ -387,9 +1171,625 @@
    "motivo": "sem entrega de RREO (nem simplificado) no SICONFI nos últimos 6 bimestres consultados; faltante mais recente: 5º bimestre de 2026"
   },
   {
+   "ibge": "4311429",
+   "nome": "Lajeado do Bugre",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "4311502",
+   "nome": "Lavras do Sul",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "4311601",
+   "nome": "Liberato Salzano",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "4311627",
+   "nome": "Lindolfo Collor",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "4313037",
+   "nome": "Nova Esperança do Sul",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "4313060",
+   "nome": "Nova Hartz",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "4313102",
+   "nome": "Nova Palma",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "4313201",
+   "nome": "Nova Petrópolis",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "4313334",
+   "nome": "Nova Ramada",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "4313359",
+   "nome": "Nova Roma do Sul",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "4313375",
+   "nome": "Nova Santa Rita",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4313490",
+   "nome": "Novo Barreiro",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4314456",
+   "nome": "Pinhal",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "4314472",
+   "nome": "Pinhal Grande",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "4314464",
+   "nome": "Pinhal da Serra",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "4314498",
+   "nome": "Pinheirinho do Vale",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "4314506",
+   "nome": "Pinheiro Machado",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4314548",
+   "nome": "Pinto Bandeira",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4314555",
+   "nome": "Pirapó",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4314605",
+   "nome": "Piratini",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4314704",
+   "nome": "Planalto",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4314787",
+   "nome": "Ponte Preta",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4314779",
+   "nome": "Pontão",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4314902",
+   "nome": "Porto Alegre",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4315008",
+   "nome": "Porto Lucena",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4315057",
+   "nome": "Porto Mauá",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4315073",
+   "nome": "Porto Vera Cruz",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4315107",
+   "nome": "Porto Xavier",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4314803",
+   "nome": "Portão",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4315131",
+   "nome": "Pouso Novo",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4314753",
+   "nome": "Poço das Antas",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "4315149",
+   "nome": "Presidente Lucena",
+   "uf": "RS",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
    "ibge": "4219150",
    "nome": "Vargem",
    "uf": "SC",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3515806",
+   "nome": "Flora Rica",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3516101",
+   "nome": "Florínea",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3516002",
+   "nome": "Flórida Paulista",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3516200",
+   "nome": "Franca",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3516309",
+   "nome": "Francisco Morato",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3516408",
+   "nome": "Franco da Rocha",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3516507",
+   "nome": "Gabriel Monteiro",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3516705",
+   "nome": "Garça",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3517109",
+   "nome": "Glicério",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3517604",
+   "nome": "Guapiara",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3517505",
+   "nome": "Guapiaçu",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3517901",
+   "nome": "Guaraci",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3520103",
+   "nome": "Igarapava",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3520509",
+   "nome": "Indaiatuba",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3520608",
+   "nome": "Indiana",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3520707",
+   "nome": "Indiaporã",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3540101",
+   "nome": "Pongaí",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=2&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3540309",
+   "nome": "Pontes Gestal",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO+S)"
+  },
+  {
+   "ibge": "3540408",
+   "nome": "Populina",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3540507",
+   "nome": "Porangaba",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3553708",
+   "nome": "Taquaritinga",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3553856",
+   "nome": "Taquarivaí",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3553906",
+   "nome": "Tarabai",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3553955",
+   "nome": "Tarumã",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3554003",
+   "nome": "Tatuí",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554102",
+   "nome": "Taubaté",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554201",
+   "nome": "Tejupá",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554300",
+   "nome": "Teodoro Sampaio",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554409",
+   "nome": "Terra Roxa",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554508",
+   "nome": "Tietê",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554607",
+   "nome": "Timburi",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554656",
+   "nome": "Torre de Pedra",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554706",
+   "nome": "Torrinha",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554755",
+   "nome": "Trabiju",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554805",
+   "nome": "Tremembé",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554904",
+   "nome": "Três Fronteiras",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3554953",
+   "nome": "Tuiuti",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3555109",
+   "nome": "Tupi Paulista",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3555000",
+   "nome": "Tupã",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3555208",
+   "nome": "Turiúba",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3555307",
+   "nome": "Turmalina",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3555356",
+   "nome": "Ubarana",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3555406",
+   "nome": "Ubatuba",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3555505",
+   "nome": "Ubirajara",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3555604",
+   "nome": "Uchoa",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3555703",
+   "nome": "União Paulista",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3555901",
+   "nome": "Uru",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3556008",
+   "nome": "Urupês",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3556305",
+   "nome": "Valparaíso",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=S&nr_periodo=1&co_tipo_de)"
+  },
+  {
+   "ibge": "3556354",
+   "nome": "Vargem",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3556453",
+   "nome": "Vargem Grande Paulista",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3556404",
+   "nome": "Vargem Grande do Sul",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rgf?an_exercicio=2026&in_periodicidade=Q&nr_periodo=2&co_tipo_de)"
+  },
+  {
+   "ibge": "3556602",
+   "nome": "Vera Cruz",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3556701",
+   "nome": "Vinhedo",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3556800",
+   "nome": "Viradouro",
+   "uf": "SP",
+   "bimestreFaltante": null,
+   "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
+  },
+  {
+   "ibge": "3556909",
+   "nome": "Vista Alegre do Alto",
+   "uf": "SP",
    "bimestreFaltante": null,
    "motivo": "consulta ao SICONFI falhou (HTTPError: 429 Client Error: Too Many Requests for url: https://apidatalake.tesouro.gov.br/ords/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&i)"
   },
@@ -409,52 +1809,47 @@
   }
  ],
  "projecao": {
-  "medidoEm": "2026-12-23T13:36:44-04:00",
-  "amostraMunicipios": 242,
+  "medidoEm": "2026-12-24T12:25:11-04:00",
+  "amostraMunicipios": 2412,
   "threads": 4,
-  "segundosPorMunicipioMedia": 3.87,
-  "segundosParedePorMunicipio": 1.03,
-  "estimativaBrasilInteiroMinutos": 96,
-  "municipiosPorRodada50MinMedido": 2909,
-  "municipiosPorRodadaRecomendado": 1454,
+  "segundosPorMunicipioMedia": 3.24,
+  "segundosParedePorMunicipio": 0.81,
+  "estimativaBrasilInteiroMinutos": 75,
+  "municipiosPorRodada50MinMedido": 3697,
+  "municipiosPorRodadaRecomendado": 1848,
   "rodizioRecomendado": [
    {
     "ufs": [
-     "MG"
+     "MG",
+     "SP"
     ],
-    "municipios": 853
+    "municipios": 1498
    },
    {
     "ufs": [
-     "SP",
-     "RS"
-    ],
-    "municipios": 1142
-   },
-   {
-    "ufs": [
+     "RS",
      "BA",
      "PR",
-     "SC",
-     "GO"
+     "SC"
     ],
-    "municipios": 1357
+    "municipios": 1608
    },
    {
     "ufs": [
+     "GO",
      "PI",
      "PB",
      "MA",
      "PE",
      "CE",
      "RN",
-     "PA"
+     "PA",
+     "MT"
     ],
-    "municipios": 1344
+    "municipios": 1732
    },
    {
     "ufs": [
-     "MT",
      "TO",
      "AL",
      "RJ",
@@ -467,7 +1862,7 @@
      "AP",
      "RR"
     ],
-    "municipios": 874
+    "municipios": 732
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
