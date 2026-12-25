@@ -1,7 +1,7 @@
 {
- "geradoEm": "2026-12-24T13:30:15-04:00",
+ "geradoEm": "2026-12-25T11:59:39-04:00",
  "metodo": "percentuais de pessoal (DTP/RCL ajustada), do limite máximo de pessoal e da dívida consolidada líquida (DCL/RCL ajustada de endividamento) recomputados dos valores do RGF e confrontados com os percentuais declarados pela fonte, sem tolerância depois do arredondamento a 2 casas (precisão publicada pela fonte). Saúde/educação/FUNDEB não são recomputáveis do Anexo 14, que não publica a base de cálculo.",
- "percentuaisConferidos": 10536,
+ "percentuaisConferidos": 10936,
  "divergencias": [
   {
    "ibge": "3200904",
@@ -20,6 +20,15 @@
    "declaradoFonte": 100,
    "recomputado": 54.0,
    "diferencaPontosPercentuais": -46.0
+  },
+  {
+   "ibge": "3146206",
+   "nome": "Ouro Verde de Minas",
+   "uf": "MG",
+   "campo": "pessoal_limite_maximo_percentual",
+   "declaradoFonte": 6,
+   "recomputado": 54.0,
+   "diferencaPontosPercentuais": 48.0
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-24T11:52:33-04:00",
+ "coletadoEm": "2026-12-25T11:56:08-04:00",
  "fonte": "https://servicodados.ibge.gov.br/api/v1/localidades/municipios",
  "fontePopulacao": "https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/-1/variaveis/9324?localidades=N6[all]",
  "anoPopulacao": 2026,
@@ -39,14 +39,14 @@
   "Fernando de Noronha (PE) consta na lista do IBGE e foi mantido; é distrito estadual, sem prefeito/câmara eleitos — eleitos ficam 'não verificado' com motivo"
  ],
  "projecaoColetaSiconfi": {
-  "medidoEm": "2026-12-24T13:30:15-04:00",
-  "amostraMunicipios": 131,
+  "medidoEm": "2026-12-25T11:59:39-04:00",
+  "amostraMunicipios": 202,
   "threads": 4,
-  "segundosPorMunicipioMedia": 6.82,
-  "segundosParedePorMunicipio": 1.8,
-  "estimativaBrasilInteiroMinutos": 167,
-  "municipiosPorRodada50MinMedido": 1669,
-  "municipiosPorRodadaRecomendado": 834,
+  "segundosPorMunicipioMedia": 3.88,
+  "segundosParedePorMunicipio": 1.04,
+  "estimativaBrasilInteiroMinutos": 97,
+  "municipiosPorRodada50MinMedido": 2877,
+  "municipiosPorRodadaRecomendado": 1438,
   "rodizioRecomendado": [
    {
     "ufs": [
@@ -56,53 +56,38 @@
    },
    {
     "ufs": [
-     "SP"
-    ],
-    "municipios": 645
-   },
-   {
-    "ufs": [
+     "SP",
      "RS"
     ],
-    "municipios": 497
+    "municipios": 1142
    },
    {
     "ufs": [
      "BA",
-     "PR"
-    ],
-    "municipios": 816
-   },
-   {
-    "ufs": [
+     "PR",
      "SC",
-     "GO",
-     "PI"
+     "GO"
     ],
-    "municipios": 765
+    "municipios": 1357
    },
    {
     "ufs": [
+     "PI",
      "PB",
      "MA",
      "PE",
-     "CE"
+     "CE",
+     "RN",
+     "PA"
     ],
-    "municipios": 809
+    "municipios": 1344
    },
    {
     "ufs": [
-     "RN",
-     "PA",
      "MT",
      "TO",
      "AL",
-     "RJ"
-    ],
-    "municipios": 786
-   },
-   {
-    "ufs": [
+     "RJ",
      "MS",
      "ES",
      "SE",
@@ -112,7 +97,7 @@
      "AP",
      "RR"
     ],
-    "municipios": 399
+    "municipios": 874
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
