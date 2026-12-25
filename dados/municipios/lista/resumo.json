@@ -39,53 +39,43 @@
   "Fernando de Noronha (PE) consta na lista do IBGE e foi mantido; é distrito estadual, sem prefeito/câmara eleitos — eleitos ficam 'não verificado' com motivo"
  ],
  "projecaoColetaSiconfi": {
-  "medidoEm": "2026-12-25T11:59:39-04:00",
-  "amostraMunicipios": 202,
+  "medidoEm": "2026-12-25T13:23:51-04:00",
+  "amostraMunicipios": 85,
   "threads": 4,
-  "segundosPorMunicipioMedia": 3.88,
-  "segundosParedePorMunicipio": 1.04,
-  "estimativaBrasilInteiroMinutos": 97,
-  "municipiosPorRodada50MinMedido": 2877,
-  "municipiosPorRodadaRecomendado": 1438,
+  "segundosPorMunicipioMedia": 1.99,
+  "segundosParedePorMunicipio": 0.58,
+  "estimativaBrasilInteiroMinutos": 54,
+  "municipiosPorRodada50MinMedido": 5182,
+  "municipiosPorRodadaRecomendado": 2591,
   "rodizioRecomendado": [
    {
     "ufs": [
-     "MG"
-    ],
-    "municipios": 853
-   },
-   {
-    "ufs": [
+     "MG",
      "SP",
-     "RS"
+     "RS",
+     "BA"
     ],
-    "municipios": 1142
+    "municipios": 2412
    },
    {
     "ufs": [
-     "BA",
      "PR",
      "SC",
-     "GO"
-    ],
-    "municipios": 1357
-   },
-   {
-    "ufs": [
+     "GO",
      "PI",
      "PB",
      "MA",
      "PE",
      "CE",
      "RN",
-     "PA"
+     "PA",
+     "MT",
+     "TO"
     ],
-    "municipios": 1344
+    "municipios": 2565
    },
    {
     "ufs": [
-     "MT",
-     "TO",
      "AL",
      "RJ",
      "MS",
@@ -97,7 +87,7 @@
      "AP",
      "RR"
     ],
-    "municipios": 874
+    "municipios": 593
    }
   ],
   "nota": "medição da amostra coletada nesta VM; o ritmo da fonte varia e no GitHub Actions pode variar mais — rodízio recomendado com margem de 50%, cache de 7 dias e --limite como trava"
