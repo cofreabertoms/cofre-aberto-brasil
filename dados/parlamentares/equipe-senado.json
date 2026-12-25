@@ -1,5 +1,5 @@
 {
- "coletadoEm": "2026-12-24T14:38:28-04:00",
+ "coletadoEm": "2026-12-25T14:38:52-04:00",
  "fonte": "https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores?formato=json",
  "metodologia": "Servidores cuja hierarquiaCompleta contém 'GABINETE DO SENADOR/DA SENADORA <nome>', contados por gabinete e agregados por vínculo, função, cargo e categoria. Nome de servidor nunca é gravado. Cargo/categoria ausentes na fonte (típico de comissionado) entram como 'Não informado na fonte'. Casamento gabinete->senador por nome normalizado exato contra dados/senado/senadores.json; gabinete sem casamento fica agregado à parte, sem atribuição a um id.",
  "cobertura": {
