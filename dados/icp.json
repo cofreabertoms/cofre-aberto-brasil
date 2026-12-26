@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-25T14:39:16-04:00",
+  "geradoEm": "2026-12-25T20:13:57-04:00",
   "fuso": "America/Campo_Grande",
   "metodologia": "2.0 (a mesma do Cofre Aberto MS, desde 18/11/2026)",
   "notaGeral": null,
@@ -200,7 +200,7 @@
       "peso": 3,
       "status": "conferido_em_parte",
       "statusRotulo": "Conferido em parte na fonte",
-      "nota": 68,
+      "nota": 58,
       "nivel": 1,
       "nivelRotulo": "Integridade interna",
       "ano": 2026,
@@ -230,7 +230,7 @@
       },
       "dimensoes": {
         "P": null,
-        "A": 100,
+        "A": 60.0,
         "I": 100.0,
         "T": 80,
         "R": 100.0,
@@ -559,7 +559,7 @@
       "nota": 50,
       "nivel": 1,
       "nivelRotulo": "Integridade interna",
-      "dataColeta": "2026-12-24T20:15:38-04:00",
+      "dataColeta": "2026-12-25T20:13:51-04:00",
       "dataConferencia": null,
       "fonte": "PNCP (Portal Nacional de Contratações Públicas); sanções CEIS/CNEP (CGU)",
       "fonteUrl": "https://pncp.gov.br",
@@ -583,7 +583,7 @@
       "divergencias": [],
       "limitacoes": [
         "Cobertura PNCP parcial e declarada por UF: listagem coletada em 9 de 27 UFs (AC, AL, AM, AP, DF, MS, RN, RO, RR), completa em 0. UF não coletada é \"não verificado\", não zero contratação; PNCP sem registro localizado não prova que não houve contratação. Rodízio diário completa a cobertura.",
-        "117717 compras analisadas e 143 alertas de regra objetiva publicados. Alerta é sinal de atenção por regra declarada, nunca acusação; valor de contrato não é valor pago. Sem conferência independente na fonte no formato do ICP, Precisão (P) e Integridade (I) valem 0."
+        "144153 compras analisadas e 143 alertas de regra objetiva publicados. Alerta é sinal de atenção por regra declarada, nunca acusação; valor de contrato não é valor pago. Sem conferência independente na fonte no formato do ICP, Precisão (P) e Integridade (I) valem 0."
       ],
       "arquivos": []
     },
